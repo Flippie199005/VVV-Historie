@@ -131,6 +131,22 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   tenzij twee bronnen iets anders aangeven. Een afwijkend aantal toeschouwers of een afwijkende doelpuntminuut in
   één bron geldt als beoordeeld; `build_data.py` zet die beoordeling automatisch. Geven twee bronnen een andere
   waarde, dan volgt de site die twee (in `match_fix.json`, met de bronnen in `wedstrijd_bronnen.json`).
+  **Aanvulling 26-12-2026** (besluit Dave: "Ja je mag minuut van andere bron gebruiken" en "Blessure tijd mag je wel bijv 92
+  zeggen natuurlijk dat is gewoon"):
+  - *Blessuretijd:* staat bij ons 45, 90, 105 of 120 en geeft een andere bron 45+2, 90+3 enzovoort, dan neemt de site die
+    blessuretijd over. Schrijfwijze "90+2", niet "92" (92 is de verlenging in een bekerduel); een "92" in een duel zonder
+    verlenging is 90+2. Dit geldt bij elk doelpunt; een bron die gewoon 90 zegt, spreekt het niet tegen. Staat bij ons al 90+2
+    en zegt een bron 90, dan blijft het 90+2.
+  - *Eén minuut verschil:* steunt alleen het clubarchief onze minuut en geeft een andere bron een minuut eerder of later, dan
+    neemt de site de minuut van die bron over. Dit vervangt de regel hierboven alleen bij precies één minuut verschil.
+  - Verschillen de bronnen onderling: Transfermarkt gaat voor; anders de minuut van de meeste onafhankelijke herkomsten (de
+    kranten met het persbureaulijstje tellen samen als één); anders Wikipedia, dan voetbal.com, dan een krant. Zwakke bronnen
+    (statarea.com, soccerpunter.com) tellen niet.
+  - Niet bij twee of meer minuten verschil, niet als een andere bron onze minuut steunt, niet bij duels waarover Dave het
+    scoreverloop al besliste, niet bij een doelpunt met een open verschil in maker, volgorde of soort, en niet als de
+    volgorde van de standen of het aantal doelpunten per helft dan niet meer klopt.
+  - De keuze per doelpunt (was, wordt, bron) staat in `pipeline/minuten_andere_bron.json`, gemaakt door
+    `pipeline/minutenregel.py`, met de overgeslagen gevallen en hun reden onder `niet_toegepast`.
 - Elke bron die een wedstrijd met gegevens noemt, telt mee.
 - **Clubarchief** (de oude historiesite) telt alleen als bron voor wedstrijden die echt van de
   historiesite komen. Op termijn verdwijnt het als bron, omdat deze site de historiesite opvolgt.

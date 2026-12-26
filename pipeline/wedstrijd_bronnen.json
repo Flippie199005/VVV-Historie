@@ -862,8 +862,7 @@
    "verschillen": [
     "doelpunt Luis Suarez in minuut 36 (site: 37)",
     "doelpunt Rachid Ofrany in minuut 56 (site: 57)",
-    "doelpunt Klaas-Jan Huntelaar in minuut 76 (site: 77)",
-    "doelpunt Sandro Calabro in minuut 88 (site: 89)"
+    "doelpunt Klaas-Jan Huntelaar in minuut 76 (site: 77)"
    ]
   },
   {
@@ -899,7 +898,6 @@
    "aanvullen": true,
    "verschillen": [
     "doelpunt Mark Looms in minuut 10 (site: 11)",
-    "doelpunt Srdjan Lakic in minuut 50 (site: 51)",
     "doelpunt Igor Gluscevic in minuut 82 (site: 83)"
    ]
   },
@@ -978,14 +976,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Youssouf Hersi in minuut 76 (site: 77)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2008-03-29|Excelsior": [
@@ -1013,7 +1004,6 @@
    "aanvullen": true,
    "verschillen": [
     "doelpunt Karim Soltani in minuut 9 (site: 10)",
-    "doelpunt Leen van Steensel in minuut 77 (site: 78)",
     "doelpunt Robert Braber in minuut 79 (site: 80)"
    ]
   },
@@ -3681,14 +3671,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jafar Arias in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-04-14|FC Eindhoven": [
@@ -7698,9 +7681,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1988/89",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Marco Koorman in minuut 62 (site: 63)"
    ]
   },
   {
@@ -7710,19 +7690,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Earnest Stewart in minuut 26 (site: 27)",
-    "doelpunt Marco Koorman in minuut 62 (site: 63)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
-  },
-  {
-   "bron": "Wikipedia – VVV in het seizoen 1988/89",
-   "beoordeling": "Verschil van één minuut, ook bij Transfermarkt; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1989-12-09|FC Den Bosch": [
@@ -7836,10 +7804,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Gérard de Nooijer in minuut 118 (site: 119)",
-    "doelpunt Mitchell van der Gaag in minuut 33 (site: 34)"
    ]
   }
  ],
@@ -9270,11 +9234,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Maurice Rayer in minuut 35 (site: 36)",
-    "doelpunt Edgar van der Roer in minuut 61 (site: 62)",
-    "doelpunt Milko Pieren in minuut 73 (site: 74)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -18991,9 +18950,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1985/86",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Martin Wiggemansen in minuut 43 (site: 44)"
    ]
   },
   {
@@ -19005,18 +18961,12 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Martin Wiggemansen in minuut 43 (site: 44)",
-    "doelpunt Wilco van Buuren in minuut 53 (site: 55)",
-    "doelpunt Martin Wiggemansen in minuut 71 (site: 72)"
+    "doelpunt Wilco van Buuren in minuut 53 (site: 55)"
    ]
   },
   {
    "bron": "Transfermarkt",
    "beoordeling": "Transfermarkt en het clubarchief geven een andere minuut; de site houdt voorlopig die van het clubarchief, tot een tweede bron beslist (regel doelpuntminuten, besluit Dave 15-12-2026)."
-  },
-  {
-   "bron": "Wikipedia – VVV in het seizoen 1985/86",
-   "beoordeling": "Verschil van één minuut, ook bij Transfermarkt; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
   }
  ],
  "1986-08-24|Sparta Rotterdam": [
@@ -19040,8 +18990,7 @@
    "verschillen": [
     "doelpunt Ronald Lengkeek in minuut 49 (site: 51)",
     "doelpunt Joop Böckling in minuut 59 (site: 64)",
-    "doelpunt Joop Böckling in minuut 88 (site: 86)",
-    "doelpunt Johan Steur in minuut 89 (site: 88)"
+    "doelpunt Joop Böckling in minuut 88 (site: 86)"
    ]
   },
   {
@@ -19129,15 +19078,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Rob Witschge in minuut 37 (site: 36)",
-    "doelpunt Danny Blind in minuut 83 (site: 82)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1987-03-11|Fortuna Sittard": [
@@ -19263,7 +19204,6 @@
    ],
    "verschillen": [
     "doelpunt Jos Luhukay in minuut 60 (site: 59)",
-    "doelpunt Raymond Libregts in minuut 38 (site: 37)",
     "doelpunt Jos van Herpen in minuut 70 (site: 69)"
    ]
   },
@@ -19274,14 +19214,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Raymond Libregts in minuut 38 (site: 37)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   },
   {
    "bron": "Wikipedia – VVV in het seizoen 1987/88",
@@ -19426,9 +19359,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1989/90",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Roger Polman in minuut 23 (site: 22)"
    ]
   },
   {
@@ -19438,20 +19368,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Roger Polman in minuut 23 (site: 22)",
-    "doelpunt Jay Driessen in minuut 68 (site: 67)",
-    "doelpunt Marcel Peters in minuut 80 (site: 79)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
-  },
-  {
-   "bron": "Wikipedia – VVV in het seizoen 1989/90",
-   "beoordeling": "Verschil van één minuut, ook bij Transfermarkt; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1989-09-23|Go Ahead Eagles": [
@@ -19601,7 +19518,7 @@
    ],
    "verschillen": [
     "doelpunt Niels Gerestein in minuut 37 (site: 35)",
-    "doelpunt Jos Rutten in minuut 83 (site: 85)"
+    "doelpunt Jos Rutten in minuut 83 (site: 84)"
    ]
   },
   {
@@ -19613,10 +19530,7 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Jay Driessen in minuut 41 (site: 42)",
-    "doelpunt Jeroen Boere in minuut 43 (site: 44)",
-    "doelpunt Hokke in minuut 47 (site: 50)",
-    "doelpunt Jos Rutten in minuut 84 (site: 85)"
+    "doelpunt Hokke in minuut 47 (site: 50)"
    ]
   }
  ],
@@ -19626,9 +19540,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1990/91",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Pieter Bijl in minuut 78 (site: 79)"
    ]
   }
  ],
@@ -19741,14 +19652,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Philip den Haan in minuut 32 (site: 33)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1993-08-15|FC Twente": [
@@ -19899,8 +19803,7 @@
    "verschillen": [
     "doelpunt Nico van der Meer in minuut 82 (site: 83)",
     "doelpunt Jay Driessen in minuut 75 (site: 74)",
-    "doelpunt Thijs Doensen in minuut 48 (site: 47)",
-    "doelpunt Thijs Doensen in minuut 7 (site: 5)"
+    "doelpunt Thijs Doensen in minuut 7 (site: 6)"
    ]
   },
   {
@@ -19910,12 +19813,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Thijs Doensen in minuut 6 (site: 5)",
-    "doelpunt Thijs Doensen in minuut 48 (site: 47)",
-    "doelpunt Gerald Sibon in minuut 86 (site: 87)"
-   ]
+   "aanvullen": true
   }
  ],
  "1994-08-23|MVV Maastricht": [
@@ -19924,9 +19822,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1994/95",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Dogan Corneille in minuut 35 (site: 36)"
    ]
   }
  ],
@@ -19939,9 +19834,6 @@
    ],
    "verschillen": [
     "doelpunt Gerald Sibon in minuut 12 (site: 10)",
-    "doelpunt Gerald Sibon in minuut 37 (site: 36)",
-    "doelpunt Dogan Corneille in minuut 16 (site: 15)",
-    "doelpunt Dogan Corneille in minuut 78 (site: 77)",
     "doelpunt Ivo Dahlmans in minuut 68 (site: 72)"
    ]
   }
@@ -20116,7 +20008,6 @@
    ],
    "verschillen": [
     "doelpunt Claudio in minuut 60 (site: 56)",
-    "doelpunt Robbie Wielaert in minuut 19 (site: 18)",
     "doelpunt Ismail Ayaz in minuut 16 (site: 14)"
    ]
   }
@@ -20147,9 +20038,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Maurice Graef in minuut 6 (site: 5)",
-    "doelpunt Rob Zegers in minuut 61 (site: 58)",
-    "doelpunt Lennart Nederkoorn in minuut 32 (site: 31)"
+    "doelpunt Rob Zegers in minuut 61 (site: 58)"
    ]
   },
   {
@@ -20195,10 +20084,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Maurice Graef in minuut 49 (site: 50)",
-    "doelpunt Maurice Graef in minuut 72 (site: 65)",
-    "doelpunt Barry Roestenburg in minuut 90 (site: 89)",
-    "doelpunt Teus Wenneker in minuut 61 (site: 60)"
+    "doelpunt Maurice Graef in minuut 72 (site: 65)"
    ]
   }
  ],
@@ -20332,9 +20218,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Donny Gorter in minuut 26 (site: 27)"
    ]
   },
   {
@@ -20344,18 +20227,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Donny Gorter in minuut 26 (site: 27)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
-  },
-  {
-   "bron": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
-   "beoordeling": "Verschil van één minuut, ook bij Transfermarkt; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2010-09-11|FC Twente": [
@@ -20415,14 +20287,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Leonardo in minuut 12 (site: 11)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2010-09-26|De Graafschap": [
@@ -20636,14 +20501,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Samuel Armenteros in minuut 43 (site: 42)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2010-12-14|Roda JC Kerkrade": [
@@ -20803,14 +20661,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ferry de Regt in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2011-03-13|FC Twente": [
@@ -20828,15 +20679,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ferry de Regt in minuut 4 (site: 3)",
-    "doelpunt Wout Brama in minuut 31 (site: 30)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2011-04-09|NEC": [
@@ -20854,14 +20697,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ahmed Musa in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2011-04-16|Roda JC Kerkrade": [
@@ -20898,15 +20734,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Mika Väyrynen in minuut 45+2 (site: 45)",
-    "doelpunt Bas Dost in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2011-05-01|Feyenoord": [
@@ -20966,14 +20794,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Melvin Platje in minuut 70 (site: 69)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2011-05-22|FC Volendam": [
@@ -21184,14 +21005,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Robert Cullen in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2011-10-16|Feyenoord": [
@@ -21386,14 +21200,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Rick ten Voorde in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2012-02-04|Excelsior": [
@@ -21455,14 +21262,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Yanic Wildschut in minuut 29 (site: 28)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2012-03-03|NAC Breda": [
@@ -21499,14 +21299,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Sanharib Malki in minuut 50 (site: 51)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2012-03-17|NEC": [
@@ -21585,14 +21378,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Nicky Hofs in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2012-04-15|FC Utrecht": [
@@ -21751,14 +21537,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Rihairo Meulens in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2013-11-16|Excelsior": [
@@ -21808,14 +21587,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Leon de Kogel in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2014-03-09|Achilles '29": [
@@ -22438,7 +22210,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt John Bosman in minuut 24 (site: 26)"
+    "doelpunt John Bosman in minuut 24 (site: 25)"
    ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -22456,7 +22228,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt John Bosman in minuut 24 (site: 26)"
+    "doelpunt John Bosman in minuut 24 (site: 25)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -22505,7 +22277,6 @@
    "aanvullen": true,
    "verschillen": [
     "doelpunt Rob de Wit in minuut 20 (site: 19)",
-    "doelpunt John Bosman in minuut 25 (site: 26)",
     "doelpunt John Bosman in minuut 61 (site: 60)",
     "doelpunt Marco van Basten in minuut 87 (site: 86)"
    ]
@@ -23329,9 +23100,6 @@
     "uitslag",
     "toeschouwers",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Jos Luhukay in minuut 19 (site: 18)"
    ]
   },
   {
@@ -23341,10 +23109,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Jos Luhukay in minuut 19 (site: 18)",
-    "doelpunt Dennis Bergkamp in minuut 86 (site: 85)"
    ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -23357,10 +23121,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Jos Luhukay in minuut 19 (site: 18)",
-    "doelpunt Dennis Bergkamp in minuut 86 (site: 85)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -23371,10 +23131,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Jos Luhukay in minuut 19 (site: 18)",
-    "doelpunt Dennis Bergkamp in minuut 86 (site: 85)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -23406,15 +23162,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jos Luhukay in minuut 19 (site: 18)",
-    "doelpunt Dennis Bergkamp in minuut 86 (site: 85)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1988-01-23|FC Groningen": [
@@ -29228,10 +28976,6 @@
     "uitslag",
     "kaarten in de opstelling",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Rik Platvoet in minuut 39 (site: 40)",
-    "doelpunt Luizinho in minuut 76 (site: 77)"
    ]
   },
   {
@@ -29250,19 +28994,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Rik Platvoet in minuut 39 (site: 40)",
-    "doelpunt Luizinho in minuut 76 (site: 77)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
-  },
-  {
-   "bron": "voetbal.com",
-   "beoordeling": "Verschil van één minuut, ook bij Transfermarkt; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2005-12-23|FC Emmen": [
@@ -31670,9 +31402,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt John Linford in minuut 2 (site: 3)"
-   ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -31688,9 +31417,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt John Linford in minuut 2 (site: 3)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -31705,9 +31431,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt John Linford in minuut 2 (site: 3)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -31743,14 +31466,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt John Linford in minuut 2 (site: 3)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1985-09-08|Ajax": [
@@ -31902,9 +31618,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Frank Verbeek in minuut 14 (site: 15)",
-    "doelpunt John Taihuttu in minuut 74 (site: 73)",
-    "doelpunt Raymond Libregts in minuut 90 (site: 89)"
+    "doelpunt John Taihuttu in minuut 74 (site: 73)"
    ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -31948,9 +31662,7 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Frank Verbeek in minuut 14 (site: 15)",
-    "doelpunt Louis van Gaal in minuut 16 (site: 17)",
-    "doelpunt Raymond Libregts in minuut 90 (site: 89)"
+    "doelpunt Louis van Gaal in minuut 16 (site: 17)"
    ]
   },
   {
@@ -31971,10 +31683,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Ger van Rosmalen in minuut 40 (site: 41)",
-    "doelpunt Stan Valckx in minuut 80 (site: 81)"
-   ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -31989,10 +31697,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Ger van Rosmalen in minuut 40 (site: 41)",
-    "doelpunt Stan Valckx in minuut 80 (site: 81)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -32028,15 +31732,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ger van Rosmalen in minuut 40 (site: 41)",
-    "doelpunt Stan Valckx in minuut 80 (site: 81)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1985-12-22|FC Utrecht": [
@@ -32104,10 +31800,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Peter Corbijn in minuut 44 (site: 45)",
-    "doelpunt Mario Verlijsdonk in minuut 89 (site: 90)"
-   ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -32158,15 +31850,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Peter Corbijn in minuut 44 (site: 45)",
-    "doelpunt Mario Verlijsdonk in minuut 89 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   },
   {
    "bron": "Leeuwarder Courant 1986-03-17",
@@ -32312,11 +31996,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Peter Corbijn in minuut 11 (site: 12)",
-    "doelpunt Arno Hofstede in minuut 42 (site: 41)",
-    "doelpunt René Eijkelkamp in minuut 69 (site: 70)"
-   ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -32332,11 +32011,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Peter Corbijn in minuut 11 (site: 12)",
-    "doelpunt Arno Hofstede in minuut 42 (site: 41)",
-    "doelpunt René Eijkelkamp in minuut 69 (site: 70)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   },
@@ -32351,11 +32025,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Peter Corbijn in minuut 11 (site: 12)",
-    "doelpunt Arno Hofstede in minuut 42 (site: 41)",
-    "doelpunt René Eijkelkamp in minuut 69 (site: 70)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
@@ -32381,16 +32050,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Peter Corbijn in minuut 11 (site: 12)",
-    "doelpunt Arno Hofstede in minuut 42 (site: 41)",
-    "doelpunt René Eijkelkamp in minuut 69 (site: 70)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1986-08-30|FC Twente": [
@@ -33301,7 +32961,7 @@
    ],
    "verschillen": [
     "doelpunt Jos Luhukay in minuut 42 (site: 43)",
-    "doelpunt Gerrie Slagboom in minuut 55 (site: 54)",
+    "doelpunt Gerrie Slagboom in minuut 55 (site: 53)",
     "doelpunt Remy Reynierse in minuut 72 (site: 73)",
     "doelpunt John Lammers in minuut 76 (site: 75)",
     "doelpunt Gerrie Slagboom in minuut 88 (site: 87)"
@@ -33323,7 +32983,7 @@
    ],
    "verschillen": [
     "doelpunt Jos Luhukay in minuut 42 (site: 43)",
-    "doelpunt Gerrie Slagboom in minuut 55 (site: 54)",
+    "doelpunt Gerrie Slagboom in minuut 55 (site: 53)",
     "doelpunt Remy Reynierse in minuut 72 (site: 73)",
     "doelpunt John Lammers in minuut 76 (site: 75)",
     "doelpunt Gerrie Slagboom in minuut 88 (site: 87)"
@@ -33345,7 +33005,7 @@
    ],
    "verschillen": [
     "doelpunt Jos Luhukay in minuut 42 (site: 43)",
-    "doelpunt Gerrie Slagboom in minuut 55 (site: 54)",
+    "doelpunt Gerrie Slagboom in minuut 55 (site: 53)",
     "doelpunt Remy Reynierse in minuut 72 (site: 73)",
     "doelpunt John Lammers in minuut 76 (site: 75)",
     "doelpunt Gerrie Slagboom in minuut 88 (site: 87)"
@@ -33384,14 +33044,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Gerrie Slagboom in minuut 53 (site: 54)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1987-09-20|PSV": [
@@ -38413,7 +38066,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Ton Cornelissen in minuut 12 (site: 15)",
+    "doelpunt Ton Cornelissen in minuut 12 (site: 16)",
     "doelpunt Roger Polman in minuut 65 (site: 66)",
     "doelpunt Jeroen Boere in minuut 73 (site: 74)",
     "doelpunt Ton Cornelissen in minuut 83 (site: 84)"
@@ -38434,7 +38087,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Ton Cornelissen in minuut 12 (site: 15)",
+    "doelpunt Ton Cornelissen in minuut 12 (site: 16)",
     "doelpunt Roger Polman in minuut 65 (site: 66)",
     "doelpunt Jeroen Boere in minuut 73 (site: 74)",
     "doelpunt Ton Cornelissen in minuut 83 (site: 84)"
@@ -38455,7 +38108,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Ton Cornelissen in minuut 12 (site: 15)",
+    "doelpunt Ton Cornelissen in minuut 12 (site: 16)",
     "doelpunt Roger Polman in minuut 65 (site: 66)",
     "doelpunt Jeroen Boere in minuut 73 (site: 74)",
     "doelpunt Ton Cornelissen in minuut 83 (site: 84)"
@@ -38476,7 +38129,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Ton Cornelissen in minuut 12 (site: 15)",
+    "doelpunt Ton Cornelissen in minuut 12 (site: 16)",
     "doelpunt Roger Polman in minuut 65 (site: 66)",
     "doelpunt Jeroen Boere in minuut 73 (site: 74)",
     "doelpunt Ton Cornelissen in minuut 83 (site: 84)"
@@ -38515,14 +38168,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ton Cornelissen in minuut 16 (site: 15)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1991-03-16|Go Ahead Eagles": [
@@ -44111,14 +43757,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Geert Braem in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1994-10-01|SC Cambuur": [
@@ -46316,14 +45955,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jan Bruin in minuut 81 (site: 82)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1996-10-04|Telstar": [
@@ -46387,7 +46019,6 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Menno van Appelen in minuut 7 (site: 8)",
     "doelpunt Maurice Hofman in minuut 12 (site: 14)",
     "doelpunt Kurt Thysbaert in minuut 41 (site: 44)"
    ]
@@ -46414,14 +46045,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt John Grünholz in minuut 49 (site: 48)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1996-11-08|TOP Oss": [
@@ -46441,14 +46065,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Edgar van der Roer in minuut 5 (site: 6)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1996-11-30|Haarlem": [
@@ -46468,15 +46085,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Maurice Gijzen in minuut 5 (site: 6)",
-    "doelpunt Misha Salden in minuut 19 (site: 20)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1996-12-06|MVV Maastricht": [
@@ -46517,15 +46126,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Maurice Graef in minuut 36 (site: 37)",
-    "doelpunt Maurice Graef in minuut 46 (site: 47)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-03-01|FC Emmen": [
@@ -46545,15 +46146,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Michel van Oostrum in minuut 15 (site: 16)",
-    "doelpunt John de Wolf in minuut 33 (site: 34)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-03-08|FC Den Bosch": [
@@ -46573,15 +46166,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Anthony Lurling in minuut 28 (site: 29)",
-    "doelpunt Joost Volmer in minuut 65 (site: 66)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-03-14|PEC Zwolle": [
@@ -46622,14 +46207,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Edgar van der Roer in minuut 36 (site: 37)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-03-31|Telstar": [
@@ -46670,14 +46248,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Hennie Meijer in minuut 5 (site: 4)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-04-18|FC Eindhoven": [
@@ -46697,14 +46268,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Steve van der Borght in minuut 9 (site: 8)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-04-25|ADO Den Haag": [
@@ -46724,17 +46288,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Maurice Graef in minuut 8 (site: 9)",
-    "doelpunt Joost Volmer in minuut 37 (site: 38)",
-    "doelpunt Milko Pieren in minuut 75 (site: 76)",
-    "doelpunt Milko Pieren in minuut 85 (site: 84)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-05-03|TOP Oss": [
@@ -46796,15 +46350,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Folkert Velten in minuut 64 (site: 63)",
-    "doelpunt Folkert Velten in minuut 71 (site: 70)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-05-31|MVV Maastricht": [
@@ -46846,14 +46392,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Milko Pieren in minuut 82 (site: 83)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-08-30|PEC Zwolle": [
@@ -46896,15 +46435,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Robert van der Weert in minuut 17 (site: 18)",
-    "doelpunt Michel Langerak in minuut 85 (site: 86)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-09-19|RBC Roosendaal": [
@@ -46947,16 +46478,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Maurice Graef in minuut 14 (site: 15)",
-    "doelpunt Milko Pieren in minuut 74 (site: 75)",
-    "doelpunt Bram Marbus in minuut 85 (site: 86)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-10-04|FC Den Bosch": [
@@ -46977,14 +46499,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Maurice Graef in minuut 82 (site: 83)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-10-10|ADO Den Haag": [
@@ -47093,15 +46608,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Brian Launders in minuut 32 (site: 33)",
-    "doelpunt Benito Kemble in minuut 77 (site: 78)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1997-12-19|PEC Zwolle": [
@@ -47166,15 +46673,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ger Schuman in minuut 17 (site: 18)",
-    "doelpunt Maurice Graef in minuut 78 (site: 79)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1998-04-18|Excelsior": [
@@ -47217,15 +46716,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Richard van der Wal in minuut 73 (site: 72)",
-    "doelpunt Dogan Corneille in minuut 85 (site: 86)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1998-08-22|ADO Den Haag": [
@@ -47945,14 +47436,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Bernard Hofstede in minuut 35 (site: 36)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-03-25|Haarlem": [
@@ -47972,16 +47456,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jan Oosterhuis in minuut 23 (site: 24)",
-    "doelpunt Maurice Hofman in minuut 50 (site: 51)",
-    "doelpunt Edwin Linssen in minuut 78 (site: 79)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-04-22|FC Eindhoven": [
@@ -48022,14 +47497,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Dirk-Jan Derksen in minuut 67 (site: 68)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-05-06|SC Veendam": [
@@ -48070,14 +47538,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Marco Holster in minuut 52 (site: 51)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-09-04|FC Emmen": [
@@ -48141,15 +47602,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Bernard Hofstede in minuut 24 (site: 25)",
-    "doelpunt Rob Zegers in minuut 59 (site: 60)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-09-30|Helmond Sport": [
@@ -48169,15 +47622,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Raoul Henar in minuut 5 (site: 6)",
-    "doelpunt Ilja van Leerdam in minuut 8 (site: 9)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-10-21|FC Eindhoven": [
@@ -48197,14 +47642,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Oswald Snip in minuut 6 (site: 7)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2000-10-28|PEC Zwolle": [
@@ -48350,14 +47788,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jeroen van Staveren in minuut 61 (site: 60)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2001-05-11|ADO Den Haag": [
@@ -49476,7 +48907,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Geoffrey Verweij in minuut 47 (site: 45)",
+    "doelpunt Geoffrey Verweij in minuut 47 (site: 44)",
     "doelpunt Jeroen Ketting in minuut 48 (site: 45)"
    ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)",
@@ -49498,10 +48929,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Geoffrey Verweij in minuut 44 (site: 45)"
-   ]
+   "aanvullen": true
   }
  ],
  "2004-04-12|Sparta Rotterdam": [
@@ -49771,14 +49199,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Bas Jacobs in minuut 20 (site: 21)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2004-12-03|Heracles Almelo": [
@@ -50649,14 +50070,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Adnan Alisic in minuut 4 (site: 5)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2014-12-16|PEC Zwolle": [
@@ -50791,16 +50205,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Carlo de Leeuw in minuut 44 (site: 43)",
-    "doelpunt Jay Driessen in minuut 72 (site: 73)",
-    "doelpunt Jos Rutten in minuut 82 (site: 83)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1993-10-06": [
@@ -50847,15 +50252,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Cees Lok in minuut 19 (site: 18)",
-    "doelpunt Jay Driessen in minuut 62 (site: 63)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "1994-05-26": [
@@ -51328,14 +50725,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Willem Janssen in minuut 29 (site: 28)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2007-04-27": [
@@ -51442,14 +50832,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Marcus Berg in minuut 52 (site: 53)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2007-12-15": [
@@ -51484,14 +50867,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Sandro Calabro in minuut 82 (site: 83)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2008-02-10": [
@@ -51547,8 +50923,6 @@
    "aanvullen": true,
    "verschillen": [
     "doelpunt Ari in minuut 22 (site: 23)",
-    "doelpunt Nordin Amrabat in minuut 63 (site: 64)",
-    "doelpunt Mounir El Hamdaoui in minuut 64 (site: 65)",
     "doelpunt Mounir El Hamdaoui in minuut 71 (site: 72)"
    ]
   },
@@ -51568,8 +50942,7 @@
    "aanvullen": true,
    "verschillen": [
     "doelpunt Ruben Schaken in minuut 57 (site: 58)",
-    "doelpunt Ruben Schaken in minuut 76 (site: 77)",
-    "doelpunt Soufiane Dadda in minuut 87 (site: 88)"
+    "doelpunt Ruben Schaken in minuut 76 (site: 77)"
    ]
   },
   {
@@ -51587,7 +50960,7 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunten: volgorde bij Transfermarkt anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90')",
+    "doelpunten: volgorde bij Transfermarkt anders (site: Frank van Kouwen 45+2', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90')",
     "doelpunt Sandro Calabro in minuut 90+2 (site: 90)"
    ]
   },
@@ -51599,7 +50972,6 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Frank van Kouwen in minuut 45+2 (site: 45)",
     "doelpunt Sandro Calabro in minuut 90+2 (site: 90)",
     "doelpunt Serhat Koç in minuut 90+2 (site: 90)"
    ],
@@ -51611,7 +50983,7 @@
    "link": "https://www.statarea.com/compare/teams/VVV+Venlo%20(Netherlands)/FC+Eindhoven%20(Netherlands)",
    "velden": [],
    "verschillen": [
-    "doelpunten: volgorde anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90')",
+    "doelpunten: volgorde anders (site: Frank van Kouwen 45+2', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90')",
     "doelpunt Ruben Schaken in minuut 89 (site: 90)"
    ],
    "notitie": "pagina gelezen; statistieksite of blog: zwak, alleen ter steun; restonderzoek 26-12-2026 (docs/antwoorden)"
@@ -51625,15 +50997,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Albert van der Haar in minuut 7 (site: 8)",
-    "doelpunt Samir El Gaaouiri in minuut 67 (site: 68)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2008-09-19": [
@@ -51644,14 +51008,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Marnix Kolder in minuut 66 (site: 67)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2008-09-27": [
@@ -51664,8 +51021,7 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Keisuke Honda in minuut 20 (site: 21)",
-    "doelpunt Sandro Calabro in minuut 90+2 (site: 90)"
+    "doelpunt Keisuke Honda in minuut 20 (site: 21)"
    ]
   },
   {
@@ -51711,14 +51067,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Geoffrey Verweij in minuut 40 (site: 39)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2008-12-04": [
@@ -51729,16 +51078,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Tom Daemen in minuut 28 (site: 29)",
-    "doelpunt Laurent Castellana in minuut 85 (site: 84)",
-    "doelpunt Keisuke Honda in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2009-01-16": [
@@ -51749,15 +51089,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Keisuke Honda in minuut 16 (site: 15)",
-    "doelpunt Tim Peters in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2009-01-30": [
@@ -51837,16 +51169,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Renee Troost in minuut 15 (site: 14)",
-    "doelpunt Sandro Calabro in minuut 77 (site: 76)",
-    "doelpunt Ruben Schaken in minuut 83 (site: 82)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2009-08-09": [
@@ -51893,15 +51216,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Bryan Ruiz in minuut 15 (site: 14)",
-    "doelpunt Douglas in minuut 26 (site: 25)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2009-10-18": [
@@ -51912,14 +51227,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Morten Skoubo in minuut 34 (site: 35)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2010-02-02": [
@@ -51942,14 +51250,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Patrick Paauwe in minuut 88 (site: 89)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2010-03-28": [
@@ -52032,14 +51333,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Aleksandar Radosavljevic in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2012-11-10": [
@@ -52141,14 +51435,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jules Reimerink in minuut 73 (site: 72)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2013-09-13": [
@@ -52224,14 +51511,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Randy Wolters in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2014-04-11": [
@@ -52242,15 +51522,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Patrick N'Koyi in minuut 16 (site: 15)",
-    "doelpunt Randy Wolters in minuut 59 (site: 58)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2014-04-25": [
@@ -52261,14 +51533,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Oguzhan Türk in minuut 64 (site: 63)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2014-08-29": [
@@ -52291,14 +51556,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Anthony Limbombe in minuut 87 (site: 86)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2015-04-17": [
@@ -52345,14 +51603,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Gianluca Nijholt in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2015-12-11": [
@@ -52363,14 +51614,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Torino Hunte in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2016-01-15": [
@@ -52393,14 +51637,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Donovan Deekman in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2016-03-14": [
@@ -52435,14 +51672,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Moreno Rutten in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2016-08-19": [
@@ -52513,14 +51743,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ralf Seuntjens in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2017-03-17": [
@@ -52531,15 +51754,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Alessio da Cruz in minuut 90+1 (site: 90)",
-    "doelpunt Joël Thomas in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2017-04-14": [
@@ -52586,14 +51801,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Brandley Kuwas in minuut 36 (site: 35)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2017-12-03": [
@@ -52616,15 +51824,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Luuk de Jong in minuut 45+2 (site: 45)",
-    "doelpunt Nicolas Isimat-Mirin in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2018-09-25": [
@@ -52671,14 +51871,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Donny van de Beek in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2019-04-23": [
@@ -52749,14 +51942,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Adrián Dalmau in minuut 76 (site: 75)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2019-10-26": [
@@ -52779,14 +51965,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt David Philipp in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2020-10-27": [
@@ -52821,14 +52000,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jafar Arias in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2020-12-22": [
@@ -52839,14 +52011,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Adrian Fein in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-01-10": [
@@ -52857,14 +52022,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Giorgos Giakoumakis in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-01-30": [
@@ -52875,14 +52033,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Torino Hunte in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-02-14": [
@@ -52893,15 +52044,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Giorgos Giakoumakis in minuut 90+1 (site: 90)",
-    "doelpunt Mimoun Mahi in minuut 90+5 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-05-08": [
@@ -52924,14 +52067,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Boris van Schuppen in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-08-13": [
@@ -52942,14 +52078,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Stephen Buyl in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-08-21": [
@@ -52960,14 +52089,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Erik Sorga in minuut 45+3 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-10-01": [
@@ -53002,14 +52124,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Yahcuroo Roemer in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2021-12-17": [
@@ -53020,14 +52135,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Rick Stuy van den Herik in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-01-09": [
@@ -53050,14 +52158,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Sven Braken in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-03-14": [
@@ -53080,14 +52181,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Azzeddine Toufiqui in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-04-25": [
@@ -53110,14 +52204,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Marouan Azarkan in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-05-06": [
@@ -53140,14 +52227,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Nick Venema in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-09-02": [
@@ -53158,14 +52238,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Brian Koglin in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-09-23": [
@@ -53176,14 +52249,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Sven Braken in minuut 90+7 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2022-11-04": [
@@ -53194,15 +52260,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Rick Ketting in minuut 45+1 (site: 45)",
-    "doelpunt Nick Venema in minuut 90+6 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-02-03": [
@@ -53213,15 +52271,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ro-Zangelo Daal in minuut 90+4 (site: 90)",
-    "doelpunt Rick Ketting in minuut 90+8 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-02-17": [
@@ -53232,15 +52282,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Samuele Longo in minuut 90+2 (site: 90)",
-    "doelpunt Simon Janssen in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-03-13": [
@@ -53263,14 +52305,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Daan Huisman in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-05-23": [
@@ -53281,14 +52316,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Sven Braken in minuut 45+3 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-05-27": [
@@ -53299,14 +52327,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Özcan Yasar in minuut 120+1 (site: 120)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-08-25": [
@@ -53317,14 +52338,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Nazjir Held in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-09-09": [
@@ -53335,14 +52349,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Martijn Berden in minuut 90+5 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2023-10-20": [
@@ -53367,9 +52374,7 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Ricuenio Kewal in minuut 45+2 (site: 45)",
-    "doelpunt Rick Ketting in minuut 87 (site: 88)",
-    "doelpunt Loek Postma in minuut 90+5 (site: 90)"
+    "doelpunt Rick Ketting in minuut 87 (site: 88)"
    ]
   },
   {
@@ -53385,14 +52390,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Levi Smans in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-02-02": [
@@ -53403,14 +52401,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Pepijn Doesburg in minuut 90+2 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-02-10": [
@@ -53421,14 +52412,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Milan Robberechts in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-03-08": [
@@ -53439,14 +52423,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Pepijn Doesburg in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-03-15": [
@@ -53457,14 +52434,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Cuco Martina in minuut 90+5 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-04-07": [
@@ -53475,14 +52445,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Martijn Berden in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-04-26": [
@@ -53493,14 +52456,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jaron Vicario in minuut 45+2 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-08-25": [
@@ -53511,14 +52467,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jay Kruiver in minuut 90+7 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-08-30": [
@@ -53529,14 +52478,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Jonas Scholz in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-09-20": [
@@ -53547,14 +52489,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Tygo Land in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-09-27": [
@@ -53567,8 +52502,7 @@
    ],
    "aanvullen": true,
    "verschillen": [
-    "doelpunt Martijn Berden in minuut 58 (site: 59)",
-    "doelpunt Paul Pöpperl in minuut 90+6 (site: 90)"
+    "doelpunt Martijn Berden in minuut 58 (site: 59)"
    ]
   },
   {
@@ -53608,14 +52542,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Ibrahim El Kadiri in minuut 90+1 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2024-12-13": [
@@ -53626,14 +52553,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Thijme Verheijen in minuut 90+3 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2025-02-03": [
@@ -53644,14 +52564,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Anthony Smits in minuut 73 (site: 74)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2025-02-22": [
@@ -53662,14 +52575,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Robert Mühren in minuut 90+5 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2025-03-29": [
@@ -53680,14 +52586,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Naïm Matoug in minuut 45+1 (site: 45)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2025-04-04": [
@@ -53698,14 +52597,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt Xander Lambrix in minuut 90+4 (site: 90)"
-   ]
-  },
-  {
-   "bron": "Transfermarkt",
-   "beoordeling": "Verschil van één minuut; de site houdt de minuut van het clubarchief (regel doelpuntminuten, besluit Dave 15-12-2026)."
+   "aanvullen": true
   }
  ],
  "2025-04-13": [
@@ -53729,13 +52621,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Jeroen Boere in minuut 2 (site: 3)",
-    "doelpunt Jeroen Boere in minuut 37 (site: 38)",
-    "doelpunt Jos van Aerts in minuut 47 (site: 48)",
-    "doelpunt Stefan Venetiaan in minuut 59 (site: 60)",
-    "doelpunt Jay Driessen in minuut 88 (site: 87)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)",
    "noemt_minuten": true
   }
@@ -53747,9 +52632,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Haji Wright in minuut 90+4 (site: 90)"
    ],
    "notitie": "pagina gelezen; restonderzoek 26-12-2026 (docs/antwoorden)",
    "soort": true,

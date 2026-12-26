@@ -1,0 +1,2502 @@
+{
+ "_uitleg": "Doelpuntminuten van een andere bron (besluit Dave 26-12-2026, regel in dekking_doelpunten.kies_minuut, gegenereerd door minutenregel.py, niet met de hand bewerken). Per doelpunt: datum, tegenstander, stand (thuis-uit), maker, was (minuut van het clubarchief of de eerdere bron), wordt, regel (blessuretijd of een minuut) en bron. build_data.py zet de minuut alleen om als het doelpunt met die stand nog de minuut van was heeft. niet_toegepast: gevallen die de regel zou raken maar die bewust zijn overgeslagen, met de reden.",
+ "doelpunten": [
+  {
+   "datum": "1985-08-31",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "0-1",
+   "maker": "John Linford",
+   "was": "3",
+   "wordt": "2",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1985-09-22",
+   "tegenstander": "Sparta Rotterdam",
+   "stand": "0-1",
+   "maker": "Frank Verbeek",
+   "was": "15",
+   "wordt": "14",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1985-09-22",
+   "tegenstander": "Sparta Rotterdam",
+   "stand": "1-3",
+   "maker": "Raymond Libregts",
+   "was": "89",
+   "wordt": "90",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1985-10-12",
+   "tegenstander": "PEC Zwolle",
+   "stand": "0-1",
+   "maker": "Martin Wiggemansen",
+   "was": "44",
+   "wordt": "43",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1985-10-12",
+   "tegenstander": "PEC Zwolle",
+   "stand": "0-3",
+   "maker": "Martin Wiggemansen",
+   "was": "72",
+   "wordt": "71",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1985-10-19",
+   "tegenstander": "AZ",
+   "stand": "1-0",
+   "maker": "Ger van Rosmalen",
+   "was": "41",
+   "wordt": "40",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1985-10-19",
+   "tegenstander": "AZ",
+   "stand": "2-0",
+   "maker": "Stan Valckx",
+   "was": "81",
+   "wordt": "80",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-03-16",
+   "tegenstander": "FC Den Bosch",
+   "stand": "1-1",
+   "maker": "Peter Corbijn",
+   "was": "45",
+   "wordt": "44",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-03-16",
+   "tegenstander": "FC Den Bosch",
+   "stand": "3-1",
+   "maker": "Mario Verlijsdonk",
+   "was": "90",
+   "wordt": "89",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-04-20",
+   "tegenstander": "Ajax",
+   "stand": "0-2",
+   "maker": "John Bosman",
+   "was": "26",
+   "wordt": "25",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-05-24",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "1-0",
+   "maker": "Peter Corbijn",
+   "was": "12",
+   "wordt": "11",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-05-24",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "1-1",
+   "maker": "Arno Hofstede",
+   "was": "41",
+   "wordt": "42",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-05-24",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "1-2",
+   "maker": "René Eijkelkamp",
+   "was": "70",
+   "wordt": "69",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-08-24",
+   "tegenstander": "Sparta Rotterdam",
+   "stand": "4-0",
+   "maker": "Johan Steur",
+   "was": "88",
+   "wordt": "89",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-10-19",
+   "tegenstander": "Ajax",
+   "stand": "2-0",
+   "maker": "Rob Witschge",
+   "was": "36",
+   "wordt": "37",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1986-10-19",
+   "tegenstander": "Ajax",
+   "stand": "3-0",
+   "maker": "Danny Blind",
+   "was": "82",
+   "wordt": "83",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1987-09-13",
+   "tegenstander": "FC Dordrecht",
+   "stand": "1-1",
+   "maker": "Gerrie Slagboom",
+   "was": "54",
+   "wordt": "53",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1987-12-13",
+   "tegenstander": "Ajax",
+   "stand": "3-0",
+   "maker": "Jos Luhukay",
+   "was": "18",
+   "wordt": "19",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1987-12-13",
+   "tegenstander": "Ajax",
+   "stand": "3-1",
+   "maker": "Dennis Bergkamp",
+   "was": "85",
+   "wordt": "86",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1988-04-13",
+   "tegenstander": "Feyenoord",
+   "stand": "1-0",
+   "maker": "Raymond Libregts",
+   "was": "37",
+   "wordt": "38",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1988-11-19",
+   "tegenstander": "FC Groningen",
+   "stand": "2-0",
+   "maker": "Earnest Stewart",
+   "was": "27",
+   "wordt": "26",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1988-11-19",
+   "tegenstander": "FC Groningen",
+   "stand": "3-3",
+   "maker": "Marco Koorman",
+   "was": "63",
+   "wordt": "62",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1989-09-02",
+   "tegenstander": "SC Genemuiden",
+   "stand": "0-1",
+   "maker": "Roger Polman",
+   "was": "22",
+   "wordt": "23",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1989-09-02",
+   "tegenstander": "SC Genemuiden",
+   "stand": "2-3",
+   "maker": "Jay Driessen",
+   "was": "67",
+   "wordt": "68",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1989-09-02",
+   "tegenstander": "SC Genemuiden",
+   "stand": "2-4",
+   "maker": "Marcel Peters",
+   "was": "79",
+   "wordt": "80",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1990-10-13",
+   "tegenstander": "Spijkenisse",
+   "stand": "0-2",
+   "maker": "Jay Driessen",
+   "was": "42",
+   "wordt": "41",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1990-10-13",
+   "tegenstander": "Spijkenisse",
+   "stand": "0-3",
+   "maker": "Jeroen Boere",
+   "was": "44",
+   "wordt": "43",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1990-10-13",
+   "tegenstander": "Spijkenisse",
+   "stand": "1-4",
+   "maker": "Jos Rutten",
+   "was": "85",
+   "wordt": "84",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1990-12-15",
+   "tegenstander": "FC Utrecht",
+   "stand": "0-1",
+   "maker": "Pieter Bijl",
+   "was": "79",
+   "wordt": "78",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1990/91"
+  },
+  {
+   "datum": "1991-03-09",
+   "tegenstander": "NAC Breda",
+   "stand": "1-0",
+   "maker": "Ton Cornelissen",
+   "was": "15",
+   "wordt": "16",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1991-05-01",
+   "tegenstander": "PEC Zwolle",
+   "stand": "1-0",
+   "maker": "Jeroen Boere",
+   "was": "3",
+   "wordt": "2",
+   "regel": "een minuut",
+   "bron": "Limburgsch Dagblad 1991-05-01"
+  },
+  {
+   "datum": "1991-05-01",
+   "tegenstander": "PEC Zwolle",
+   "stand": "2-0",
+   "maker": "Jeroen Boere",
+   "was": "38",
+   "wordt": "37",
+   "regel": "een minuut",
+   "bron": "Limburgsch Dagblad 1991-05-01"
+  },
+  {
+   "datum": "1991-05-01",
+   "tegenstander": "PEC Zwolle",
+   "stand": "3-0",
+   "maker": "Jos van Aerts",
+   "was": "48",
+   "wordt": "47",
+   "regel": "een minuut",
+   "bron": "Limburgsch Dagblad 1991-05-01"
+  },
+  {
+   "datum": "1991-05-01",
+   "tegenstander": "PEC Zwolle",
+   "stand": "4-0",
+   "maker": "Stefan Venetiaan",
+   "was": "60",
+   "wordt": "59",
+   "regel": "een minuut",
+   "bron": "Limburgsch Dagblad 1991-05-01"
+  },
+  {
+   "datum": "1991-05-01",
+   "tegenstander": "PEC Zwolle",
+   "stand": "5-0",
+   "maker": "Jay Driessen",
+   "was": "87",
+   "wordt": "88",
+   "regel": "een minuut",
+   "bron": "Limburgsch Dagblad 1991-05-01"
+  },
+  {
+   "datum": "1991-06-02",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-0",
+   "maker": "Carlo de Leeuw",
+   "was": "43",
+   "wordt": "44",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1991-06-02",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-1",
+   "maker": "Jay Driessen",
+   "was": "73",
+   "wordt": "72",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1991-06-02",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-2",
+   "maker": "Jos Rutten",
+   "was": "83",
+   "wordt": "82",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1992-02-26",
+   "tegenstander": "Sparta Rotterdam",
+   "stand": "1-1",
+   "maker": "Mitchell van der Gaag",
+   "was": "34",
+   "wordt": "33",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1991/92"
+  },
+  {
+   "datum": "1992-02-26",
+   "tegenstander": "Sparta Rotterdam",
+   "stand": "2-2",
+   "maker": "Gérard de Nooijer",
+   "was": "119",
+   "wordt": "118",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1991/92"
+  },
+  {
+   "datum": "1992-09-19",
+   "tegenstander": "Kozakken Boys",
+   "stand": "2-1",
+   "maker": "Philip den Haan",
+   "was": "33",
+   "wordt": "32",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1994-05-23",
+   "tegenstander": "NEC",
+   "stand": "0-1",
+   "maker": "Cees Lok",
+   "was": "18",
+   "wordt": "19",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1994-05-23",
+   "tegenstander": "NEC",
+   "stand": "1-1",
+   "maker": "Jay Driessen",
+   "was": "63",
+   "wordt": "62",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1994-08-20",
+   "tegenstander": "Panningen",
+   "stand": "1-0",
+   "maker": "Thijs Doensen",
+   "was": "5",
+   "wordt": "6",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1994-08-20",
+   "tegenstander": "Panningen",
+   "stand": "2-0",
+   "maker": "Thijs Doensen",
+   "was": "47",
+   "wordt": "48",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1994-08-20",
+   "tegenstander": "Panningen",
+   "stand": "2-3",
+   "maker": "Gerald Sibon",
+   "was": "87",
+   "wordt": "86",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1994-08-23",
+   "tegenstander": "MVV Maastricht",
+   "stand": "1-1",
+   "maker": "Dogan Corneille",
+   "was": "36",
+   "wordt": "35",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1994/95"
+  },
+  {
+   "datum": "1994-09-03",
+   "tegenstander": "SV Meerssen",
+   "stand": "0-2",
+   "maker": "Dogan Corneille",
+   "was": "15",
+   "wordt": "16",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1994/95"
+  },
+  {
+   "datum": "1994-09-03",
+   "tegenstander": "SV Meerssen",
+   "stand": "0-3",
+   "maker": "Gerald Sibon",
+   "was": "36",
+   "wordt": "37",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1994/95"
+  },
+  {
+   "datum": "1994-09-03",
+   "tegenstander": "SV Meerssen",
+   "stand": "1-4",
+   "maker": "Dogan Corneille",
+   "was": "77",
+   "wordt": "78",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1994/95"
+  },
+  {
+   "datum": "1994-09-24",
+   "tegenstander": "FC Emmen",
+   "stand": "3-2",
+   "maker": "Geert Braem",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1996-09-18",
+   "tegenstander": "BVV",
+   "stand": "1-0",
+   "maker": "Maurice Rayer",
+   "was": "36",
+   "wordt": "35",
+   "regel": "een minuut",
+   "bron": "Algemeen Dagblad 1996-09-19"
+  },
+  {
+   "datum": "1996-09-18",
+   "tegenstander": "BVV",
+   "stand": "2-0",
+   "maker": "Edgar van der Roer",
+   "was": "62",
+   "wordt": "61",
+   "regel": "een minuut",
+   "bron": "Algemeen Dagblad 1996-09-19"
+  },
+  {
+   "datum": "1996-09-18",
+   "tegenstander": "BVV",
+   "stand": "3-0",
+   "maker": "Milko Pieren",
+   "was": "74",
+   "wordt": "73",
+   "regel": "een minuut",
+   "bron": "Algemeen Dagblad 1996-09-19"
+  },
+  {
+   "datum": "1996-09-21",
+   "tegenstander": "PEC Zwolle",
+   "stand": "1-1",
+   "maker": "Jan Bruin",
+   "was": "82",
+   "wordt": "81",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1996-10-26",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-0",
+   "maker": "Menno van Appelen",
+   "was": "8",
+   "wordt": "7",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1996-11-02",
+   "tegenstander": "ADO Den Haag",
+   "stand": "1-0",
+   "maker": "John Grünholz",
+   "was": "48",
+   "wordt": "49",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1996-11-08",
+   "tegenstander": "TOP Oss",
+   "stand": "1-0",
+   "maker": "Edgar van der Roer",
+   "was": "6",
+   "wordt": "5",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1996-11-30",
+   "tegenstander": "Haarlem",
+   "stand": "1-0",
+   "maker": "Maurice Gijzen",
+   "was": "6",
+   "wordt": "5",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1996-11-30",
+   "tegenstander": "Haarlem",
+   "stand": "2-0",
+   "maker": "Misha Salden",
+   "was": "20",
+   "wordt": "19",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-02-22",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "1-0",
+   "maker": "Maurice Graef",
+   "was": "37",
+   "wordt": "36",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-02-22",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "2-0",
+   "maker": "Maurice Graef",
+   "was": "47",
+   "wordt": "46",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-03-01",
+   "tegenstander": "FC Emmen",
+   "stand": "0-1",
+   "maker": "Michel van Oostrum",
+   "was": "16",
+   "wordt": "15",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-03-01",
+   "tegenstander": "FC Emmen",
+   "stand": "1-1",
+   "maker": "John de Wolf",
+   "was": "34",
+   "wordt": "33",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-03-08",
+   "tegenstander": "FC Den Bosch",
+   "stand": "0-1",
+   "maker": "Anthony Lurling",
+   "was": "29",
+   "wordt": "28",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-03-08",
+   "tegenstander": "FC Den Bosch",
+   "stand": "1-1",
+   "maker": "Joost Volmer",
+   "was": "66",
+   "wordt": "65",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-03-22",
+   "tegenstander": "RBC Roosendaal",
+   "stand": "1-0",
+   "maker": "Edgar van der Roer",
+   "was": "37",
+   "wordt": "36",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-04-05",
+   "tegenstander": "SC Veendam",
+   "stand": "1-0",
+   "maker": "Hennie Meijer",
+   "was": "4",
+   "wordt": "5",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-04-18",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-0",
+   "maker": "Steve van der Borght",
+   "was": "8",
+   "wordt": "9",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-04-25",
+   "tegenstander": "ADO Den Haag",
+   "stand": "1-0",
+   "maker": "Maurice Graef",
+   "was": "9",
+   "wordt": "8",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-04-25",
+   "tegenstander": "ADO Den Haag",
+   "stand": "2-0",
+   "maker": "Joost Volmer",
+   "was": "38",
+   "wordt": "37",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-04-25",
+   "tegenstander": "ADO Den Haag",
+   "stand": "4-0",
+   "maker": "Milko Pieren",
+   "was": "76",
+   "wordt": "75",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-04-25",
+   "tegenstander": "ADO Den Haag",
+   "stand": "5-0",
+   "maker": "Milko Pieren",
+   "was": "84",
+   "wordt": "85",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-05-17",
+   "tegenstander": "Heracles Almelo",
+   "stand": "1-0",
+   "maker": "Folkert Velten",
+   "was": "63",
+   "wordt": "64",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-05-17",
+   "tegenstander": "Heracles Almelo",
+   "stand": "2-0",
+   "maker": "Folkert Velten",
+   "was": "70",
+   "wordt": "71",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-08-19",
+   "tegenstander": "SC Veendam",
+   "stand": "1-1",
+   "maker": "Milko Pieren",
+   "was": "83",
+   "wordt": "82",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-08-27",
+   "tegenstander": "Jong PSV",
+   "stand": "2-0",
+   "maker": "Robbie Wielaert",
+   "was": "18",
+   "wordt": "19",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1997/98"
+  },
+  {
+   "datum": "1997-09-13",
+   "tegenstander": "AZ",
+   "stand": "0-2",
+   "maker": "Robert van der Weert",
+   "was": "18",
+   "wordt": "17",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-09-13",
+   "tegenstander": "AZ",
+   "stand": "0-6",
+   "maker": "Michel Langerak",
+   "was": "86",
+   "wordt": "85",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-09-24",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "2-0",
+   "maker": "Maurice Graef",
+   "was": "15",
+   "wordt": "14",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-09-24",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "3-0",
+   "maker": "Milko Pieren",
+   "was": "75",
+   "wordt": "74",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-09-24",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "3-1",
+   "maker": "Bram Marbus",
+   "was": "86",
+   "wordt": "85",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-10-04",
+   "tegenstander": "FC Den Bosch",
+   "stand": "1-1",
+   "maker": "Maurice Graef",
+   "was": "83",
+   "wordt": "82",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-12-06",
+   "tegenstander": "SC Veendam",
+   "stand": "0-1",
+   "maker": "Brian Launders",
+   "was": "33",
+   "wordt": "32",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1997-12-06",
+   "tegenstander": "SC Veendam",
+   "stand": "1-2",
+   "maker": "Benito Kemble",
+   "was": "78",
+   "wordt": "77",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1998-04-11",
+   "tegenstander": "FC Eindhoven",
+   "stand": "0-1",
+   "maker": "Ger Schuman",
+   "was": "18",
+   "wordt": "17",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1998-04-11",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-3",
+   "maker": "Maurice Graef",
+   "was": "79",
+   "wordt": "78",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1998-04-25",
+   "tegenstander": "SC Cambuur",
+   "stand": "1-1",
+   "maker": "Richard van der Wal",
+   "was": "72",
+   "wordt": "73",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1998-04-25",
+   "tegenstander": "SC Cambuur",
+   "stand": "2-1",
+   "maker": "Dogan Corneille",
+   "was": "86",
+   "wordt": "85",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "1998-08-26",
+   "tegenstander": "Gemert",
+   "stand": "2-0",
+   "maker": "Maurice Graef",
+   "was": "5",
+   "wordt": "6",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1998/99"
+  },
+  {
+   "datum": "1998-08-26",
+   "tegenstander": "Gemert",
+   "stand": "4-0",
+   "maker": "Lennart Nederkoorn",
+   "was": "31",
+   "wordt": "32",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1998/99"
+  },
+  {
+   "datum": "1999-08-07",
+   "tegenstander": "DOVO",
+   "stand": "0-1",
+   "maker": "Maurice Graef",
+   "was": "50",
+   "wordt": "49",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1999/00"
+  },
+  {
+   "datum": "1999-08-07",
+   "tegenstander": "DOVO",
+   "stand": "1-1",
+   "maker": "Teus Wenneker",
+   "was": "60",
+   "wordt": "61",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1999/00"
+  },
+  {
+   "datum": "1999-08-07",
+   "tegenstander": "DOVO",
+   "stand": "2-2",
+   "maker": "Barry Roestenburg",
+   "was": "89",
+   "wordt": "90",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 1999/00"
+  },
+  {
+   "datum": "2000-03-11",
+   "tegenstander": "FC Groningen",
+   "stand": "1-0",
+   "maker": "Bernard Hofstede",
+   "was": "36",
+   "wordt": "35",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-03-25",
+   "tegenstander": "Haarlem",
+   "stand": "0-1",
+   "maker": "Jan Oosterhuis",
+   "was": "24",
+   "wordt": "23",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-03-25",
+   "tegenstander": "Haarlem",
+   "stand": "1-1",
+   "maker": "Maurice Hofman",
+   "was": "51",
+   "wordt": "50",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-03-25",
+   "tegenstander": "Haarlem",
+   "stand": "2-1",
+   "maker": "Edwin Linssen",
+   "was": "79",
+   "wordt": "78",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-05-01",
+   "tegenstander": "PEC Zwolle",
+   "stand": "4-0",
+   "maker": "Dirk-Jan Derksen",
+   "was": "68",
+   "wordt": "67",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-08-22",
+   "tegenstander": "Panningen",
+   "stand": "0-1",
+   "maker": "Rob Zegers",
+   "was": "13",
+   "wordt": "14",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 2000/01"
+  },
+  {
+   "datum": "2000-08-26",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "1-0",
+   "maker": "Marco Holster",
+   "was": "51",
+   "wordt": "52",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-09-16",
+   "tegenstander": "Haarlem",
+   "stand": "1-0",
+   "maker": "Bernard Hofstede",
+   "was": "25",
+   "wordt": "24",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-09-16",
+   "tegenstander": "Haarlem",
+   "stand": "2-0",
+   "maker": "Rob Zegers",
+   "was": "60",
+   "wordt": "59",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-09-30",
+   "tegenstander": "Helmond Sport",
+   "stand": "0-1",
+   "maker": "Raoul Henar",
+   "was": "6",
+   "wordt": "5",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-09-30",
+   "tegenstander": "Helmond Sport",
+   "stand": "0-2",
+   "maker": "Ilja van Leerdam",
+   "was": "9",
+   "wordt": "8",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2000-10-21",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-0",
+   "maker": "Oswald Snip",
+   "was": "7",
+   "wordt": "6",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2001-05-05",
+   "tegenstander": "MVV Maastricht",
+   "stand": "3-0",
+   "maker": "Jeroen van Staveren",
+   "was": "60",
+   "wordt": "61",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2002-08-10",
+   "tegenstander": "Gemert",
+   "stand": "1-2",
+   "maker": "Ahmed Ammi",
+   "was": "55",
+   "wordt": "56",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 2002/03"
+  },
+  {
+   "datum": "2002-12-03",
+   "tegenstander": "AGOVV Apeldoorn",
+   "stand": "0-1",
+   "maker": "Santinho Lopes Monteiro",
+   "was": "43",
+   "wordt": "44",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 2002/03"
+  },
+  {
+   "datum": "2002-12-03",
+   "tegenstander": "AGOVV Apeldoorn",
+   "stand": "1-1",
+   "maker": "Christophe Geebelen",
+   "was": "44",
+   "wordt": "45",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 2002/03"
+  },
+  {
+   "datum": "2002-12-03",
+   "tegenstander": "AGOVV Apeldoorn",
+   "stand": "1-2",
+   "maker": "Jurrick Juliana",
+   "was": "89",
+   "wordt": "90",
+   "regel": "een minuut",
+   "bron": "Wikipedia – VVV in het seizoen 2002/03"
+  },
+  {
+   "datum": "2004-04-09",
+   "tegenstander": "Haarlem",
+   "stand": "1-1",
+   "maker": "Geoffrey Verweij",
+   "was": "45",
+   "wordt": "44",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2004-11-26",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "1-1",
+   "maker": "Bas Jacobs",
+   "was": "21",
+   "wordt": "20",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2005-12-16",
+   "tegenstander": "AGOVV Apeldoorn",
+   "stand": "2-0",
+   "maker": "Rik Platvoet",
+   "was": "40",
+   "wordt": "39",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2005-12-16",
+   "tegenstander": "AGOVV Apeldoorn",
+   "stand": "3-0",
+   "maker": "-- Luizinho",
+   "was": "77",
+   "wordt": "76",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2007-04-06",
+   "tegenstander": "FC Eindhoven",
+   "stand": "0-3",
+   "maker": "Willem Janssen",
+   "was": "28",
+   "wordt": "29",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2007-12-01",
+   "tegenstander": "FC Groningen",
+   "stand": "1-0",
+   "maker": "Marcus Berg",
+   "was": "53",
+   "wordt": "52",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2007-12-26",
+   "tegenstander": "NEC",
+   "stand": "2-2",
+   "maker": "Sandro Calabro",
+   "was": "83",
+   "wordt": "82",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2007-12-30",
+   "tegenstander": "Ajax",
+   "stand": "2-2",
+   "maker": "Sandro Calabro",
+   "was": "89",
+   "wordt": "88",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-01-27",
+   "tegenstander": "Heracles Almelo",
+   "stand": "0-4",
+   "maker": "Srdjan Lakic",
+   "was": "51",
+   "wordt": "50",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-03-11",
+   "tegenstander": "FC Twente",
+   "stand": "0-2",
+   "maker": "Youssouf Hersi",
+   "was": "77",
+   "wordt": "76",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-03-29",
+   "tegenstander": "Excelsior",
+   "stand": "1-1",
+   "maker": "Leen van Steensel",
+   "was": "78",
+   "wordt": "77",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-04-06",
+   "tegenstander": "AZ",
+   "stand": "2-1",
+   "maker": "Nordin Amrabat",
+   "was": "64",
+   "wordt": "63",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-04-06",
+   "tegenstander": "AZ",
+   "stand": "2-2",
+   "maker": "Mounir El Hamdaoui",
+   "was": "65",
+   "wordt": "64",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-08-08",
+   "tegenstander": "Go Ahead Eagles",
+   "stand": "5-0",
+   "maker": "Soufiane Dadda",
+   "was": "88",
+   "wordt": "87",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-08-22",
+   "tegenstander": "FC Eindhoven",
+   "stand": "0-1",
+   "maker": "Frank van Kouwen",
+   "was": "45",
+   "wordt": "45+2",
+   "regel": "blessuretijd",
+   "bron": "ESPN"
+  },
+  {
+   "datum": "2008-08-29",
+   "tegenstander": "PEC Zwolle",
+   "stand": "0-1",
+   "maker": "Albert van der Haar",
+   "was": "8",
+   "wordt": "7",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-08-29",
+   "tegenstander": "PEC Zwolle",
+   "stand": "1-1",
+   "maker": "Samir El Gaaouiri",
+   "was": "68",
+   "wordt": "67",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-09-19",
+   "tegenstander": "FC Dordrecht",
+   "stand": "0-2",
+   "maker": "Marnix Kolder",
+   "was": "67",
+   "wordt": "66",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-09-27",
+   "tegenstander": "Excelsior",
+   "stand": "3-1",
+   "maker": "Sandro Calabro",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-11-15",
+   "tegenstander": "FC Emmen",
+   "stand": "2-2",
+   "maker": "Geoffrey Verweij",
+   "was": "39",
+   "wordt": "40",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-12-04",
+   "tegenstander": "MVV Maastricht",
+   "stand": "0-1",
+   "maker": "Tom Daemen",
+   "was": "29",
+   "wordt": "28",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-12-04",
+   "tegenstander": "MVV Maastricht",
+   "stand": "0-2",
+   "maker": "Laurent Castellana",
+   "was": "84",
+   "wordt": "85",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-12-04",
+   "tegenstander": "MVV Maastricht",
+   "stand": "2-2",
+   "maker": "Keisuke Honda",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2008-12-19",
+   "tegenstander": "Excelsior",
+   "stand": "1-0",
+   "maker": "Adnan Alisic",
+   "was": "5",
+   "wordt": "4",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-01-16",
+   "tegenstander": "RBC Roosendaal",
+   "stand": "1-0",
+   "maker": "Keisuke Honda",
+   "was": "15",
+   "wordt": "16",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-01-16",
+   "tegenstander": "RBC Roosendaal",
+   "stand": "3-1",
+   "maker": "Tim Peters",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-05-08",
+   "tegenstander": "Almere City FC",
+   "stand": "1-0",
+   "maker": "Renee Troost",
+   "was": "14",
+   "wordt": "15",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-05-08",
+   "tegenstander": "Almere City FC",
+   "stand": "3-0",
+   "maker": "Sandro Calabro",
+   "was": "76",
+   "wordt": "77",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-05-08",
+   "tegenstander": "Almere City FC",
+   "stand": "4-0",
+   "maker": "Ruben Schaken",
+   "was": "82",
+   "wordt": "83",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-09-26",
+   "tegenstander": "FC Twente",
+   "stand": "1-1",
+   "maker": "Bryan Ruiz",
+   "was": "14",
+   "wordt": "15",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-09-26",
+   "tegenstander": "FC Twente",
+   "stand": "2-1",
+   "maker": "Douglas",
+   "was": "25",
+   "wordt": "26",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2009-10-18",
+   "tegenstander": "Roda JC Kerkrade",
+   "stand": "0-1",
+   "maker": "Morten Skoubo",
+   "was": "35",
+   "wordt": "34",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2010-02-07",
+   "tegenstander": "Vitesse",
+   "stand": "2-0",
+   "maker": "Patrick Paauwe",
+   "was": "89",
+   "wordt": "88",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2010-08-28",
+   "tegenstander": "NAC Breda",
+   "stand": "2-0",
+   "maker": "Donny Gorter",
+   "was": "27",
+   "wordt": "26",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2010-09-23",
+   "tegenstander": "NAC Breda",
+   "stand": "1-0",
+   "maker": "Leonardo",
+   "was": "11",
+   "wordt": "12",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2010-12-10",
+   "tegenstander": "Heracles Almelo",
+   "stand": "2-0",
+   "maker": "Samuel Armenteros",
+   "was": "42",
+   "wordt": "43",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-03-05",
+   "tegenstander": "Vitesse",
+   "stand": "2-0",
+   "maker": "Ferry de Regt",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-03-13",
+   "tegenstander": "FC Twente",
+   "stand": "0-1",
+   "maker": "Ferry de Regt",
+   "was": "3",
+   "wordt": "4",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-03-13",
+   "tegenstander": "FC Twente",
+   "stand": "1-1",
+   "maker": "Wout Brama",
+   "was": "30",
+   "wordt": "31",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-04-09",
+   "tegenstander": "NEC",
+   "stand": "1-4",
+   "maker": "Ahmed Musa",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-04-23",
+   "tegenstander": "SC Heerenveen",
+   "stand": "0-1",
+   "maker": "Mika Väyrynen",
+   "was": "45",
+   "wordt": "45+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-04-23",
+   "tegenstander": "SC Heerenveen",
+   "stand": "2-2",
+   "maker": "Bas Dost",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-05-19",
+   "tegenstander": "FC Volendam",
+   "stand": "1-1",
+   "maker": "Melvin Platje",
+   "was": "69",
+   "wordt": "70",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2011-10-02",
+   "tegenstander": "AZ",
+   "stand": "1-3",
+   "maker": "Robert Cullen",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2012-01-29",
+   "tegenstander": "RKC Waalwijk",
+   "stand": "4-0",
+   "maker": "Rick ten Voorde",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2012-02-25",
+   "tegenstander": "Heracles Almelo",
+   "stand": "2-0",
+   "maker": "Yanic Wildschut",
+   "was": "28",
+   "wordt": "29",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2012-03-09",
+   "tegenstander": "Roda JC Kerkrade",
+   "stand": "1-1",
+   "maker": "Sanharib Malki",
+   "was": "51",
+   "wordt": "50",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2012-04-12",
+   "tegenstander": "Vitesse",
+   "stand": "1-3",
+   "maker": "Nicky Hofs",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2012-11-04",
+   "tegenstander": "AZ",
+   "stand": "1-2",
+   "maker": "Aleksandar Radosavljevic",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2013-09-02",
+   "tegenstander": "FC Den Bosch",
+   "stand": "1-0",
+   "maker": "Jules Reimerink",
+   "was": "72",
+   "wordt": "73",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2013-09-07",
+   "tegenstander": "FC Dordrecht",
+   "stand": "3-0",
+   "maker": "Rihairo Meulens",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2013-12-15",
+   "tegenstander": "MVV Maastricht",
+   "stand": "2-0",
+   "maker": "Leon de Kogel",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2014-01-31",
+   "tegenstander": "FC Eindhoven",
+   "stand": "2-1",
+   "maker": "Randy Wolters",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2014-04-11",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "1-0",
+   "maker": "Patrick N'Koyi",
+   "was": "15",
+   "wordt": "16",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2014-04-11",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "2-1",
+   "maker": "Randy Wolters",
+   "was": "58",
+   "wordt": "59",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2014-04-25",
+   "tegenstander": "FC Volendam",
+   "stand": "4-0",
+   "maker": "Oguzhan Türk",
+   "was": "63",
+   "wordt": "64",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2014-11-09",
+   "tegenstander": "NEC",
+   "stand": "2-1",
+   "maker": "Anthony Limbombe",
+   "was": "86",
+   "wordt": "87",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2015-12-04",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "0-3",
+   "maker": "Gianluca Nijholt",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2015-12-11",
+   "tegenstander": "Achilles '29",
+   "stand": "3-0",
+   "maker": "Torino Hunte",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2016-03-04",
+   "tegenstander": "Telstar",
+   "stand": "2-2",
+   "maker": "Donovan Deekman",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2016-08-12",
+   "tegenstander": "MVV Maastricht",
+   "stand": "1-2",
+   "maker": "Moreno Rutten",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2017-03-10",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "3-1",
+   "maker": "Ralf Seuntjens",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2017-03-17",
+   "tegenstander": "FC Dordrecht",
+   "stand": "4-2",
+   "maker": "Alessio da Cruz",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2017-03-17",
+   "tegenstander": "FC Dordrecht",
+   "stand": "5-2",
+   "maker": "Joël Thomas",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2017-10-28",
+   "tegenstander": "Heracles Almelo",
+   "stand": "1-0",
+   "maker": "Brandley Kuwas",
+   "was": "35",
+   "wordt": "36",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2017-12-20",
+   "tegenstander": "PSV",
+   "stand": "1-1",
+   "maker": "Luuk de Jong",
+   "was": "45",
+   "wordt": "45+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2017-12-20",
+   "tegenstander": "PSV",
+   "stand": "4-1",
+   "maker": "Nicolas Isimat-Mirin",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2019-02-02",
+   "tegenstander": "Ajax",
+   "stand": "6-0",
+   "maker": "Donny van de Beek",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2019-08-25",
+   "tegenstander": "FC Utrecht",
+   "stand": "1-2",
+   "maker": "Adrián Dalmau",
+   "was": "75",
+   "wordt": "76",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2019-10-30",
+   "tegenstander": "RKSV Groene Ster",
+   "stand": "2-2",
+   "maker": "Haji Wright",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "ESPN"
+  },
+  {
+   "datum": "2020-09-13",
+   "tegenstander": "FC Emmen",
+   "stand": "3-5",
+   "maker": "Jafar Arias",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2020-10-03",
+   "tegenstander": "ADO Den Haag",
+   "stand": "1-2",
+   "maker": "David Philipp",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2020-10-31",
+   "tegenstander": "FC Groningen",
+   "stand": "2-1",
+   "maker": "Giorgos Giakoumakis",
+   "was": "90",
+   "wordt": "90+5",
+   "regel": "blessuretijd",
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2020/21"
+  },
+  {
+   "datum": "2020-12-16",
+   "tegenstander": "Almere City FC",
+   "stand": "1-2",
+   "maker": "Jafar Arias",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2020-12-22",
+   "tegenstander": "PSV",
+   "stand": "4-1",
+   "maker": "Adrian Fein",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-01-10",
+   "tegenstander": "Willem II",
+   "stand": "2-1",
+   "maker": "Giorgos Giakoumakis",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-01-30",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "3-1",
+   "maker": "Ben Rienstra",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2020/21"
+  },
+  {
+   "datum": "2021-01-30",
+   "tegenstander": "Fortuna Sittard",
+   "stand": "3-2",
+   "maker": "Torino Hunte",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-02-14",
+   "tegenstander": "FC Utrecht",
+   "stand": "2-1",
+   "maker": "Giorgos Giakoumakis",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-02-14",
+   "tegenstander": "FC Utrecht",
+   "stand": "3-1",
+   "maker": "Mimoun Mahi",
+   "was": "90",
+   "wordt": "90+5",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-08-08",
+   "tegenstander": "NAC Breda",
+   "stand": "2-2",
+   "maker": "Boris van Schuppen",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-08-13",
+   "tegenstander": "TOP Oss",
+   "stand": "2-1",
+   "maker": "Stephen Buyl",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-08-21",
+   "tegenstander": "Almere City FC",
+   "stand": "1-1",
+   "maker": "Erik Sorga",
+   "was": "45",
+   "wordt": "45+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-12-03",
+   "tegenstander": "Telstar",
+   "stand": "1-3",
+   "maker": "Yahcuroo Roemer",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2021-12-17",
+   "tegenstander": "TOP Oss",
+   "stand": "1-2",
+   "maker": "Rick Stuy van den Herik",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-01-30",
+   "tegenstander": "FC Dordrecht",
+   "stand": "4-2",
+   "maker": "Sven Braken",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-03-19",
+   "tegenstander": "FC Emmen",
+   "stand": "0-2",
+   "maker": "Azzeddine Toufiqui",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-04-29",
+   "tegenstander": "Excelsior",
+   "stand": "2-2",
+   "maker": "Marouan Azarkan",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-08-26",
+   "tegenstander": "TOP Oss",
+   "stand": "1-2",
+   "maker": "Nick Venema",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-09-02",
+   "tegenstander": "Jong FC Utrecht",
+   "stand": "2-1",
+   "maker": "Brian Koglin",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-09-23",
+   "tegenstander": "Telstar",
+   "stand": "1-1",
+   "maker": "Sven Braken",
+   "was": "90",
+   "wordt": "90+7",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-11-04",
+   "tegenstander": "ADO Den Haag",
+   "stand": "1-1",
+   "maker": "Rick Ketting",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2022-11-04",
+   "tegenstander": "ADO Den Haag",
+   "stand": "2-3",
+   "maker": "Nick Venema",
+   "was": "90",
+   "wordt": "90+6",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-02-03",
+   "tegenstander": "Jong AZ",
+   "stand": "4-2",
+   "maker": "Ro-Zangelo Daal",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-02-03",
+   "tegenstander": "Jong AZ",
+   "stand": "4-3",
+   "maker": "Rick Ketting",
+   "was": "90",
+   "wordt": "90+8",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-02-17",
+   "tegenstander": "FC Dordrecht",
+   "stand": "1-1",
+   "maker": "Samuele Longo",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-02-17",
+   "tegenstander": "FC Dordrecht",
+   "stand": "1-2",
+   "maker": "Simon Janssen",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-05-12",
+   "tegenstander": "De Graafschap",
+   "stand": "2-1",
+   "maker": "Daan Huisman",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-05-23",
+   "tegenstander": "Willem II",
+   "stand": "2-2",
+   "maker": "Sven Braken",
+   "was": "45",
+   "wordt": "45+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-05-27",
+   "tegenstander": "Willem II",
+   "stand": "2-2",
+   "maker": "Özcan Yasar",
+   "was": "120",
+   "wordt": "120+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-08-25",
+   "tegenstander": "Jong FC Utrecht",
+   "stand": "2-1",
+   "maker": "Nazjir Held",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-09-09",
+   "tegenstander": "Telstar",
+   "stand": "1-2",
+   "maker": "Martijn Berden",
+   "was": "90",
+   "wordt": "90+5",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-11-03",
+   "tegenstander": "Jong AZ",
+   "stand": "0-1",
+   "maker": "Ricuenio Kewal",
+   "was": "45",
+   "wordt": "45+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-11-03",
+   "tegenstander": "Jong AZ",
+   "stand": "2-2",
+   "maker": "Loek Postma",
+   "was": "90",
+   "wordt": "90+5",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2023-12-08",
+   "tegenstander": "FC Dordrecht",
+   "stand": "3-1",
+   "maker": "Levi Smans",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-02-02",
+   "tegenstander": "Jong PSV",
+   "stand": "3-2",
+   "maker": "Pepijn Doesburg",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-02-10",
+   "tegenstander": "SC Cambuur",
+   "stand": "3-3",
+   "maker": "Milan Robberechts",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-03-08",
+   "tegenstander": "FC Emmen",
+   "stand": "2-0",
+   "maker": "Pepijn Doesburg",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-03-15",
+   "tegenstander": "NAC Breda",
+   "stand": "1-0",
+   "maker": "Cuco Martina",
+   "was": "90",
+   "wordt": "90+5",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-04-07",
+   "tegenstander": "Roda JC Kerkrade",
+   "stand": "2-1",
+   "maker": "Martijn Berden",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-04-26",
+   "tegenstander": "FC Den Bosch",
+   "stand": "0-1",
+   "maker": "Jaron Vicario",
+   "was": "45",
+   "wordt": "45+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-08-25",
+   "tegenstander": "Roda JC Kerkrade",
+   "stand": "1-1",
+   "maker": "Jay Kruiver",
+   "was": "90",
+   "wordt": "90+7",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-08-30",
+   "tegenstander": "Helmond Sport",
+   "stand": "3-0",
+   "maker": "Jonas Scholz",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-09-20",
+   "tegenstander": "Jong PSV",
+   "stand": "0-2",
+   "maker": "Tygo Land",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-09-27",
+   "tegenstander": "FC Volendam",
+   "stand": "2-4",
+   "maker": "Paul Pöpperl",
+   "was": "90",
+   "wordt": "90+6",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-12-01",
+   "tegenstander": "De Graafschap",
+   "stand": "3-1",
+   "maker": "Ibrahim El Kadiri",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2024-12-13",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-3",
+   "maker": "Thijme Verheijen",
+   "was": "90",
+   "wordt": "90+3",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2025-02-03",
+   "tegenstander": "Jong AZ",
+   "stand": "2-0",
+   "maker": "Anthony Smits",
+   "was": "74",
+   "wordt": "73",
+   "regel": "een minuut",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2025-02-22",
+   "tegenstander": "FC Volendam",
+   "stand": "1-3",
+   "maker": "Robert Mühren",
+   "was": "90",
+   "wordt": "90+5",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2025-03-29",
+   "tegenstander": "Roda JC Kerkrade",
+   "stand": "0-2",
+   "maker": "Naïm Matoug",
+   "was": "45",
+   "wordt": "45+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2025-04-04",
+   "tegenstander": "TOP Oss",
+   "stand": "2-1",
+   "maker": "Xander Lambrix",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt"
+  },
+  {
+   "datum": "2025-04-13",
+   "tegenstander": "Helmond Sport",
+   "stand": "4-1",
+   "maker": "Dario Sits",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2024/25"
+  }
+ ],
+ "niet_toegepast": [
+  {
+   "datum": "1985-09-08",
+   "tegenstander": "Ajax",
+   "stand": "3-0",
+   "maker": "John van 't Schip",
+   "was": "30",
+   "wordt": "31",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "scoreverloop eerder besloten (match_fix.json)"
+  },
+  {
+   "datum": "1985-09-08",
+   "tegenstander": "Ajax",
+   "stand": "6-1",
+   "maker": "Peter Corbijn",
+   "was": "87",
+   "wordt": "88",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "scoreverloop eerder besloten (match_fix.json)"
+  },
+  {
+   "datum": "1985-09-08",
+   "tegenstander": "Ajax",
+   "stand": "7-1",
+   "maker": "Marco van Basten",
+   "was": "90",
+   "wordt": "89",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "scoreverloop eerder besloten (match_fix.json)"
+  },
+  {
+   "datum": "1986-04-12",
+   "tegenstander": "PSV",
+   "stand": "0-1",
+   "maker": "Rob McDonald",
+   "was": "59",
+   "wordt": "58",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "scoreverloop eerder besloten (match_fix.json)"
+  },
+  {
+   "datum": "1988-05-26",
+   "tegenstander": "FC Twente",
+   "stand": "4-1",
+   "maker": "Jos Rutten",
+   "was": "60",
+   "wordt": "59",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "een andere bron steunt onze minuut: De Telegraaf en het Algemeen Dagblad geven ook de 60e minuut (beoordeling in wedstrijd_bronnen.json)"
+  },
+  {
+   "datum": "1988-10-07",
+   "tegenstander": "MVV Maastricht",
+   "stand": "0-1",
+   "maker": "Hans Vincent",
+   "was": "70",
+   "wordt": "71",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "open verschil in maker, volgorde of soort; voetbal.com: doelpunt VVV in minuut 90: voetbal.com noemt Rob Delahaye (site: Jos Rutten)"
+  },
+  {
+   "datum": "1989-01-29",
+   "tegenstander": "Roda JC Kerkrade",
+   "stand": "2-1",
+   "maker": "Manuel Sanchez Torres",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt",
+   "reden": "scoreverloop eerder besloten (match_fix.json)"
+  },
+  {
+   "datum": "1995-05-06",
+   "tegenstander": "SC Veendam",
+   "stand": "1-1",
+   "maker": "Pol van Boekel",
+   "was": "30",
+   "wordt": "31",
+   "regel": "een minuut",
+   "bron": "Transfermarkt",
+   "reden": "open verschil in maker, volgorde of soort; De Volkskrant 1995-05-08: doelpunten: volgorde: Pol van Boekel, René Alberts, Pieter Wiersma (wij: Alberts, Boekel, Wiersma); Het Parool 1995-05-08: doelpunten: volgorde: Pol van Boekel, René Alberts, Pieter Wiersma (wij: Alberts, Boekel, Wiersma)"
+  },
+  {
+   "datum": "1995-08-30",
+   "tegenstander": "TOP Oss",
+   "stand": "0-1",
+   "maker": "Dogan Corneille",
+   "was": "9",
+   "wordt": "10",
+   "regel": "een minuut",
+   "bron": "Het Parool 1995-08-31",
+   "reden": "open verschil in maker, volgorde of soort; Transfermarkt: doelpuntenmakers: (geen) (site: Van de Heuvel 69')"
+  },
+  {
+   "datum": "1995-08-30",
+   "tegenstander": "TOP Oss",
+   "stand": "0-2",
+   "maker": "Mendel Witzenhausen",
+   "was": "29",
+   "wordt": "28",
+   "regel": "een minuut",
+   "bron": "Het Parool 1995-08-31",
+   "reden": "open verschil in maker, volgorde of soort; Transfermarkt: doelpuntenmakers: (geen) (site: Van de Heuvel 69')"
+  },
+  {
+   "datum": "1995-08-30",
+   "tegenstander": "TOP Oss",
+   "stand": "0-3",
+   "maker": "Dennis te Braak",
+   "was": "42",
+   "wordt": "43",
+   "regel": "een minuut",
+   "bron": "Het Parool 1995-08-31",
+   "reden": "open verschil in maker, volgorde of soort; Transfermarkt: doelpuntenmakers: (geen) (site: Van de Heuvel 69')"
+  },
+  {
+   "datum": "1995-08-30",
+   "tegenstander": "TOP Oss",
+   "stand": "1-3",
+   "maker": "Van de Heuvel",
+   "was": "69",
+   "wordt": "70",
+   "regel": "een minuut",
+   "bron": "Het Parool 1995-08-31",
+   "reden": "open verschil in maker, volgorde of soort; Transfermarkt: doelpuntenmakers: (geen) (site: Van de Heuvel 69')"
+  },
+  {
+   "datum": "2008-08-22",
+   "tegenstander": "FC Eindhoven",
+   "stand": "0-3",
+   "maker": "Sandro Calabro",
+   "was": "90",
+   "wordt": "90+2",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt",
+   "reden": "open verschil in maker, volgorde of soort; Transfermarkt: doelpunten: volgorde bij Transfermarkt anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90'); statarea.com: doelpunten: volgorde anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90')"
+  },
+  {
+   "datum": "2008-08-22",
+   "tegenstander": "FC Eindhoven",
+   "stand": "1-3",
+   "maker": "Serhat Koç",
+   "was": "90",
+   "wordt": "90+1",
+   "regel": "blessuretijd",
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2008/09",
+   "reden": "open verschil in maker, volgorde of soort; Transfermarkt: doelpunten: volgorde bij Transfermarkt anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90'); statarea.com: doelpunten: volgorde anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90')"
+  },
+  {
+   "datum": "2013-09-13",
+   "tegenstander": "De Graafschap",
+   "stand": "0-4",
+   "maker": "Rogier Meijer",
+   "was": "90",
+   "wordt": "90+4",
+   "regel": "blessuretijd",
+   "bron": "Transfermarkt",
+   "reden": "scoreverloop eerder besloten (match_fix.json)"
+  }
+ ]
+}

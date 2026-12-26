@@ -8,6 +8,35 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Minutenregel: doelpuntminuten van een andere bron (besluit Dave 26-12-2026, "Ja je mag minuut van andere bron gebruiken"
+  en "Blessure tijd mag je wel bijv 92 zeggen natuurlijk dat is gewoon").** Vastgelegd in AFSPRAKEN (Bronnen, Toeschouwers en
+  doelpuntminuten, aanvulling 26-12-2026).
+  - **Regel:** `dekking_doelpunten.kies_minuut`; de keuze per doelpunt (datum, tegenstander, stand, maker, was, wordt, regel, bron)
+    staat in het gegenereerde `pipeline/minuten_andere_bron.json` (door `pipeline/minutenregel.py`, dat ook de verschillen in
+    `wedstrijd_bronnen.json` bijwerkt). `build_data.py` past de lijst toe vlak na `match_fix.json`, alleen als het doelpunt met die
+    stand nog de oude minuut heeft; de bron van de overgenomen minuut steunt daarna die minuut (`minuut_bron` in `dekking`).
+  - **Toegepast:** 233 doelpunten in 163 duels: 155 met één minuut verschil, 78 blessuretijd (90 → 90+x, 45 → 45+x, 120 → 120+1).
+    Bron: Transfermarkt 202, Wikipedia 21, Limburgsch Dagblad 5, Algemeen Dagblad 3, ESPN 2.
+  - **Niet toegepast (15, onder `niet_toegepast` met reden):** 6 in duels met een besluit over het scoreverloop (Ajax 8-9-1985 ×3,
+    PSV 12-4-1986, Roda JC 29-1-1989, De Graafschap 13-9-2013); 8 onder een open verschil in maker of volgorde (MVV 7-10-1988,
+    SC Veendam 6-5-1995, TOP Oss 30-8-1995 ×4, FC Eindhoven 22-8-2008 ×2); 1 waar De Telegraaf en het AD onze minuut steunen
+    (FC Twente 26-5-1988, 4-1 Rutten 60'). Geen geval sneuvelde op de volgorde of de ruststand; een overgang naar de andere helft
+    (45 → 46) en een volgorde die niet meer klopt worden door het script tegengehouden.
+  - **Gevolgen:** `ev` alleen de minuut; `lu`, ruststanden, wissels en speelminuten ongewijzigd. Verschillen in
+    `wedstrijd_bronnen.json`: 293 tekstregels weg of met de nieuwe "site:"-minuut; 136 beoordelingen "verschil van één minuut"
+    vervielen met hun verschil. CONTROLE "bronnen die afwijken" 275 → 265 (o.a. VVV – Ajax 13-12-1987, Spijkenisse – VVV
+    13-10-1990, Panningen – VVV 20-8-1994 en Haarlem – VVV 9-4-2004 niet meer open).
+  - **Clubarchief bij de doelpunten:** officiële duels 246 → 120; alle duels met het clubarchief 292 → 166. Van de 120: 77 in de
+    prompt, 26 open verschil, 16 alleen een beoordeelde minuut (twee of meer minuten verschil), 1 al onderzocht (M11, Gemert).
+  - **stats.json:** `doelpunten.blessuretijd` 17 → 50 VVV-goals (33 erbij, 2008-2025, o.a. Venema 90+6 bij ADO 4-11-2022 en
+    Ketting 90+8 bij Jong AZ 3-2-2023); `late_beslissers` blijft 130 duels, bij 18 staat nu de blessuretijdminuut of een minuut eerder;
+    `per_kwartier` schuift met een paar goals over een kwartiergrens; `eerste_doelpunt.minuut` verandert bij 22 spelers (zelfde
+    duel). `snelste`, records en weetjes blijven gelijk.
+  - **Prompt `laatste_doelpunten.md`:** M45, M46 en M47 vervallen (5 minuutvragen); 12 duels met het nieuwe scoreverloop; bij M34,
+    M55 en M56 de nieuwe minuut in de vraag; verder ID's, rondes en vragen gelijk (77 duels, 40 + 37). Antwoorden met de oude
+    minuten blijven te verwerken (per stand).
+  - **Tests:** 27 gevallen erbij in `pipeline/test_dekking.py` (blessuretijd, 92 = 90+2, één minuut, twee minuten, voorrang
+    Transfermarkt en herkomsten, ruststand, volgorde, open verschil, verschilteksten).
 - **Clubarchief bij doelpunten per doelpunt geschrapt (26-12-2026, volgt "mag bron schrappen waar andere bron staat").**
   Geen waarden gewijzigd; alleen `bronnenlijst` en `broncontrole` veranderen (data.json: alleen die twee velden; stats.json,
   CONTROLE.md en de verschillen blijven gelijk, CONTROLE "bronnen die afwijken" 275).

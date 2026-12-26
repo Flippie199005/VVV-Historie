@@ -870,6 +870,24 @@ if os.path.exists('match_fix.json'):
             _m[k] = v
         _m.setdefault('src', {})['fix'] = 'handmatig'
     print('wedstrijdaanvullingen:', len(_mf))
+# Doelpuntminuten van een andere bron (besluit Dave 26-12-2026): minuten_andere_bron.json, gegenereerd door minutenregel.py
+# (regel in dekking_doelpunten.kies_minuut). Alleen als het doelpunt met die stand nog de oude minuut heeft.
+_MAB_BRON = {}   # (datum, stand, minuut) -> bron(nen) van de overgenomen minuut; die steunen de minuut (dekking_doelpunten)
+if os.path.exists('minuten_andere_bron.json'):
+    _MAB = collections.defaultdict(list)
+    for _t in json.load(open('minuten_andere_bron.json', encoding='utf-8'))['doelpunten']:
+        _MAB[_t['datum'] + '|' + _t['tegenstander']].append(_t)
+    _nmab, _mab_oud = 0, []
+    for _m in M:
+        for _t in _MAB.pop(_m['d'] + '|' + _m['o'], []):
+            _g = [e for e in _m.get('ev') or [] if '-'.join(map(str, e.get('s') or [])) == _t['stand']]
+            if len(_g) == 1 and str(_g[0].get('m')) == _t['was']:
+                _g[0]['m'] = _t['wordt']; _nmab += 1
+                _MAB_BRON[_m['d'], _t['stand'], _t['wordt']] = _t['bron']
+            elif not (len(_g) == 1 and str(_g[0].get('m')) == _t['wordt']):
+                _mab_oud.append(f"{_t['datum']} {_t['tegenstander']} {_t['stand']}")
+    _mab_oud += [k for k, v in _MAB.items() if v]
+    print('doelpuntminuten van een andere bron:', _nmab, '| niet meer van toepassing:', _mab_oud or 'geen')
 if os.path.exists('mp.txt'):
     _pix = {p['n']: i for i, p in enumerate(plist)}
     _nmp = 0
@@ -1619,9 +1637,29 @@ def _dp_open(m, bl):
     r, per = _dek.dekking(m.get('ev') or [], m.get('gf'), m.get('ga'), list(bl.values()),
                           lambda e: _wp_naam(e) if e.get('v') else (e.get('p') or ''), _wiki._zelfde_naam,
                           wp=(_w['goals_vvv'], _w['goals_tegen']) if _w else None, wp_ander=id(m) in _WPSTRENG and not _w,
-                          vb=(_vb[0][1], _vb[0][2]) if len(_vb) == 1 else None)
+                          vb=(_vb[0][1], _vb[0][2]) if len(_vb) == 1 else None, minuut_bron=_mab_bron(m))
     for i, x in per.items(): _DP_DOELPUNT[(id(m), i)] = x
     return r
+_MR = {}
+def _mr_dump(m, bl):
+    _vb = [x for x in _WFG.get(m['d'], []) if _rsssf.score(x[0], m['o']) >= 2]
+    _w = _WPC.get(id(m))
+    _nm = lambda e: _wp_naam(e) if e.get('v') else (e.get('p') or '')
+    _a = dict(naam=_nm, zelfde=_wiki._zelfde_naam, wp=(_w['goals_vvv'], _w['goals_tegen']) if _w else None,
+              vb=(_vb[0][1], _vb[0][2]) if len(_vb) == 1 else None)
+    r, per = _dek.dekking(m['ev'], m.get('gf'), m.get('ga'), list(bl.values()), wp_ander=id(m) in _WPSTRENG and not _w,
+                          negeer_open=True, minuut_bron=_mab_bron(m), **_a)
+    ev = m['ev']
+    return {'ev': [{'m': e.get('m'), 's': e.get('s'), 'v': e.get('v'), 'f': e.get('f'), 'naam': _nm(e).split('|')[0]} for e in ev],
+            'ca': any(b['naam'].startswith('Clubarchief') and 'doelpunten' in (b.get('velden') or []) for b in bl.values()),
+            'open': sorted(r), 'per': {i: sorted(x) for i, x in per.items()},
+            'anders': _dek.bron_minuten(ev, list(bl.values()), **_a),
+            'verlenging': bool(m.get('verlenging')), 'duur': m.get('duur'), 'ht': m.get('ht'), 'src_ht': (m.get('src') or {}).get('ht'),
+            'open_vs': [(b['naam'], v) for b in bl.values() if not b.get('beoordeling') for v in b.get('verschillen') or []
+                        if _dek.dp_vs(v) and _dek.min_vs(v, ev, _nm, _wiki._zelfde_naam) is None]}
+def _mab_bron(m):
+    _k = lambda e: (m['d'], '-'.join(map(str, e.get('s') or [])), str(e.get('m')))
+    return {i: _MAB_BRON[_k(e)] for i, e in enumerate(m.get('ev') or []) if _k(e) in _MAB_BRON}
 _DP_OPEN = {}
 _DP_DOELPUNT = {}   # (id(wedstrijd), index in ev) -> wat bij dat doelpunt alleen op het clubarchief rust
 def _ca_gedekt(m, bl, veld):
@@ -1750,6 +1788,8 @@ for _m in _d['matches']:
             for v in _ca.get('velden') or []: _CA_TEL[(v, v in _blijft, _m['c'] == 'V')] += 1
             if _blijft: _bl[_k] = dict(_ca, velden=_blijft)
             elif _ca.get('velden'): _bl.pop(_k)
+    if os.environ.get('MR_DUMP') and _m.get('tp') != 'A' and _m.get('ev'):   # MR_DUMP=<pad>: invoer voor minutenregel.py
+        _MR[f"{_m['d']}|{_m['o']}"] = _mr_dump(_m, _bl)
     for _e in _bl.values():
         for _x in ('_minuten', '_noemt_minuten', '_soort'): _e.pop(_x, None)
     if _bl:
@@ -1764,6 +1804,7 @@ for _m in _d['matches']:
 if os.environ.get('DP_DEBUG'):   # DP_DEBUG=<pad>: per duel wat er bij de doelpunten nog alleen op het clubarchief rust (voor docs/prompts/laatste_doelpunten.md)
     json.dump({f"{m['d']}|{m['o']}": {'open': sorted(_DP_OPEN[id(m)]), 'doelpunten': {i: sorted(_DP_DOELPUNT[(id(m), i)]) for i in range(len(m.get('ev') or [])) if (id(m), i) in _DP_DOELPUNT}}
                for m in _d['matches'] if _DP_OPEN.get(id(m))}, open(os.environ['DP_DEBUG'], 'w'), ensure_ascii=False, indent=0)
+if os.environ.get('MR_DUMP'): json.dump(_MR, open(os.environ['MR_DUMP'], 'w'), ensure_ascii=False, indent=0)
 print('clubarchief per gegeven (veld, blijft, oefenduel):', dict(sorted(_CA_TEL.items())))
 _wb_los = [k for k in _WB if not k.startswith('_') and k not in _wb_gebruikt]
 assert not _wb_los, f'wedstrijd_bronnen.json: geen wedstrijd voor {_wb_los}'
