@@ -25,7 +25,7 @@ met Nederlandse voetballogo's en (voor de top 40) bestandsnamen op Commons. Opge
 volgens Commons en als het logo bij de club en de tijd van de duels past; een veel later logo is niet opgenomen. Een SVG van Commons
 staat als PNG van 500 px in `site/logos/` (Commons-weergave; het originele bestand was niet te downloaden). Tabel 2 is nog niet doorzocht.
 
-**Totalen.** Tegenstanders in de data: 645; met logo (of moederclub met logo): 167. Betaald voetbal officieel: 128 tegenstanders, waarvan 47 zonder logo (154 duels). Overige tegenstanders zonder logo: 431 (1112 duels).
+**Totalen.** Tegenstanders in de data: 646; met logo (of moederclub met logo): 167. Betaald voetbal officieel: 128 tegenstanders, waarvan 47 zonder logo (154 duels). Overige tegenstanders zonder logo: 432 (1113 duels).
 
 ## Opgenomen logo's uit een vrije bron
 
@@ -480,120 +480,121 @@ Duels: A = officieel in de amateurtijd, V = oefenduel, X/O = niet meegeteld of t
 | 312 | ONS | 1 | 0 | 1 | 0 | 1922-1923 | 1922-1923 |  | Nederland; onbekend |  |  |
 | 313 | OSV | 1 | 1 | 0 | 0 | 1931-1932 | 1931-1932 |  | Nederland; onbekend |  |  |
 | 314 | OVC '85 | 1 | 0 | 1 | 0 | 1996-1997 | 1996-1997 |  | Nederland; onbekend |  |  |
-| 315 | Olympia (Boxmeer) | 1 | 0 | 1 | 0 | 1981-1982 | 1981-1982 | Boxmeer | Nederland; onbekend |  |  |
-| 316 | Osasuna | 1 | 0 | 1 | 0 | 2012-2013 | 2012-2013 |  | Spanje; onbekend |  |  |
-| 317 | Overpelt | 1 | 0 | 1 | 0 | 2000-2001 | 2000-2001 |  | België; onbekend |  |  |
-| 318 | PSV '35 | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  | Nederland; onbekend |  |  |
-| 319 | PSV (comb.) | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Nederland; onbekend |  |  |
-| 320 | Paris Saint-Germain | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | Frankrijk; onbekend |  |  |
-| 321 | Preussen (Duisburg) | 1 | 0 | 1 | 0 | 1913-1914 | 1913-1914 | Duisburg | Duitsland; onbekend |  |  |
-| 322 | Purmersteijn | 1 | 1 | 0 | 0 | 1919-1920 | 1919-1920 |  | Nederland; onbekend |  |  |
-| 323 | Quick (Amersfoort) | 1 | 0 | 1 | 0 | 1911-1912 | 1911-1912 | Amersfoort | Nederland; onbekend |  |  |
-| 324 | Quick 2 (Nijmegen) | 1 | 0 | 1 | 0 | 1910-1911 | 1910-1911 | Nijmegen | Nederland; onbekend |  |  |
-| 325 | Quick Boys (Katwijk) | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 | Katwijk | Nederland; onbekend |  |  |
-| 326 | RK Urmondia | 1 | 0 | 1 | 0 | 1980-1981 | 1980-1981 |  | Nederland; onbekend |  |  |
-| 327 | RKC Waalwijk (comb.) | 1 | 0 | 1 | 0 | 2003-2004 | 2003-2004 |  | Nederland; onbekend |  |  |
-| 328 | RKDSO | 1 | 0 | 1 | 0 | 1980-1981 | 1980-1981 |  | Nederland; onbekend |  |  |
-| 329 | RKMV | 1 | 0 | 1 | 0 | 1973-1974 | 1973-1974 |  | Nederland; onbekend |  |  |
-| 330 | RKVV Sint Joost | 1 | 0 | 1 | 0 | 1981-1982 | 1981-1982 |  | Nederland; onbekend |  |  |
-| 331 | RVC | 1 | 0 | 1 | 0 | 1972-1973 | 1972-1973 |  |  |  |  |
-| 332 | Racing Gent (3e nat. klasse) | 1 | 0 | 1 | 0 | 1996-1997 | 1996-1997 |  | België; onbekend |  |  |
-| 333 | Raja Casablanca | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  | Marokko; onbekend |  |  |
-| 334 | Real Madrid | 1 | 0 | 1 | 0 | 1987-1988 | 1987-1988 |  | Spanje; onbekend |  |  |
-| 335 | Regioteam Garderen | 1 | 0 | 1 | 0 | 2008-2009 | 2008-2009 |  | Nederland; onbekend |  |  |
-| 336 | Resia | 1 | 0 | 1 | 0 | 1991-1992 | 1991-1992 |  |  |  |  |
-| 337 | Reünie | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  |  |  |  |
-| 338 | Rhenania (Duisburg) | 1 | 0 | 1 | 0 | 1908-1909 | 1908-1909 | Duisburg | Duitsland; onbekend |  |  |
-| 339 | Robur et Velocitas | 1 | 0 | 1 | 0 | 1912-1913 | 1912-1913 |  | Nederland; onbekend |  |  |
-| 340 | Roda JC (comb.) | 1 | 0 | 1 | 0 | 2002-2003 | 2002-2003 |  | Nederland; onbekend |  |  |
-| 341 | Roermond (Germanicus-combinatie) | 1 | 0 | 1 | 0 | 1909-1910 | 1909-1910 |  | Nederland; onbekend |  |  |
-| 342 | Rood Wit (St. Willebrord) | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  | Nederland; onbekend |  |  |
-| 343 | Roodborstjes | 1 | 1 | 0 | 0 | 1924-1925 | 1924-1925 |  | Nederland; onbekend |  |  |
-| 344 | Royal Racing Heirnis Gent | 1 | 0 | 1 | 0 | 1998-1999 | 1998-1999 |  | België; onbekend |  |  |
-| 345 | SC Hasselt | 1 | 0 | 1 | 0 | 1971-1972 | 1971-1972 |  | België; onbekend |  |  |
-| 346 | SC Lokeren | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  | België; onbekend |  |  |
-| 347 | SC Teutonia | 1 | 0 | 1 | 0 | 1971-1972 | 1971-1972 |  |  |  |  |
-| 348 | SK Beveren | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  | België; onbekend |  |  |
-| 349 | SK Lommel | 1 | 0 | 1 | 0 | 1996-1997 | 1996-1997 |  | België; onbekend |  |  |
-| 350 | SK Tongeren | 1 | 0 | 1 | 0 | 1991-1992 | 1991-1992 |  | België; onbekend |  |  |
-| 351 | SSS '18 | 1 | 0 | 1 | 0 | 1993-1994 | 1993-1994 |  | Nederland; onbekend |  |  |
-| 352 | SV 08 Rheydt | 1 | 0 | 1 | 0 | 1998-1999 | 1998-1999 |  | Duitsland; onbekend |  |  |
-| 353 | SV EMS | 1 | 0 | 1 | 0 | 1997-1998 | 1997-1998 |  |  |  |  |
-| 354 | SV Herkenbosch | 1 | 0 | 1 | 0 | 1984-1985 | 1984-1985 |  | Nederland; onbekend |  |  |
-| 355 | SV Herkenbosch '39 | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Nederland; onbekend |  |  |
-| 356 | SV Heythuysen | 1 | 0 | 1 | 0 | 2012-2013 | 2012-2013 |  | Nederland; onbekend |  |  |
-| 357 | SV Mönchengladbach | 1 | 0 | 1 | 0 | 1926-1927 | 1926-1927 |  | Duitsland; onbekend |  |  |
-| 358 | SVH '39 | 1 | 0 | 1 | 0 | 1989-1990 | 1989-1990 |  | Nederland; onbekend |  |  |
-| 359 | Shendyan Dind | 1 | 0 | 1 | 0 | 2004-2005 | 2004-2005 |  |  |  |  |
-| 360 | Sparta | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  |  | Sparta '18, Sparta (Sevenum), Sparta Rotterdam |  |
-| 361 | Sparta (4e kl. am.) | 1 | 0 | 1 | 0 | 1973-1974 | 1973-1974 |  |  |  |  |
-| 362 | Spfg. Jahn Forchheim | 1 | 0 | 1 | 0 | 1979-1980 | 1979-1980 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 363 | Spiel und Sport (Bochum) | 1 | 0 | 1 | 0 | 1911-1912 | 1911-1912 | Bochum | Duitsland; onbekend |  |  |
-| 364 | Sportclub Doesburg '65 | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  | Nederland; onbekend |  |  |
-| 365 | Sportclub Emma | 1 | 0 | 1 | 0 | 1948-1949 | 1948-1949 |  | Nederland; onbekend |  |  |
-| 366 | Sportfreunde Siegen | 1 | 0 | 1 | 0 | 1960-1961 | 1960-1961 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 367 | Sporting Lissabon | 1 | 0 | 1 | 0 | 1993-1994 | 1993-1994 |  | Portugal; onbekend |  |  |
-| 368 | Staatsmijn Emma | 1 | 0 | 1 | 0 | 1937-1938 | 1937-1938 |  | Nederland; onbekend |  |  |
-| 369 | Staatsmijn Maurits | 1 | 1 | 0 | 0 | 1937-1938 | 1937-1938 |  | Nederland; onbekend |  |  |
-| 370 | Stade Leuven | 1 | 0 | 1 | 0 | 1962-1963 | 1962-1963 |  | België; onbekend (in de krant Stade Louvain) |  |  |
-| 371 | Stein | 1 | 1 | 0 | 0 | 1935-1936 | 1935-1936 |  | Nederland; onbekend |  |  |
-| 372 | Stork (Boxmeer) | 1 | 0 | 1 | 0 | 1987-1988 | 1987-1988 | Boxmeer | Nederland; onbekend |  |  |
-| 373 | Streekelftal | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  |  |  |  |
-| 374 | Streekelftal Breyell | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 |  |  |  |  |
-| 375 | Streekelftal Horst / Venray | 1 | 0 | 1 | 0 | 1970-1971 | 1970-1971 |  | Nederland; onbekend |  |  |
-| 376 | Streekelftal Meerlo | 1 | 0 | 1 | 0 | 1974-1975 | 1974-1975 |  | Nederland; onbekend |  |  |
-| 377 | Suriname | 1 | 0 | 1 | 0 | 2008-2009 | 2008-2009 |  | Suriname; onbekend |  |  |
-| 378 | Swift | 1 | 0 | 1 | 0 | 1976-1977 | 1976-1977 |  | Nederland; onbekend |  |  |
-| 379 | Swift '36 | 1 | 0 | 1 | 0 | 1998-1999 | 1998-1999 |  | Nederland; onbekend |  |  |
-| 380 | THOR 2 (Venlo) | 1 | 0 | 0 | 1 | 1904-1905 | 1904-1905 | Venlo | Nederland; onbekend |  |  |
-| 381 | TOP '27 | 1 | 0 | 1 | 0 | 2001-2002 | 2001-2002 |  | Nederland; onbekend |  |  |
-| 382 | TROS Elftal | 1 | 0 | 1 | 0 | 1974-1975 | 1974-1975 |  | Nederland; onbekend |  |  |
-| 383 | TSV Altenfurth | 1 | 0 | 1 | 0 | 1979-1980 | 1979-1980 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 384 | TSV Giesen | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 385 | TUS Grevenbroich | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 386 | Tegels Elftal | 1 | 0 | 1 | 0 | 1992-1993 | 1992-1993 |  | Nederland; onbekend |  |  |
-| 387 | Tongeren | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
-| 388 | Tottenham Hotspur | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | Engeland; onbekend |  |  |
-| 389 | UDI '19 | 1 | 0 | 1 | 0 | 1992-1993 | 1992-1993 |  | Nederland; onbekend |  |  |
-| 390 | USC Bardolino | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Italië; onbekend |  |  |
-| 391 | UVV | 1 | 0 | 1 | 0 | 1936-1937 | 1936-1937 |  | Nederland; onbekend |  |  |
-| 392 | Union Hamborn | 1 | 0 | 1 | 0 | 1926-1927 | 1926-1927 |  | Duitsland; onbekend |  |  |
-| 393 | Union Krefeld | 1 | 0 | 1 | 0 | 1955-1956 | 1955-1956 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 394 | Urk | 1 | 0 | 1 | 0 | 1999-2000 | 1999-2000 |  | Nederland; onbekend |  |  |
-| 395 | VSCO | 1 | 0 | 1 | 0 | 1988-1989 | 1988-1989 |  |  |  |  |
-| 396 | VV Boekel | 1 | 0 | 1 | 0 | 2005-2006 | 2005-2006 |  | Nederland; onbekend |  |  |
-| 397 | VVOP | 1 | 0 | 1 | 0 | 1988-1989 | 1988-1989 |  |  |  |  |
-| 398 | VVV Oude Glorie | 1 | 0 | 1 | 0 | 1963-1964 | 1963-1964 |  | Nederland; onbekend |  |  |
-| 399 | VVV-Venlo (uitshirt) | 1 | 0 | 1 | 0 | 2024-2025 | 2024-2025 |  | Nederland; onbekend |  |  |
-| 400 | Valkenswaard | 1 | 0 | 1 | 0 | 1969-1970 | 1969-1970 |  | Nederland; onbekend |  |  |
-| 401 | Velbert | 1 | 0 | 1 | 0 | 1970-1971 | 1970-1971 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 402 | Venlosche Selectie | 1 | 0 | 1 | 0 | 1989-1990 | 1989-1990 |  | Nederland; onbekend |  |  |
-| 403 | Venray | 1 | 0 | 1 | 0 | 1972-1973 | 1972-1973 |  | Nederland; onbekend |  |  |
-| 404 | Vesta | 1 | 0 | 1 | 0 | 1969-1970 | 1969-1970 |  |  |  |  |
-| 405 | VfB Stuttgart II | 1 | 0 | 1 | 0 | 2011-2012 | 2011-2012 |  | Duitsland; onbekend |  |  |
-| 406 | VfB Wissen | 1 | 0 | 1 | 0 | 1960-1961 | 1960-1961 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 407 | Vianen Vooruit | 1 | 0 | 1 | 0 | 1994-1995 | 1994-1995 |  | Nederland; onbekend |  |  |
-| 408 | Victoria | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  |  |  |  |
-| 409 | Viktoria Berlijn | 1 | 0 | 1 | 0 | 1958-1959 | 1958-1959 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 410 | Viktoria Goch | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 411 | Vitesse (3e kl. am.) | 1 | 0 | 1 | 0 | 1975-1976 | 1975-1976 |  |  |  |  |
-| 412 | Vriendenschaar (Tiel) | 1 | 1 | 0 | 0 | 1906-1907 | 1906-1907 | Tiel | Nederland; onbekend |  |  |
-| 413 | Vroomshoopse Boys | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  | Nederland; onbekend |  |  |
-| 414 | Wacker Wien | 1 | 0 | 1 | 0 | 1956-1957 | 1956-1957 |  | Oostenrijk; onbekend |  |  |
-| 415 | Waubachse Boys | 1 | 1 | 0 | 0 | 1949-1950 | 1949-1950 |  | Nederland; onbekend |  |  |
-| 416 | West Bromwich Albion | 1 | 0 | 1 | 0 | 2010-2011 | 2010-2011 |  | Engeland; onbekend |  |  |
-| 417 | Westlands Elftal | 1 | 0 | 1 | 0 | 2015-2016 | 2015-2016 |  | Nederland; onbekend |  |  |
-| 418 | Wetzlar | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 419 | Wiener Sportklub | 1 | 0 | 1 | 0 | 1954-1955 | 1954-1955 |  | Oostenrijk; onbekend |  |  |
-| 420 | Wilhelmina ('s-Hertogenbosch) | 1 | 0 | 1 | 0 | 1927-1928 | 1927-1928 |  | Nederland; onbekend |  |  |
-| 421 | Willem II 2 (Tilburg) | 1 | 1 | 0 | 0 | 1906-1907 | 1906-1907 | Tilburg | Nederland; onbekend |  |  |
-| 422 | Winterslag | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
-| 423 | Winterswijk | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 |  | Nederland; onbekend |  |  |
-| 424 | Wit Groen (Vaals) | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 | Vaals | Nederland; onbekend |  |  |
-| 425 | Wit-Zwart | 1 | 1 | 0 | 0 | 1942-1943 | 1942-1943 |  | Nederland; onbekend |  |  |
-| 426 | Witten 07 | 1 | 0 | 1 | 0 | 1979-1980 | 1979-1980 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
-| 427 | Wuustwezel | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
-| 428 | Wylre | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  | Nederland; onbekend |  |  |
-| 429 | ZFC Zeilberg | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Nederland; onbekend |  |  |
-| 430 | Zagreb | 1 | 0 | 1 | 0 | 1955-1956 | 1955-1956 |  | Joegoslavië; onbekend (land ten tijde van het duel (1956); een club uit Zagreb, welke club staat niet vast) |  |  |
-| 431 | Zamalek | 1 | 0 | 1 | 0 | 2000-2001 | 2000-2001 |  | Egypte; onbekend |  |  |
+| 315 | Odra Opole | 1 | 0 | 1 | 0 | 2007-2008 | 2007-2008 |  |  |  |  |
+| 316 | Olympia (Boxmeer) | 1 | 0 | 1 | 0 | 1981-1982 | 1981-1982 | Boxmeer | Nederland; onbekend |  |  |
+| 317 | Osasuna | 1 | 0 | 1 | 0 | 2012-2013 | 2012-2013 |  | Spanje; onbekend |  |  |
+| 318 | Overpelt | 1 | 0 | 1 | 0 | 2000-2001 | 2000-2001 |  | België; onbekend |  |  |
+| 319 | PSV '35 | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  | Nederland; onbekend |  |  |
+| 320 | PSV (comb.) | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Nederland; onbekend |  |  |
+| 321 | Paris Saint-Germain | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | Frankrijk; onbekend |  |  |
+| 322 | Preussen (Duisburg) | 1 | 0 | 1 | 0 | 1913-1914 | 1913-1914 | Duisburg | Duitsland; onbekend |  |  |
+| 323 | Purmersteijn | 1 | 1 | 0 | 0 | 1919-1920 | 1919-1920 |  | Nederland; onbekend |  |  |
+| 324 | Quick (Amersfoort) | 1 | 0 | 1 | 0 | 1911-1912 | 1911-1912 | Amersfoort | Nederland; onbekend |  |  |
+| 325 | Quick 2 (Nijmegen) | 1 | 0 | 1 | 0 | 1910-1911 | 1910-1911 | Nijmegen | Nederland; onbekend |  |  |
+| 326 | Quick Boys (Katwijk) | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 | Katwijk | Nederland; onbekend |  |  |
+| 327 | RK Urmondia | 1 | 0 | 1 | 0 | 1980-1981 | 1980-1981 |  | Nederland; onbekend |  |  |
+| 328 | RKC Waalwijk (comb.) | 1 | 0 | 1 | 0 | 2003-2004 | 2003-2004 |  | Nederland; onbekend |  |  |
+| 329 | RKDSO | 1 | 0 | 1 | 0 | 1980-1981 | 1980-1981 |  | Nederland; onbekend |  |  |
+| 330 | RKMV | 1 | 0 | 1 | 0 | 1973-1974 | 1973-1974 |  | Nederland; onbekend |  |  |
+| 331 | RKVV Sint Joost | 1 | 0 | 1 | 0 | 1981-1982 | 1981-1982 |  | Nederland; onbekend |  |  |
+| 332 | RVC | 1 | 0 | 1 | 0 | 1972-1973 | 1972-1973 |  |  |  |  |
+| 333 | Racing Gent (3e nat. klasse) | 1 | 0 | 1 | 0 | 1996-1997 | 1996-1997 |  | België; onbekend |  |  |
+| 334 | Raja Casablanca | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  | Marokko; onbekend |  |  |
+| 335 | Real Madrid | 1 | 0 | 1 | 0 | 1987-1988 | 1987-1988 |  | Spanje; onbekend |  |  |
+| 336 | Regioteam Garderen | 1 | 0 | 1 | 0 | 2008-2009 | 2008-2009 |  | Nederland; onbekend |  |  |
+| 337 | Resia | 1 | 0 | 1 | 0 | 1991-1992 | 1991-1992 |  |  |  |  |
+| 338 | Reünie | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  |  |  |  |
+| 339 | Rhenania (Duisburg) | 1 | 0 | 1 | 0 | 1908-1909 | 1908-1909 | Duisburg | Duitsland; onbekend |  |  |
+| 340 | Robur et Velocitas | 1 | 0 | 1 | 0 | 1912-1913 | 1912-1913 |  | Nederland; onbekend |  |  |
+| 341 | Roda JC (comb.) | 1 | 0 | 1 | 0 | 2002-2003 | 2002-2003 |  | Nederland; onbekend |  |  |
+| 342 | Roermond (Germanicus-combinatie) | 1 | 0 | 1 | 0 | 1909-1910 | 1909-1910 |  | Nederland; onbekend |  |  |
+| 343 | Rood Wit (St. Willebrord) | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  | Nederland; onbekend |  |  |
+| 344 | Roodborstjes | 1 | 1 | 0 | 0 | 1924-1925 | 1924-1925 |  | Nederland; onbekend |  |  |
+| 345 | Royal Racing Heirnis Gent | 1 | 0 | 1 | 0 | 1998-1999 | 1998-1999 |  | België; onbekend |  |  |
+| 346 | SC Hasselt | 1 | 0 | 1 | 0 | 1971-1972 | 1971-1972 |  | België; onbekend |  |  |
+| 347 | SC Lokeren | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  | België; onbekend |  |  |
+| 348 | SC Teutonia | 1 | 0 | 1 | 0 | 1971-1972 | 1971-1972 |  |  |  |  |
+| 349 | SK Beveren | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  | België; onbekend |  |  |
+| 350 | SK Lommel | 1 | 0 | 1 | 0 | 1996-1997 | 1996-1997 |  | België; onbekend |  |  |
+| 351 | SK Tongeren | 1 | 0 | 1 | 0 | 1991-1992 | 1991-1992 |  | België; onbekend |  |  |
+| 352 | SSS '18 | 1 | 0 | 1 | 0 | 1993-1994 | 1993-1994 |  | Nederland; onbekend |  |  |
+| 353 | SV 08 Rheydt | 1 | 0 | 1 | 0 | 1998-1999 | 1998-1999 |  | Duitsland; onbekend |  |  |
+| 354 | SV EMS | 1 | 0 | 1 | 0 | 1997-1998 | 1997-1998 |  |  |  |  |
+| 355 | SV Herkenbosch | 1 | 0 | 1 | 0 | 1984-1985 | 1984-1985 |  | Nederland; onbekend |  |  |
+| 356 | SV Herkenbosch '39 | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Nederland; onbekend |  |  |
+| 357 | SV Heythuysen | 1 | 0 | 1 | 0 | 2012-2013 | 2012-2013 |  | Nederland; onbekend |  |  |
+| 358 | SV Mönchengladbach | 1 | 0 | 1 | 0 | 1926-1927 | 1926-1927 |  | Duitsland; onbekend |  |  |
+| 359 | SVH '39 | 1 | 0 | 1 | 0 | 1989-1990 | 1989-1990 |  | Nederland; onbekend |  |  |
+| 360 | Shendyan Dind | 1 | 0 | 1 | 0 | 2004-2005 | 2004-2005 |  |  |  |  |
+| 361 | Sparta | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  |  | Sparta '18, Sparta (Sevenum), Sparta Rotterdam |  |
+| 362 | Sparta (4e kl. am.) | 1 | 0 | 1 | 0 | 1973-1974 | 1973-1974 |  |  |  |  |
+| 363 | Spfg. Jahn Forchheim | 1 | 0 | 1 | 0 | 1979-1980 | 1979-1980 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 364 | Spiel und Sport (Bochum) | 1 | 0 | 1 | 0 | 1911-1912 | 1911-1912 | Bochum | Duitsland; onbekend |  |  |
+| 365 | Sportclub Doesburg '65 | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  | Nederland; onbekend |  |  |
+| 366 | Sportclub Emma | 1 | 0 | 1 | 0 | 1948-1949 | 1948-1949 |  | Nederland; onbekend |  |  |
+| 367 | Sportfreunde Siegen | 1 | 0 | 1 | 0 | 1960-1961 | 1960-1961 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 368 | Sporting Lissabon | 1 | 0 | 1 | 0 | 1993-1994 | 1993-1994 |  | Portugal; onbekend |  |  |
+| 369 | Staatsmijn Emma | 1 | 0 | 1 | 0 | 1937-1938 | 1937-1938 |  | Nederland; onbekend |  |  |
+| 370 | Staatsmijn Maurits | 1 | 1 | 0 | 0 | 1937-1938 | 1937-1938 |  | Nederland; onbekend |  |  |
+| 371 | Stade Leuven | 1 | 0 | 1 | 0 | 1962-1963 | 1962-1963 |  | België; onbekend (in de krant Stade Louvain) |  |  |
+| 372 | Stein | 1 | 1 | 0 | 0 | 1935-1936 | 1935-1936 |  | Nederland; onbekend |  |  |
+| 373 | Stork (Boxmeer) | 1 | 0 | 1 | 0 | 1987-1988 | 1987-1988 | Boxmeer | Nederland; onbekend |  |  |
+| 374 | Streekelftal | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  |  |  |  |
+| 375 | Streekelftal Breyell | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 |  |  |  |  |
+| 376 | Streekelftal Horst / Venray | 1 | 0 | 1 | 0 | 1970-1971 | 1970-1971 |  | Nederland; onbekend |  |  |
+| 377 | Streekelftal Meerlo | 1 | 0 | 1 | 0 | 1974-1975 | 1974-1975 |  | Nederland; onbekend |  |  |
+| 378 | Suriname | 1 | 0 | 1 | 0 | 2008-2009 | 2008-2009 |  | Suriname; onbekend |  |  |
+| 379 | Swift | 1 | 0 | 1 | 0 | 1976-1977 | 1976-1977 |  | Nederland; onbekend |  |  |
+| 380 | Swift '36 | 1 | 0 | 1 | 0 | 1998-1999 | 1998-1999 |  | Nederland; onbekend |  |  |
+| 381 | THOR 2 (Venlo) | 1 | 0 | 0 | 1 | 1904-1905 | 1904-1905 | Venlo | Nederland; onbekend |  |  |
+| 382 | TOP '27 | 1 | 0 | 1 | 0 | 2001-2002 | 2001-2002 |  | Nederland; onbekend |  |  |
+| 383 | TROS Elftal | 1 | 0 | 1 | 0 | 1974-1975 | 1974-1975 |  | Nederland; onbekend |  |  |
+| 384 | TSV Altenfurth | 1 | 0 | 1 | 0 | 1979-1980 | 1979-1980 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 385 | TSV Giesen | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 386 | TUS Grevenbroich | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 387 | Tegels Elftal | 1 | 0 | 1 | 0 | 1992-1993 | 1992-1993 |  | Nederland; onbekend |  |  |
+| 388 | Tongeren | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
+| 389 | Tottenham Hotspur | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | Engeland; onbekend |  |  |
+| 390 | UDI '19 | 1 | 0 | 1 | 0 | 1992-1993 | 1992-1993 |  | Nederland; onbekend |  |  |
+| 391 | USC Bardolino | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Italië; onbekend |  |  |
+| 392 | UVV | 1 | 0 | 1 | 0 | 1936-1937 | 1936-1937 |  | Nederland; onbekend |  |  |
+| 393 | Union Hamborn | 1 | 0 | 1 | 0 | 1926-1927 | 1926-1927 |  | Duitsland; onbekend |  |  |
+| 394 | Union Krefeld | 1 | 0 | 1 | 0 | 1955-1956 | 1955-1956 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 395 | Urk | 1 | 0 | 1 | 0 | 1999-2000 | 1999-2000 |  | Nederland; onbekend |  |  |
+| 396 | VSCO | 1 | 0 | 1 | 0 | 1988-1989 | 1988-1989 |  |  |  |  |
+| 397 | VV Boekel | 1 | 0 | 1 | 0 | 2005-2006 | 2005-2006 |  | Nederland; onbekend |  |  |
+| 398 | VVOP | 1 | 0 | 1 | 0 | 1988-1989 | 1988-1989 |  |  |  |  |
+| 399 | VVV Oude Glorie | 1 | 0 | 1 | 0 | 1963-1964 | 1963-1964 |  | Nederland; onbekend |  |  |
+| 400 | VVV-Venlo (uitshirt) | 1 | 0 | 1 | 0 | 2024-2025 | 2024-2025 |  | Nederland; onbekend |  |  |
+| 401 | Valkenswaard | 1 | 0 | 1 | 0 | 1969-1970 | 1969-1970 |  | Nederland; onbekend |  |  |
+| 402 | Velbert | 1 | 0 | 1 | 0 | 1970-1971 | 1970-1971 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 403 | Venlosche Selectie | 1 | 0 | 1 | 0 | 1989-1990 | 1989-1990 |  | Nederland; onbekend |  |  |
+| 404 | Venray | 1 | 0 | 1 | 0 | 1972-1973 | 1972-1973 |  | Nederland; onbekend |  |  |
+| 405 | Vesta | 1 | 0 | 1 | 0 | 1969-1970 | 1969-1970 |  |  |  |  |
+| 406 | VfB Stuttgart II | 1 | 0 | 1 | 0 | 2011-2012 | 2011-2012 |  | Duitsland; onbekend |  |  |
+| 407 | VfB Wissen | 1 | 0 | 1 | 0 | 1960-1961 | 1960-1961 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 408 | Vianen Vooruit | 1 | 0 | 1 | 0 | 1994-1995 | 1994-1995 |  | Nederland; onbekend |  |  |
+| 409 | Victoria | 1 | 0 | 1 | 0 | 1983-1984 | 1983-1984 |  |  |  |  |
+| 410 | Viktoria Berlijn | 1 | 0 | 1 | 0 | 1958-1959 | 1958-1959 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 411 | Viktoria Goch | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 412 | Vitesse (3e kl. am.) | 1 | 0 | 1 | 0 | 1975-1976 | 1975-1976 |  |  |  |  |
+| 413 | Vriendenschaar (Tiel) | 1 | 1 | 0 | 0 | 1906-1907 | 1906-1907 | Tiel | Nederland; onbekend |  |  |
+| 414 | Vroomshoopse Boys | 1 | 0 | 1 | 0 | 1986-1987 | 1986-1987 |  | Nederland; onbekend |  |  |
+| 415 | Wacker Wien | 1 | 0 | 1 | 0 | 1956-1957 | 1956-1957 |  | Oostenrijk; onbekend |  |  |
+| 416 | Waubachse Boys | 1 | 1 | 0 | 0 | 1949-1950 | 1949-1950 |  | Nederland; onbekend |  |  |
+| 417 | West Bromwich Albion | 1 | 0 | 1 | 0 | 2010-2011 | 2010-2011 |  | Engeland; onbekend |  |  |
+| 418 | Westlands Elftal | 1 | 0 | 1 | 0 | 2015-2016 | 2015-2016 |  | Nederland; onbekend |  |  |
+| 419 | Wetzlar | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 420 | Wiener Sportklub | 1 | 0 | 1 | 0 | 1954-1955 | 1954-1955 |  | Oostenrijk; onbekend |  |  |
+| 421 | Wilhelmina ('s-Hertogenbosch) | 1 | 0 | 1 | 0 | 1927-1928 | 1927-1928 |  | Nederland; onbekend |  |  |
+| 422 | Willem II 2 (Tilburg) | 1 | 1 | 0 | 0 | 1906-1907 | 1906-1907 | Tilburg | Nederland; onbekend |  |  |
+| 423 | Winterslag | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
+| 424 | Winterswijk | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 |  | Nederland; onbekend |  |  |
+| 425 | Wit Groen (Vaals) | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 | Vaals | Nederland; onbekend |  |  |
+| 426 | Wit-Zwart | 1 | 1 | 0 | 0 | 1942-1943 | 1942-1943 |  | Nederland; onbekend |  |  |
+| 427 | Witten 07 | 1 | 0 | 1 | 0 | 1979-1980 | 1979-1980 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
+| 428 | Wuustwezel | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
+| 429 | Wylre | 1 | 0 | 1 | 0 | 1995-1996 | 1995-1996 |  | Nederland; onbekend |  |  |
+| 430 | ZFC Zeilberg | 1 | 0 | 1 | 0 | 1985-1986 | 1985-1986 |  | Nederland; onbekend |  |  |
+| 431 | Zagreb | 1 | 0 | 1 | 0 | 1955-1956 | 1955-1956 |  | Joegoslavië; onbekend (land ten tijde van het duel (1956); een club uit Zagreb, welke club staat niet vast) |  |  |
+| 432 | Zamalek | 1 | 0 | 1 | 0 | 2000-2001 | 2000-2001 |  | Egypte; onbekend |  |  |

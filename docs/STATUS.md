@@ -3072,6 +3072,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Carlier op beelden** (27-12-2026, verzoek B, afgehandeld): `b0546` (elftal 1943-44, bijschrift Gemeentearchief "… en Carlier",
+  ongewijzigd) gekoppeld aan `willy-carlier` in plaats van `carlier`; `b1833` (Bart Carlier, AS Monaco, januari 1962) gekoppeld aan
+  `carlier` en is nu Barts profielfoto (enige losse portret). Verder alleen `b0567` en `b0570` (2-10-1949, Bart): die kloppen. Geen andere
+  beelden met Carlier. Uitsnede Willy op `b0546`: niet aanwijsbaar (het bijschrift is één opsomming van 17 namen, zonder rijen of
+  volgorde) en de foto is maar 780 × 497 px; geen uitsnede.
 - **Oude historiesite: alle 523 foto's privé** (24-12-2026, besluit Dave): de 226 gepubliceerde records staan nu ook op
   `status: offline` (notitie met het besluit); alle 523 hebben het nieuwe veld `alleen_prive: true` (gedocumenteerd in
   `docs/BEELDEN.md`, nooit gepubliceerd, `build_beelden.py` staat het alleen toe bij `offline`). Records blijven bestaan met herkomst

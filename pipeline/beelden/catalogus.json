@@ -12975,7 +12975,7 @@
     },
     {
      "type": "persoon",
-     "id": "carlier"
+     "id": "willy-carlier"
     }
    ]
   },
@@ -52743,6 +52743,10 @@
     {
      "type": "seizoen",
      "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "carlier"
     }
    ],
    "aanlevering": {

@@ -291,12 +291,12 @@ Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze pers
 | Haji Wright | speler | 2019-20 | `b2657` |
 | Hamza Samari | speler | 2004-05 | `b2524` |
 | Hans Mulder | speler | 1972-73 t/m 1974-75 | `b2453` |
-| Hans Soentjens | staf | 1999-00 t/m 2007-08, 2009-10 t/m 2013-14 | `b2161` |
+| Hans Soentjens | staf | 1999-00 t/m 2013-14 | `b2161` |
 | Hans de Koning | staf | 2019-20 t/m 2020-21 | `b2647` |
 | Harry Ascroft | speler | 2013-14 | `b2186` |
 | Hay Holthuijsen | speler | 1970-71 | `b2336` |
 | Hay Nijholt | speler | 1954-55 t/m 1955-56 | `b2460` |
-| Hay Thissen | staf |  | `b2166` |
+| Hay Thissen | staf | 2014-15 | `b2166` |
 | Heinz Lowin | speler | 1967-68 t/m 1968-69 | `b2428` |
 | Henk Rayer | speler, staf | 1971-72 t/m 1972-73, 1990-91 t/m 1992-93 | `b2156`, `b2498` |
 | Henk van Stee | staf | 1996-97 t/m 1997-98 | `b2164` |
@@ -453,7 +453,7 @@ Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze pers
 | Robin Udegbe | speler | 2011-12 | `b2591` |
 | Roel Buikema | speler | 2006-07 | `b2233` |
 | Roel Janssen | speler | 2016-17 t/m 2019-20, 2023-24 t/m 2024-25 | `b2357` |
-| Roel Wienen | staf | 2003-04 t/m 2007-08, 2009-10 t/m 2013-14 | `b2172` |
+| Roel Wienen | staf | 2003-04 t/m 2007-08, 2009-10 t/m 2013-14, 2017-18 | `b2172` |
 | Romeo Castelen | speler | 2017-18 | `b2239` |
 | Roy Gelmi | speler | 2019-20 t/m 2020-21 | `b2654` |
 | Roy Grootaert | speler | 2000-01 t/m 2002-03 | `b2306` |
