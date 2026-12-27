@@ -1350,8 +1350,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     9. De amateurtotalen (819 duels) blijven gelijk. Verder veranderen de selecties van 1942-43, 1943-44, 1946-47 t/m 1949-50 en 1951-52,
     `minuten_per_wedstrijd`, `overlijdensleeftijd` (Bart 87) en `trainers_amateur` (spelers per trainer).
   - Geen vertaalvelden voor persoonsnotities, dus de notities zijn alleen Nederlands. De schermafbeelding staat niet op de site.
-  - Twijfel: het overlijdensbericht noemt nog een Jean en een Bart(je) als nabestaanden. Of er na de oorlog nog een andere Carlier bij
-    VVV speelde, heb ik niet uitgezocht. Alle Carliers vanaf 1946-47 staan als Bart, linksbuiten zoals hij.
+  - Niet uitgezocht: of er na de oorlog nog een andere Carlier bij VVV speelde. Alle Carliers vanaf 1946-47 staan als Bart, linksbuiten
+    zoals hij.
+  - Bron van Barts overlijdensdatum (`ds`) is Wikipedia; het bijschrift van b0567 is alleen bron voor de voornaam.
 - Clubnaam VVV 1903-1954, notitie (23-12-2026, besluit Dave): "De Gouden Leeuw" en "Valuas" zijn eruit. Geen bron in pipeline/ of docs/
   noemt ze; alleen de notitie zelf deed dat. THOR en Vitos staan er nu in volgens de kranten van toen. THOR ging tussen juni en december
   1905 op in VVV (VC 31-5-1905, LK 29-12-1905). Vitos speelde op 2-5-1906 nog als eigen club (LK 2-5-1906). Het jaar 1909 staat in geen
@@ -2290,9 +2291,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **E – Carlier op beelden (27-12-2026):** b0546 (elftal 1943-44, bijschrift "Carlier") is gekoppeld aan `carlier` (Bart), maar dat is
-  Willy: graag omzetten naar `willy-carlier`. b1833 (Bart Carlier, AS Monaco, januari 1962) heeft nog geen persoonskoppeling; dat is
-  `carlier`.
+- ~~**E – Carlier op beelden (27-12-2026):** b0546 → `willy-carlier`, b1833 → `carlier`.~~ (gedaan door E, 0a4cb01)
 - **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
   `karel-paes`, B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing `delsing`.
