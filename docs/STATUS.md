@@ -1328,6 +1328,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Willy en Bart Carlier (27-12-2026, vraag Dave). **Nieuwe persoon `willy-carlier`**; de regel `carlier` in `personen_ids.tsv` is niet
+  gewijzigd.
+  - Willy is de Carlier van 1942-43 en 1943-44. Ingevoerd in 12 duels: 9 officieel, 3 oefenduels.
+    - De vijf duels met een opstelling gaan van `carlier` naar `willy-carlier`: NOAD 22-8, Nevelo 26-9, De Valk 12-3, Goes 23-4 en
+      Sevenum 11-6.
+    - In zeven duels noemt de krant hem in het spel. Hij staat daar nu als speler, zoals bij Nass: Weert'08 23-5-1943, Helmondia 12-9,
+      VIOST 19-9 ("Willy (Carlier)"), Tivoli 17-10, SVB 24-10, De Valk 21-11 en MVV 26-12-1943.
+  - Maurits 13-8-1944 is alleen aangekondigd. Er is geen uitslag of verslag en het duel staat niet in `data.json`, dus het telt niet;
+    `spelers_notitie` zegt dat Carlier hier Willy is.
+  - Geen vermelding van vóór 1943. De notitie noemt Weert'08 – VVV 23-5-1943 als vroegste vermelding, zonder dat een bron dat zijn debuut
+    noemt.
+  - Overleden 15-8-1944 in Venlo, 19 jaar. Bron: de Nieuwe Venlosche Courant 17-8-1944 (overlijdensbericht en advertentie van het
+    VVV-bestuur: "noodlottig ongeval", "eersten elftalspeler"). Wikipedia (artikel Bart Carlier) noemt het bombardement van vliegveld
+    Venlo-Herongen en dat Willy de oudere broer was. Geen geboortedatum en geen andere familiegegevens.
+  - Bart (`carlier`): geboren 23-6-1929 in Venlo en overleden 4-5-2017 in Straatsburg, volledige naam Anthonius Hubertus Carlier.
+    Bron: nl.wikipedia "Bart Carlier (voetballer)" (zelf gelezen; zelfde linksbuiten, VVV tot 1952, daarna Fortuna '54 en AS Monaco,
+    debuut in het eerste op zijn 17e). Vanaf 1946-47 staat hij er in 16 duels bij waar het verslag hem in het spel noemt (o.a. Willem II
+    19-1-1947); 24-8-1947 Feijenoord stond er al.
+  - stats.json: Bart heeft nu 40 amateurduels (was 31: −3 van 1943-44 naar Willy, +12 officiële duels erbij, 30 goals ongewijzigd); Willy
+    9. De amateurtotalen (819 duels) blijven gelijk. Verder veranderen de selecties van 1942-43, 1943-44, 1946-47 t/m 1949-50 en 1951-52,
+    `minuten_per_wedstrijd`, `overlijdensleeftijd` (Bart 87) en `trainers_amateur` (spelers per trainer).
+  - Geen vertaalvelden voor persoonsnotities, dus de notities zijn alleen Nederlands. De schermafbeelding staat niet op de site.
+  - Twijfel: het overlijdensbericht noemt nog een Jean en een Bart(je) als nabestaanden. Of er na de oorlog nog een andere Carlier bij
+    VVV speelde, heb ik niet uitgezocht. Alle Carliers vanaf 1946-47 staan als Bart, linksbuiten zoals hij.
 - Clubnaam VVV 1903-1954, notitie (23-12-2026, besluit Dave): "De Gouden Leeuw" en "Valuas" zijn eruit. Geen bron in pipeline/ of docs/
   noemt ze; alleen de notitie zelf deed dat. THOR en Vitos staan er nu in volgens de kranten van toen. THOR ging tussen juni en december
   1905 op in VVV (VC 31-5-1905, LK 29-12-1905). Vitos speelde op 2-5-1906 nog als eigen club (LK 2-5-1906). Het jaar 1909 staat in geen
@@ -2266,6 +2290,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E – Carlier op beelden (27-12-2026):** b0546 (elftal 1943-44, bijschrift "Carlier") is gekoppeld aan `carlier` (Bart), maar dat is
+  Willy: graag omzetten naar `willy-carlier`. b1833 (Bart Carlier, AS Monaco, januari 1962) heeft nog geen persoonskoppeling; dat is
+  `carlier`.
 - **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
   `karel-paes`, B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing `delsing`.

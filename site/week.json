@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-26",
- "gebouwd_met": "2026-12-26",
+ "peildatum": "2026-12-27",
+ "gebouwd_met": "2026-12-27",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -171,43 +171,6 @@
  ],
  "jarigen_nu": [
   {
-   "id": "raymond-libregts",
-   "naam": "Raymond Libregts",
-   "d": "2026-12-25",
-   "jaren": 62,
-   "rol": "speler",
-   "wedstrijden": 83,
-   "dag": "gisteren"
-  },
-  {
-   "id": "heinz-lowin",
-   "naam": "Heinz Lowin",
-   "d": "2026-12-25",
-   "jaren": 88,
-   "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 50,
-   "dag": "gisteren"
-  },
-  {
-   "id": "leo-snijders",
-   "naam": "Leo Snijders",
-   "d": "2026-12-25",
-   "jaren": 90,
-   "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 33,
-   "dag": "gisteren"
-  },
-  {
-   "id": "ton-lokhoff",
-   "naam": "Ton Lokhoff",
-   "d": "2026-12-25",
-   "jaren": 67,
-   "rol": "trainer",
-   "dag": "gisteren"
-  },
-  {
    "id": "piet-vossen",
    "naam": "Piet Vossen",
    "d": "2026-12-26",
@@ -215,7 +178,7 @@
    "rol": "speler",
    "overleden": true,
    "wedstrijden": 2,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "roy-grootaert",
@@ -224,7 +187,7 @@
    "jaren": 49,
    "rol": "speler",
    "wedstrijden": 72,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "peter-franken",
@@ -233,7 +196,7 @@
    "jaren": 77,
    "rol": "speler",
    "wedstrijden": 71,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "patrick-paauwe",
@@ -242,6 +205,33 @@
    "jaren": 51,
    "rol": "speler",
    "wedstrijden": 52,
+   "dag": "vandaag"
+  },
+  {
+   "id": "roger-polman",
+   "naam": "Roger Polman",
+   "d": "2026-12-28",
+   "jaren": 59,
+   "rol": "speler",
+   "wedstrijden": 241,
+   "dag": "morgen"
+  },
+  {
+   "id": "martijn-van-galen",
+   "naam": "Martijn van Galen",
+   "d": "2026-12-28",
+   "jaren": 56,
+   "rol": "speler",
+   "wedstrijden": 46,
+   "dag": "morgen"
+  },
+  {
+   "id": "magnus-kaastrup",
+   "naam": "Magnus Kaastrup",
+   "d": "2026-12-28",
+   "jaren": 26,
+   "rol": "speler",
+   "wedstrijden": 33,
    "dag": "morgen"
   }
  ],
@@ -275,7 +265,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 13,
+  "dagen": 12,
   "feiten": [
    {
     "kop": "Stand",

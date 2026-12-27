@@ -415,10 +415,19 @@
     {
      "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0567)",
      "url": "https://collecties.venlo.nl/detail.php?id=1077520"
+    },
+    {
+     "naam": "Wikipedia – Bart Carlier (voetballer)",
+     "url": "https://nl.wikipedia.org/wiki/Bart_Carlier_(voetballer)"
     }
    ],
    "een_bron": true,
-   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567, Gemeentearchief Venlo); de kranten noemen hem Carlier of B. Carlier (1948, 1951). Eén bron (amateurtijd)."
+   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567, Gemeentearchief Venlo); de kranten noemen hem Carlier of B. Carlier (1948, 1951). Geboren 23-6-1929 in Venlo, overleden 4-5-2017 in Straatsburg (Wikipedia, die ook zijn VVV-tijd als linksbuiten tot 1952 en daarna onder meer Fortuna '54 en AS Monaco noemt). Volgens Wikipedia debuteerde hij op 17-jarige leeftijd in het eerste van VVV; de duels van 1943-44 zijn van zijn oudere broer Willy Carlier (willy-carlier). Amateurtijd: één bron per gegeven.",
+   "b": "1929-06-23",
+   "gp": "Venlo",
+   "dd": "2017-05-04",
+   "dp": "Straatsburg",
+   "fn": "Anthonius Hubertus Carlier"
   },
   "sampers": {
    "naam": "Jan Sampers",
@@ -563,6 +572,22 @@
    ],
    "een_bron": true,
    "notitie": "Geboortedatum uit de selectie op Wikipedia (VVV-Venlo in het seizoen 1954/55: aangetrokken uit de VVV-jeugd, zomer 1954; 0 duels, ook na de fusie). Geen geboorteplaats bekend. Leefde volgens Dave in 2024 nog (geen sterfdatum). In september 2023 met Wiel Heger in De Koel geëerd als lid van het Zilveren Bal-team van 1954 (L1 Nieuws)."
+  },
+  "willy-carlier": {
+   "naam": "Willy Carlier",
+   "dd": "1944-08-15",
+   "dp": "Venlo",
+   "ds": "Nieuwe Venlosche Courant 17-8-1944",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 17-8-1944, overlijdensbericht en advertentie van het bestuur van VVV"
+    },
+    {
+     "naam": "Wikipedia – Bart Carlier (voetballer)",
+     "url": "https://nl.wikipedia.org/wiki/Bart_Carlier_(voetballer)"
+    }
+   ],
+   "notitie": "Linksbuiten van VVV in 1943-44. Overleden op 15 augustus 1944 in Venlo, 19 jaar oud. Het overlijdensbericht in de Nieuwe Venlosche Courant van 17-8-1944 is gedateerd Venlo, 15 augustus 1944; het bestuur van VVV meldde in dezelfde krant het overlijden 'tengevolge van een noodlottig ongeval' van 'hun eersten elftalspeler'. Volgens Wikipedia (artikel over Bart Carlier) kwam zijn oudere broer Willy, ook een getalenteerd voetballer, op 15 augustus 1944 om het leven bij een bombardement van het vliegveld Venlo-Herongen. De vroegste vermelding in onze data is Weert'08 – VVV (KNVB-beker, 0-2) op 23-5-1943; geen bron noemt een eerder duel of zijn debuut. Geen geboortedatum bekend."
   }
  }
 }
