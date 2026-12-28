@@ -3751,6 +3751,12 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   verwerkt met gezag `dave` in `beheer_data.json`, het afgewezen duel herkend als bekend.
   Het punt "F – wachtrij-status `voorstel`" bij C is hiermee klaar; C kan het daar weghalen.
 
+- **28-12-2026 – type E weg** (besluit Dave 28-12-2026, fmt 4): `E` (Europees) uit `TYPES` in `beheer/beheer.html` en uit de telling
+  van officiële duels in het tabblad Selectie; de wedstrijdlijst toont bij een duel ook `toernooi` (bijv. "Zomertoernooi (Intertoto)").
+  Getest met een nagebootste GitHub-API in Chrome: het scherm laadt `data.json` met fmt 4, alle 12 zomertoernooiduels (1961, 1978) zijn
+  te openen; een wijziging (notitie + bron) bij 17-6-1961 gaf een item met alleen `note`, en na `verwerk_wachtrij.py` + `build_data.py`
+  in een kopie bleven `c` "V", `soort` "toernooi" en `toernooi` staan. Een bestaand duel stuurt `c`, `soort` en `toernooi` nooit mee.
+
 **Openstaand**
 - Het starten van `beheer-bouwen.yml` vanuit het scherm is alleen tegen een nagebootste API getest; de workflow start
   volgens C ook vanzelf bij elke push van `wijzigingen.json`. Bij de eerste echte opslag nakijken.

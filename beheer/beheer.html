@@ -105,7 +105,7 @@ const PAD={cat:'pipeline/beelden/catalogus.json',opslag:'pipeline/beelden/opslag
 const BOUW_WORKFLOW='beheer-bouwen.yml';
 const STD={repo:'Flippie199005/VVV-Historie',branch:'main',site:'https://flippie199005.github.io/VVV-Historie/',naam:'Dave'};
 const SOORTEN=['portret','teamfoto','wedstrijdfoto','poster','logo','krantenknipsel','document','programmaboekje','stadion','video','audio','overig'];
-const TYPES=[['C','Competitie'],['B','KNVB-beker'],['P','Nacompetitie / play-offs'],['E','Europees'],['V','Oefenduel'],['O','Type onbekend'],['X','Niet meegeteld']];
+const TYPES=[['C','Competitie'],['B','KNVB-beker'],['P','Nacompetitie / play-offs'],['V','Oefenduel'],['O','Type onbekend'],['X','Niet meegeteld']];
 const AMSTATUS=['bevestigd','één bron','datum ontbreekt'];
 const POS={K:'Keeper',V:'Verdediger',M:'Middenvelder',A:'Aanvaller'};
 
@@ -693,7 +693,7 @@ function tWedstrijden(){werkTellingBij();
   const nieuw=ST.selW==='nieuw';const w=nieuw?null:ST.selW&&ST.wedMap[ST.selW];
   $('#main').innerHTML=`<h2>Wedstrijden betaald voetbal</h2><p class="klein muted" style="max-width:900px">Pas algemene gegevens, doelpunten, kaarten en de opstelling rij voor rij aan, of voer een nieuwe wedstrijd in. Alleen wat je verandert gaat naar de <b>wachtrij</b> en wordt automatisch verwerkt; jouw invoer wint van de andere bronnen. Wat je zelf invoert heeft <b>één bron</b> nodig. Amateurduels (vóór 1954) pas je aan bij <a href="#" data-naar="amateur">Amateurduels</a>.</p>
   <div class="split wed"><div><div class="paneel rij"><div><label for="w-q">Zoek op datum, tegenstander of seizoen</label><input id="w-q" value="${esc(ST.qW||'')}" placeholder="bijv. 1976-1977, Ajax of 12-3-1988"></div><div><label for="w-bf">Bronnen</label><select id="w-bf"><option value="">Alle wedstrijden</option><option value="v"${bf==='v'?' selected':''}>Met verschillen tussen bronnen</option><option value="1"${bf==='1'?' selected':''}>Uitslag nog geen twee bronnen (officieel)</option></select></div><div style="flex:0 0 auto"><button class="btn licht" id="w-nieuw">+ Nieuwe wedstrijd</button></div></div>
-   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${uit(x.m)}${bcv(x.m)?' <span class="fout" title="verschillen tussen bronnen">≠</span>':''}</td><td class="klein">${esc(x.m.c)}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
+   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${uit(x.m)}${bcv(x.m)?' <span class="fout" title="verschillen tussen bronnen">≠</span>':''}</td><td class="klein">${esc(x.m.c)}${x.m.toernooi?`<br><span class="muted">${esc(x.m.toernooi)}</span>`:''}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
   <div>${nieuw||w?wedFormulier(w):'<div class="paneel muted">Kies een wedstrijd of voer een nieuwe in.</div>'}</div></div>`;
   $('#w-q').oninput=e=>{ST.qW=e.target.value;clearTimeout(ST._qt);ST._qt=setTimeout(()=>{tWedstrijden();const i=$('#w-q');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)};
   document.querySelector('[data-naar]').onclick=e=>{e.preventDefault();ST.tab='amateur';teken()};
@@ -1021,7 +1021,7 @@ function tSelectie(){werkTellingBij();
   const heeftLijst=x=>!!(sq.s&&sq.s[x]&&sq.s[x].length);
   const inRij=x=>[...ST.wq.wijzigingen.filter(w=>w.status==='nieuw'),...ST.nieuwW].some(w=>w.type==='selectie'&&w.doel===x);
   // duels per speler in dit seizoen: officieel (telt voor de selectie) en oefen/overig
-  const off=new Map(),oef=new Map();for(const z of ST.wed){if(z.s!==sn)continue;const telt=['C','B','P','E'].includes(z.m.c)&&!z.m.ploeg;const M=telt?off:oef;
+  const off=new Map(),oef=new Map();for(const z of ST.wed){if(z.s!==sn)continue;const telt=['C','B','P'].includes(z.m.c)&&!z.m.ploeg;const M=telt?off:oef;
     const lu=z.m.lu||[];for(const l of lu)M.set(l[0],(M.get(l[0])||0)+1);if(!lu.length)for(const e of z.m.ev||[])if(e.v&&e.i!=null&&!M.has(e.i))M.set(e.i,0)}
   if(!ST.werkS||ST.werkS.sn!==sn){const offLijst=sn===cur&&ST.data.squad&&ST.data.squad.p?new Set(ST.data.squad.p.map(q=>q.i)):null;
     const lijst=heeftLijst(sn)?sq.s[sn]:[...off.keys()].map(i=>({i,nr:'',pos:(P[i]&&P[i].pos)||'',via:'afgeleid'}));
