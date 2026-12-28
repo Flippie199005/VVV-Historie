@@ -34632,7 +34632,7 @@
      ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Lamberights; M. Holthuysen, Schreurs; Van Rooij, Van Oijen, Huijs; Joosten, Nass, Van der Veen, Kliphuis, Verbruggen. Of Gijs Nass speelde is onbekend. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Geen verslag met namen gevonden.",
+   "spelers_notitie": "Alleen aangekondigd: J. Lamberights; M. Holthuysen, Schreurs; Van Rooij, Van Oijen, Huijs; Joosten, Nass, Van der Veen, Kliphuis, Verbruggen. Of Gijs Nass speelde is onbekend. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Geen verslag met namen gevonden.",
    "status": "één bron",
    "een_bron": true,
    "note": "KNVB-beker 1943, voorcompetitie.",
@@ -34694,9 +34694,10 @@
     }
    ],
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Kliphuis"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Kliphuis (in de krant \"Kliphuys\") speelde ook mee: opgave beheerder, krant nog te bevestigen. Opstelling onvolledig: 2 van de 11 spelers bekend. De maker van de 0-2 is onbekend. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
    "ev": [
     {
      "v": 1,

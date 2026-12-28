@@ -677,7 +677,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Geboortedatum 13-12-1914 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd). Voornaam Harry uit dezelfde Wikipedia-selectielijst (1948-49, zonder duel); de Kliphuis van 1942-1947 is volgens ons dezelfde.",
+   "notitie": "Geboortedatum 13-12-1914 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd). Voornaam Harry uit dezelfde Wikipedia-selectielijst (1948-49, zonder duel); de Kliphuis van 1942-1947 is volgens ons dezelfde. Schrijfwijze \"Kliphuys\" bij SVB–VVV van 4-4-1943 (opgave beheerder, krant nog te bevestigen).",
    "naam": "Harry Kliphuis"
   },
   "piet-vallen": {
@@ -712,6 +712,34 @@
    ],
    "een_bron": true,
    "notitie": "Voornaam Leo uit de selectielijst op Wikipedia (VVV in het seizoen 1952/53); de enige Jacobs bij VVV in dat seizoen."
+  },
+  "lamberights": {
+   "naam": "J. Lamberichts",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-01-25",
+     "delpher": "ddd:010308816:mpeg21:a0048"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-03-13",
+     "delpher": "ddd:010308910:mpeg21:a0048"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Doelman. Schrijfwijzen in de kranten: \"Lamberichts\" in het verslag van VVV–Helmondia (Nieuwe Venlosche Courant 25-1-1943) en \"J. Lamberights\" in de aankondiging van VVV–Weert (Nieuwe Venlosche Courant 13-3-1943). We nemen aan dat het dezelfde man is. Weergavenaam J. Lamberichts, de gangbare Limburgse spelling. In beide opstellingen staat hij als eerste genoemd, dus als doelman."
+  },
+  "holthuysen": {
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-03-13",
+     "delpher": "ddd:010308910:mpeg21:a0048"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de aankondiging van VVV–Weert van 14-3-1943 (Nieuwe Venlosche Courant 13-3-1943) staat \"M. Holthuysen\" met voorletter. Of dat deze Holthuysen is, is niet vastgesteld; bij dat duel staat hij daarom onder genoemd."
   }
  }
 }

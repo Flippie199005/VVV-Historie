@@ -1333,6 +1333,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Lamberichts, Holthuysen en Kliphuis (29-12-2026, opgave Dave):
+  - `lamberights` heet nu J. Lamberichts (ID ongewijzigd), positie K (`pos_fix.txt`). Hij staat als eerste in beide opstellingen,
+    24-1-1943 en 14-3-1943.
+  - In de persoonsnotitie staan beide schrijfwijzen: "Lamberichts" (NVC 25-1-1943) en "J. Lamberights" (NVC 13-3-1943), met de
+    aanname dat het dezelfde man is.
+  - Zoeken op "Lamberights" vindt hem niet meer: er is geen alias-mechanisme voor personen, alleen voor clubs. Niet gebouwd.
+  - "M. Holthuysen" (aankondiging 14-3-1943) stond al in de spelers_notitie en in `genoemd` van dat duel. De voorletter staat nu ook in
+    de notitie van `holthuysen`; naam en koppeling zijn niet gewijzigd.
+  - Kliphuis staat erbij in SVB–VVV 4-4-1943. De krant schrijft "Kliphuys": opgave van de beheerder, de krant moet het nog bevestigen.
+    Opstelling 2 van 11; de maker van de 0-2 blijft onbekend.
+  - Persoonsnotities uit `personen_extra.json` komen niet in `data.json`; het zijn alleen brondata.
 - Willy Carlier (`willy-carlier`, 29-12-2026, opgave Dave). Uit Oorlogsbronnen.nl (Oorlogsdoden Gemeente Venlo):
   - Volledige naam Wilhelm Johannes Carlier, geboren 13-11-1924 in Venlo, positie A (`pos_fix.txt`; linksbuiten in het eerste elftal).
   - Nieuwe notitie in eigen woorden: acht jaar lid, één keer in het Limburgse jeugdelftal van tweedeklassers, omgekomen bij het
