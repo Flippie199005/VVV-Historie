@@ -27,7 +27,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 491 |
 | Speelminuten onbekend per speler | 157 |
-| Spelers zonder positie | 32 |
+| Spelers zonder positie | 30 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 1 |
 | Meerdere voorzitters in één seizoen | 4 |
 | Seizoenen zonder voorzitter | 0 |
@@ -876,7 +876,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Wim Nabben (1): 1965-03-28 SC Veendam
 - Winston Bakboord (1): 1996-08-31 Bennekom
 
-## Spelers zonder positie (32)
+## Spelers zonder positie (30)
 
 Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.
 
@@ -891,11 +891,9 @@ Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in p
 - Hans Mulder
 - Hans Pelzer
 - Hay Gaal
-- Hay Nijholt
 - Henk Speijcken
 - Huub Boots
 - Huub Keijbets
-- Janus van Rooij
 - John Wolter
 - Karel Faasen
 - Kees Jansen

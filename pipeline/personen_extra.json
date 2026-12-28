@@ -147,7 +147,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Bidprentje Gemeentearchief Venlo (Heger_20040621_151340.pdf): 'Gebaore in Bliërick (gem. Maasbree) op 26 augustus 1928, gestorve in Venlo op 21 juni 2004'. De archiefgegevens noemen geboortejaar 1920; dat is een tikfout, het prentje zelf zegt 1928. Volgens het prentje ruim 50 jaar actief als speler en trainer, met zijn hart bij VVV."
+   "notitie": "Bidprentje Gemeentearchief Venlo (Heger_20040621_151340.pdf): 'Gebaore in Bliërick (gem. Maasbree) op 26 augustus 1928, gestorve in Venlo op 21 juni 2004'. De archiefgegevens noemen geboortejaar 1920; dat is een tikfout, het prentje zelf zegt 1928. Volgens het prentje ruim 50 jaar actief als speler en trainer, met zijn hart bij VVV. Wikipedia (selectielijsten VVV 1948/49 t/m 1953/54) geeft 24-08-1928; het bidprentje zegt 26 augustus 1928. Die datum blijft staan."
   },
   "gijs-nass": {
    "fn": "Gijsbertus Wilhelmus Josephus Nass",
@@ -436,10 +436,15 @@
     {
      "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0567)",
      "url": "https://collecties.venlo.nl/detail.php?id=1077520"
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
     }
    ],
    "een_bron": true,
-   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567, Gemeentearchief Venlo). Eén bron (amateurtijd)."
+   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567, Gemeentearchief Venlo). Eén bron (amateurtijd). Geboortedatum 23-08-1922 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd).",
+   "b": "1922-08-23"
   },
   "joosten": {
    "naam": "Boy Joosten",
@@ -447,10 +452,15 @@
     {
      "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0567)",
      "url": "https://collecties.venlo.nl/detail.php?id=1077520"
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
     }
    ],
    "een_bron": true,
-   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567) en van beeld b0569 (Gemeentearchief Venlo); de kranten (1942-1949) noemen alleen Joosten. Eén bron (amateurtijd)."
+   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567) en van beeld b0569 (Gemeentearchief Venlo); de kranten (1942-1949) noemen alleen Joosten. Eén bron (amateurtijd). Geboortedatum 17-01-1920 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd).",
+   "b": "1920-01-17"
   },
   "idink": {
    "naam": "Jan Idink",
@@ -589,6 +599,106 @@
     }
    ],
    "notitie": "Linksbuiten van VVV in 1943-44. Overleden op 15 augustus 1944 in Venlo, 19 jaar oud. Het overlijdensbericht in de Nieuwe Venlosche Courant van 17-8-1944 is gedateerd Venlo, 15 augustus 1944; het bestuur van VVV meldde in dezelfde krant het overlijden 'tengevolge van een noodlottig ongeval' van 'hun eersten elftalspeler'. Volgens Wikipedia (artikel over Bart Carlier) kwam zijn oudere broer Willy, ook een getalenteerd voetballer, op 15 augustus 1944 om het leven bij een bombardement van het vliegveld Venlo-Herongen. De vroegste vermelding in onze data is Weert'08 – VVV (KNVB-beker, 0-2) op 23-5-1943; geen bron noemt een eerder duel of zijn debuut. Geen geboortedatum bekend."
+  },
+  "jeu-lommen": {
+   "b": "1927-11-09",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 09-11-1927 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd)."
+  },
+  "nol-verbruggen": {
+   "b": "1924-08-12",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 12-08-1924 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd)."
+  },
+  "sef-tilmans": {
+   "b": "1928-12-14",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 14-12-1928 uit de selectielijst op Wikipedia (VVV in het seizoen 1949/50); één bron (amateurtijd)."
+  },
+  "sjraar-brinkman": {
+   "b": "1920-05-04",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 04-05-1920 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd)."
+  },
+  "jacques-gubbels": {
+   "b": "1928-10-16",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 16-10-1928 uit de selectielijst op Wikipedia (VVV in het seizoen 1952/53); één bron (amateurtijd)."
+  },
+  "kliphuis": {
+   "b": "1914-12-13",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 13-12-1914 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd). Voornaam Harry uit dezelfde Wikipedia-selectielijst (1948-49, zonder duel); de Kliphuis van 1942-1947 is volgens ons dezelfde.",
+   "naam": "Harry Kliphuis"
+  },
+  "piet-vallen": {
+   "b": "1915-02-17",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 17-02-1915 uit de selectielijst op Wikipedia (VVV in het seizoen 1949/50); één bron (amateurtijd)."
+  },
+  "jan-verberk": {
+   "b": "1923-05-08",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Geboortedatum 08-05-1923 uit de selectielijst op Wikipedia (VVV in het seizoen 1951/52); één bron (amateurtijd)."
+  },
+  "jacobs": {
+   "naam": "Leo Jacobs",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voornaam Leo uit de selectielijst op Wikipedia (VVV in het seizoen 1952/53); de enige Jacobs bij VVV in dat seizoen."
   }
  }
 }

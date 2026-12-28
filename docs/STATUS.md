@@ -1333,6 +1333,39 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Wikipedia-selectielijsten VVV 1948/49 t/m 1953/54 (29-12-2026, opgave Dave). 1945/46 gaf opnieuw 429; 1946/47 en 1947/48 bestaan niet.
+  - **Geboortedata** (`personen_extra.json`, bron de seizoenspagina, één bron): Boy Joosten 17-1-1920, Jan Sampers 23-8-1922, Jeu Lommen
+    9-11-1927, Nol Verbruggen 12-8-1924, Sef Tilmans 14-12-1928, Sjraar Brinkman 4-5-1920, Jacques Gubbels 16-10-1928, Harry Kliphuis
+    13-12-1914 (`kliphuis`, weergavenaam nu Harry Kliphuis), Piet Vallen 17-2-1915 (nieuw) en Jan Verberk 8-5-1923 (nieuw). `jacobs` heet
+    nu Leo Jacobs: hij was de enige Jacobs bij VVV in 1952-53.
+  - **Niet ingevoerd, twijfel:**
+    - Bèr Schreurs 18-9-1920. `schreurs` loopt van 1937 tot 1951; met deze datum was hij 16 bij zijn eerste duel, en in 1951 staat er
+      "L. Schreurs". Mogelijk zijn het twee personen.
+    - Karel Backus 31-3-1924. `backus` heeft ook een duel in 1942-43, en Sjeng Backus (1916) speelde volgens zijn bidprentje ook bij VVV;
+      "K. Backus" (1951) past wel bij Karel.
+    - Henk de Meulemeester. In onze data staat alleen A. de Meulemeester (1954-55); de voorletter verschilt.
+  - **Willy Heger:** onze datum 26-8-1928 komt van het bidprentje. Wikipedia geeft 24-8-1928; die afwijking staat in zijn notitie en de
+    datum is niet gewijzigd.
+  - **Selecties** (`selectie_extra.json`, wie volgens Wikipedia minstens één duel speelde; tellingen alleen uit onze eigen duels):
+    1948-49 van 9 naar 18 spelers, 1949-50 van 13 naar 21, 1950-51 van 10 naar 18, 1951-52 van 8 naar 19, 1952-53 van 11 naar 22,
+    1953-54 van 12 naar 20.
+    - Nieuwe ID's: `gunter-de-kok`, `l-driessen`, `paul-hermans`, `h-willems`, `trines`, `m-leijten`, `piet-vallen`, `kuppers`,
+      `willy-westerveld`, `jan-verberk`, `j-maas`, `p-delsing` en `joep-delsing`.
+    - Niet opgenomen, twijfel: Jeu Holthuijsen. Wij hebben `holthuysen` (1937-39) en `jan-holthuysen` (foto 1949 "Jan Holthuysen").
+    - Niet opgenomen: Jo Simons (mogelijk `simons`, 1935-40), A. Luit (mogelijk Kluitenberg) en C. Faessen (mogelijk Pierre Faessen).
+    - Hay Brinkman staat in onze data in 1948-49 en 1952-53, terwijl Sjraar volgens Wikipedia in die seizoenen keeper was. Mogelijk is
+      dat dezelfde persoon; niet samengevoegd.
+    - "Verberk" uit de kranten van 1951 staat nog in `genoemd`; dat is vermoedelijk Jan Verberk.
+  - **Posities** (`pos_fix.txt`, linie uit de Wikipedia-tabel, waar hij de meeste seizoenen stond): 29 spelers.
+    - Effect nu alleen bij spelers die ook in het betaald voetbal speelden (Tilmans K, Lommen V, Verbruggen A, J. Gubbels A). Voor de rest
+      past de bouw `pos_fix.txt` niet toe, zie C.
+    - Afwijkingen, niet gewijzigd: Willy Heger (wij V, Wikipedia M), Herman Teeuwen (A tegen V), Piet Gubbels (V tegen M) en Heini
+      Schreurs (M tegen A).
+    - Wisselende linie: Backus A in 3 seizoenen en M in 2, Janus van Rooij V 2 en A 1, Leen Deckers M 4 en V 1, Lommen V 5 en A 1; steeds
+      de meerderheid genomen. Geen gelijkspel.
+  - **stats.json:** alleen de selecties per seizoen, de spelers (nieuw, met naam en geboortedatum) en in `tegenstanders` de volgorde
+    van gelijke topscorers (door de naam Leo Jacobs). Records, debuutleeftijden en amateurtotalen blijven gelijk. `week.json`: geen
+    van de nieuwe verjaardagen valt deze week.
 - VVV – Willem II 1-0, 10-10-1948 (28-12-2026, opgave Dave): Jeu Lommen, Jeu Sijbers, Jan Sampers (`sampers`) en Schreurs (`schreurs`)
   staan nu in `spelers`, naast Nass en Carlier (6 van 11). Bron: De Volkskrant 11-10-1948, die al bij het duel stond; die krant heb ik niet
   zelf gelezen. Ze speelden alle vier in 1948-49, ook samen op 2-1-1949, en in onze data pleit niets ervoor dat het Willem II-spelers
@@ -2303,6 +2336,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
+  geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
+  (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de
+  Wikipedia-selectielijsten 1948-1954. Graag `pos_fix.txt` ook toepassen op die spelers, op naam zoals in `personen_ids.tsv`.
 - ~~**E – Carlier op beelden (27-12-2026):** b0546 → `willy-carlier`, b1833 → `carlier`.~~ (gedaan door E, 0a4cb01)
 - **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes

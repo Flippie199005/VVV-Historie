@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-28",
+ "peildatum": "2026-12-29",
  "gebouwd_met": "2026-12-28",
  "club": {
   "oprichting": "1903-02-07",
@@ -111,40 +111,13 @@
  ],
  "jarigen_nu": [
   {
-   "id": "roy-grootaert",
-   "naam": "Roy Grootaert",
-   "d": "2026-12-27",
-   "jaren": 49,
-   "rol": "speler",
-   "wedstrijden": 72,
-   "dag": "gisteren"
-  },
-  {
-   "id": "peter-franken",
-   "naam": "Peter Franken",
-   "d": "2026-12-27",
-   "jaren": 77,
-   "rol": "speler",
-   "wedstrijden": 65,
-   "dag": "gisteren"
-  },
-  {
-   "id": "patrick-paauwe",
-   "naam": "Patrick Paauwe",
-   "d": "2026-12-27",
-   "jaren": 51,
-   "rol": "speler",
-   "wedstrijden": 52,
-   "dag": "gisteren"
-  },
-  {
    "id": "roger-polman",
    "naam": "Roger Polman",
    "d": "2026-12-28",
    "jaren": 59,
    "rol": "speler",
    "wedstrijden": 241,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "martijn-van-galen",
@@ -153,7 +126,7 @@
    "jaren": 56,
    "rol": "speler",
    "wedstrijden": 46,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "magnus-kaastrup",
@@ -162,7 +135,7 @@
    "jaren": 26,
    "rol": "speler",
    "wedstrijden": 33,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "jan-versleijen",
@@ -170,7 +143,7 @@
    "d": "2026-12-29",
    "jaren": 71,
    "rol": "trainer",
-   "dag": "morgen"
+   "dag": "vandaag"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
@@ -203,7 +176,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 11,
+  "dagen": 10,
   "feiten": [
    {
     "kop": "Stand",
