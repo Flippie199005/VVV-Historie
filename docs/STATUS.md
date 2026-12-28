@@ -2705,13 +2705,13 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
+- ~~**D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
   (1) wedstrijdlijst: label "Zomertoernooi (Intertoto)" komt al via `soortTxt` (`soort`/`toernooi`), nakijken; (2) wedstrijdpagina: idem,
   plus notitie; (3) filter "Soort" (`app.js` r.~261, `ks=['C','B','P','E',…]`): `E` weg, het toernooi staat al bij de toernooien;
   (4) seizoenspagina 1960-61 en 1977-78: de 12 duels bij de oefen-/toernooiduels, niet bij de officiële; (5) spelerspagina: kolom/regel
   "Europees" en "Eerste Europese duel" (`eerste_per_type.E`) vallen weg, `OFF` in `logic.js` zonder `E`; (6) records en ranglijsten: geen
   verwijzing meer naar Europees; (7) vertalingen: "Zomertoernooi (Intertoto)" de "Sommerturnier (Intertoto)", en "Summer tournament
-  (Intertoto)", en teksten met "Europees/Europese" in `i18n/de.js` en `en.js` opruimen. De site werkt nu al (test_claude 539/539).
+  (Intertoto)", en teksten met "Europees/Europese" in `i18n/de.js` en `en.js` opruimen. De site werkt nu al (test_claude 539/539).~~ (gedaan door D, 28-12-2026)
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
   weigert `E` al.
 - **E – beeldbank:** bijschriften met "Intertoto" kloppen nog, maar b1056 en b1059 (ANP-bulletins VVV – PSG 13-8-1978 en VVV – Tottenham
@@ -2792,6 +2792,17 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Intertoto 1961/1978 = Zomertoernooi (28-12-2026, besluit Dave, punt van C): `OFF` in `logic.js` zonder `E`; soortfilter zonder `E`
+  (het zomertoernooi staat bij de toernooien, ook vindbaar via zoeken op "intertoto"); "Eerste Europese duel" en "Europees" weg uit de
+  mijlpalen en de duels per type (speler, trainer, tegenstander); de uitlegteksten op spelers-, records- en clubfeitenpagina noemen
+  geen Europees meer; ongebruikte vertalingen (Europees, Europa, Eerste Europese duel, Europees voetbal (Intertoto)) en de tijdlijnsoort
+  `europa` opgeruimd. Toernooinamen gaan nu via `$tv()`: "Zomertoernooi (Intertoto)" = de "Sommerturnier (Intertoto)", en "Summer
+  tournament (Intertoto)" (lijst, wedstrijdpagina, filter, eerste wedstrijd, carrière "niet officieel"). Profiel van een speler met
+  alleen niet-officiële duels (Twan Hol) toont nu een uitleg, de eerste wedstrijd en de carrière (was leeg). Meegenomen: "W-G-V" in de
+  seizoenskop en "op" in de mijlpalen (datum en leeftijd) waren in DE/EN nog Nederlands. Nacompetitie UEFA Cup 1987/1988 ongewijzigd.
+  Tests: OFF, filter, zoeken, geen "Europe" op speler-/trainer-/club-/seizoens-/recordpagina's, 1977-78 6 duels grijs, de/en-naam, Twan Hol.
+  BUILD 2026-12-28-10. Nog Nederlands in DE/EN (bestaand, niet in deze opdracht): rangtelwoord "14e" in de seizoenskop en het land
+  bij een club of persoon ("Hongarije").
 - Functies van clubmensen en terreinnamen in DE en EN (26-12-2026, regel Dave 23-12-2026): alle 22 functies uit `data.json`
   (`staff[].rollen[].rol`), `stats.json` → `voorzitters[].rol` en het eerste bestuur staan in `i18n/de.js` en `en.js` (o.a. commissaris =
   "Beisitzer im Vorstand" / "committee member", lid raad van commissarissen = "Mitglied des Aufsichtsrats" / "member of the supervisory

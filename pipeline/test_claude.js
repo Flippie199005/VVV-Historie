@@ -90,6 +90,18 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const uc=DD.matches.filter(m=>m.c==='P'&&/^198[78]-0[56]/.test(m.d));ok(uc.length===12&&uc.every(m=>ST.minuten_per_wedstrijd[m.wid||m.d]),'UEFA Cup-nacompetitie 1987/1988 telt mee');
    await go(nw,'#/wedstrijd/'+(zt[0].wid||zt[0].d));ok(/Zomertoernooi \(Intertoto\)/.test(txt(nw,'#main')),'wedstrijdpagina toont Zomertoernooi (Intertoto)');
    const th=ST.spelers['t-hol'];ok(th&&th.alleen_niet_officieel&&!th.betaald&&th.eerste_wedstrijd.toernooi==='Zomertoernooi (Intertoto)','Twan Hol: alleen niet-officieel (Intertoto 1978)');await go(nw,'#/speler/t-hol');const tt=txt(nw,'#main');ok(tt.length>40&&!/undefined|NaN/.test(tt),'Twan Hol: profiel laadt')}
+  // Intertoto in de site (D, 28-12-2026): geen type E meer in OFF of het soortfilter, wel het zomertoernooi; geen Europees meer in teksten en kolommen
+  {ok(!n.M.some(m=>m.cnt&&m.toernooi==='Zomertoernooi (Intertoto)'),'Intertoto telt niet als officieel (OFF zonder E)');
+   await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');const ov=sel?[...sel.options].map(o=>o.value+'='+o.textContent):[];
+   ok(sel&&!ov.some(x=>/^E=|Europ/.test(x))&&ov.some(x=>x.startsWith('t:Zomertoernooi (Intertoto)=')),'soortfilter: geen Europees, wel het zomertoernooi');
+   await go(nw,'#/zoeken/intertoto');ok(/Ferencv/.test(txt(nw,'#main')),'zoeken op intertoto vindt het zomertoernooi');
+   const fout=[];for(const r of ['#/speler/frans-swinkels','#/speler/mikan-jovanovic','#/speler/rob-baan','#/club/'+encodeURIComponent('Ferencváros'),'#/seizoen/1977-1978','#/seizoen/1960-1961','#/records','#/palmares','#/vvv']){await go(nw,r);const t=txt(nw,'#main');if(/Europe|undefined|NaN/.test(t))fout.push(r+': '+(t.match(/.{0,30}(Europe|undefined|NaN).{0,30}/)||[''])[0])}
+   ok(!fout.length,'geen "Europees" of lege waarden op speler-, trainer-, club-, seizoens- en recordpagina\'s: '+fout.join('; '));
+   await go(nw,'#/seizoen/1977-1978');const zr=[...nw.document.querySelectorAll('#main table.mt tbody tr')].filter(r=>/Zomertoernooi \(Intertoto\)/.test(r.textContent));
+   ok(zr.length===6&&zr.every(r=>r.classList.contains('fr')),'seizoen 1977-1978: 6 duels Zomertoernooi (Intertoto), grijs: '+zr.length);
+   for(const [l,w] of [['de','Sommerturnier (Intertoto)'],['en','Summer tournament (Intertoto)']]){const L=loadNew('#/wedstrijd/'+(DD.matches.find(m=>m.toernooi==='Zomertoernooi (Intertoto)').wid||'1961-06-17'),l);await sleep(1500);ok(txt(L.w,'#main').includes(w),l+': zomertoernooi heet "'+w+'"')}
+   await go(nw,'#/speler/t-hol');{const t=txt(nw,'#main');ok(/Speelde alleen niet-officiële duels/.test(t)&&/Eerste wedstrijd/.test(t)&&/Carrière per seizoen/.test(t)&&/Zomertoernooi \(Intertoto\)/.test(t),'Twan Hol: profiel toont zijn niet-officiële duels')}
+   {const L=loadNew('#/speler/mikan-jovanovic','en');await sleep(1500);const t=txt(L.w,'#main dl.mijl');ok(/ on /.test(t)&&!/ op /.test(t),'en: mijlpalen zonder Nederlands "op": '+t.slice(0,120))}}
   // nacompetitie in de amateurtijd (promotiecompetitie 1923)
   await go(nw,'#/seizoen/1922-1923/nacompetitie');{const t=txt(nw,'#main');ok(/Promotiecompetitie 1923/.test(t)&&/Tweepuntensysteem/.test(t)&&/Amateurtijd: deze duels tellen apart/.test(t),'nacompetitie 1922-1923: stand en uitleg');
    ok(nw.document.querySelectorAll('#sfnc-res tbody tr').length===4&&/telt niet mee/.test(txt(nw,'#sfnc-res')),'nacompetitie 1922-1923: ook het ongeldig verklaarde duel (X)')}

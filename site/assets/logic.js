@@ -25,8 +25,8 @@ const NRM=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()
 function seasonOf(d){const y=+d.slice(0,4),m=+d.slice(5,7);return m>=7?y+'-'+(y+1):(y-1)+'-'+y}
 /* seizoenen als periode tonen (1972–1978, 1985–1987): opmaak van een lijst, geen telling */
 function rng(ss){const ys=[...new Set((ss||[]).map(s=>+String(s).slice(0,4)))].sort((a,b)=>a-b);const out=[];for(const y of ys){const l=out[out.length-1];if(l&&y===l[1])l[1]=y+1;else out.push([y,y+1])}return out.map(([a,b])=>a+'–'+b).join(', ')}
-/* officiële wedstrijdtypes (telregels: C, B, P, E); amateurduels (tp A) tellen apart */
-const OFF=new Set(['C','B','P','E']);
+/* officiële wedstrijdtypes (telregels: C, B, P; de Intertoto 1961/1978 is een zomertoernooi, c V, besluit Dave 28-12-2026); amateurduels (tp A) tellen apart */
+const OFF=new Set(['C','B','P']);
 let D,M,P,ST=[],SP={},STATS=null,WEEK=null;
 /* formaatversies van data.json die deze frontend kent (3 = 2 zonder matches[].raw, 24-12-2026; 4 = zonder type E, Intertoto als oefenduel, 28-12-2026); een onbekende versie is nieuwer dan
    deze frontend: dan geen half werkende pagina maar een melding (app.js, laden) */
