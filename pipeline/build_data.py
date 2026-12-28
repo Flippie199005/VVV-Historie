@@ -1939,6 +1939,23 @@ beheer_laag.selecties_na_aanvullen(_d)   # acties voor spelers die alleen via ee
 wedstrijd_ids.zet(_d['matches'])
 for _m in _d['matches']:
     assert id(_m) not in _WID or _m['wid'] == _WID[id(_m)], f"wedstrijd-ID verschoven: {_WID[id(_m)]} -> {_m['wid']}"
+# ---------- posities uit pos_fix.txt voor alle spelers (chat C, verzoek B 29-12-2026) ----------
+# Ook spelers die pas in het amateurblok of via selectie_extra.json (zonder_duel) geregistreerd zijn. Op naam zoals in de bouw
+# (nog vóór de weergavenamen) of via het ID uit personen_ids.tsv. Een bestaande positie verandert niet; een verschil wordt gemeld.
+_pid_naam = {}
+for _l in open('personen_ids.tsv', encoding='utf-8').read().splitlines():
+    if _l and not _l.startswith('#') and '\t' in _l:
+        _k, _nm = _l.split('\t')[:2]; _pid_naam.setdefault(_nm.strip(), []).append(_k)
+_npf, _pf_anders = 0, []
+for _p in _d['players']:
+    _v = _pf.get(_p['n'])
+    if _v is None:
+        _hits = [_nm for _nm, _ks in _pid_naam.items() if _p.get('id') in _ks and _nm in _pf]
+        _v = _pf[_hits[0]] if len(_hits) == 1 else None
+    if _v is None: continue
+    if not _p.get('pos'): _p['pos'] = _v; _npf += 1
+    elif _p['pos'] != _v: _pf_anders.append(f"{_p['n']}: {_p['pos']} (pos_fix {_v})")
+print('posities uit pos_fix.txt erbij (amateurtijd/selectie):', _npf, '; afwijkend, niet gewijzigd:', _pf_anders)
 # ---------- weergavenaam (personen_extra.json, veld 'naam'): de naam waaronder iemand op de site staat ----------
 # Pas helemaal aan het eind: tijdens de bouw koppelen de bronnen nog op de oude naam (bijv. 'Jozef Theuws' bij
 # voetbalarchieven.nl); het persoons-ID blijft gelijk. Ook de doelpuntentekst (`raw`) gaat mee.

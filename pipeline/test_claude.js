@@ -283,6 +283,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await sleep(800);files['data.json']=org;
    ok(/nieuwe versie van de site/.test(X.w.document.querySelector('#main').textContent),'onbekende fmt geeft een melding (na één herlaadpoging)');X.w.close()}
   ok(DD.fmt===4&&!DD.matches.some(m=>'raw' in m||m.c==='E'),'data.json fmt 4 zonder raw en zonder type E');
+  // posities uit pos_fix.txt ook voor amateur- en selectiespelers (verzoek B 29-12-2026)
+  {const pj=DD.players.find(p=>p.id==='joosten'),pc=DD.players.find(p=>p.id==='carlier');ok(pj&&pj.pos==='M'&&pc&&pc.pos==='A','pos voor amateurspelers zonder betaald duel (Joosten M, Carlier A)');
+   await go(nw,'#/speler/joosten');ok(/Middenvelder/i.test(txt(nw,'#main')),'spelerspagina Joosten toont de positie');
+   await go(nw,'#/seizoen/1948-1949/selectie');ok(/Joosten/.test(txt(nw,'#main')),'selectie 1948-1949 toont Joosten')}
   // geen links naar de oude historiesite
   const OUDE=new RegExp(['historie','vvv-venlo','nl'].join('\\.'));
   for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}

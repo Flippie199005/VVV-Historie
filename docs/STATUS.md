@@ -2336,10 +2336,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
+- ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de
-  Wikipedia-selectielijsten 1948-1954. Graag `pos_fix.txt` ook toepassen op die spelers, op naam zoals in `personen_ids.tsv`.
+  Wikipedia-selectielijsten 1948-1954. Graag `pos_fix.txt` ook toepassen op die spelers, op naam zoals in `personen_ids.tsv`.~~ (gedaan door C, 29-12-2026)
 - ~~**E – Carlier op beelden (27-12-2026):** b0546 → `willy-carlier`, b1833 → `carlier`.~~ (gedaan door E, 0a4cb01)
 - **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
@@ -2403,6 +2403,11 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 **Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
+
+**Af 29-12-2026 (posities amateurtijd; verzoek B):** `build_data.py` past `pos_fix.txt` nu op alle spelers toe (op bouwnaam of via het ID
+uit `personen_ids.tsv`), vlak voor de weergavenamen. Alle 29 posities uit de Wikipedia-selecties 1948-54 staan in `data.json` (23 nieuw, 6 waren
+er al); geen bestaande positie gewijzigd. stats.json: alleen `pos` in `seizoenen[1948-49 … 1953-54].selectie` (37 regels), geen tellingen.
+De site toont het zonder frontendwijziging (spelerspagina, spelerslijst, selectie; test in `test_claude.js`).
 
 **Af 28-12-2026 (Intertoto = zomertoernooi, fmt 4; besluit Dave 28-12-2026):** de 12 Intertoto-duels (1961: 17-6 t/m 22-7; 1978:
 6-5 t/m 28-5) zijn nu `c: "V"` met `soort: "toernooi"`, `toernooi: "Zomertoernooi (Intertoto)"` en een notitie "Zomertoernooi, niet door de

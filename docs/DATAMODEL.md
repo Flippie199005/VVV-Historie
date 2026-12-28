@@ -73,7 +73,7 @@ Type `E` (Europees, Intertoto 1961 en 1978) bestaat sinds fmt 4 niet meer: die d
 | `id` | `"frans-swinkels"` | vaste persoons-ID (dezelfde als bij `staff` als iemand ook clubmens was) |
 | `n` | `"Frans Swinkels"` | naam; een weergavenaam uit `pipeline/personen_extra.json` (veld `naam`) gaat voor de naam uit de bronnen (het `id` blijft gelijk) |
 | `b` | `"1931-11-02"` | geboortedatum (`""` = onbekend) |
-| `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller |
+| `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller. Uit de bronnen of `pipeline/pos_fix.txt`; die geldt voor alle spelers, ook amateurspelers en selectiespelers zonder duel (sinds 29-12-2026); een positie uit de bronnen wordt daardoor niet overschreven |
 | `dd` | `"1994-05-03"` | overlijdensdatum |
 | `ds` | `"historiesite"` | bron van de overlijdensdatum |
 | `dn` | tekst | notitie als bronnen verschillen |
