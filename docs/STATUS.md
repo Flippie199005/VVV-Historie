@@ -1333,6 +1333,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- VVV – Willem II 1-0, 10-10-1948 (28-12-2026, opgave Dave): Jeu Lommen, Jeu Sijbers, Jan Sampers (`sampers`) en Schreurs (`schreurs`)
+  staan nu in `spelers`, naast Nass en Carlier (6 van 11). Bron: De Volkskrant 11-10-1948, die al bij het duel stond; die krant heb ik niet
+  zelf gelezen. Ze speelden alle vier in 1948-49, ook samen op 2-1-1949, en in onze data pleit niets ervoor dat het Willem II-spelers
+  waren. stats.json: elk van de vier speelt één amateurduel meer (Sampers 6, Lommen 15, Sijbers 42, Schreurs 53). Sampers' debuut wordt
+  10-10-1948 (was 2-1-1949). Verder veranderen de selectie van 1948-49, `minuten_per_wedstrijd`, `trainers_amateur` en
+  `amateur_en_betaald` (Sijbers totaal 78). `week.json` bleef gelijk: 10 oktober valt niet in deze week, en debuutjubilea gelden
+  alleen voor betaald voetbal.
 - Willy en Bart Carlier (27-12-2026, vraag Dave). **Nieuwe persoon `willy-carlier`**; de regel `carlier` in `personen_ids.tsv` is niet
   gewijzigd.
   - Willy is de Carlier van 1942-43 en 1943-44. Ingevoerd in 12 duels: 9 officieel, 3 oefenduels.
