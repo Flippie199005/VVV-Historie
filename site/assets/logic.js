@@ -28,9 +28,9 @@ function rng(ss){const ys=[...new Set((ss||[]).map(s=>+String(s).slice(0,4)))].s
 /* officiële wedstrijdtypes (telregels: C, B, P, E); amateurduels (tp A) tellen apart */
 const OFF=new Set(['C','B','P','E']);
 let D,M,P,ST=[],SP={},STATS=null,WEEK=null;
-/* formaatversies van data.json die deze frontend kent (3 = 2 zonder matches[].raw, 24-12-2026); een onbekende versie is nieuwer dan
+/* formaatversies van data.json die deze frontend kent (3 = 2 zonder matches[].raw, 24-12-2026; 4 = zonder type E, Intertoto als oefenduel, 28-12-2026); een onbekende versie is nieuwer dan
    deze frontend: dan geen half werkende pagina maar een melding (app.js, laden) */
-const DATA_FMT=[2,3];
+const DATA_FMT=[2,3,4];
 function unpack(d){
   if(d.fmt===1)return;   // al uitgepakt
   if(!DATA_FMT.includes(d.fmt)){const e=new Error('data.json fmt '+d.fmt+' onbekend');e.fmt=d.fmt;throw e}const K=['VVV-Venlo','VVV','FC VVV'];

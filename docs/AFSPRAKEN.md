@@ -59,8 +59,8 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - `data.json` op het hoogste niveau: `players`, `staff`, `matches`, `fixtures`, `squads`/`squad`,
   `tables`, `levels`, `labels`, `seizoen_delen`, `extra_competitie`, `nacompetitie`,
   `periodetitels`, `clubnamen`, `oprichting`, `clubs`, `clubaliassen`, `ccol`, `types`, `fmt`.
-- Wedstrijdtype `c`: `C` competitie, `B` beker, `P` play-offs/nacompetitie en `E` Europees tellen
-  mee. `V` oefenduel, `X` niet meegeteld en `O` type onbekend tellen niet mee.
+- Wedstrijdtype `c`: `C` competitie, `B` beker, `P` play-offs/nacompetitie tellen
+  mee (`E` Europees bestaat sinds 28-12-2026 niet meer). `V` oefenduel, `X` niet meegeteld en `O` type onbekend tellen niet mee.
 - `tp: "A"` = amateurduel, `een_bron: true` = rust op één bron, `src` = bron per veld,
   `bronnenlijst` = alle bronnen van een wedstrijd.
 - Een ontbrekend veld betekent *onbekend*, niet 0.
@@ -75,7 +75,10 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   mijlpalen en records.
 - Oefenduels die zijn afgelast of niet doorgingen komen niet op de site (besluit Dave 24-12-2026).
 - De KNVB-beker telt mee.
-- De Intertoto van 1961 en 1978 telt als officieel Europees (`c: "E"`).
+- De Intertoto van 1961 en 1978 telt **niet** mee als officieel (besluit Dave 28-12-2026, vervangt de eerdere regel dat hij als
+  officieel Europees telde): de UEFA rekent hem niet als officieel; het was een zomertoernooi dat de UEFA pas in 1995 overnam.
+  De 12 duels zijn `c: "V"` met toernooi "Zomertoernooi (Intertoto)": zichtbaar, maar nergens in totalen, records, jubilea of
+  mijlpalen. De nacompetities om een UEFA Cup-plaats (1987, 1988; `P`) tellen wel mee.
 - De extra competitie van de Eerste divisie in 1983 blijft vriendschappelijk (`c: "V"`). Het gaat
   om SC Cambuur–VVV op 29-1-1983 en VVV–SVV op 3-5-1983 (besluit 07-12-2026).
 - PSV 2 en Jong PSV zijn dezelfde tegenstander.

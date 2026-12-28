@@ -7,17 +7,17 @@
   "jaren_sinds_oprichting": 123
  },
  "tellers": {
-  "officiele_duels": 2817,
-  "volgende_officiele_wedstrijd": 2818,
+  "officiele_duels": 2805,
+  "volgende_officiele_wedstrijd": 2806,
   "competitieduels_niveau": 1504,
   "niveau": "Eerste Divisie",
-  "thuisduels": 1405,
-  "doelpunten": 4213,
-  "volgend_rond_doelpunt": 4300,
-  "doelpunten_nog": 87,
-  "overwinningen": 1022,
+  "thuisduels": 1399,
+  "doelpunten": 4192,
+  "volgend_rond_doelpunt": 4200,
+  "doelpunten_nog": 8,
+  "overwinningen": 1017,
   "volgende_ronde_overwinning": 1050,
-  "overwinningen_nog": 28,
+  "overwinningen_nog": 33,
   "volgend_competitieduel_niveau": 1505
  },
  "jarigen": [
@@ -125,7 +125,7 @@
    "d": "2026-12-27",
    "jaren": 77,
    "rol": "speler",
-   "wedstrijden": 71,
+   "wedstrijden": 65,
    "dag": "gisteren"
   },
   {
@@ -347,6 +347,18 @@
  "mijlpalen": [
   {
    "afstand": 1,
+   "soort": "club",
+   "label": "1.400e thuisduel",
+   "tekst": "1.400e officiële thuiswedstrijd: VVV-Venlo - FC Volendam.",
+   "bij": {
+    "d": "2027-01-15",
+    "n": "VVV-Venlo - FC Volendam",
+    "o": "FC Volendam",
+    "t": "20:00"
+   }
+  },
+  {
+   "afstand": 1,
    "soort": "goals",
    "label": "10 goals",
    "tekst": "Gabin Blancquart staat op 8 goals voor VVV: nog 2 tot 10.",
@@ -357,6 +369,18 @@
     "t": "20:00"
    },
    "id": "gabin-blancquart"
+  },
+  {
+   "afstand": 4,
+   "soort": "club",
+   "label": "goal 4.200",
+   "tekst": "Nog 8 doelpunten tot VVV-doelpunt nummer 4.200. Met 1,8 per duel valt dat rond Heracles Almelo - VVV-Venlo.",
+   "bij": {
+    "d": "2027-02-05",
+    "n": "Heracles Almelo - VVV-Venlo",
+    "o": "Heracles Almelo",
+    "t": "20:00"
+   }
   },
   {
    "afstand": 6,
@@ -582,7 +606,7 @@
   },
   {
    "kop": "21-0",
-   "tekst": "De grootste zege in een oefenduel: EVV - FC VVV 0-21 (1984). In totaal staan er 1.238 oefenwedstrijden in de database.",
+   "tekst": "De grootste zege in een oefenduel: EVV - FC VVV 0-21 (1984). In totaal staan er 1.250 oefenwedstrijden in de database.",
    "w": "1984-07-18"
   },
   {
@@ -590,7 +614,7 @@
    "tekst": "trainers stonden in officiële wedstrijden in het betaald voetbal langs de lijn bij VVV."
   },
   {
-   "kop": "668",
+   "kop": "667",
    "tekst": "spelers kwamen minstens één keer in actie in een officieel duel in het betaald voetbal."
   },
   {

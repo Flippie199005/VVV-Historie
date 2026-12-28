@@ -34,7 +34,7 @@ beschreven en wachten alleen nog op toestemming voor publicatie; die komen niet 
   `pipeline/amateur/wedstrijden.json`.
 - Telregels:
   - oefenduels (`V`) worden getoond maar tellen niet mee voor jubilea/mijlpalen/records;
-  - KNVB-beker telt mee; Intertoto 1961 en 1978 telt als officieel Europees;
+  - KNVB-beker telt mee; de Intertoto van 1961 en 1978 telt niet mee: een zomertoernooi, niet door de UEFA georganiseerd (`c: "V"`, toernooi "Zomertoernooi (Intertoto)"; besluit Dave 28-12-2026); de nacompetities om een UEFA Cup-plaats (1987, 1988) tellen wel mee;
   - PSV 2 = Jong PSV;
   - de extra competitie van de eerste divisie in 1983 (SC Cambuur – VVV 29-1-1983, VVV – SVV 3-5-1983) telt niet mee: deze duels blijven `c: "V"`, met de uitleg in de notitie (besluit Dave 07-12-2026);
   - de duels van Sportclub Venlo '54 (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV) horen bij de VVV-historie en tellen als betaald voetbal (veld `ploeg`); brondata `pipeline/sportclub_venlo54.json`; de 9 duels van VVV in de afgebroken KNVB-competitie najaar 1954 (`pipeline/knvb_najaar1954.json`) waren nog amateurvoetbal en tellen als amateurduel (`tp: "A"`), niet als betaald voetbal (besluit Dave 05-12-2026); seizoen 1954-55 heeft drie delen (`seizoen_delen`);

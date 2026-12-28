@@ -34,9 +34,17 @@ for a, b in zip(_ks, _ks[1:]):
 for s in PERIODE:
     LABEL[s] = (LABEL[s] + '|' if s in LABEL else '') + 'Periodetitel'
 
-TYPE = {'Competitie': 'C', 'KNVB Beker': 'B', 'Play-offs/Nacompetitie': 'P', 'Nacompetitie Europees voetbal': 'E',
-        'Intertoto': 'E', 'Europees voetbal': 'E'}
-TYPENAME = {'V': 'Oefenduel', 'C': 'Competitie', 'B': 'KNVB Beker', 'P': 'Play-offs/nacompetitie', 'E': 'Europees voetbal (Intertoto)', 'X': 'Niet meegeteld'}
+# Intertoto 1961 en 1978: zomertoernooi, niet door de UEFA georganiseerd (die nam het pas in 1995 over) → oefenduel met
+# soort toernooi; telt nergens mee als officieel (besluit Dave 28-12-2026, vervangt "Intertoto telt als officieel Europees"; fmt 4)
+TYPE = {'Competitie': 'C', 'KNVB Beker': 'B', 'Play-offs/Nacompetitie': 'P', 'Nacompetitie Europees voetbal': 'P',
+        'Intertoto': 'V', 'Europees voetbal': 'V'}
+ZOMER = 'Zomertoernooi (Intertoto)'
+ZOMER_NOTE = 'Zomertoernooi, niet door de UEFA georganiseerd; telt niet mee.'
+ZOMER_DATA = {}   # datum → jaar, gevuld bij het inlezen; toegepast vlak voor beheer_laag.toepassen
+def _zomer(rec, jaar):
+    rec['soort'], rec['toernooi'] = 'toernooi', ZOMER
+    rec['note'] = f'Intertoto {jaar}' + (', groep 10' if jaar == 1978 else '') + '. ' + ZOMER_NOTE + ((' ' + rec['note']) if rec.get('note') else '')
+TYPENAME = {'V': 'Oefenduel', 'C': 'Competitie', 'B': 'KNVB Beker', 'P': 'Play-offs/nacompetitie', 'X': 'Niet meegeteld'}
 
 # ---------- players ----------
 def fix_link_name(t):
@@ -153,6 +161,7 @@ for h in H:
     rec = {'d': h['date'].isoformat(), 's': h['season'], 'c': TYPE.get(h['type'], 'C'), 'h': 1 if h['vvv_home'] else 0,
            'o': h['href'].split('/')[-1], 'n': h['fix'], 'gf': None, 'ga': None, 'a': h['tsch'], 'tr': h['trainer'],
            'src': {}, 'note': ''}
+    if h['type'] == 'Intertoto': ZOMER_DATA[rec['d']] = h['date'].year
     if h['score']:
         rec['gf'], rec['ga'] = (h['score'] if h['vvv_home'] else h['score'][::-1])
     mid = len(M)
@@ -281,9 +290,10 @@ for r in wb['Toevoegen'].iter_rows(min_row=2, values_only=True):
     gh, ga_ = map(int, r[5].split('-'))
     opp = away if vh else home
     canon = {'Almere City FC': 'Almere City FC', 'Racing Club Heemstede': 'Racing Club Heemstede'}.get(opp, opp)
-    rec = {'d': d.isoformat(), 's': r[0], 'c': {'Competitie': 'C', 'KNVB Beker': 'B', 'Play-offs/Nacompetitie': 'P', 'Europees voetbal': 'E'}[r[2]],
+    rec = {'d': d.isoformat(), 's': r[0], 'c': {'Competitie': 'C', 'KNVB Beker': 'B', 'Play-offs/Nacompetitie': 'P', 'Europees voetbal': 'V'}[r[2]],
            'h': 1 if vh else 0, 'o': canon, 'n': f'{home} - {away}', 'gf': gh if vh else ga_, 'ga': ga_ if vh else gh,
-           'a': None, 'tr': '', 'src': {'m': 'toegevoegd'}, 'note': ('Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie)' if r[0] == '1977-1978' and r[2] == 'Europees voetbal' else (r[6] or '')), 'lu': [], 'ev': None}
+           'a': None, 'tr': '', 'src': {'m': 'toegevoegd'}, 'note': ('' if r[2] == 'Europees voetbal' else (r[6] or '')), 'lu': [], 'ev': None}
+    if r[2] == 'Europees voetbal': ZOMER_DATA[rec['d']] = d.year
     t = (TM_BY_DATE.get(d) or [None])[0]
     if t:
         rec['a'] = t['att']
@@ -1184,7 +1194,7 @@ for i, m in enumerate(_d['matches']):
             while len(l) > 2 and not l[-1]: l.pop()
     for e in m.get('ev', []):
         if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
-_d['fmt'] = 3   # 3 sinds 24-12-2026: matches[].raw verdwenen (docs/DATAMODEL.md, Versies)
+_d['fmt'] = 4   # 4 sinds 28-12-2026: type E vervalt (Intertoto = zomertoernooi); 3: matches[].raw verdwenen (docs/DATAMODEL.md, Versies)
 
 # ---------- oprichting en jubilea (pipeline/oprichting.json, Delpher) ----------
 if os.path.exists('oprichting.json'):
@@ -1879,6 +1889,12 @@ assert not _ncfout, _ncfout
 # ---------- beheerlaag (pipeline/beheer/beheer_data.json, chat C): Daves invoer uit het beheerscherm wint ----------
 # Als laatste bron toegepast, vóór het aanvullen van trainerseizoenen en selecties (besluit Dave 10-12-2026).
 import beheer_laag
+_nz = 0
+for _m in _d['matches']:   # Intertoto = zomertoernooi (besluit Dave 28-12-2026)
+    if _m['d'] in ZOMER_DATA and _m['c'] == 'V' and not _m.get('ploeg') and _m.get('tp') != 'A':
+        _zomer(_m, ZOMER_DATA[_m['d']]); _nz += 1
+if _nz != len(ZOMER_DATA): raise SystemExit(f'zomertoernooi: {_nz} duels gemarkeerd, {len(ZOMER_DATA)} verwacht')
+print('zomertoernooi (Intertoto, telt niet mee):', _nz)
 beheer_laag.toepassen(_d)
 # ---------- trainerseizoenen automatisch aanvullen uit de wedstrijden ----------
 # Staat een trainer bij een officieel duel (veld tr) in een seizoen dat niet in zijn staf-seizoenen staat,
@@ -1889,7 +1905,7 @@ def _sz_van(m):
     return f'{_y}-{_y + 1}' if _mm >= 7 else f'{_y - 1}-{_y}'
 _tr_sz = collections.defaultdict(set)
 for _m in _d['matches']:
-    if _m.get('tr') and _m.get('c') in ('C', 'B', 'P', 'E'): _tr_sz[_m['tr']].add(_sz_van(_m))
+    if _m.get('tr') and _m.get('c') in ('C', 'B', 'P'): _tr_sz[_m['tr']].add(_sz_van(_m))
 _bij = {}
 for _st in _d['staff']:
     if _st.get('f') == 'T' and _st['n'] in _tr_sz:
@@ -1903,7 +1919,7 @@ beheer_laag.oefen_trainers(_d)   # chat C: trainer bij oefenduels uit de staf-se
 # in een bestaande selectielijst, dan komt hij erbij met via='opstelling' (kopie; de huidige selectie blijft ongemoeid).
 _lu_sz = collections.defaultdict(list)
 for _m in _d['matches']:
-    if _m.get('c') in ('C', 'B', 'P', 'E') and not _m.get('ploeg'):
+    if _m.get('c') in ('C', 'B', 'P') and not _m.get('ploeg'):
         for _l in _m.get('lu') or []:
             if _l[0] not in _lu_sz[_sz_van(_m)]: _lu_sz[_sz_van(_m)].append(_l[0])
 _aangevuld = {}

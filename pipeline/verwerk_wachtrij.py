@@ -36,7 +36,7 @@ AMATEURSTATUS = {'één bron', 'bevestigd', 'datum ontbreekt', 'uitslag ontbreek
 ROLLEN = {'speler', 'trainer', 'voorzitter', 'bestuur', 'ondersteunend', 'overig'}
 WISSEL = re.compile(r'^([IU](\d+(\+\d+)?)?)(/[IU](\d+(\+\d+)?)?)?$')
 DATUM = re.compile(r'^\d{4}(-\d{2}(-\d{2})?)?$')
-TYPES = {'C', 'B', 'P', 'E', 'V', 'O', 'X'}
+TYPES = {'C', 'B', 'P', 'V', 'O', 'X'}   # geen E meer (Intertoto = zomertoernooi, besluit Dave 28-12-2026)
 ZONDER_BRON = 'beheerder (geen bron opgegeven)'
 
 LEEG_LAAG = {

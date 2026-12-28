@@ -69,7 +69,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      for(const w of v.wedstrijden||[])ok(nw.document.querySelector('a[href="#/wedstrijd/'+w+'"]'),'verhaal '+v.id+': link naar '+w)}}
   await go(nw,'#/');{const MN=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];const fdk2=s=>(+s.slice(8,10))+' '+MN[+s.slice(5,7)-1];const J=WK.jarigen_nu||WK.jarigen||[];const t=txt(nw,'#main .panel.jarig');ok(t,'ontdek: jarig-blok (.panel.jarig) aanwezig');ok(J.every(j=>t.includes(j.naam)),'ontdek: jarig ('+J.length+', verzoek 18: jarigen_nu)');if(WK.jarigen_nu){const extra=(WK.jarigen||[]).filter(j=>!WK.jarigen_nu.some(k=>k.id===j.id));ok(extra.every(j=>!t.includes(j.naam)||WK.jarigen_nu.some(k=>k.naam===j.naam)),'jarig: alleen gisteren, vandaag en morgen');ok(!/Gisteren|Vandaag|Morgen/.test(t)||!WK.jarigen_nu.length,'jarig: datum, geen label');ok(WK.jarigen_nu.every(j=>t.includes(fdk2(j.d))),'jarig: datum bij elke jarige')}const o=J.find(j=>j.overleden);if(o){const li=[...nw.document.querySelectorAll('#main .panel.jarig li')].find(x=>x.textContent.includes(o.naam));ok(li&&/†/.test(li.textContent)&&!/jaar/.test(li.querySelector('.r').textContent),'jarig: overleden blijft in de lijst (met † bij de naam), zonder leeftijd')}ok(!/zou \d+ jaar/.test(t),'jarig: geen "zou … jaar zijn geworden" (wens Dave 23-12-2026)')}
   ok(txt(nw,'.ux-upcoming').includes(WK.tellers.volgende_officiele_wedstrijd.toLocaleString('nl-NL')),'ontdek: officieel duel nummer uit tellers');
-  await go(nw,'#/speler/rob-baan');ok(/Periodes/.test(txt(nw,'#main'))&&/Meest gebruikte spelers/.test(txt(nw,'#main'))&&txt(nw,'#main').includes(ST.trainers.find(x=>x.id==='rob-baan').debutanten+' spelers debuteerden'),'trainer: periodes, meest gebruikt, debutanten');
+  {const tp=ST.trainers.find(x=>(x.periodes||[]).length>1&&x.debutanten);await go(nw,'#/speler/'+tp.id);ok(/Periodes/.test(txt(nw,'#main'))&&/Meest gebruikte spelers/.test(txt(nw,'#main'))&&txt(nw,'#main').includes(tp.debutanten+' spelers debuteerden'),'trainer: periodes, meest gebruikt, debutanten ('+tp.id+')')}
+  {const rb=ST.trainers.find(x=>x.id==='rob-baan');ok(rb.laatste.d==='1978-04-30'&&!rb.per_type.E&&rb.periodes.length===1,'Rob Baan: Intertoto 1978 telt niet mee (besluit Dave 28-12-2026)')}
   await go(nw,'#/speler/frans-swinkels');ok(new RegExp('\\('+ST.overlijdensleeftijd['frans-swinkels'].jaren+' jaar\\)').test(txt(nw,'.hero')),'overlijdensleeftijd');
   {const pl=(DD.oprichting||{}).plaats;if(pl){await go(nw,'#/vvv');const r=[...nw.document.querySelectorAll('#main dt,#main th')].find(e=>/Plaats van oprichting/.test(e.textContent));const v=r&&norm(r.nextElementSibling.textContent);ok(v&&v.toLowerCase().includes(pl.naam.toLowerCase())&&(!pl.adres||v.includes(pl.adres))&&nw.document.querySelector('#main .refs'),'clubfeiten: plaats van oprichting met bron: '+v)}}
   await go(nw,'#/vvv');ok(new RegExp(WK.club.jaren_sinds_oprichting+'\\s*jaar sinds de oprichting').test(txt(nw,'#main')),'clubfeiten: jaren sinds oprichting');
@@ -83,7 +84,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/wedstrijd/1976-08-07');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 45' 90'",'tijdbalk 90 min: '+t)}
   // prijzen en trainers op de seizoenspagina
   await go(nw,'#/seizoen/1958-1959');{const b=txt(nw,'.pt-blok');ok(/KNVB-beker/.test(b)&&/Willy Kment/.test(b)&&/20-10-11/.test(b),'seizoen: prijzen en trainer: '+b.slice(0,120))}
-  await go(nw,'#/seizoen/1977-1978');ok(/Jan Reker/.test(txt(nw,'.pt-blok'))&&/interim/.test(txt(nw,'.pt-blok')),'seizoen: tweede trainer en interim');
+  await go(nw,'#/seizoen/1977-1978');ok(/Rob Baan/.test(txt(nw,'.pt-blok'))&&!/Jan Reker/.test(txt(nw,'.pt-blok')),'seizoen 1977-1978: Jan Reker (alleen Intertoto, interim) is geen trainer van het seizoen meer');
+  // Intertoto 1961 en 1978 = zomertoernooi, telt nergens mee; UEFA Cup-nacompetitie 1987/1988 (P) wel (besluit Dave 28-12-2026)
+  {const zt=DD.matches.filter(m=>m.toernooi==='Zomertoernooi (Intertoto)');ok(zt.length===12&&zt.every(m=>m.c==='V')&&!Object.values(ST.spelers).some(v=>v.betaald&&v.betaald.debuut&&zt.some(m=>m.d===v.betaald.debuut.d)),'Intertoto: 12 oefenduels, geen debuut meer in een Intertoto-duel');
+   const uc=DD.matches.filter(m=>m.c==='P'&&/^198[78]-0[56]/.test(m.d));ok(uc.length===12&&uc.every(m=>ST.minuten_per_wedstrijd[m.wid||m.d]),'UEFA Cup-nacompetitie 1987/1988 telt mee');
+   await go(nw,'#/wedstrijd/'+(zt[0].wid||zt[0].d));ok(/Zomertoernooi \(Intertoto\)/.test(txt(nw,'#main')),'wedstrijdpagina toont Zomertoernooi (Intertoto)');
+   const th=ST.spelers['t-hol'];ok(th&&th.alleen_niet_officieel&&!th.betaald&&th.eerste_wedstrijd.toernooi==='Zomertoernooi (Intertoto)','Twan Hol: alleen niet-officieel (Intertoto 1978)');await go(nw,'#/speler/t-hol');const tt=txt(nw,'#main');ok(tt.length>40&&!/undefined|NaN/.test(tt),'Twan Hol: profiel laadt')}
   // nacompetitie in de amateurtijd (promotiecompetitie 1923)
   await go(nw,'#/seizoen/1922-1923/nacompetitie');{const t=txt(nw,'#main');ok(/Promotiecompetitie 1923/.test(t)&&/Tweepuntensysteem/.test(t)&&/Amateurtijd: deze duels tellen apart/.test(t),'nacompetitie 1922-1923: stand en uitleg');
    ok(nw.document.querySelectorAll('#sfnc-res tbody tr').length===4&&/telt niet mee/.test(txt(nw,'#sfnc-res')),'nacompetitie 1922-1923: ook het ongeldig verklaarde duel (X)')}
@@ -158,7 +164,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // speler
   await go(nw,'#/speler/frans-swinkels');const fs_=ST.spelers['frans-swinkels'].betaald;ok(txt(nw,'.hero .kpis').includes(fs_.minuten.toLocaleString('nl-NL'))&&txt(nw,'.hero .kpis').includes(String(fs_.wedstrijden)),'Frans Swinkels: duels en minuten uit stats.json');
   ok(/Debuut/.test(txt(nw,'#main'))&&/22 jaar en 314 dagen/.test(txt(nw,'#main')),'debuut met leeftijd (verzoek 13)');
-  ok(/Eerste bekerduel/.test(txt(nw,'#main'))&&/Eerste Europese duel/.test(txt(nw,'#main')),'eerste_per_type');
+  ok(/Eerste bekerduel/.test(txt(nw,'#main'))&&!/Eerste Europese duel/.test(txt(nw,'#main')),'eerste_per_type (Intertoto telt niet mee, besluit Dave 28-12-2026)');
   {const p=Object.entries(ST.spelers).find(([k,v])=>v.betaald&&v.betaald.debuut&&v.betaald.debuut.rol==='invaller'&&v.betaald.debuut.erin&&v.betaald.debuut.erin!=='?');
    if(p){await go(nw,'#/speler/'+p[0]);ok(new RegExp("als invaller \\("+p[1].betaald.debuut.erin.replace('+','\\+')+"'\\)").test(txt(nw,'#main')),'debuut als invaller met minuut: '+p[0])}}
   // tegenstander
@@ -264,7 +270,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const X=loadNew('#/','nl',w=>{w.sessionStorage.setItem('fmt-herlaad','99')});
    await sleep(800);files['data.json']=org;
    ok(/nieuwe versie van de site/.test(X.w.document.querySelector('#main').textContent),'onbekende fmt geeft een melding (na één herlaadpoging)');X.w.close()}
-  ok(DD.fmt===3&&!DD.matches.some(m=>'raw' in m),'data.json fmt 3 zonder raw');
+  ok(DD.fmt===4&&!DD.matches.some(m=>'raw' in m||m.c==='E'),'data.json fmt 4 zonder raw en zonder type E');
   // geen links naar de oude historiesite
   const OUDE=new RegExp(['historie','vvv-venlo','nl'].join('\\.'));
   for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}

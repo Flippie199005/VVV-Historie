@@ -30,10 +30,16 @@ if data:
     for key in ["players", "matches", "staff", "types", "squads", "tables", "fmt"]:
         if key not in data:
             errors.append(f"data.json mist veld '{key}'")
-    if data.get("fmt") not in (2, 3):
-        errors.append(f"data.json fmt is {data.get('fmt')}; de site (assets/logic.js, DATA_FMT) kent alleen 2 en 3")
-    elif data.get("fmt") != 3:
-        warnings.append(f"data.json fmt is {data.get('fmt')}, verwacht 3 (docs/DATAMODEL.md, Versies)")
+    if data.get("fmt") not in (2, 3, 4):
+        errors.append(f"data.json fmt is {data.get('fmt')}; de site (assets/logic.js, DATA_FMT) kent alleen 2, 3 en 4")
+    elif data.get("fmt") != 4:
+        warnings.append(f"data.json fmt is {data.get('fmt')}, verwacht 4 (docs/DATAMODEL.md, Versies)")
+    # Intertoto = zomertoernooi, telt niet mee (besluit Dave 28-12-2026)
+    if any(m.get("c") == "E" for m in data.get("matches", [])) or "E" in (data.get("types") or {}):
+        errors.append("type E (Europees) komt weer voor; de Intertoto telt niet mee (besluit Dave 28-12-2026)")
+    _zt = [m for m in data.get("matches", []) if m.get("toernooi") == "Zomertoernooi (Intertoto)"]
+    if len(_zt) != 12 or any(m.get("c") != "V" for m in _zt):
+        errors.append(f"zomertoernooi (Intertoto): {len(_zt)} duels, verwacht 12 met c V")
     if any("raw" in m for m in data.get("matches", [])):
         errors.append("matches[].raw staat weer in data.json (letterlijke tekst van de oude historiesite, besluit Dave 24-12-2026)")
     np = len(data.get("players", []))

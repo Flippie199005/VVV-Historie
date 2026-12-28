@@ -13,8 +13,8 @@ Leest site/data.json (draai eerst build_data.py) en berekent:
 
 Beheer: chat C (Schema & automatisering). Ruwe data komt van chat A en B; hier alleen afgeleide waarden.
 
-Telregels (zie CLAUDE.md): officieel = competitie (C), KNVB-beker (B), play-offs/nacompetitie (P)
-en Europees (E, Intertoto). Oefenduels (V) en niet-meegetelde duels (X) tellen nergens mee.
+Telregels (zie CLAUDE.md): officieel = competitie (C), KNVB-beker (B), play-offs/nacompetitie (P).
+De Intertoto (1961, 1978) is een zomertoernooi en een oefenduel (besluit Dave 28-12-2026). Oefenduels (V) en niet-meegetelde duels (X) tellen nergens mee.
 Draaien vanuit pipeline/:  python3 build_stats.py
 """
 import json, os, re, collections
@@ -549,9 +549,6 @@ def main():
                 ev(laatste['d'], 'degradatie', f"Degradatie aan het eind van seizoen {s}")
     for i, m in enumerate(M):   # prijzen uit losse toernooien (veld prijs), bijv. Zilveren Bal 1954
         if m.get('prijs'): ev(m['d'], 'prijs', f"VVV wint {lidwoord(m['prijs'])} {m['prijs']}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
-    eur = [(i, m) for i, m in offB if m['c'] == 'E']
-    if eur:
-        i, m = eur[0]; ev(m['d'], 'europa', f"Eerste Europese wedstrijd: {wedstrijd_naam(m)} {stand(m)}", wids[i])
     grootste_w = max(offB, key=lambda x: (x[1]['gf'] - x[1]['ga'], x[1]['gf']))
     grootste_v = max(offB, key=lambda x: (x[1]['ga'] - x[1]['gf'], x[1]['ga']))
     publiek = max((x for x in offB if x[1].get('a')), key=lambda x: x[1]['a'])
@@ -1100,7 +1097,7 @@ def main():
     voorzitters = dict(sorted(voorzitters.items()))
 
     out = {'fmt': 2, 'generated': d['generated'],
-           'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
+           'uitleg': 'Officiële duels = competitie, KNVB-beker en play-offs/nacompetitie. '
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
            'grens_betaald_voetbal': GRENS_BETAALD,
            'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu), 'zonder_opstelling_amateur': len(zonder_lu_A),

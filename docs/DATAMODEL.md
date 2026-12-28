@@ -1,4 +1,4 @@
-# Datamodel `site/data.json` (fmt 3)
+# Datamodel `site/data.json` (fmt 4)
 
 Dit is het contract tussen de data (pipeline) en de site (rol D; sinds 20-12-2026 is er één site, besluit Dave).
 `data.json` wordt gebouwd door `pipeline/build_data.py`; nooit met de hand bewerken.
@@ -26,7 +26,7 @@ Algemene afspraken
 | `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?, oprichting?}`. (Het veld `kleuren` is op 11-12-2026 vervallen; de tenuekleur staat in `clubkleuren`.) |
 | `clubkleuren` | lijst | clubkleuren (tenue) van VVV per periode, los van de clubnaam: `{van, tot?, deel?, tekst, bronnen[], notitie?, seizoenen}`. `deel` (optioneel, 22-12-2026) = een `seizoen_delen[s][].deel` (bijv. `NBVB`, `KNVB-najaar`, `KNVB` in 1954-55): de periode geldt dan alleen voor dat deel; een periode zonder `deel` geldt voor de rest van het seizoen. Per seizoen en deel hoogstens één periode; het deel moet in elk seizoen van de periode bestaan (anders stopt de bouw). `van`/`tot` = eerste en laatste seizoen (`JJJJ-JJJJ`, inclusief; zonder `tot` = tot nu). `seizoenen` = alle seizoenen in die periode (gegenereerd). Bron: `pipeline/clubkleuren.json`. Seizoen zonder periode = kleur niet vastgelegd |
 | `oprichting` | object | oprichting van VVV en de jubilea, voor een pagina/artikel (bron: `pipeline/oprichting.json`, Delpher): `{titel, datum, plaats{naam,adres,bronnen}, samenvatting, eerste_bestuur[{functie,naam}], oprichters[{naam, naam_1953?, woonplaats_1953?, in_leven_1953, koppeling_onzeker?, notitie?}], oprichters_notitie, verhaal[{kop,tekst,bronnen}], tijdlijn[{datum,tekst,bronnen}], jubilea[{jaar, bestaan, datum, tekst, wedstrijd{d,o,uitslag}, bronnen}], personen[{naam, rollen[{rol, periode, bronnen}], notitie?}], personen_notitie, onderscheiden_1953{tekst, namen[], bronnen}, eerste_nvb_elftal{seizoen, spelers[], notitie, bronnen}, open_vragen[], bronnen[{id,krant,datum,titel,urn,url}], boeken[{id,titel,jaar,notitie?}]}`. Ids in de `bronnen` van de onderdelen kunnen ook naar `boeken[].id` verwijzen (gedrukte bronnen, bijv. `jb-1978` = jubileumboek 75 jaar V.V.V. '03). `bronnen` in de onderdelen verwijzen naar `bronnen[].id`; `url` opent het artikel in Delpher. `wedstrijd.d` + `o` vindt de wedstrijd in `matches` |
-| `fmt` | getal | formaatversie van dit bestand (nu 3; zie *Versies* hieronder). De site kent de versies in `DATA_FMT` (`site/assets/logic.js`, nu 2 en 3); bij een onbekende (nieuwere) versie laadt de site één keer opnieuw en toont daarna een melding, geen kapotte pagina. Verhoog `fmt` bij een verdwenen of anders betekenend veld, en zet het nieuwe nummer tegelijk in `DATA_FMT` en `scripts/check.py` |
+| `fmt` | getal | formaatversie van dit bestand (nu 4; zie *Versies* hieronder). De site kent de versies in `DATA_FMT` (`site/assets/logic.js`, nu 2, 3 en 4); bij een onbekende (nieuwere) versie laadt de site één keer opnieuw en toont daarna een melding, geen kapotte pagina. Verhoog `fmt` bij een verdwenen of anders betekenend veld, en zet het nieuwe nummer tegelijk in `DATA_FMT` en `scripts/check.py` |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
 | `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar`, `Periodetitel`; meerdere gescheiden door `|` (bijv. `"Promotie|Periodetitel"`) |
@@ -51,6 +51,7 @@ Algemene afspraken
 |---|---|---|
 | 2 | – | compact formaat (`k`, korte opstellingsrijen; uitgepakt door `unpack` in `site/assets/logic.js`) |
 | 3 | 24-12-2026 | `matches[].raw` verdwenen (letterlijke doelpuntentekst van de oude historiesite, besluit Dave); in de plaats bij duels zonder `ev`: `matches[].doelpuntenmakers`. Verder gelijk aan 2 |
+| 4 | 28-12-2026 | type `E` (Europees) vervalt: de 12 Intertoto-duels van 1961 en 1978 zijn nu `c: "V"` met `soort: "toernooi"` en `toernooi: "Zomertoernooi (Intertoto)"` en tellen nergens mee (besluit Dave 28-12-2026: de UEFA rekent het niet als officieel; het was een zomertoernooi dat de UEFA pas in 1995 overnam). `types` heeft geen `E` meer. Wedstrijd-ID's (`wid`) ongewijzigd. Verder gelijk aan 3 |
 
 ## Wedstrijdtype (`c`)
 
@@ -59,10 +60,11 @@ Algemene afspraken
 | `C` | Competitie | ja |
 | `B` | KNVB Beker | ja |
 | `P` | Play-offs / nacompetitie | ja |
-| `E` | Europees (Intertoto 1961, 1978) | ja |
 | `V` | Oefenduel | **nee** (wel tonen) |
 | `X` | Niet meegeteld (bijv. gestaakt/geannuleerd) | **nee** |
 | `O` | Type onbekend (vooral amateurtijd: bron zegt niet of het competitie of vriendschappelijk was) | **nee** |
+
+Type `E` (Europees, Intertoto 1961 en 1978) bestaat sinds fmt 4 niet meer: die duels zijn oefenduels in het toernooi "Zomertoernooi (Intertoto)" (besluit Dave 28-12-2026: de UEFA rekent het niet als officieel; het was een zomertoernooi dat de UEFA pas in 1995 overnam). De nacompetities om een UEFA Cup-plaats van 1987 en 1988 zijn `P` en tellen mee.
 
 ## Speler (`players[i]`)
 

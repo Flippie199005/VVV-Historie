@@ -2360,6 +2360,22 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
 
+**Af 28-12-2026 (Intertoto = zomertoernooi, fmt 4; besluit Dave 28-12-2026):** de 12 Intertoto-duels (1961: 17-6 t/m 22-7; 1978:
+6-5 t/m 28-5) zijn nu `c: "V"` met `soort: "toernooi"`, `toernooi: "Zomertoernooi (Intertoto)"` en een notitie "Zomertoernooi, niet door de
+UEFA georganiseerd; telt niet mee." (`build_data.py`, `ZOMER_DATA`/`_zomer`; de oude zin "op de historiesite bij de oefenduels" is uit
+`match_fix.json`, "Debuut van Mat Bours" werd "Eerste duel … (geen officieel debuut)"). Type `E` bestaat niet meer, ook niet in `types`:
+`fmt` 4 (DATAMODEL *Versies*; `DATA_FMT` [2,3,4] in `logic.js`, BUILD 2026-12-28-9). Wid's ongewijzigd. De UEFA Cup-nacompetities 1987/1988
+blijven `P` (hist-type "Nacompetitie Europees voetbal" wordt nu direct `P`). `check.py`: FOUT bij type `E` of als het niet 12 zomertoernooi-
+duels met `c` V zijn; `verwerk_wachtrij.py` weigert `E`. Gevolgen (stats.json voor → na): 32 spelers verliezen samen 141 duels en
+21 doelpunten; officiële duels 2.817 → 2.805; topscorers: Harrie Heijnen 16 → 17 (achter John Taihuttu), Albert van der Weide valt uit de
+top 25 (Michael Evans erin); meeste duels: Frans Nijssen (398) nu 3e voor Ger van Rosmalen (397), Ton van den Hurk 11 → 14; trainers: Rob
+Baan 237 → 232 (één periode, laatste duel 30-4-1978), Jan Reker 89 → 88 (zijn interim-duel 6-5-1978 valt weg; geen trainer meer in
+1977-78), Josef Horesj 61 → 55; Willy Kment ongewijzigd. Debuut Mat Bours 13-5-1978 → 13-5-1979; Twan Hol (`t-hol`) is nu
+`alleen_niet_officieel`; afscheid Herman Teeuwen 22-7-1961 → 4-6-1961, Gerrie de Jonge 28-5-1978 → 30-4-1978. Tijdlijn: "Eerste Europese
+wedstrijd" en de trainerregels van Jan Reker en Rob Baan (2e periode) vervallen. 6 tegenstanders zonder officieel duel meer
+(Borussia Neunkirchen, FC Grenchen, Ferencváros, Foggia, Olympique Lyon, Örgryte IS); 8 scheidsrechters vallen weg. Records, reeksen,
+jongste/oudste en jubilea ongewijzigd; week.json krijgt andere tellers en mijlpalen (1.400e thuisduel, doelpunt 4.200).
+
 **Af 24-12-2026 (geen letterlijke tekst en geen adres van de oude historiesite; besluit Dave 24-12-2026):** `matches[].raw` (171 duels,
 letterlijke doelpuntentekst) verdwijnt uit `data.json`. 161 van die duels hebben al een scoreverloop (`ev`, met dezelfde doelpunten); voor de
 2 zonder `ev` (1955-05-25, 1957-12-26) zet `pipeline/doelpuntenmakers.py` de tekst om in het nieuwe veld `doelpuntenmakers` (speler, aantal,
@@ -2689,6 +2705,18 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
+  (1) wedstrijdlijst: label "Zomertoernooi (Intertoto)" komt al via `soortTxt` (`soort`/`toernooi`), nakijken; (2) wedstrijdpagina: idem,
+  plus notitie; (3) filter "Soort" (`app.js` r.~261, `ks=['C','B','P','E',…]`): `E` weg, het toernooi staat al bij de toernooien;
+  (4) seizoenspagina 1960-61 en 1977-78: de 12 duels bij de oefen-/toernooiduels, niet bij de officiële; (5) spelerspagina: kolom/regel
+  "Europees" en "Eerste Europese duel" (`eerste_per_type.E`) vallen weg, `OFF` in `logic.js` zonder `E`; (6) records en ranglijsten: geen
+  verwijzing meer naar Europees; (7) vertalingen: "Zomertoernooi (Intertoto)" de "Sommerturnier (Intertoto)", en "Summer tournament
+  (Intertoto)", en teksten met "Europees/Europese" in `i18n/de.js` en `en.js` opruimen. De site werkt nu al (test_claude 539/539).
+- **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
+  weigert `E` al.
+- **E – beeldbank:** bijschriften met "Intertoto" kloppen nog, maar b1056 en b1059 (ANP-bulletins VVV – PSG 13-8-1978 en VVV – Tottenham
+  10-8-1978) noemen "Intertoto" terwijl de Intertoto van 1978 in mei was; nakijken. `pipeline/beelden/logos_ontbrekend.py` en
+  `docs/LOGOS-ONTBREKEND.md` noemen nog "Europees" bij officiële duels.
 - ~~**D – Besloten (24-12-2026):** bij `matches[].besloten` bij Toeschouwers "Besloten" tonen (de "nicht öffentlich", en "behind closed
   doors") op de wedstrijdpagina, in het wedstrijdblok en in de lijstkolom Publiek, in plaats van leeg. Nu 32 oefenduels.~~ (gedaan door D, 24-12-2026)
 - ~~**D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
