@@ -8769,9 +8769,8 @@
   "mikan-jovanovic": {
    "b": [
     {
-     "naam": "Wikipedia – Mikan Jovanovic",
-     "link": "https://nl.wikipedia.org/wiki/Mikan_Jovanovic",
-     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+     "naam": "Persoonlijke kring",
+     "notitie": "Persoonlijke kring; besluit Dave 28-12-2026"
     }
    ]
   },
@@ -13177,9 +13176,19 @@
    "id": "mikan-jovanovic",
    "naam": "Mikan Jovanovic",
    "veld": "geboortedatum",
-   "onze_waarde": "1947-10-20",
+   "onze_waarde": "1946-09-28",
+   "bron": "Wikipedia",
+   "bronwaarde": "1947-10-20",
+   "beoordeling": "Dave besliste: 28-9-1946 (Persoonlijke kring; besluit Dave 28-12-2026, persoon_correcties.json)."
+  },
+  {
+   "id": "mikan-jovanovic",
+   "naam": "Mikan Jovanovic",
+   "veld": "geboortedatum",
+   "onze_waarde": "1946-09-28",
    "bron": "StatsCrew",
-   "bronwaarde": "1947-11-27"
+   "bronwaarde": "1947-11-27",
+   "beoordeling": "Dave besliste: 28-9-1946 (Persoonlijke kring; besluit Dave 28-12-2026, persoon_correcties.json)."
   },
   {
    "id": "robert-janssen",

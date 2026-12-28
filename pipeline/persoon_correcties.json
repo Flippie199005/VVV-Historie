@@ -177,6 +177,19 @@
     "besluit": "Dave 26-12-2026",
     "notitie": "Het nl.wikipedia-artikel zelf gelezen (rol A 26-12-2026); StatsCrew alleen als zoekresultaat (onderzoek personen 26-12-2026). 20-2-1990 kwam alleen van de oude site."
    }
+  },
+  "mikan-jovanovic": {
+   "b": {
+    "was": "1947-10-20",
+    "waarde": "1946-09-28",
+    "bronnen": [
+     {
+      "naam": "Persoonlijke kring"
+     }
+    ],
+    "besluit": "Dave 28-12-2026",
+    "notitie": "Persoonlijke kring; besluit Dave 28-12-2026"
+   }
   }
  }
 }

@@ -284,7 +284,7 @@ omgeving niet bereikbaar; die opgaven komen alleen uit het antwoord. Alle Wikipe
 |---|---|---|---|---|---|
 | S015 | Henk Speijcken | † 2-12-2010 | overlijdensbericht in De Limburger via Mensenlinq: Swalmen, 2-12-2010, alleen een leeftijd, geen VVV. Het Wikipedia-artikel verwijst alleen naar de oude site | als bron aannemen: naam, plaats en datum kloppen, en de leeftijd past bij 1946 | de oude site vervalt bij de laatste speler |
 | S016 | Peter Thonen | † 8-10-2025 | in memoriam op belfeld.nu met een advertentie: Belfeld, 8-10-2025, 74 jaar, geen VVV. Wikipedia: geboren 2-3-1951 in Belfeld | als bron aannemen (zelfde overweging) | bron bij de overlijdensdatum |
-| S017 | Mikan Jovanovic | 20-10-1947 | Wikipedia (zelf gelezen): 20-10-1947. StatsCrew: 27-11-1947 | laten staan | geen |
+| S017 (verwerkt) | Mikan Jovanovic | 20-10-1947 | Wikipedia (zelf gelezen): 20-10-1947. StatsCrew: 27-11-1947 | besluit Dave 28-12-2026: 28-9-1946 (Persoonlijke kring); Wikipedia en StatsCrew blijven als beoordeelde afwijking | geboortedatum en leeftijden |
 | S021 | Robert Janssen | 1-9-1967 | Wikipedia (zelf gelezen): 1-9-1967. StatsCrew: 1-12-1967 (dag en maand omgedraaid?) | laten staan | geen |
 | S022 | Ogechukwu Wilson Ajah | 20-3-1972 | Engelse Wikipedia: 20-3-1972. 11v11: 20-3-1971 | laten staan | geen |
 | S025 | Gunnar Einarsson | 7-7-1977 | Wikipedia nl (zelf gelezen, noemt VVV) en en: 7-7-1976 | 1976 overnemen zodra een tweede herkomst het bevestigt. Nu staat alleen de oude site tegenover Wikipedia | geboortejaar |

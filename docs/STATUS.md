@@ -8,6 +8,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Mikan Jovanovic, geboortedatum 28-9-1946 (was 20-10-1947; besluit Dave 28-12-2026, S017 verwerkt).** Bron: Persoonlijke
+  kring, in `persoon_correcties.json` en `persoonsbronnen.json`; Wikipedia (20-10-1947) en StatsCrew (27-11-1947) staan als
+  beoordeelde afwijking. Eén persoon met die naam in `personen_ids.tsv`; geen geboorteplaats ingevuld (niet toegevoegd).
+  stats.json: alleen zijn eigen leeftijden (debuut 26 → 27 jaar, afscheid 32 → 33, eerste doelpunt en eerste duel per type);
+  geen record of ranglijst verandert. week.json: geen verschil door Mikan (zijn verjaardag valt niet in het venster).
 - **Minutenregel: doelpuntminuten van een andere bron (besluit Dave 26-12-2026, "Ja je mag minuut van andere bron gebruiken"
   en "Blessure tijd mag je wel bijv 92 zeggen natuurlijk dat is gewoon").** Vastgelegd in AFSPRAKEN (Bronnen, Toeschouwers en
   doelpuntminuten, aanvulling 26-12-2026).

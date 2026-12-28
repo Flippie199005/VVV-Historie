@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-27",
- "gebouwd_met": "2026-12-27",
+ "peildatum": "2026-12-28",
+ "gebouwd_met": "2026-12-28",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -22,164 +22,94 @@
  },
  "jarigen": [
   {
-   "id": "luizinho",
-   "naam": "Luizinho",
-   "d": "2026-12-21",
-   "jaren": 44,
+   "id": "roger-polman",
+   "naam": "Roger Polman",
+   "d": "2026-12-28",
+   "jaren": 59,
    "rol": "speler",
-   "wedstrijden": 34
+   "wedstrijden": 241
   },
   {
-   "id": "travis-cooper",
-   "naam": "Travis Cooper",
-   "d": "2026-12-21",
-   "jaren": 33,
+   "id": "martijn-van-galen",
+   "naam": "Martijn van Galen",
+   "d": "2026-12-28",
+   "jaren": 56,
    "rol": "speler",
-   "wedstrijden": 15
+   "wedstrijden": 46
   },
   {
-   "id": "mitchell-van-rooijen",
-   "naam": "Mitchell van Rooijen",
-   "d": "2026-12-22",
-   "jaren": 28,
+   "id": "magnus-kaastrup",
+   "naam": "Magnus Kaastrup",
+   "d": "2026-12-28",
+   "jaren": 26,
    "rol": "speler",
-   "wedstrijden": 64
-  },
-  {
-   "id": "thomas-janssen",
-   "naam": "Thomas Janssen",
-   "d": "2026-12-22",
-   "jaren": 19,
-   "rol": "speler",
-   "huidige_selectie": true,
-   "wedstrijden": 26
-  },
-  {
-   "id": "eric-de-krijger",
-   "naam": "Eric de Krijger",
-   "d": "2026-12-22",
-   "jaren": 60,
-   "rol": "speler",
-   "wedstrijden": 2
-  },
-  {
-   "id": "josef-horesj",
-   "naam": "Josef Horesj",
-   "d": "2026-12-22",
-   "jaren": 103,
-   "rol": "trainer",
-   "overleden": true
-  },
-  {
-   "id": "wim-snijders",
-   "naam": "Wim Snijders",
-   "d": "2026-12-22",
-   "jaren": 91,
-   "rol": "bestuur",
-   "overleden": true
-  },
-  {
-   "id": "winston-bakboord",
-   "naam": "Winston Bakboord",
-   "d": "2026-12-24",
-   "jaren": 55,
-   "rol": "speler",
-   "wedstrijden": 118
-  },
-  {
-   "id": "ed-derix",
-   "naam": "Ed Derix",
-   "d": "2026-12-24",
-   "jaren": 81,
-   "rol": "speler",
-   "wedstrijden": 12
-  },
-  {
-   "id": "roy-heesen",
-   "naam": "Roy Heesen",
-   "d": "2026-12-24",
-   "jaren": 34,
-   "rol": "speler",
-   "wedstrijden": 2
-  },
-  {
-   "id": "raymond-libregts",
-   "naam": "Raymond Libregts",
-   "d": "2026-12-25",
-   "jaren": 62,
-   "rol": "speler",
-   "wedstrijden": 83
-  },
-  {
-   "id": "heinz-lowin",
-   "naam": "Heinz Lowin",
-   "d": "2026-12-25",
-   "jaren": 88,
-   "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 50
-  },
-  {
-   "id": "leo-snijders",
-   "naam": "Leo Snijders",
-   "d": "2026-12-25",
-   "jaren": 90,
-   "rol": "speler",
-   "overleden": true,
    "wedstrijden": 33
   },
   {
-   "id": "ton-lokhoff",
-   "naam": "Ton Lokhoff",
-   "d": "2026-12-25",
-   "jaren": 67,
+   "id": "jan-versleijen",
+   "naam": "Jan Versleijen",
+   "d": "2026-12-29",
+   "jaren": 71,
    "rol": "trainer"
   },
   {
-   "id": "piet-vossen",
-   "naam": "Piet Vossen",
-   "d": "2026-12-26",
-   "jaren": 79,
+   "id": "harrie-schreurs",
+   "naam": "Harrie Schreurs",
+   "d": "2026-12-31",
+   "jaren": 72,
    "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 2
+   "wedstrijden": 94
   },
   {
-   "id": "roy-grootaert",
-   "naam": "Roy Grootaert",
-   "d": "2026-12-27",
-   "jaren": 49,
+   "id": "danny-holla",
+   "naam": "Danny Holla",
+   "d": "2026-12-31",
+   "jaren": 39,
    "rol": "speler",
-   "wedstrijden": 72
+   "wedstrijden": 20
   },
   {
-   "id": "peter-franken",
-   "naam": "Peter Franken",
-   "d": "2026-12-27",
-   "jaren": 77,
+   "id": "rene-eijer",
+   "naam": "René Eijer",
+   "d": "2027-01-01",
+   "jaren": 64,
    "rol": "speler",
-   "wedstrijden": 71
+   "wedstrijden": 74
   },
   {
-   "id": "patrick-paauwe",
-   "naam": "Patrick Paauwe",
-   "d": "2026-12-27",
+   "id": "ennio-van-der-gouw",
+   "naam": "Ennio van der Gouw",
+   "d": "2027-01-01",
+   "jaren": 26,
+   "rol": "speler",
+   "wedstrijden": 37
+  },
+  {
+   "id": "lasse-wehmeyer",
+   "naam": "Lasse Wehmeyer",
+   "d": "2027-01-02",
+   "jaren": 25,
+   "rol": "speler",
+   "wedstrijden": 62
+  },
+  {
+   "id": "mendel-witzenhausen",
+   "naam": "Mendel Witzenhausen",
+   "d": "2027-01-03",
    "jaren": 51,
    "rol": "speler",
-   "wedstrijden": 52
+   "wedstrijden": 67
+  },
+  {
+   "id": "remco-torken",
+   "naam": "Remco Torken",
+   "d": "2027-01-03",
+   "jaren": 55,
+   "rol": "speler",
+   "wedstrijden": 16
   }
  ],
  "jarigen_nu": [
-  {
-   "id": "piet-vossen",
-   "naam": "Piet Vossen",
-   "d": "2026-12-26",
-   "jaren": 79,
-   "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 2,
-   "dag": "gisteren"
-  },
   {
    "id": "roy-grootaert",
    "naam": "Roy Grootaert",
@@ -187,7 +117,7 @@
    "jaren": 49,
    "rol": "speler",
    "wedstrijden": 72,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "peter-franken",
@@ -196,7 +126,7 @@
    "jaren": 77,
    "rol": "speler",
    "wedstrijden": 71,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "patrick-paauwe",
@@ -205,7 +135,7 @@
    "jaren": 51,
    "rol": "speler",
    "wedstrijden": 52,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "roger-polman",
@@ -214,7 +144,7 @@
    "jaren": 59,
    "rol": "speler",
    "wedstrijden": 241,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "martijn-van-galen",
@@ -223,7 +153,7 @@
    "jaren": 56,
    "rol": "speler",
    "wedstrijden": 46,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "magnus-kaastrup",
@@ -232,16 +162,24 @@
    "jaren": 26,
    "rol": "speler",
    "wedstrijden": 33,
+   "dag": "vandaag"
+  },
+  {
+   "id": "jan-versleijen",
+   "naam": "Jan Versleijen",
+   "d": "2026-12-29",
+   "jaren": 71,
+   "rol": "trainer",
    "dag": "morgen"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
  "week": {
   "jaar": 2026,
-  "nr": 52,
-  "van": "2026-12-21",
-  "tot": "2026-12-27",
-  "venster_tot": "2027-02-21"
+  "nr": 53,
+  "van": "2026-12-28",
+  "tot": "2027-01-03",
+  "venster_tot": "2027-02-28"
  },
  "laatste_wedstrijd": {
   "w": "2026-12-19",
@@ -265,7 +203,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 12,
+  "dagen": 11,
   "feiten": [
    {
     "kop": "Stand",
@@ -388,6 +326,22 @@
    "jaren": 20,
    "tekst": "Raf Vullers wordt 20 jaar",
    "id": "raf-vullers"
+  },
+  {
+   "d": "2027-02-22",
+   "soort": "debuut",
+   "jaren": 2,
+   "tekst": "2 jaar geleden debuut voor VVV: VVV-Venlo - FC Volendam 1-3",
+   "id": "zidane-taylan",
+   "w": "2025-02-22"
+  },
+  {
+   "d": "2027-02-28",
+   "soort": "debuut",
+   "jaren": 2,
+   "tekst": "2 jaar geleden debuut voor VVV: SC Cambuur - VVV-Venlo 5-0",
+   "id": "trevor-doornbusch",
+   "w": "2025-02-28"
   }
  ],
  "mijlpalen": [
@@ -433,130 +387,127 @@
  ],
  "deze_week": [
   {
-   "w": "2001-12-21",
-   "d": "2001-12-21",
-   "naam": "VVV - RBC Roosendaal",
-   "uitslag": "2-0",
-   "c": "C",
-   "jaren": 25,
+   "w": "1961-01-01",
+   "d": "1961-01-01",
+   "naam": "Fortuna '54 - VVV",
+   "uitslag": "1-3",
+   "c": "B",
+   "jaren": 65,
    "rond": true
   },
   {
-   "w": "1956-12-23",
-   "d": "1956-12-23",
-   "naam": "VVV - Ajax",
-   "uitslag": "0-0",
+   "w": "1956-12-30",
+   "d": "1956-12-30",
+   "naam": "NOAD - VVV",
+   "uitslag": "1-2",
    "c": "C",
    "jaren": 70,
    "rond": true
   },
   {
-   "w": "2006-12-22",
-   "d": "2006-12-22",
-   "naam": "VVV-Venlo - AGOVV Apeldoorn",
-   "uitslag": "0-0",
-   "c": "C",
-   "jaren": 20,
-   "rond": true
-  },
-  {
-   "w": "1956-12-26",
-   "d": "1956-12-26",
-   "naam": "VVV - SC Enschede",
-   "uitslag": "0-1",
-   "c": "C",
-   "jaren": 70,
-   "rond": true
-  },
-  {
-   "w": "1966-12-26",
-   "d": "1966-12-26",
-   "naam": "FC VVV - PEC",
-   "uitslag": "0-1",
-   "c": "C",
+   "w": "1966-01-02",
+   "d": "1966-01-02",
+   "naam": "VVV - Wilhelmina",
+   "uitslag": "1-1",
+   "c": "B",
    "jaren": 60,
    "rond": true
   },
   {
-   "w": "1996-12-21",
-   "d": "1996-12-21",
-   "naam": "VVV - Cambuur Leeuwarden",
-   "uitslag": "0-3",
-   "c": "C",
-   "jaren": 30,
-   "rond": true
+   "w": "1959-01-01",
+   "d": "1959-01-01",
+   "naam": "Tiglieja - VVV",
+   "uitslag": "2-14",
+   "c": "B",
+   "jaren": 67
   },
   {
-   "w": "1957-12-26",
-   "d": "1957-12-26",
-   "naam": "Tiglieja - VVV",
-   "uitslag": "2-11",
+   "w": "1957-01-01",
+   "d": "1957-01-01",
+   "naam": "Oldenzaal - VVV",
+   "uitslag": "0-4",
    "c": "B",
    "jaren": 69
   },
   {
-   "w": "1960-12-26",
-   "d": "1960-12-26",
-   "naam": "VVV - NAC",
-   "uitslag": "6-1",
+   "w": "1955-01-02",
+   "d": "1955-01-02",
+   "naam": "SC VVV '03 - RBC",
+   "uitslag": "3-0",
+   "c": "C",
+   "jaren": 71
+  },
+  {
+   "w": "1967-12-30",
+   "d": "1967-12-30",
+   "naam": "FC VVV - Eindhoven",
+   "uitslag": "1-0",
+   "c": "B",
+   "jaren": 59
+  },
+  {
+   "w": "1960-01-03",
+   "d": "1960-01-03",
+   "naam": "VVV - Sparta",
+   "uitslag": "2-2",
    "c": "C",
    "jaren": 66
   },
   {
-   "w": "1968-12-22",
-   "d": "1968-12-22",
-   "naam": "FC VVV - AGOVV",
-   "uitslag": "4-1",
+   "w": "1965-01-03",
+   "d": "1965-01-03",
+   "naam": "VVV - Blauw Wit",
+   "uitslag": "0-0",
    "c": "C",
-   "jaren": 58
+   "jaren": 61
   },
   {
-   "w": "1962-12-23",
-   "d": "1962-12-23",
-   "naam": "VVV - Sittardia",
-   "uitslag": "2-0",
-   "c": "C",
-   "jaren": 64
-  },
-  {
-   "w": "1967-12-24",
-   "d": "1967-12-24",
-   "naam": "FC VVV - Velox",
-   "uitslag": "3-1",
-   "c": "C",
-   "jaren": 59
-  },
-  {
-   "w": "2005-12-23",
-   "d": "2005-12-23",
-   "naam": "VVV-Venlo - FC Emmen",
-   "uitslag": "2-0",
-   "c": "C",
-   "jaren": 21
-  },
-  {
-   "w": "2007-12-23",
-   "d": "2007-12-23",
-   "naam": "VVV-Venlo - Vitesse",
-   "uitslag": "2-0",
+   "w": "2007-12-30",
+   "d": "2007-12-30",
+   "naam": "VVV-Venlo - Ajax",
+   "uitslag": "2-2",
    "c": "C",
    "jaren": 19
   },
   {
-   "w": "2017-12-24",
-   "d": "2017-12-24",
-   "naam": "VVV-Venlo - Heracles Almelo",
-   "uitslag": "3-1",
+   "w": "1958-12-28",
+   "d": "1958-12-28",
+   "naam": "VVV - NAC",
+   "uitslag": "2-3",
    "c": "C",
-   "jaren": 9
+   "jaren": 68
   },
   {
-   "w": "2018-12-21",
-   "d": "2018-12-21",
-   "naam": "VVV-Venlo - PEC Zwolle",
-   "uitslag": "2-0",
+   "w": "1969-12-28",
+   "d": "1969-12-28",
+   "naam": "ZFC - FC VVV",
+   "uitslag": "2-1",
    "c": "C",
-   "jaren": 8
+   "jaren": 57
+  },
+  {
+   "w": "1972-01-02",
+   "d": "1972-01-02",
+   "naam": "Veendam - FC VVV",
+   "uitslag": "3-2",
+   "c": "C",
+   "jaren": 54
+  },
+  {
+   "w": "1973-12-30",
+   "d": "1973-12-30",
+   "naam": "Willem II - FC VVV",
+   "uitslag": "2-1",
+   "c": "C",
+   "jaren": 53
+  },
+  {
+   "w": "1968-12-29",
+   "d": "1968-12-29",
+   "naam": "Zwolsche Boys - FC VVV",
+   "uitslag": "4-1",
+   "c": "C",
+   "jaren": 58
   }
  ],
  "weetjes": [
@@ -649,9 +600,9 @@
   }
  ],
  "weetjes_week": [
-  5,
+  16,
   13,
-  3
+  4
  ],
  "achterstand": [],
  "uitslag_volgt": []
