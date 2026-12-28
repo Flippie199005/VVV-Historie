@@ -1333,6 +1333,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Willy Carlier (`willy-carlier`, 29-12-2026, opgave Dave). Uit Oorlogsbronnen.nl (Oorlogsdoden Gemeente Venlo):
+  - Volledige naam Wilhelm Johannes Carlier, geboren 13-11-1924 in Venlo, positie A (`pos_fix.txt`; linksbuiten in het eerste elftal).
+  - Nieuwe notitie in eigen woorden: acht jaar lid, één keer in het Limburgse jeugdelftal van tweedeklassers, omgekomen bij het
+    bombardement op het vliegveld van Venlo. De Nieuwe Venlosche Courant blijft als bron staan.
+  - Bronnen erbij: Oorlogsbronnen.nl, met link. Door Oorlogsbronnen genoemd en door ons niet gelezen: Beurskens (1947), blz. 61, en
+    Kontakt nr. 5 (1998), blz. 13.
+  - stats.json: leeftijd bij het eerste duel 18 (23-5-1943) en bij het laatste officiële duel 19 (23-4-1944).
+  - Persoonsnotities hebben nog geen vertaalvelden, dus de tekst is alleen Nederlands.
 - Wikipedia-selectielijsten VVV 1948/49 t/m 1953/54 (29-12-2026, opgave Dave). 1945/46 gaf opnieuw 429; 1946/47 en 1947/48 bestaan niet.
   - **Geboortedata** (`personen_extra.json`, bron de seizoenspagina, één bron): Boy Joosten 17-1-1920, Jan Sampers 23-8-1922, Jeu Lommen
     9-11-1927, Nol Verbruggen 12-8-1924, Sef Tilmans 14-12-1928, Sjraar Brinkman 4-5-1920, Jacques Gubbels 16-10-1928, Harry Kliphuis
