@@ -1370,6 +1370,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Weergavenaam = voornaam (29-12-2026, besluit Dave "die H. blijft staan en niet de naam"):** regel in AFSPRAKEN (*Weergavenaam*).
+  `personen_extra.json` `naam`: Henri Paes, Franciscus Paes, Jean Tilmans, Mathieu Delsing, Karel Brüll, Henri Pannemans, Leo
+  Veroliemeulen, Simon Kueter, Karel Rouleaux en (clubmens) Theodorus Buskes. De oude vorm staat in `schrijfwijzen` (bij Veroliemeulen
+  niet: die staat al in de naam). Script nagelopen op alle spelers en clubmensen met `fn`: verder alleen Luizinho en Marilia (blijven);
+  Jan Idink was al goed. ID's gelijk, geen dubbele namen, alle spelerstotalen ongewijzigd; clubmensen blijven op hun eigen ID (de
+  weergavenaam wordt pas aan het eind van de bouw gezet). "Voornaam nog onbekend" uit de notities van Kueter en Rouleaux gehaald.
+  - **Jean Tilmans overleden 15-6-1957 Venlo:** het overlijdensbericht in het Dagblad voor Noord-Limburg van 17-6-1957 ("Jan Tilmans",
+    zaterdagavond overleden, juist 60, oud-back van VVV, later technische commissie en bestuur, in 1953 lid van verdienste) is de eerste
+    bron, Genealogie Online (stamboom) de tweede. Dit bericht noemt VVV, dus de koppeling met de akte is nu bevestigd. "Jan Tilmans" staat
+    in `schrijfwijzen`. **Voor Dave:** het bericht geeft de roepnaam Jan; wil je Jan Tilmans als weergavenaam in plaats van Jean?
 - **Promotie 1925 compleet, toernooi 1923, Preussen (29-12-2026):** alles gelezen in Delpher.
   - Alliance–VVV 1-0 (26-4-1925, Roosendaal, promotie `P`): NVC en Limburger Koerier 28-4, Dagblad van Noord-Brabant en Limburgsch
     Dagblad 27-4-1925. Maker Schotsman uit een vrije trap (NVC: strafschop van ca. 25 m; minuut verschilt: 20' of vijf minuten voor rust,

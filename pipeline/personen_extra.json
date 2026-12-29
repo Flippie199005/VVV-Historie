@@ -615,7 +615,10 @@
    "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "delsing": {
-   "naam": "M. Delsing",
+   "schrijfwijzen": [
+    "M. Delsing"
+   ],
+   "naam": "Mathieu Delsing",
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
@@ -626,7 +629,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "De doelpuntenmaker Delsing (1922-1928) is M. Delsing (besluit Dave 22-12-2026, kampioensplaat 1922-23 met J. en M. Delsing); doelman J. Delsing heeft een eigen ID (j-delsing). Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "notitie": "De doelpuntenmaker Delsing (1922-1928) is M. Delsing (besluit Dave 22-12-2026, kampioensplaat 1922-23 met J. en M. Delsing); doelman J. Delsing heeft een eigen ID (j-delsing). Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'M. Delsing'.",
    "fn": "Mathieu Pierre Leonard Delsing",
    "b": "1901-06-05",
    "gp": "Venlo"
@@ -1396,7 +1399,10 @@
    "notitie": "In de opstellingen van 1942 'W. Tusveld' (ook NVC 4-4-1942 en 5-9-1942); de NVC van 25-10-1940 schrijft één keer 'H. Tusveld'. Voornaam nog onbekend."
   },
   "kueter": {
-   "naam": "S. Kueter",
+   "schrijfwijzen": [
+    "S. Kueter"
+   ],
+   "naam": "Simon Kueter",
    "bronnen": [
     {
      "naam": "Limburger Koerier 18-7-1936",
@@ -1415,7 +1421,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Alleen deze opstelling geeft een voorletter; voornaam nog onbekend. Simon past bij de voorletter S. uit de opstelling van 1936. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "notitie": "Alleen deze opstelling geeft een voorletter. Simon past bij de voorletter S. uit de opstelling van 1936. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'S. Kueter'.",
    "fn": "Simon Theodorus Frederik Kueter",
    "b": "1907-10-26",
    "gp": "Venlo",
@@ -1621,7 +1627,10 @@
    "notitie": "Wikipedia noemt hem Karel Backus, geboren 31-3-1924, in de selecties van 1949/50 en 1950/51. De VVV-opstellingen van 1942-1953 schrijven steeds 'K. Backus' (ook NVC 13-11-1942, Dagblad voor Noord-Limburg 1949-1953). Geboortedatum één bron. Sjeng Backus (1916) voetbalde volgens zijn bidprentje ook bij VVV, maar komt in de opstellingen van deze duels niet voor."
   },
   "rouleaux": {
-   "naam": "C. Rouleaux",
+   "schrijfwijzen": [
+    "C. Rouleaux"
+   ],
+   "naam": "Karel Rouleaux",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant 5-9-1942",
@@ -1658,7 +1667,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "De opstellingen van het eerste elftal (1942-1944) schrijven 'C. Rouleaux'. Bij de reserves staat in november 1942 een J. Rouleaux (NVC 13-11-1942). Wiel Rouleaux is een latere speler. Voornaam nog onbekend. De kranten schrijven C. Rouleaux, akte en bidprentje Karel. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "notitie": "De opstellingen van het eerste elftal (1942-1944) schrijven 'C. Rouleaux'. Bij de reserves staat in november 1942 een J. Rouleaux (NVC 13-11-1942). Wiel Rouleaux is een latere speler. De kranten schrijven C. Rouleaux, akte en bidprentje Karel. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'C. Rouleaux'.",
    "fn": "Karel Rouleaux",
    "b": "1917-05-02",
    "gp": "Venlo",
@@ -2129,6 +2138,7 @@
    "notitie": "Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "veroliemeulen": {
+   "naam": "Leo Veroliemeulen",
    "fn": "Leo Antoon Joseph Jean Veroliemeulen",
    "b": "1906-11-24",
    "gp": "Venlo",
@@ -2146,9 +2156,13 @@
     }
    ],
    "een_bron": true,
-   "notitie": "De Nieuwe Venlosche Courant van 16-10-1926 noemt een L. Veroliemeulen bij F.C. Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "De Nieuwe Venlosche Courant van 16-10-1926 noemt een L. Veroliemeulen bij F.C. Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'Veroliemeulen'."
   },
   "h-paes": {
+   "schrijfwijzen": [
+    "H. Paes"
+   ],
+   "naam": "Henri Paes",
    "fn": "Henri Willem Paes",
    "b": "1893-01-15",
    "gp": "Venlo",
@@ -2165,9 +2179,13 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Het bidprentje noemt geen plaats van overlijden; die is daarom niet ingevuld. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "Het bidprentje noemt geen plaats van overlijden; die is daarom niet ingevuld. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'H. Paes'."
   },
   "k-brull": {
+   "schrijfwijzen": [
+    "K. Brüll"
+   ],
+   "naam": "Karel Brüll",
    "fn": "Karel Hubert Joseph Brüll",
    "b": "1902-12-15",
    "gp": "Venlo",
@@ -2185,7 +2203,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Eén archief geeft 11-9-1977 als sterfdatum; drie andere geven 9-11-1977. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "Eén archief geeft 11-9-1977 als sterfdatum; drie andere geven 9-11-1977. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'K. Brüll'."
   },
   "karel-paes": {
    "fn": "Karel Maria Antonius Paes",
@@ -2201,6 +2219,10 @@
    "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "fr-paes": {
+   "schrijfwijzen": [
+    "Fr. Paes"
+   ],
+   "naam": "Franciscus Paes",
    "fn": "Franciscus Aloijsius Henricus Paes",
    "b": "1890-10-25",
    "gp": "Venlo",
@@ -2211,9 +2233,13 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'Fr. Paes'."
   },
   "h-pannemans": {
+   "schrijfwijzen": [
+    "H. Pannemans"
+   ],
+   "naam": "Henri Pannemans",
    "fn": "Henri Aloysius Maria Pannemans",
    "b": "1901-04-28",
    "gp": "Venlo",
@@ -2224,9 +2250,14 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'H. Pannemans'."
   },
   "j-tilmans": {
+   "schrijfwijzen": [
+    "J. Tilmans",
+    "Jan Tilmans"
+   ],
+   "naam": "Jean Tilmans",
    "fn": "Jean Henri Hubert Tilmans",
    "b": "1897-06-14",
    "gp": "Venlo",
@@ -2234,16 +2265,44 @@
     {
      "naam": "Geboorteakte Venlo 1897 (Open Archieven)",
      "url": "https://www.openarchieven.nl/gav:d435907f-4d9a-a39f-9f34-be2a19669754"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 17-6-1957",
+     "datum": "1957-06-17",
+     "delpher": "MMCC02:211178064:mpeg21:a00085",
+     "url": "https://resolver.kb.nl/resolve?urn=MMCC02:211178064:mpeg21:a00085",
+     "notitie": "overlijdensbericht 'Jan Tilmans': zaterdagavond overleden, juist 60 jaar, in zijn jonge jaren back in het eerste elftal van VVV, later technische commissie en bestuur, in 1953 lid van verdienste"
+    },
+    {
+     "naam": "Genealogie Online (stamboom)",
+     "notitie": "overlijden 15-6-1957 Venlo"
     }
    ],
    "een_bron": true,
-   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "Eerst gekoppeld als waarschijnlijk (besluit Dave 29-12-2026); het overlijdensbericht in het Dagblad voor Noord-Limburg van 17-6-1957 noemt 'Jan Tilmans' als oud-back van VVV, overleden op zaterdag 15-6-1957, juist 60 jaar: dat past bij de akte (14-6-1897). Roepnaam volgens dat bericht Jan; Genealogie Online (stamboom) geeft dezelfde sterfdatum. Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'J. Tilmans'.",
+   "dd": "1957-06-15",
+   "dp": "Venlo",
+   "ds": "Dagblad voor Noord-Limburg 17-6-1957"
   },
   "theo-spreuwenberg": {
    "schrijfwijzen": [
     "Theo Spreeuwenberg"
    ],
    "notitie": "Andere schrijfwijze: de geboorteakte en de NVC van 16-5-1914 ('de heer Spreeuwenberg') en de Limburger Koerier van 13-6-1914 ('Th. Spreeuwenberg') schrijven Spreeuwenberg (zie club.txt). Alleen om op te zoeken."
+  },
+  "th-buskes": {
+   "schrijfwijzen": [
+    "Th. Buskes"
+   ],
+   "naam": "Theodorus Buskes",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:3491624a-b7ee-d789-0748-cd02dcfd8ca6"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Weergavenaam met de voornaam uit het bidprentje (Theodorus Henricus Buskes); de kranten schrijven Th. Buskes. Koppeling met het bidprentje waarschijnlijk, niet letterlijk bewezen (besluit Dave 29-12-2026). Levensdata en functies staan in club.txt."
   }
  }
 }

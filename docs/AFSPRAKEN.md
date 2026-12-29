@@ -179,6 +179,11 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - Is een verschil beoordeeld, dan komt de uitkomst als `beoordeling` bij die bron. Het verschil
   geldt dan niet meer als open punt.
 
+### Weergavenaam
+- Is de volledige naam van een persoon bekend, dan is de weergavenaam de (eerste) voornaam met de achternaam, niet voorletters of
+  alleen de achternaam; de oude vorm komt in `schrijfwijzen`, het ID blijft gelijk (besluit Dave 29-12-2026). Voetbalnamen als
+  Luizinho blijven.
+
 ### Bronvermelding
 - Houd bronvermeldingen schoon: geen naam van Dave en geen bestandsnamen. Noem de krant met de
   datum, bijvoorbeeld "Venlosche Courant 1954-09-06". Knipsels van Dave komen meestal uit het
