@@ -121,6 +121,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // oude links naar samengevoegde personen sturen door naar het huidige ID (data.json → id_samengevoegd), zonder reden en zonder extra geschiedenisstap
+  {const Z=Object.entries(DD.id_samengevoegd||{});ok(Z.length>0,'data heeft samengevoegde ID\'s');const alle=[...DD.players,...(DD.staff||[])];
+   for(const [oud,z] of Z){await go(nw,'#/');const h0=nw.history.length;await go(nw,'#/speler/'+oud);const naam=(alle.find(x=>x.id===z.id)||{}).n;
+     ok(nw.location.hash==='#/speler/'+z.id&&naam&&txt(nw,'#main h1').includes(naam.replace(/\s+/g,' ').trim())&&!txt(nw,'#main').includes(z.reden)&&nw.history.length===h0+1,'oud ID '+oud+' → '+z.id)}
+   const L=loadNew('#/speler/'+Z[0][0],'de');await sleep(1500);ok(L.w.location.hash==='#/speler/'+Z[0][1].id&&!/Nicht gefunden|nicht gefunden/.test(txt(L.w,'#main')),'de: oud ID '+Z[0][0]+' direct geopend → '+Z[0][1].id)}
   // overleden zonder sterfdatum: ovl (110+, besluit Dave 29-12-2026) en dd "" (bron: overleden, datum onbekend): kruisje overal, geen leeftijd
   {const O=[...DD.players,...(DD.staff||[]).filter(x=>x.id)].filter(x=>x.ovl&&x.id);ok(O.length>0,'data heeft personen met ovl');const L0=DD.players.filter(x=>x.dd===''&&x.id);
    for(const x of [...O.slice(0,3),...L0.slice(0,2)])for(const [l,zin] of [['nl','Overleden, datum onbekend'],['de','Gestorben, Datum unbekannt'],['en','Died, date unknown']]){

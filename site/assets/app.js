@@ -76,7 +76,9 @@ const doodS=x=>!!x&&(!!x.dd||!!x.dj||!!x.ovl);
 const isOverleden=id=>{const x=PERS[id];return !!x&&(doodP(x.p)||(x.st||[]).some(doodS))};
 const plink=p=>`<a href="${U.person(p.id)}">${esc(p.n)}</a>${doodP(p)||isOverleden(p.id)?CR:''}`;
 /* persoon op ID (speler, trainer of clubmens); onbekende ID: alleen de naam */
-const idlink=(id,naam)=>{const x=PERS[id];const n=naam||(x&&x.n)||id;if(!x)return esc(n);const dead=isOverleden(id);return `<a href="${U.person(id)}">${esc(n)}</a>${dead?CR:''}`};
+/* samengevoegde personen: oud persoons-ID → huidig ID (data.json → id_samengevoegd[oud].id; reden wordt niet getoond) */
+const nieuwId=id=>{const z=id&&!PERS[id]&&(D.id_samengevoegd||{})[id];return z&&z.id&&PERS[z.id]?z.id:id};
+const idlink=(id,naam)=>{id=nieuwId(id);const x=PERS[id];const n=naam||(x&&x.n)||id;if(!x)return esc(n);const dead=isOverleden(id);return `<a href="${U.person(id)}">${esc(n)}</a>${dead?CR:''}`};
 const mlink=(m,t)=>`<a href="${U.match(m)}">${esc(t??m.n)}</a>`;
 const tlink=n=>TID[n]?idlink(TID[n],n):esc(n);
 const slink=x=>`<a href="${U.person(x.id)}">${esc(x.n)}</a>${doodS(x)||isOverleden(x.id)?CR:''}`;
@@ -1272,7 +1274,10 @@ function route(){
   const raw=location.hash||'#/';
   if(BIJ_UP&&!/^#\/(bijdragen|contact)/.test(raw)){if(!confirm($t("Je upload loopt nog. Als je deze pagina verlaat, wordt de upload afgebroken. Toch verlaten?"))){history.replaceState(null,'','#/bijdragen');return}bijAnnuleer()}
   if(!raw.startsWith('#/')){const n=oldToNew(raw);if(n){location.replace(n);return}}
-  const parts=raw.slice(2).split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});const [v,a,b]=parts;
+  const parts=raw.slice(2).split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});
+  /* oude link naar een samengevoegde persoon: adres vervangen (geen extra stap in de geschiedenis, terugknop blijft werken), rest van het pad behouden */
+  if(parts[0]==='speler'&&parts[1]&&nieuwId(parts[1])!==parts[1]){parts[1]=nieuwId(parts[1]);history.replaceState(history.state,'','#/'+parts.map(encodeURIComponent).join('/'))}
+  const [v,a,b]=parts;
   let html;
   switch(v||''){
     case '':html=pHome();break;

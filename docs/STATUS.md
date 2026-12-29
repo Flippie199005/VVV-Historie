@@ -2812,8 +2812,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
 - **C/D – oud ID `buskes` (29-12-2026):** er is geen voorziening die een oude persoonslink (`buskes`) doorstuurt naar het nieuwe ID
   (`th-buskes`). Voorstel: een lijst met samengevoegde ID's in data.json die de site gebruikt om door te sturen.
-- **D – vertaling (29-12-2026):** "technische commissie" en "lid van verdienste" (Jan Tilmans, clubmens) staan nog niet in `de.js`/`en.js`.
-  Pas als een bron jaartallen geeft, zet B ze als functie in `club.txt`.
 - ~~**C – deel bij een selectieregel zonder duel (29-12-2026):** René Pijnenburg (`rene-pijnenburg`, 1954-55) hoort volgens Dave bij het
   KNVB-deel najaar 1954. Graag een veld `deel` in de selectieregel van `stats.json` (de pagina van D leest dat al), en een veld in
   `selectie_extra.json` om het deel op te geven; B vult dat daarna in (nu staat het alleen in de notitie).~~ (gedaan door C, 29-12-2026: veld `deel` in `selectie_extra.json` en in de selectieregel van `stats.json`; bij Pijnenburg door C ingevuld)
@@ -3333,8 +3331,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – oude links (29-12-2026):** een link naar een persoons-ID uit `data.json` `id_samengevoegd` (bijv. `#/speler/buskes`) graag
-  doorsturen naar `id_samengevoegd[oud].id` (nu 7, o.a. buskes → th-buskes, nass → gijs-nass). `reden` is niet bedoeld om te tonen.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
@@ -3423,6 +3419,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Oude links naar samengevoegde personen (29-12-2026, punt van C): `#/speler/<oud>` wordt met `history.replaceState` vervangen door het ID uit
+  `data.json` → `id_samengevoegd[oud].id` (rest van het pad blijft; geen extra stap, de terugknop gaat naar de vorige pagina); `idlink` volgt
+  hetzelfde (`nieuwId`). `reden` wordt niet getoond. Andere routes met een persoons-ID zijn er niet (de oude routes speler/trainer/persoon gaan
+  via een volgnummer naar het huidige ID). Vertalingen (punt van B): technische commissie (technische Kommission / technical committee), lid van
+  verdienste (verdientes Mitglied / member of merit). Test: elk oud ID uit de data komt op de goede pagina uit. BUILD 2026-12-29-9.
 - Overleden zonder sterfdatum, `ovl` (29-12-2026, besluit Dave, punt van C): één gedeelde regel `isOverleden(id)` (met `doodP` voor spelers en
   `doodS` voor clubmensen) in `app.js` voor het kruisje in plink, idlink, slink, selectiekaarten (ook per seizoensdeel), lijsten, zoeken en de
   titel; personenpagina "Overleden, datum onbekend" / "Gestorben, Datum unbekannt" / "Died, date unknown"; jarigen tonen geen leeftijd als
