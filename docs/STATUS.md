@@ -3419,6 +3419,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Spelers zonder bekend duel op de spelerslijst (29-12-2026, besluit Dave): de `zonder_duel`-spelers uit data.json staan op #/personen met een
+  streepje in de duel- en doelpuntkolommen en "(geen duel bekend)" bij de naam (DE/EN). De periode komt uit de seizoenen waarin ze in
+  `stats.json` → `seizoenen[s].selectie` staan, het tijdperk uit dat seizoen of het `deel` (Pijnenburg: KNVB-najaar = amateur). Bij sorteren op
+  aantallen staan ze in beide richtingen onderaan. De filters positie, periode en tijdperk nemen ze mee, en de aantallen in de keuzelijsten
+  rekenen met dezelfde regels. Inleiding en uitleg aangepast in drie talen. Ranglijsten en tellingen elders zijn ongewijzigd; voor C ontbrak
+  niets. BUILD 2026-12-29-10.
 - Oude links naar samengevoegde personen (29-12-2026, punt van C): `#/speler/<oud>` wordt met `history.replaceState` vervangen door het ID uit
   `data.json` → `id_samengevoegd[oud].id` (rest van het pad blijft; geen extra stap, de terugknop gaat naar de vorige pagina); `idlink` volgt
   hetzelfde (`nieuwId`). `reden` wordt niet getoond. Andere routes met een persoons-ID zijn er niet (de oude routes speler/trainer/persoon gaan

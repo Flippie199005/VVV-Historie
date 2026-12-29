@@ -121,6 +121,23 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // spelers zonder bekend duel op de spelerslijst (besluit Dave 29-12-2026): streepje, "geen duel bekend", onderaan bij sorteren op aantallen, filters
+  {const Z=DD.players.filter(x=>x.zonder_duel&&x.id&&!ST.spelers[x.id]);ok(Z.length>0,'data heeft spelers zonder duel');
+   const zsz=id=>Object.entries(ST.seizoenen).map(([sn,z])=>{const q=(z.selectie||[]).find(q=>q.id===id&&q.zonder_duel);if(!q)return null;const dl=q.deel&&(z.delen||[]).find(d=>d.deel===q.deel);return [sn,dl?dl.tijdperk:(z.betaald?'B':'A')]}).filter(Boolean);
+   const sel=async(k,v)=>{const e=nw.document.getElementById('pf-'+k);e.value=v;e.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(10)};
+   const zoek=async v=>{const q=nw.document.querySelector('#pf input[type=search]');q.value=v;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10)};
+   const rows=()=>[...nw.document.querySelectorAll('#pf-res tbody tr')];const isZ=tr=>Z.some(x=>tr.getAttribute('data-href')==='#/speler/'+x.id);
+   await go(nw,'#/personen');for(const x of Z){await zoek(x.n);const tr=rows().find(t=>t.getAttribute('data-href')==='#/speler/'+x.id);const ss=zsz(x.id).map(y=>+y[0].slice(0,4));
+     ok(tr&&/geen duel bekend/.test(tr.textContent)&&tr.querySelectorAll('td.n')[0].textContent.trim()==='–'&&tr.querySelectorAll('td.n')[1].textContent.trim()==='–'&&(!ss.length||tr.lastElementChild.textContent.includes(String(Math.min(...ss)))),'spelerslijst: '+x.id+' met streepje, "geen duel bekend" en periode')}
+   await zoek('');
+   const more=async()=>{const b=nw.document.querySelector('#pf-res [data-more]');if(b){b.click();await sleep(20)}};
+   for(const k of ['apps','g']){for(let i=0;i<2;i++){nw.document.querySelector(`#pf-res [data-sort="${k}"]`).click();await sleep(20);await more();const R=rows();const f=R.findIndex(isZ);ok(f>0&&R.slice(f).every(isZ),'sorteren op '+k+' ('+(i?'tweede':'eerste')+' richting): spelers zonder duel onderaan')}}
+   for(const [v,t] of [['a','A'],['b','B']]){await sel('tp',v);await more();const R=rows(),opt=[...nw.document.querySelectorAll('#pf-tp option')].find(o=>o.value===v),n=+(txt(nw,'#pf-res .summary').replace(/\D/g,''));
+     const verw=Z.filter(x=>zsz(x.id).some(y=>y[1]===t)).map(x=>x.id),zicht=R.filter(isZ).map(tr=>tr.getAttribute('data-href').split('/').pop());
+     ok(verw.every(id=>zicht.includes(id))&&zicht.every(id=>verw.includes(id)),'tijdperk '+v+': de juiste spelers zonder duel');ok(opt&&opt.textContent.includes('('+n+')')&&R.length===n,'tijdperk '+v+': aantal in de keuzelijst klopt met de lijst')}
+   await sel('tp','');const P1=Z.find(x=>x.pos);if(P1){await sel('pos',P1.pos);await more();ok(rows().some(tr=>tr.getAttribute('data-href')==='#/speler/'+P1.id),'positiefilter neemt '+P1.id+' mee');await sel('pos','')}
+   const PE=Z.find(x=>zsz(x.id).length);if(PE){const d=Math.floor(+zsz(PE.id)[0][0].slice(0,4)/10)*10;await sel('dec',String(d));await more();ok(rows().some(tr=>tr.getAttribute('data-href')==='#/speler/'+PE.id),'periodefilter jaren '+d+' neemt '+PE.id+' mee');await sel('dec','')}
+   }
   // oude links naar samengevoegde personen sturen door naar het huidige ID (data.json → id_samengevoegd), zonder reden en zonder extra geschiedenisstap
   {const Z=Object.entries(DD.id_samengevoegd||{});ok(Z.length>0,'data heeft samengevoegde ID\'s');const alle=[...DD.players,...(DD.staff||[])];
    for(const [oud,z] of Z){await go(nw,'#/');const h0=nw.history.length;await go(nw,'#/speler/'+oud);const naam=(alle.find(x=>x.id===z.id)||{}).n;
