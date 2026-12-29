@@ -8,6 +8,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Buskes en Drost (29-12-2026, door B):** Th. Buskes ook erevoorzitter (genoemd september 1948, seizoen 1948-1949), Jac. Drost als
+  2e penningmeester (juni 1914).
 - **Bestuur 1914 en Th. Buskes (29-12-2026, besluit Dave, ingevoerd door B in opdracht):** `club.txt`, artikelen zelf gelezen
   (Nieuwe Venlosche Courant 16-5-1914, Limburger Koerier 13-6-1914). Theo Spreuwenberg (penningmeester, gekozen mei 1914; * 22-3-1890
   Venlo, † 5-2-1956 Venlo, geboorte- en overlijdensakte) en Th. Buskes (1e secretaris mei 1914, voorzitter genoemd februari 1928;
@@ -1368,6 +1370,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Afronding Spreeuwenberg (29-12-2026):** A. Schmitz en J. Deltrap staan nu in de opstellingen waar de kranten ze noemen (Schmitz:
+  24-9-1922 en 29-4-1923; Deltrap ook 2-10-1921 en 22-6-1924): A. Schmitz 2 officiële duels, J. Deltrap 3 (plus de Zilveren Bal-finale
+  1924). `schrijfwijzen` (alleen zoeken, vormen uit de notities): Grothausen ("J. Grothausen"), Ramaekers, Mansvelders, Lamberights
+  ("J. Lamberights"), Grosveld ("Grosfeld", "Grosfeldt"). Bestandsnaam van het bidprentje uit de notitie van `grothausen` gehaald.
+  RFC–VVV 10-5-1925 blijft `V` tot Dave beslist.
+  - **Test faalt (D):** `test_claude.js` "zonder duel: selectiekaart rene-pijnenburg"; de data klopt (`stats.json`: `zonder_duel` met bron
+    in de selectie 1954-1955). Zie *Klaar voor andere chat* (D).
 - **Ben Spreuwenberg, wedstrijden (29-12-2026, opdracht Spreeuwenberg):** alle artikelen zelf gelezen in Delpher; speeldatum uit de krant
   of afgeleid (staat in `datum_notitie`). `amateur/wedstrijden.json`:
   - Nieuw, officieel: VVV–Eindhoven 2 4-0 (28-9-1924, NVC), VVV–Roodborstjes 4-0 (23-11-1924, NVC), VVV–RFC Roermond 1-1 (19-4-1925,
@@ -2693,8 +2702,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   "Spreeuwenberg" te vinden zijn, Beb Bakhuijs ook op "Bakhuys". De zoekfunctie (`pZoeken`) kijkt alleen naar `n` en `bijn`. Voorstel:
   een veld voor andere schrijfwijzen in `personen_extra.json` (bijvoorbeeld `ook`: ["Spreeuwenberg"]) dat C doorgeeft en D meezoekt;
   niet als bijnaam tonen. B vult het veld daarna.~~ (C-deel gedaan door C, 29-12-2026: veld `sw` uit `personen_extra.json` → `schrijfwijzen`; het zoeken is voor D, zie C *Klaar voor andere chat*)
-- **D – vertaling functienamen (29-12-2026):** "erevoorzitter" en "2e penningmeester" (bestuur VVV 1914 en 1948) zijn nog niet vertaald in
-  `de.js`/`en.js`. Na toevoegen zet B Buskes als erevoorzitter (1948-1949) en Jac. Drost als 2e penningmeester in `club.txt`.
+- ~~**D – vertaling functienamen (29-12-2026):** "erevoorzitter" en "2e penningmeester" (bestuur VVV 1914 en 1948) zijn nog niet vertaald in
+  `de.js`/`en.js`. Na toevoegen zet B Buskes als erevoorzitter (1948-1949) en Jac. Drost als 2e penningmeester in `club.txt`.~~ (gedaan door D, 5d8e002; ingevuld door B)
+- **D – selectiekaart in seizoen 1954-1955 (29-12-2026):** `test_claude.js` faalt op "zonder duel: selectiekaart rene-pijnenburg". De test neemt
+  nu de eerste `zonder_duel`-speler, René Pijnenburg; `stats.json` heeft hem met `zonder_duel` en bron in de selectie van 1954-1955, maar
+  de seizoenspagina toont geen kaart "volgens een bron" (seizoen met delen?). Graag in de weergave of de test oplossen.
 - ~~**E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
   koppeling omgezet van `jan-holthuysen` naar `jeu-holthuijsen`, anders faalt `build_beelden.py` omdat `jan-holthuysen` geen duels meer heeft.
   Graag bij het bijschrift vermelden dat het archiefbijschrift "Jan" zegt. b1530 (Th.) en b1527 horen bij Thei: `holthuysen`, nu met
