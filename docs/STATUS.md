@@ -1343,6 +1343,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Boy Joosten (`joosten`): `dd` 1994-11-15 op opgave van Dave (29-12-2026), bron "opgave beheerder, bron nog te bevestigen".
+  - **Open:** bron voor de overlijdensdatum (Dave is erom gevraagd). Open Archieven kon ik niet doorzoeken (zoekpagina werkt alleen met
+    JavaScript, de API is niet bereikbaar); een bidprentje is dus niet gevonden en ook niet uitgesloten.
 - Rütt van der Horst (`v-d-horst`, besluit Dave 29-12-2026): `dj` "1976-05", `dp` Amsterdam, bron en `ds` Het Parool 20-5-1976
   (Burgerlijke stand Amsterdam, nagelezen: onder Overleden "Rudolf van der Horst, m."). Koppeling aannemelijk, niet bewezen.
   - **Open: overlijdensakte nakijken** (Stadsarchief Amsterdam, archief 5009, akten 1976 openbaar vanaf 2027): geboren 25-1-1916
