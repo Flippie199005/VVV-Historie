@@ -2874,37 +2874,6 @@
    "een_bron": true,
    "notitie": "Opstelling van 16-1-1930: W. Vijgenboom; in 1953 staat \"Wim Vijgenboom\" in het oud-elftal van VVV. Er is één Wim Vijgenboom van passende leeftijd in Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
-  "j-drost": {
-   "schrijfwijzen": [
-    "J. Drost"
-   ],
-   "naam": "Jacob Drost",
-   "fn": "Jacob Simon Maria Drost",
-   "b": "1891-03-17",
-   "gp": "Venlo",
-   "dd": "1935-12-11",
-   "dp": "Venlo",
-   "ds": "Overlijdensakte Venlo 1935",
-   "bronnen": [
-    {
-     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
-     "url": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
-    },
-    {
-     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
-     "url": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
-    },
-    {
-     "naam": "Nieuwe Venlosche Courant 15-11-1913",
-     "datum": "1913-11-15",
-     "delpher": "MMGAVL01:000032548:mpeg21:a0044",
-     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032548:mpeg21:a0044",
-     "notitie": "gescande tekst (OCR) gelezen; aangekondigde opstelling VVV: \"J. Drost\""
-    }
-   ],
-   "een_bron": true,
-   "notitie": "In Venlo zijn drie J. Drosts van passende leeftijd geboren; twee stierven als kind. Over blijft Jacob Simon Maria, in een krantenbericht van 1935 \"Jac.\" en \"Jacques\" genoemd; dat bericht noemt VVV niet. Niet gekoppeld aan de 2e penningmeester Jac. Drost van 1914. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
-  },
   "laumen": {
    "schrijfwijzen": [
     "H. Laumen"
@@ -3158,6 +3127,45 @@
     }
    ],
    "notitie": "Bij VVV speelden twee broers Vullinghs, Frans (F.) en Alphons (A.). Bij deze duels geeft de krant geen voorletter: niet vast te stellen wie van de twee het was (besluit Dave 29-12-2026)."
+  },
+  "jac-drost": {
+   "schrijfwijzen": [
+    "J. Drost",
+    "Jacob Drost"
+   ],
+   "naam": "Jac. Drost",
+   "fn": "Jacob Simon Maria Drost",
+   "b": "1891-03-17",
+   "gp": "Venlo",
+   "dd": "1935-12-11",
+   "dp": "Venlo",
+   "ds": "Overlijdensakte Venlo 1935",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 15-11-1913",
+     "datum": "1913-11-15",
+     "delpher": "MMGAVL01:000032548:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032548:mpeg21:a0044",
+     "notitie": "gescande tekst (OCR) gelezen; aangekondigde opstelling van een VVV-combinatie (2e klasse): \"J. Drost\""
+    },
+    {
+     "naam": "Limburger Koerier 13-6-1914",
+     "datum": "1914-06-13",
+     "delpher": "MMKB23:001176168:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001176168:mpeg21:a00040",
+     "notitie": "bestuur van VVV: \"Jac. Drost\", 2e penningmeester"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In Venlo zijn drie J. Drosts van passende leeftijd geboren; twee stierven als kind. Over blijft Jacob Simon Maria, in een krantenbericht van 1935 \"Jac.\" en \"Jacques\" genoemd; dat bericht noemt VVV niet. Speler en 2e penningmeester van 1914 zijn waarschijnlijk dezelfde man (besluit Dave 29-12-2026): naam en periode passen, maar geen bron noemt speler en penningmeester samen. Weergavenaam Jac. uit het bestuursbericht van VVV (Limburger Koerier 13-6-1914). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   }
  }
 }

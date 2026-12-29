@@ -14412,50 +14412,6 @@
     }
    ]
   },
-  "j-drost": {
-   "b": [
-    {
-     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
-    },
-    {
-     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
-    }
-   ],
-   "gp": [
-    {
-     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
-    },
-    {
-     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
-    }
-   ],
-   "fn": [
-    {
-     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
-    },
-    {
-     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
-    }
-   ],
-   "dd": [
-    {
-     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
-    }
-   ],
-   "dp": [
-    {
-     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
-     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
-    }
-   ]
-  },
   "laumen": {
    "b": [
     {
@@ -14553,6 +14509,50 @@
     {
      "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
      "link": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    }
+   ]
+  },
+  "jac-drost": {
+   "b": [
+    {
+     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    }
+   ],
+   "fn": [
+    {
+     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
     }
    ]
   }

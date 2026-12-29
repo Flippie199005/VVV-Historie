@@ -5475,7 +5475,7 @@
    "spelers": [
     "H. Paes",
     "Faessen",
-    "J. Drost",
+    "Jac. Drost",
     "Berendsen",
     "Soetekouw",
     "L. Kersten",
@@ -6015,6 +6015,62 @@
    ],
    "spelers_notitie": "Volledige opstelling volgens de Nieuwe Venlosche Courant: Van Dijck; L. v. Gasselt, M. v. Gasselt; Ebus, Vullinghs, Berendse; Soetekouw, Faessen, Breuers, Dielen, Paes.",
    "note": "Eerste ontmoeting ooit met 't Zesde (de Bredase onderofficieren), aan De Kraal. In het laatste kwartier kreeg VVV een strafschop (een Bredase back hield de bal op de lijn met de handen vast), die werd gemist. Eerste punt van VVV in de 1e klasse. Leo van Gasselt en Paes waren de besten op het veld."
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-03-22",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond",
+   "plaats": "Helmond",
+   "gf": 2,
+   "ga": 1,
+   "spelers": [
+    "v. Dijck",
+    "Berendsen",
+    "Mulders",
+    "Ebus",
+    "J. Ariaens",
+    "Soetekouw",
+    "Faessen",
+    "Breuers",
+    "Vink",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "\"Kees\" (achter; alleen deze bijnaam in de krant)"
+    ]
+   },
+   "spelers_notitie": "Opstelling volgens het verslag (NVC 24-3-1914): Van Dijck; \"Kees\", Berendse; Mulders, J. Ebus, J. Ariaens; Soetekouw, Faessen, Breuers, Vink, Dielen. \"Kees\" is alleen met die bijnaam genoemd en staat onder genoemd.",
+   "note": "Oefenduel. VVV speelde met een gemengd elftal van eerste- en tweede-elftalspelers tegen het complete eerste elftal van Helmond en won verdiend; de doelman van Helmond voorkwam een grotere nederlaag. De doelpuntenmakers staan niet in de krant.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-21",
+     "rubriek": "Sport en Spel. Voetbal (aankondiging: V.V.V.-combinatie naar Helmond)",
+     "delpher": "MMGAVL01:000007710:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007710:mpeg21:a0010",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-24",
+     "rubriek": "Helmond I — V.V.V. comb. 1—2 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000007719:mpeg21:a0031",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007719:mpeg21:a0031",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1913-1914",

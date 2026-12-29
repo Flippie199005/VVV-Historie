@@ -1370,6 +1370,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Drost samengevoegd, Helmond 1914 ingevoerd (29-12-2026, besluiten Dave):**
+  - Speler J. Drost en clubmens Jac. Drost (2e penningmeester juni 1914) zijn één persoon: `jac-drost`, weergavenaam "Jac. Drost"
+    (roepnaam uit het VVV-bestuursbericht, Limburger Koerier 13-6-1914), fn Jacob Simon Maria, 1891–1935. De speler heet in `wedstrijden.json`
+    nu "Jac. Drost"; personen_extra- en persoonsbronnen-record verhuisd van `j-drost` naar `jac-drost`; `j-drost` → `jac-drost` in
+    `personen_samengevoegd.json` (regel in `personen_ids.tsv` ongewijzigd). Notities in personen_extra en club.txt: waarschijnlijk dezelfde
+    man, geen bron noemt speler en penningmeester samen. Geen beeld verwees naar `j-drost`. Het gebroken been uit de beginjaren niet gekoppeld.
+  - Helmond–VVV-combinatie 1-2 (22-3-1914, `V`, telt niet mee) ingevoerd: gemengd elftal van eerste- en tweede-elftalspelers (NVC 21-3 en
+    24-3-1914). Opstelling zoals de krant: v. Dijck; "Kees" (onder genoemd), Berendsen; Mulders, Ebus, J. Ariaens; Soetekouw, Faessen,
+    Breuers, Vink, Dielen. Makers en ruststand staan niet in de krant. Nieuwe ID's `mulders` en `j-ariaens`.
+  - Officiële totalen: alleen de verhuizing van Drost (1 duel van `j-drost` naar `jac-drost`); alle anderen gelijk.
 - **Vullinghs gesplitst en Buskes samengevoegd (29-12-2026, besluiten Dave):**
   - Nieuwe spelers Frans Vullinghs (`f-vullinghs`, Francis Joannes Leonard, Sevenum 7-12-1890 – Amsterdam 21-1-1946) en Alphons
     Vullinghs (`a-vullinghs`, Alphons Hendrik Hubert, Sevenum 10-11-1892 – Horst 24-11-1969). De akten en het bidprentje zijn zelf
