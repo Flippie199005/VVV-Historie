@@ -34695,9 +34695,10 @@
    ],
    "spelers": [
     "Gijs Nass",
-    "Kliphuis"
+    "Kliphuis",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Kliphuis (in de krant \"Kliphuys\") speelde ook mee: opgave beheerder, krant nog te bevestigen. Opstelling onvolledig: 2 van de 11 spelers bekend. De maker van de 0-2 is onbekend. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Kliphuis (in de krant \"Kliphuys\") en Holthuysen (\"HoltHuyzen\") speelden ook mee, ruststand 0-3 en de 1-3 door Teuws van SVB: opgave beheerder uit het verslag, krant nog te bevestigen. Volgens die opgave stond Holthuysen dit duel op doel; in de andere verslagen van 1943-1949 is hij steeds back. Opstelling onvolledig: 3 van de 11 spelers bekend. De makers van de 0-2 en de 2-3 zijn onbekend.",
    "ev": [
     {
      "v": 1,
@@ -34711,14 +34712,40 @@
      "v": 1,
      "s": [
       0,
+      2
+     ],
+     "notitie": "maker niet bekend"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
       3
      ],
      "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Teuws",
+     "notitie": "Teuws van SVB (opgave beheerder, krant nog te bevestigen)"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "notitie": "maker niet bekend"
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "KNVB-beker 1943, voorcompetitie ('Benauwde V.V.V.-overwinning'). De eindstand is afgeleid uit de stand in de groep en het verslag."
+   "note": "KNVB-beker 1943, voorcompetitie ('Benauwde V.V.V.-overwinning'). De eindstand is afgeleid uit de stand in de groep en het verslag.",
+   "ht": "0-3"
   },
   {
    "seizoen": "1942-1943",

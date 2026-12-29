@@ -1333,6 +1333,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- SVB–VVV 2-3, 4-4-1943 (29-12-2026, opgave Dave uit het verslag, krant nog te bevestigen):
+  - Ruststand 0-3. Het volledige scoreverloop staat erin; Teuws van SVB maakte de 1-3 (niet gekoppeld). De makers van de 0-2 en de 2-3
+    zijn onbekend.
+  - Holthuysen staat er nu als speler bij. Volgens de opgave stond hij op doel, maar elders is hij back, dus geen positie K.
+    Opstelling 3 van 11.
+- Onderzoek Holthuysen 1943-1950 (niets gewijzigd, **wacht op Dave**):
+  - 10 duels hebben hem alleen in `genoemd`: 6 officieel, 4 vriendschappelijk. Daarnaast noemt de tekst hem in 3 duels die op de site
+    staan (19-1-1947, 12-9-1948 met de 5-0 van voetbalarchieven.nl, 29-4-1945 V).
+  - Voorletter in die jaren alleen "M.". "Jan" staat alleen in het fotobijschrift van 2-10-1949. Wikipedia 1949/50 kent alleen Jeu
+    Holthuijsen (geb. 8-1-1918).
+  - Twee Holthuysens in één opstelling komen alleen voor in 1940-1941 (M., Th./T., F., H., J.).
+  - Advies: de Holthuysen van 1943-1950 en Jan Holthuysen zijn Jeu Holthuijsen. De 54 duels van 1937-1939 onder `holthuysen` liever
+    niet zonder bron meenemen.
 - Lamberichts, Holthuysen en Kliphuis (29-12-2026, opgave Dave):
   - `lamberights` heet nu J. Lamberichts (ID ongewijzigd), positie K (`pos_fix.txt`). Hij staat als eerste in beide opstellingen,
     24-1-1943 en 14-3-1943.
