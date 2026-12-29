@@ -1333,6 +1333,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Wikipedia 1948/49-1953/54 ingevoerd (besluit Dave 29-12-2026, "voer in uit wiki, als wij al uitslag hebben check welke bron"):
+  - 39 ontbrekende duels ingevoerd als oefenduel (c V, één bron: de Wikipedia-seizoenspagina, `een_bron`), met de bestaande
+    clubnamen. Zilveren Bal Sparta 22-8-1948 (3-3, strafschoppen 1-2) en Heracles 17-8-1952 (1-1, strafschoppen 0-3) als
+    toernooiduel met duur 60. Geen plaats ingevuld, want Wikipedia geeft die niet.
+  - De vier duels die binnen drie dagen van een ander duel vallen: Wikipedia noemt dat andere duel steeds apart, dus het zijn
+    verschillende duels.
+  - Vijf duels die `uitslag ontbreekt` hadden, kregen de uitslag van Wikipedia:
+    - VVV–Bleijerheide 2-4 (5-9-1948), Irene–VVV 2-2 (17-6-1950), VVV–Irene 1-2 (20-8-1950), Vitesse–VVV 2-3 (3-6-1951) en
+      VVV–Fortuna Düsseldorf 3-1 (25-5-1952).
+    - De aangekondigde opstelling telt nu als gespeeld (besluit 16-12-2026). Onduidelijke namen staan in `genoemd`: Holthuysen,
+      Heger, Deckers, H. Deckers, Dekkers, Verberk en Gubbels. Brinkman is Hay Brinkman, Tilmans is Sef Tilmans.
+  - Afwijkingen van Wikipedia in de notitie, niet gewijzigd: Eindhoven–VVV 28-8-1949 (2-1), VVV–DHC 29-4-1951 (3-3) en
+    Hoensbroek 7-5-1949.
+  - Controle: 44 duels erbij in `data.json`, geen dubbele. Officiële duels, seizoensblokken, records, ranglijsten en de officiële
+    amateurtotalen van alle spelers zijn ongewijzigd.
 - Helmondia–VVV 1-3, 4-1-1948 (29-12-2026, krantenknipsel 5-1-1948, titel nog te bevestigen, als bron erbij):
   - Scoreverloop compleet: 0-1 Van den Berg, 1-1 Verschuren 15', 1-2 Carlier 25', rust 1-2, 1-3 Nass. De minuut van de 1-3 is leeg:
     het ene verslag zegt 70', het andere 65'.
@@ -2400,6 +2415,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C – `build_data.py` amateurblok (r. ~1362, 29-12-2026):** het veld `pen` (strafschoppenserie) uit de brondata gaat nog niet
+  mee naar `data.json`. Zilveren Bal Sparta 22-8-1948 (`pen` [1, 2]) en Heracles 17-8-1952 ([0, 3]) hebben het in de brondata; de
+  notitie noemt de serie wel. Graag `pen` toevoegen aan de velden die het amateurblok overneemt.
+- **A – `clubs_meta.txt` (29-12-2026):** door B aangevuld met drie nieuwe tegenstanders, volgens de afspraak "land ten tijde van
+  de duels": Borussia Dortmund, Westfalia Herne en Rhenania (Kempen), allemaal West-Duitsland (alle duels in 1951-1953). Graag controleren.
 - ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de

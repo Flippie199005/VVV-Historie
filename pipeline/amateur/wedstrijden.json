@@ -40210,11 +40210,38 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Brinkman; Holthuysen, Schreurs; Sampers, Leen Deckers, Joosten; B. Carlier, Verbruggen, M. Lommen, Gijs Nass, M. Sijbers. Of Gijs Nass speelde is onbekend.",
-   "status": "uitslag ontbreekt",
-   "note": "Laatste oefenwedstrijd voor de competitie 1948-49, aangekondigd. Geen verslag of uitslag gevonden."
+   "spelers_notitie": "Alleen aangekondigd: Brinkman; Holthuysen, Schreurs; Sampers, Leen Deckers, Joosten; B. Carlier, Verbruggen, M. Lommen, Gijs Nass, M. Sijbers. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "status": "één bron",
+   "note": "Laatste oefenwedstrijd voor de competitie 1948-49, aangekondigd. Uitslag uit Wikipedia (seizoenspagina); geen verslag gevonden.",
+   "gf": 2,
+   "ga": 4,
+   "een_bron": true,
+   "spelers": [
+    "Hay Brinkman",
+    "Schreurs",
+    "Sampers",
+    "Leen Deckers",
+    "Joosten",
+    "Carlier",
+    "Nol Verbruggen",
+    "Jeu Lommen",
+    "Gijs Nass",
+    "Jeu Sijbers"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1948-1949",
@@ -41700,7 +41727,8 @@
      ],
      "p": "Gijs Nass"
     }
-   ]
+   ],
+   "note": "Wikipedia (VVV in het seizoen 1948/49) geeft als datum 7-5-1949 (zaterdag); wij houden 8-5-1949 (zondag) aan, de uitslag is gelijk."
   },
   {
    "seizoen": "1948-1949",
@@ -41962,7 +41990,7 @@
    "spelers_notitie": "Gijs Nass volgens de krant: Zilveren Bal, tweede ronde. Nass in een aanval met Carlier en Backus. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd (Bart Carlier).",
    "status": "één bron",
    "een_bron": true,
-   "note": "Zilveren Bal 1949, tweede ronde. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026).",
+   "note": "Zilveren Bal 1949, tweede ronde. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026). Wikipedia (VVV in het seizoen 1949/50) geeft 2-1 voor Eindhoven; wij volgen De Maasbode van 29-8-1949 (2-0).",
    "duur": 60
   },
   {
@@ -43544,11 +43572,38 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Brinkman; Lommen, Schreurs; Klaassen, W. Heger, Nass; Sijbers, Deckers, Van Rhee, Verbruggen, Carlier. Of Gijs Nass speelde is onbekend.",
-   "status": "uitslag ontbreekt",
-   "note": "Zaterdagavond op het terrein aan de Watertoren in Tegelen, aangekondigd. Geen verslag of uitslag gevonden."
+   "spelers_notitie": "Alleen aangekondigd: Brinkman; Lommen, Schreurs; Klaassen, W. Heger, Nass; Sijbers, Deckers, Van Rhee, Verbruggen, Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "status": "één bron",
+   "note": "Zaterdagavond op het terrein aan de Watertoren in Tegelen, aangekondigd. Uitslag uit Wikipedia (seizoenspagina); geen verslag gevonden.",
+   "gf": 2,
+   "ga": 2,
+   "een_bron": true,
+   "spelers": [
+    "Hay Brinkman",
+    "Jeu Lommen",
+    "Schreurs",
+    "Jan Klaassens",
+    "Willy Heger",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Nol Verbruggen",
+    "Carlier"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Deckers"
+    ]
+   }
   },
   {
    "seizoen": "1950-1951",
@@ -43600,11 +43655,38 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Brinkman; Schreurs, Lommen; Joosten, Heger, Nass; Carlier, Klaassens, Van Rhee, Backus, H. Deckers. Of Gijs Nass speelde is onbekend.",
-   "status": "uitslag ontbreekt",
-   "note": "Aangekondigd aan De Kraal. Geen verslag of uitslag gevonden."
+   "spelers_notitie": "Alleen aangekondigd: Brinkman; Schreurs, Lommen; Joosten, Heger, Nass; Carlier, Klaassens, Van Rhee, Backus, H. Deckers. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "status": "één bron",
+   "note": "Aangekondigd aan De Kraal. Uitslag uit Wikipedia (seizoenspagina); geen verslag gevonden.",
+   "gf": 1,
+   "ga": 2,
+   "een_bron": true,
+   "spelers": [
+    "Hay Brinkman",
+    "Schreurs",
+    "Jeu Lommen",
+    "Joosten",
+    "Gijs Nass",
+    "Carlier",
+    "Jan Klaassens",
+    "Pierre van Rhee",
+    "Backus"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Heger",
+     "H. Deckers"
+    ]
+   }
   },
   {
    "seizoen": "1950-1951",
@@ -45484,7 +45566,7 @@
    "spelers_notitie": "Gijs Nass volgens de krant: Tegen de westelijke kampioen van de 2e klasse; een voorzet van Nass belandt via de paal in het doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
    "status": "één bron",
    "een_bron": true,
-   "note": "Tegen DHC, kampioen van de 2e klasse in het westen."
+   "note": "Tegen DHC, kampioen van de 2e klasse in het westen. Wikipedia (VVV in het seizoen 1950/51) geeft 3-3; wij volgen het Dagblad voor Noord-Limburg van 30-4-1951 (2-2)."
   },
   {
    "seizoen": "1950-1951",
@@ -45635,11 +45717,38 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Tilmans; Lommen, Schreurs; Heger, Dekkers, Klaassens; Sijbers, Nass, Van Rhee, Verberk, Gubbels. Of Gijs Nass speelde is onbekend.",
-   "status": "uitslag ontbreekt",
-   "note": "Aangekondigde liefdadigheidswedstrijd in Arnhem. Geen verslag of uitslag gevonden."
+   "spelers_notitie": "Alleen aangekondigd: Tilmans; Lommen, Schreurs; Heger, Dekkers, Klaassens; Sijbers, Nass, Van Rhee, Verberk, Gubbels. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "status": "één bron",
+   "note": "Aangekondigde liefdadigheidswedstrijd in Arnhem. Uitslag uit Wikipedia (seizoenspagina); geen verslag gevonden.",
+   "gf": 3,
+   "ga": 2,
+   "een_bron": true,
+   "spelers": [
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Schreurs",
+    "Jan Klaassens",
+    "Jeu Sijbers",
+    "Gijs Nass",
+    "Pierre van Rhee"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Heger",
+     "Dekkers",
+     "Verberk",
+     "Gubbels"
+    ]
+   }
   },
   {
    "seizoen": "1951-1952",
@@ -47808,11 +47917,30 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Sef Tilmans; Jeu Lommen, Herman Teeuwen; Willy Heger, Piet Gubbels, Gijs Nass; Pierre van Rhee, .... Of Gijs Nass speelde is onbekend.",
-   "status": "uitslag ontbreekt",
-   "note": "Zondagavond aan De Kraal, aangekondigd. Geen verslag of uitslag gevonden."
+   "spelers_notitie": "Alleen aangekondigd: Sef Tilmans; Jeu Lommen, Herman Teeuwen; Willy Heger, Piet Gubbels, Gijs Nass; Pierre van Rhee, .... Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "status": "één bron",
+   "note": "Zondagavond aan De Kraal, aangekondigd. Uitslag uit Wikipedia (seizoenspagina); geen verslag gevonden.",
+   "gf": 3,
+   "ga": 1,
+   "een_bron": true,
+   "spelers": [
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Willy Heger",
+    "Piet Gubbels",
+    "Gijs Nass",
+    "Pierre van Rhee"
+   ]
   },
   {
    "seizoen": "1952-1953",
@@ -52900,6 +53028,882 @@
     }
    ],
    "note": "Oefenduel ten bate van een militair tehuis. Voor de aftrap nam VVV afscheid van Harry Kliphuis als actief speler. Een doelpunt van het Garnizoen werd afgekeurd wegens buitenspel."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1948-07-17",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "RFC Roermond",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1948-07-25",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1948-08-29",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Helmondia",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1948-10-17",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "LONGA",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1949-01-09",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "PSV",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1949-04-03",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Hermes DVS",
+   "gf": 5,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1949-05-29",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Xerxes",
+   "gf": 4,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1948-08-22",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Sparta Rotterdam",
+   "gf": 3,
+   "ga": 3,
+   "competitie": "Zilveren Bal",
+   "rd": "1e ronde",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Bal",
+   "duur": 60,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "pen": [
+    1,
+    2
+   ],
+   "note": "Zilveren Bal 1948, eerste ronde. Na 3-3 won Sparta na strafschoppen (1-2). Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026). Alleen uit Wikipedia."
+  },
+  {
+   "seizoen": "1949-1950",
+   "d": "1949-10-23",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Eindhoven",
+   "gf": 3,
+   "ga": 6,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1949-1950",
+   "d": "1950-04-15",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1949-1950",
+   "d": "1950-06-11",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "NEC",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1949-1950",
+   "d": "1950-07-08",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1950-1951",
+   "d": "1950-08-12",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "BVV",
+   "gf": 1,
+   "ga": 9,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1950-1951",
+   "d": "1950-09-03",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "FC Wageningen",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1950-1951",
+   "d": "1951-04-01",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "FC Wageningen",
+   "gf": 6,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1950-1951",
+   "d": "1951-05-27",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "gf": 2,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1950-1951",
+   "d": "1951-06-10",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Rhenania (Kempen)",
+   "gf": 6,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1951-08-08",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Limburgse Jagers",
+   "gf": 7,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1951-08-12",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1952-02-24",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "BVV",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1952-03-23",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "SVV",
+   "gf": 7,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1952-04-05",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Limburgse Jagers",
+   "gf": 7,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1952-05-17",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Nederlands militair elftal",
+   "gf": 6,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1951-1952",
+   "d": "1952-06-02",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "RFC Roermond",
+   "gf": 6,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1951/52",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1951/52",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1952-08-06",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Borussia Dortmund",
+   "gf": 0,
+   "ga": 9,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1952-08-09",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Westfalia Herne",
+   "gf": 1,
+   "ga": 6,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1952-08-31",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "AGOVV Apeldoorn",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1953-01-11",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1953-02-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Combinatie Irene/Blerick",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1953-03-29",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Feijenoord",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1952-08-17",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Heracles Almelo",
+   "gf": 1,
+   "ga": 1,
+   "competitie": "Zilveren Bal",
+   "rd": "1e ronde",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Bal",
+   "duur": 60,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1952/53",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1952/53",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "pen": [
+    0,
+    3
+   ],
+   "note": "Zilveren Bal 1952, eerste ronde. Na 1-1 won Heracles na strafschoppen (0-3). Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026). Alleen uit Wikipedia."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1953-07-12",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Maurits",
+   "gf": 3,
+   "ga": 6,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1953-08-02",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 6,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1953-08-09",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "TEC",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1953-08-23",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "FC Wageningen",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1953-08-30",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Westfalia Herne",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1953-11-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Heracles Almelo",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1954-05-18",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+  },
+  {
+   "seizoen": "1953-1954",
+   "d": "1954-06-19",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Rheydter SV",
+   "gf": 3,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1953/54",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1953/54",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
   }
  ],
  "trainers": {
