@@ -44,6 +44,16 @@ ok('dj' not in q, 'zonder dj verandert er niets')
 r = {'id': 'x', 'dj': '1976-05', 'ds': 'Het Parool', 'dd': '1976-05-18'}; o.na_volledige_datum(r)
 ok('dj' not in r and r['dd'] == '1976-05-18', 'volledige dd uit het beheerscherm vervangt dj')
 
+# vermoedelijk overleden: zonder dd/dj 110 jaar of ouder (los van de data)
+from datetime import date
+P = date(2026, 12, 29)
+ok(o.geldt_als_overleden({'b': '1902-04-11', 'dd': ''}, P) and o.geldt_als_overleden({'b': '1890-10-25'}, P), 'geboren 1890/1902, geen sterfdatum: vermoedelijk overleden')
+ok(o.geldt_als_overleden({'b': '1916-12-29'}, P) and not o.geldt_als_overleden({'b': '1916-12-30'}, P), 'grens: op de 110e verjaardag wel, de dag ervoor niet')
+ok(not o.geldt_als_overleden({'b': '1950-01-01'}, P) and not o.geldt_als_overleden({'b': ''}, P) and not o.geldt_als_overleden({'b': '1890'}, P),
+   'jonger dan 110 of zonder volledige geboortedatum: niet')
+ok(o.geldt_als_overleden({'b': '1980-01-01', 'dd': '2020-01-01'}, P) and o.geldt_als_overleden({'b': '1916-01-25', 'dj': '1976-05', 'ds': 'x'}, P), 'dd of dj blijft overleden')
+ok(not o.is_overleden({'b': '1890-10-25'}), 'is_overleden (data.json, kruisje) blijft alleen dd/dj')
+
 # gebouwde data (als die er is): nergens dj samen met dd, overal een geldige "JJJJ" of "JJJJ-MM"; week.json markeert dj als overleden
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
 if os.path.exists(os.path.join(root, 'data.json')):
@@ -55,6 +65,8 @@ if os.path.exists(os.path.join(root, 'data.json')):
     wk = json.load(open(os.path.join(root, 'week.json'), encoding='utf-8'))
     met_dj = {x['id'] for x in pp if x.get('dj')}
     ok(all(x.get('overleden') for x in wk.get('jarigen', []) + wk.get('jarigen_nu', []) if x['id'] in met_dj), 'week.json: jarigen met dj staan als overleden')
+    oud = {x['id'] for x in pp if not o.is_overleden(x) and (o.zou_zijn(x, date.today()) or 0) >= o.VERMOEDELIJK_OVERLEDEN + 1}
+    ok(all(x.get('overleden') for x in wk.get('jarigen', []) + wk.get('jarigen_nu', []) if x['id'] in oud), 'week.json: jarigen van 111+ zonder sterfdatum staan als overleden')
 
 print(f"{'FOUT' if fout else 'ok'}: test_overlijden.py, {fout} fout(en)")
 sys.exit(1 if fout else 0)

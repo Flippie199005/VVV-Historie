@@ -1360,10 +1360,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Idink, Kueter (Simon; site blijft S. Kueter), Jo van Elswijck, Veroliemeulen, H. Paes, K. Brüll (overleden Sittard), Rouleaux
   (Karel; site blijft C. Rouleaux), en alleen geboorte bij Karel Paes, Fr. Paes, M. Delsing, H. Pannemans en J. Tilmans ("Overlijden
   niet gevonden"). Bij H. Paes geen overlijdensplaats: het bidprentje noemt er geen. Weergavenamen niet gewijzigd.
-  - **Klaar voor andere chat (C/D):** de vijf zonder sterfdatum (geboren 1890-1902) gelden als levend. Op de personenpagina komt
+  - ~~**Klaar voor andere chat (C/D):** de vijf zonder sterfdatum (geboren 1890-1902) gelden als levend. Op de personenpagina komt
     geen leeftijd, maar `week.json` → `jarigen`/`jarigen_nu` geeft ze bij hun verjaardag zonder `overleden`, en de site toont dan
     "{jaren} jaar" (bijv. 136 jaar voor Fr. Paes). Voorstel: geen leeftijd (of geen vermelding) bij wie meer dan bijv. 110 jaar zou
-    worden en geen sterfdatum heeft.
+    worden en geen sterfdatum heeft.~~ (gedaan door C, 29-12-2026: 110+ zonder sterfdatum krijgt `overleden: true` in `week.json`;
+    D hoeft niets te doen, `jarigenBlok` toont dan geen leeftijd)
 - Boy Joosten (`joosten`): `dd` 1994-11-15, bron "Bidprentje" voor geboorte- en sterfdatum (opgave Dave 29-12-2026; Wikipedia blijft
   tweede bron bij de geboortedatum). Het bidprentje zelf hebben wij niet gezien; vindplaats, volledige naam en plaatsen ontbreken.
 - Rütt van der Horst (`v-d-horst`, besluit Dave 29-12-2026): `dj` "1976-05", `dp` Amsterdam, bron en `ds` Het Parool 20-5-1976
@@ -2694,6 +2695,11 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 **Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
+
+**Af 29-12-2026 (vermoedelijk overleden; besluit Dave 29-12-2026):** wie zonder `dd`/`dj` 110 jaar of ouder zou zijn, krijgt in
+`week.json` → `jarigen`/`jarigen_nu` `overleden: true` (blijft in de verjaardagen, zonder leeftijd); regel `geldt_als_overleden` in
+`pipeline/overlijden.py`, test los van de data in `test_overlijden.py`. In `data.json` geen sterfdatum en geen kruisje. DATAMODEL en
+AFSPRAKEN bijgewerkt. D hoeft niets te doen (`jarigenBlok` laat de leeftijd weg bij `overleden`; de personenpagina toont geen leeftijd nu).
 
 **Af 29-12-2026 (Wikipedia één herkomst):** `broncontrole` telt per gegeven het aantal onafhankelijke herkomsten; alle
 Wikipedia-artikelen (elke taal) samen zijn één (`pipeline/herkomst.py`, ook in `beheer_laag._broncontrole` en `build_seizoenstatus.py`;

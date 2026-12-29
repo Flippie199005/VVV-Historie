@@ -116,6 +116,8 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - Persoonlijke jubilea en mijlpalen (duels, goals, debuut, ranglijst passeren) alleen voor mensen die nu
   bij de club zijn (huidige selectie en staf). Verjaardagen ("jarig deze week") voor iedereen, ook
   oud-spelers en clubmensen (besluit Dave 10-12-2026).
+  Wie zonder bekende sterfdatum 110 jaar of ouder zou zijn, staat er zonder leeftijd bij, als vermoedelijk overleden
+  (geen verzonnen sterfdatum, geen kruisje; besluit Dave 29-12-2026).
 - Jeugd- en tweede elftallen (Jong PSV, FC Neuss 2 …) krijgen het logo van de moederclub (besluit Dave
   10-12-2026).
 

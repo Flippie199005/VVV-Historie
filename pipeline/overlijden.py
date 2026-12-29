@@ -5,13 +5,31 @@
 geen leeftijd nu, geen sterfdag in een kalender, geen exacte leeftijd bij overlijden (die vraagt `b` en `dd`).
 """
 import re
+from datetime import date
 
+VERMOEDELIJK_OVERLEDEN = 110   # jaren: wie zonder dd/dj zo oud zou zijn, geldt als vermoedelijk overleden (besluit Dave 29-12-2026)
 JAAR = re.compile(r'^\d{4}(-(0[1-9]|1[0-2]))?$')   # JJJJ of JJJJ-MM
 
 
 def is_overleden(p):
     """True als de persoon een overlijdensdatum (`dd`) of alleen een onvolledige sterfdatum (`dj`) heeft."""
     return bool(p.get('dd') or p.get('dj'))
+
+
+def zou_zijn(p, peil):
+    """Leeftijd in hele jaren op `peil` (date) uit een volledige geboortedatum `b`, of None."""
+    b = p.get('b') or ''
+    try: g = date.fromisoformat(b)
+    except ValueError: return None
+    return peil.year - g.year - ((peil.month, peil.day) < (g.month, g.day))
+
+
+def geldt_als_overleden(p, peil):
+    """Overleden (dd of dj), of vermoedelijk overleden: zonder bekende sterfdatum op `peil` VERMOEDELIJK_OVERLEDEN jaar of
+    ouder. Alleen voor week.json, jarigen en leeftijden; in data.json komt geen sterfdatum en geen kruisje."""
+    if is_overleden(p): return True
+    j = zou_zijn(p, peil)
+    return j is not None and j >= VERMOEDELIJK_OVERLEDEN
 
 
 def fout_in(p):

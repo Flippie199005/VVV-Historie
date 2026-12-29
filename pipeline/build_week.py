@@ -27,7 +27,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from build_stats import OFFICIEEL, seizoen_van, wedstrijd_ids, tijdperk, uitslag, wedstrijd_naam, stand, ref
 import aftrap as _aftrap
-from overlijden import is_overleden
+from overlijden import geldt_als_overleden
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
@@ -382,7 +382,7 @@ def main():
                 if op_jaar(b[5:], dag.year) == dag and dag.year > int(b[:4]):
                     x = {'id': p['id'], 'naam': p['n'], 'd': dag.isoformat(), 'jaren': dag.year - int(b[:4]),
                          'rol': staf_rol.get(p.get('f'), 'speler') if 'f' in p else 'speler'}
-                    if is_overleden(p): x['overleden'] = True   # dd of een onvolledige sterfdatum (dj)
+                    if geldt_als_overleden(p, dag): x['overleden'] = True   # dd, dj of 110+ zonder sterfdatum (overlijden.py)
                     if p['id'] in sel_set: x['huidige_selectie'] = True
                     if x['rol'] == 'speler' and betaald(p['id']).get('wedstrijden'): x['wedstrijden'] = betaald(p['id'])['wedstrijden']
                     uit.append(x)
