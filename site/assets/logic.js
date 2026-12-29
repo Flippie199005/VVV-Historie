@@ -24,7 +24,13 @@ const kf=x=>TAAL==='en'?String(x):String(x).replace('.',',');
 const NRM=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function seasonOf(d){const y=+d.slice(0,4),m=+d.slice(5,7);return m>=7?y+'-'+(y+1):(y-1)+'-'+y}
 /* seizoenen als periode tonen (1972–1978, 1985–1987): opmaak van een lijst, geen telling */
-function rng(ss){const ys=[...new Set((ss||[]).map(s=>+String(s).slice(0,4)))].sort((a,b)=>a-b);const out=[];for(const y of ys){const l=out[out.length-1];if(l&&y===l[1])l[1]=y+1;else out.push([y,y+1])}return out.map(([a,b])=>a+'–'+b).join(', ')}
+/* seizoenen zonder competitie die een periode niet onderbreken (beginjaar). 1944-1945: oorlogswinter, geen competitie; wie ervoor en
+   erna speelde, bleef waarschijnlijk bij de club (besluit Dave 29-12-2026). Alleen de weergave van periodes: het seizoen komt er niet
+   bij in lijsten, aantallen of selecties. Alleen als dit het ENIGE ontbrekende seizoen is; elk ander gat blijft een gat. */
+const BRUG_SEIZOENEN=new Set([1944]);
+/* sluit een periode die eindigt in beginjaar `tot` aan op een seizoen dat begint in `y`? (tot = beginjaar van het eerste seizoen ná de periode) */
+const sluitAan=(tot,y)=>y===tot||(y===tot+1&&BRUG_SEIZOENEN.has(tot));
+function rng(ss){const ys=[...new Set((ss||[]).map(s=>+String(s).slice(0,4)))].sort((a,b)=>a-b);const out=[];for(const y of ys){const l=out[out.length-1];if(l&&sluitAan(l[1],y))l[1]=y+1;else out.push([y,y+1])}return out.map(([a,b])=>a+'–'+b).join(', ')}
 /* officiële wedstrijdtypes (telregels: C, B, P; de Intertoto 1961/1978 is een zomertoernooi, c V, besluit Dave 28-12-2026); amateurduels (tp A) tellen apart */
 const OFF=new Set(['C','B','P']);
 let D,M,P,ST=[],SP={},STATS=null,WEEK=null;

@@ -93,6 +93,11 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - Wedstrijden uit de amateurtijd tellen per speler apart. Daarnaast is er een veld dat beide
   tijdperken samen telt.
 - Spelerspagina's en het palmares tonen beide tijdperken.
+- Seizoen 1944-1945 (oorlogswinter, geen competitie) onderbreekt een periode niet (besluit Dave 29-12-2026): wie ervoor en erna
+  speelde, bleef waarschijnlijk bij de club. Is 1944-1945 het enige ontbrekende seizoen tussen twee seizoenen van dezelfde persoon, dan
+  toont de site één periode (Harry Kliphuis: 1942–1947, niet 1942–1944, 1945–1947). Elk ander gat blijft een gat. Alleen de weergave:
+  1944-1945 komt niet in de lijst per seizoen, telt niet mee bij aantallen seizoenen en hoort niet bij de selectie van 1944-45
+  (`BRUG_SEIZOENEN` in `site/assets/logic.js`).
 - Jubilea, mijlpalen, records, trainers en scheidsrechters tellen alleen het profvoetbal.
 - Toernooien uit de amateurtijd (LVB-wisselschild, Venlo-beker, Zilveren Bal 1954) zijn geen
   officiële duels (type `V`, `soort: "toernooi"`). Gewonnen toernooien en de kampioenschappen uit

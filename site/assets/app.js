@@ -694,7 +694,7 @@ function loopbaan(id,S,st,ta){
   if(!rows.length||(rows.length<2&&!st.some(s=>s.f!=='T')))return '';
   const sz=y=>`${y}-${y+1}`;const stap=[];
   for(const r of rows){const yy=[...new Set(r.s.map(s=>+String(s).slice(0,4)))].sort((x,y)=>x-y);let cur=null;
-    for(const y of yy){if(cur&&cur.tot===y-1)cur.tot=y;else stap.push(cur={rol:r.rol,van:y,tot:y})}}
+    for(const y of yy){if(cur&&sluitAan(cur.tot+1,y))cur.tot=y;else stap.push(cur={rol:r.rol,van:y,tot:y})}}
   stap.sort((x,y)=>x.van-y.van||x.tot-y.tot);
   return `<section class="sec"><h2>${$t("Loopbaan bij VVV")}</h2><ol class="tijdpad">${stap.map(x=>`<li><span class="tp-j">${x.van===x.tot?$t("seizoen {0}",[sz(x.van)]):$t("{0} t/m {1}",[sz(x.van),sz(x.tot)])}</span> <span class="tp-r">${esc(x.rol[0].toUpperCase()+x.rol.slice(1))}</span></li>`).join('')}</ol></section>`}
 function pPersoon(id){

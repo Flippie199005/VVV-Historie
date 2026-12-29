@@ -90,6 +90,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const uc=DD.matches.filter(m=>m.c==='P'&&/^198[78]-0[56]/.test(m.d));ok(uc.length===12&&uc.every(m=>ST.minuten_per_wedstrijd[m.wid||m.d]),'UEFA Cup-nacompetitie 1987/1988 telt mee');
    await go(nw,'#/wedstrijd/'+(zt[0].wid||zt[0].d));ok(/Zomertoernooi \(Intertoto\)/.test(txt(nw,'#main')),'wedstrijdpagina toont Zomertoernooi (Intertoto)');
    const th=ST.spelers['t-hol'];ok(th&&th.alleen_niet_officieel&&!th.betaald&&th.eerste_wedstrijd.toernooi==='Zomertoernooi (Intertoto)','Twan Hol: alleen niet-officieel (Intertoto 1978)');await go(nw,'#/speler/t-hol');const tt=txt(nw,'#main');ok(tt.length>40&&!/undefined|NaN/.test(tt),'Twan Hol: profiel laadt')}
+  // 1944-1945 (geen competitie) onderbreekt een periode niet, alleen als dat het enige ontbrekende seizoen is (besluit Dave 29-12-2026)
+  {ok(nw.rng(['1942-1943','1943-1944','1945-1946','1946-1947'])==='1942–1947','rng: 1944-1945 als enige gat loopt door');
+   ok(nw.rng(['1942-1943','1943-1944','1946-1947'])==='1942–1944, 1946–1947'&&nw.rng(['1943-1944','1944-1945','1946-1947'])==='1943–1945, 1946–1947','rng: elk ander gat blijft een gat');
+   await go(nw,'#/speler/kliphuis');ok(/1942–1947/.test(txt(nw,'#main .kpis'))&&!/1942–1944/.test(txt(nw,'#main')),'Kliphuis: seizoenen 1942–1947');
+   await go(nw,'#/speler/hay-brinkman');const hb=txt(nw,'#main .kpis');ok(/1943–1944/.test(hb)||/–1944,/.test(hb),'speler met gat 1944-1946 blijft gescheiden: '+hb.slice(0,160))}
   // Intertoto in de site (D, 28-12-2026): geen type E meer in OFF of het soortfilter, wel het zomertoernooi; geen Europees meer in teksten en kolommen
   {ok(!n.M.some(m=>m.cnt&&m.toernooi==='Zomertoernooi (Intertoto)'),'Intertoto telt niet als officieel (OFF zonder E)');
    await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');const ov=sel?[...sel.options].map(o=>o.value+'='+o.textContent):[];

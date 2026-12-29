@@ -2879,6 +2879,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- 1944-1945 onderbreekt geen periode (29-12-2026, besluit Dave): één constante `BRUG_SEIZOENEN` (beginjaar 1944) en `sluitAan()` in
+  `logic.js`, gebruikt door `rng()` (tegeltjes "seizoenen" op spelerspagina, spelerslijst, clubmensen, staf) en de "Loopbaan bij VVV".
+  Alleen als 1944-1945 het enige gat is. Weergave verandert bij 3 spelers: Gijs Nass, Joosten en Harry Kliphuis (1942–1947). Geen staf-
+  of trainersperiode in data.json/stats.json met dit gat; week.json maakt geen periodes. AFSPRAKEN (telregels, amateurtijd) bijgewerkt.
+  Tests: Kliphuis 1942–1947, Hay Brinkman (gat 1944-46) blijft gescheiden. BUILD 2026-12-29-1.
 - Intertoto 1961/1978 = Zomertoernooi (28-12-2026, besluit Dave, punt van C): `OFF` in `logic.js` zonder `E`; soortfilter zonder `E`
   (het zomertoernooi staat bij de toernooien, ook vindbaar via zoeken op "intertoto"); "Eerste Europese duel" en "Europees" weg uit de
   mijlpalen en de duels per type (speler, trainer, tegenstander); de uitlegteksten op spelers-, records- en clubfeitenpagina noemen
