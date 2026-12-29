@@ -1370,6 +1370,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Jan Tilmans (29-12-2026, besluit Dave "Maak er Jan van"):** `j-tilmans` heet nu Jan Tilmans (roepnaam uit het overlijdensbericht,
+  Dagblad voor Noord-Limburg 17-6-1957); fn blijft Jean Henri Hubert Tilmans, ID gelijk, "J. Tilmans" en "Jean Tilmans" in `schrijfwijzen`,
+  totalen ongewijzigd (geen koppeling met Sef Tilmans). Regel in AFSPRAKEN: een roepnaam uit een bron die VVV noemt gaat voor de eerste
+  doopnaam. Ook clubmens in `club.txt` (regel "J. Tilmans", dus hetzelfde ID): technische commissie, bestuur en lid van verdienste (1953)
+  alleen in de notitie, want het bericht geeft geen jaartallen; "technische commissie" en "lid van verdienste" hebben ook nog geen
+  vertaling (zie *Klaar voor andere chat*, D).
+  - De prompt om de geboortedatum van de 45 spelers zonder geboortedatum uit te zoeken ligt bij Dave; zij krijgen geen `ovl` (besluit
+    Dave 29-12-2026).
 - **René Pijnenburg (29-12-2026, opgave Dave: KNVB-competitie najaar 1954, na de fusie weg):** één gerichte ronde in Delpher (Dagblad voor
   Noord-Limburg en andere kranten, aug–dec 1954; Pijnenburg, Pijnenburgh, Pynenburg): geen VVV-opstelling of verslag met zijn naam (wel
   een Pijnenburg bij SSS, 24-10-1954, en niet-sportberichten). Geen duels ingevoerd; in `selectie_extra.json` de notitie "KNVB-deel najaar
@@ -1383,7 +1391,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Jean Tilmans overleden 15-6-1957 Venlo:** het overlijdensbericht in het Dagblad voor Noord-Limburg van 17-6-1957 ("Jan Tilmans",
     zaterdagavond overleden, juist 60, oud-back van VVV, later technische commissie en bestuur, in 1953 lid van verdienste) is de eerste
     bron, Genealogie Online (stamboom) de tweede. Dit bericht noemt VVV, dus de koppeling met de akte is nu bevestigd. "Jan Tilmans" staat
-    in `schrijfwijzen`. **Voor Dave:** het bericht geeft de roepnaam Jan; wil je Jan Tilmans als weergavenaam in plaats van Jean?
+    in `schrijfwijzen`. ~~Voor Dave: roepnaam Jan als weergavenaam?~~ Besluit Dave 29-12-2026: ja, zie hierboven.
 - **Promotie 1925 compleet, toernooi 1923, Preussen (29-12-2026):** alles gelezen in Delpher.
   - Alliance–VVV 1-0 (26-4-1925, Roosendaal, promotie `P`): NVC en Limburger Koerier 28-4, Dagblad van Noord-Brabant en Limburgsch
     Dagblad 27-4-1925. Maker Schotsman uit een vrije trap (NVC: strafschop van ca. 25 m; minuut verschilt: 20' of vijf minuten voor rust,
@@ -2724,6 +2732,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **D – vertaling (29-12-2026):** "technische commissie" en "lid van verdienste" (Jan Tilmans, clubmens) staan nog niet in `de.js`/`en.js`.
+  Pas als een bron jaartallen geeft, zet B ze als functie in `club.txt`.
 - ~~**C – deel bij een selectieregel zonder duel (29-12-2026):** René Pijnenburg (`rene-pijnenburg`, 1954-55) hoort volgens Dave bij het
   KNVB-deel najaar 1954. Graag een veld `deel` in de selectieregel van `stats.json` (de pagina van D leest dat al), en een veld in
   `selectie_extra.json` om het deel op te geven; B vult dat daarna in (nu staat het alleen in de notitie).~~ (gedaan door C, 29-12-2026: veld `deel` in `selectie_extra.json` en in de selectieregel van `stats.json`; bij Pijnenburg door C ingevuld)

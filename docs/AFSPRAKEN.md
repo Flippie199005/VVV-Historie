@@ -183,6 +183,7 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - Is de volledige naam van een persoon bekend, dan is de weergavenaam de (eerste) voornaam met de achternaam, niet voorletters of
   alleen de achternaam; de oude vorm komt in `schrijfwijzen`, het ID blijft gelijk (besluit Dave 29-12-2026). Voetbalnamen als
   Luizinho blijven.
+- Een roepnaam uit een bron die VVV noemt (bijvoorbeeld een overlijdensbericht) gaat voor de eerste doopnaam (besluit Dave 29-12-2026).
 
 ### Bronvermelding
 - Houd bronvermeldingen schoon: geen naam van Dave en geen bestandsnamen. Noem de krant met de
