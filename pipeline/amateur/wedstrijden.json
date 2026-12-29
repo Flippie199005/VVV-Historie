@@ -10461,6 +10461,86 @@
    "competitie": "2e Klasse B Zuid",
    "tp": "A",
    "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1925-10-18",
+   "gf": 3,
+   "ga": 0,
+   "ht": "0-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-10-19",
+     "rubriek": "V. V. V.—HELMOND 3—0",
+     "delpher": "ddd:010347785:mpeg21:a0118",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347785:mpeg21:a0118",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-10-19",
+     "rubriek": "V.V.V.—HELMOND 3—0",
+     "delpher": "MMGAVL01:000008623:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000008623:mpeg21:a0017",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "A. Heger",
+    "Van de Perre",
+    "J. Tilmans",
+    "K. Brüll",
+    "H. van de Ven",
+    "Klarenbeek",
+    "C. Schlüter",
+    "Joe van Gasselt"
+   ],
+   "spelers_notitie": "Onvolledig: acht VVV-spelers die de twee verslagen noemen. Doelman \"Heger\" ingevoerd als A. Heger, achter \"van der Perre-Tilmans\", Brull in de halflinie; overige koppelingen zoals bij Longa–VVV een week eerder. \"Van Gasselt\" (zonder voornaam) is ingevoerd als Joe van Gasselt, die een week eerder linksbuiten speelde; aannemelijk, niet bewezen.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Klarenbeek",
+     "notitie": "Limburger Koerier: Klarenbeek; NVC noemt geen maker (na een voorzet van Schlüter)"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "f": "ed",
+     "notitie": "eigen doelpunt van de Helmond-doelman, na een schot of voorzet van Van Gasselt"
+    }
+   ],
+   "note": "Scheidsrechter Van Eggelen. Ruststand 0-0; VVV scoorde na rust drie keer, tegen de wind in."
+  },
+  {
+   "seizoen": "1925-1926",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
    "h": 0,
    "o": "PSV",
    "d": "1926-02-07",

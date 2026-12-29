@@ -1364,8 +1364,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     varianten van NTC en NVC in de notitie.
   - **Voor Dave:** Joe van Gasselt is een nieuw ID (`joe-van-gasselt`). Mogelijk dezelfde als M. ("Jeu") van Gasselt (1918) of als
     J van Gasselt (bestuur 1962-63); niet gekoppeld.
-  - Nog ontbrekende competitieduels 1925-26 (in de kranten gezien maar niet ingevoerd, of niet gevonden): Helmond thuis (18-10-1925
-    aangekondigd), Longa thuis, VOS thuis, TSV thuis en uit, Zaltbommel uit. Bij ons nu 10 competitieduels.
+  - VVV–Helmond 3-0 (18-10-1925) ingevoerd: Limburger Koerier en Nieuwe Venlosche Courant 19-10-1925; 1-0 H. van de Ven, 2-0 Klarenbeek
+    (alleen Limburger Koerier noemt de maker), 3-0 eigen doelpunt; onvolledige opstelling (8). Nu 11 competitieduels.
+  - Nog ontbrekend na één zoekronde (Delpher, okt 1925 – mei 1926): Longa thuis, VOS thuis, TSV thuis en uit, Zaltbommel uit.
 - **Waarschijnlijke levensdata (29-12-2026, opgave Dave):** alle akten en bidprentjes zelf gelezen via Open Archieven; data en plaatsen
   gelijk aan de opgave. `personen_extra.json` + `persoonsbronnen.json`, `een_bron`, vaste notitie (koppeling niet rechtstreeks bewezen):
   Idink, Kueter (Simon; site blijft S. Kueter), Jo van Elswijck, Veroliemeulen, H. Paes, K. Brüll (overleden Sittard), Rouleaux
