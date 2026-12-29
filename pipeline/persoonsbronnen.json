@@ -1197,11 +1197,59 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1964/65",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1964/65"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-8-1959",
+     "datum": "1959-08-29",
+     "delpher": "MMCC02:211187050:mpeg21:a00067",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211187050:mpeg21:a00067",
+     "notitie": "gescande tekst (OCR) gelezen; vierde die week zijn 23e verjaardag; op 22 februari van Quick Boys naar VVV"
+    },
+    {
+     "naam": "Krant (Delpher), augustus 1936: burgerlijke stand Venlo, aangiften 21-27 augustus",
+     "delpher": "MMGAVL01:000025593:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025593:mpeg21:a0018",
+     "notitie": "gescande tekst (OCR) gelezen; geboorte van een zoon De Meulemeester in Venlo; noemt de dag niet"
+    },
+    {
+     "naam": "voetbalstats.nl",
+     "notitie": "door ons niet zelf gelezen; 25-08-1936, Venlo"
     }
    ],
    "dd": [
     {
      "naam": "Wikipedia"
+    },
+    {
+     "naam": "Floddergats blog, 3-6-2018 (Uit de topjaren van VVV)",
+     "link": "https://floddergatsblog.wordpress.com/2018/06/03/uit-de-topjaren-van-vvv/",
+     "notitie": "door ons niet zelf gelezen; overleden 7 maart 2018"
+    },
+    {
+     "naam": "Omroep Venlo",
+     "notitie": "door ons niet zelf gelezen; overleden op 81-jarige leeftijd"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Wikipedia – Cor de Meulemeester",
+     "link": "https://nl.wikipedia.org/wiki/Cor_de_Meulemeester"
+    },
+    {
+     "naam": "Krant (Delpher), augustus 1936: burgerlijke stand Venlo, aangiften 21-27 augustus",
+     "delpher": "MMGAVL01:000025593:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025593:mpeg21:a0018",
+     "notitie": "gescande tekst (OCR) gelezen; geboorte van een zoon De Meulemeester in Venlo; noemt de dag niet"
+    },
+    {
+     "naam": "voetbalstats.nl",
+     "notitie": "door ons niet zelf gelezen; 25-08-1936, Venlo"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "Wikipedia – Cor de Meulemeester",
+     "link": "https://nl.wikipedia.org/wiki/Cor_de_Meulemeester"
     }
    ]
   },

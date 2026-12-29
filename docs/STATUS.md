@@ -8,6 +8,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Cor de Meulemeester (29-12-2026, opdracht deel 3-5).** Data blijven 25-8-1936 en 7-3-2018; geboorte- en overlijdensplaats Venlo
+  (`personen_extra.json`; overlijdensplaats alleen Wikipedia, één bron). Bronnen in `persoonsbronnen.json`: geboortedatum ook
+  Dagblad voor Noord-Limburg 29-8-1959 (23e verjaardag die week) en de burgerlijke stand van Venlo (aangiften 21-27 augustus 1936),
+  beide zelf gelezen (OCR) maar zonder de dag; voetbalstats.nl, de Floddergats-blog en Omroep Venlo staan als "door ons niet zelf
+  gelezen". Loopbaan (Quick Boys, 22-2-1959 VVV, 1962 Sittardia, 1963 DOS, 1964 VVV, 1965 aanvraag Quick Boys) in de notitie, uit vijf
+  zelf gelezen artikelen; de fouten "twee seizoenen DOS" (1964) en "38-jarige" (1965) niet overgenomen. Titel en datum van de
+  krantjes 1962-1965 niet gecontroleerd (de metadata van Delpher was niet bereikbaar): bronnaam "Krant (Delpher)" met maand en jaar.
+  Onze data passen: seizoenen 1959-60 t/m 1961-62 en 1964-65; competitie 96 duels/46 goals (1959-62) en 14/6 (1964-65), gelijk aan
+  Wikipedia; profdebuut 23-8-1959. Het debuut in het eerste elftal in een oefenduel tegen Wormatia Worms (augustus 1959, De Kraal)
+  staat niet in zijn opstellingen: de twee Wormatia-duels (4 en 9-8-1959) hebben geen opstelling. stats.json ongewijzigd.
 - **Mikan Jovanovic, geboortedatum 28-9-1946 (was 20-10-1947; besluit Dave 28-12-2026, S017 verwerkt).** Bron: Persoonlijke
   kring, in `persoon_correcties.json` en `persoonsbronnen.json`; Wikipedia (20-10-1947) en StatsCrew (27-11-1947) staan als
   beoordeelde afwijking. Eén persoon met die naam in `personen_ids.tsv`; geen geboorteplaats ingevuld (niet toegevoegd).

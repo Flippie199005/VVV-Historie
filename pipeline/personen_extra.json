@@ -1044,6 +1044,67 @@
    ],
    "een_bron": true,
    "notitie": "Voorletters A.A.H.; de volledige doopnamen zijn niet bekend. In de opstellingen 'A. de Meulemeester' en 'Henk de Meulemeester': dezelfde speler (besluit Dave 29-12-2026), zie de KNVB-overschrijving van februari 1951 en de opstellingen van 1952-1953. Aanvaller (rechtsbinnen, ook rechtsbuiten). Kwam in 1951 van Quick Boys (Venlo) en ging later terug naar Quick Boys. Geboortedatum ook in de selectielijsten op Wikipedia (VVV 1951/52, 1952/53 en 1954/55). Broer van Cor de Meulemeester, die ook voor VVV speelde."
+  },
+  "cor-de-meulemeester": {
+   "gp": "Venlo",
+   "dp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – Cor de Meulemeester",
+     "link": "https://nl.wikipedia.org/wiki/Cor_de_Meulemeester"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-8-1959",
+     "datum": "1959-08-29",
+     "delpher": "MMCC02:211187050:mpeg21:a00067",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211187050:mpeg21:a00067",
+     "notitie": "gescande tekst (OCR) gelezen; vierde die week zijn 23e verjaardag; op 22 februari van Quick Boys naar VVV"
+    },
+    {
+     "naam": "Krant (Delpher), augustus 1936: burgerlijke stand Venlo, aangiften 21-27 augustus",
+     "delpher": "MMGAVL01:000025593:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025593:mpeg21:a0018",
+     "notitie": "gescande tekst (OCR) gelezen; geboorte van een zoon De Meulemeester in Venlo; noemt de dag niet"
+    },
+    {
+     "naam": "voetbalstats.nl",
+     "notitie": "door ons niet zelf gelezen; 25-08-1936, Venlo"
+    },
+    {
+     "naam": "Floddergats blog, 3-6-2018 (Uit de topjaren van VVV)",
+     "link": "https://floddergatsblog.wordpress.com/2018/06/03/uit-de-topjaren-van-vvv/",
+     "notitie": "door ons niet zelf gelezen; overleden 7 maart 2018"
+    },
+    {
+     "naam": "Omroep Venlo",
+     "notitie": "door ons niet zelf gelezen; overleden op 81-jarige leeftijd"
+    },
+    {
+     "naam": "Krant (Delpher), juni 1962 (Sittard, 19 juni)",
+     "delpher": "ddd:010418724:mpeg21:a0207",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010418724:mpeg21:a0207",
+     "notitie": "gescande tekst (OCR) gelezen; Sittardia contracteert C. de Meulemeester (midvoor) van VVV"
+    },
+    {
+     "naam": "Krant (Delpher), 1963",
+     "delpher": "MMCC01:048091002:mpeg21:a00171",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048091002:mpeg21:a00171",
+     "notitie": "gescande tekst (OCR) gelezen; transfer van Sittardia-midvoor De Meulemeester naar DOS"
+    },
+    {
+     "naam": "Krant (Delpher), juli 1964 (Venlo, 27 juli)",
+     "delpher": "ddd:010525850:mpeg21:a0208",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010525850:mpeg21:a0208",
+     "notitie": "gescande tekst (OCR) gelezen; van DOS terug naar VVV (\"de laatste twee seizoenen\": dat was er één)"
+    },
+    {
+     "naam": "Krant (Delpher), juni 1965",
+     "delpher": "ddd:010526342:mpeg21:a0135",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526342:mpeg21:a0135",
+     "notitie": "gescande tekst (OCR) gelezen; overschrijving naar Quick Boys gevraagd (\"38-jarige\": hij was 28)"
+    }
+   ],
+   "notitie": "Aanvaller (midvoor). Loopbaan: Quick Boys; op 22 februari 1959 naar VVV (eerste seizoen in het reserveteam, debuut in het eerste elftal in een oefenduel tegen Wormatia Worms op De Kraal, profdebuut 23-8-1959 tegen SC Enschede); 1962 naar Sittardia; 1963 van Sittardia naar DOS; 1964 van DOS terug naar VVV; 1965 overschrijving naar Quick Boys aangevraagd. De krant van juli 1964 spreekt van twee seizoenen bij DOS (het was er één) en die van juni 1965 noemt hem 38 (hij was 28). Geboortedatum: Wikipedia; de krant van 29-8-1959 (23e verjaardag die week) en de burgerlijke stand (geboorte in Venlo, aangiften 21-27 augustus 1936) passen erbij maar noemen de dag niet. Overlijdensplaats Venlo alleen volgens Wikipedia (één bron). Broer van Henk de Meulemeester, die ook voor VVV speelde."
   }
  }
 }
