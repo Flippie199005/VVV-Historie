@@ -110,6 +110,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const sp=met.find(x=>DD.players.some(p=>p.id===x.id&&ST.spelers[p.id]));if(sp){await go(nw,'#/personen');const q=nw.document.querySelector('#pf input[type=search]');q.value=sp.bijn[0];q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);
      const rows=[...nw.document.querySelectorAll('#pf-res tbody tr')];ok(rows.length>=1&&rows.some(r=>r.textContent.includes(sp.n)&&r.textContent.includes('"'+sp.bijn[0]+'"')),'spelerslijst: filter op bijnaam '+sp.bijn[0]);q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
    for(const [l,w] of [['de','Spitzname: '],['en','Nickname: ']])if(zonder&&zonder.bijn.length===1){const L=loadNew('#/speler/'+zonder.id,l);await sleep(1500);ok(txt(L.w,'#main .hero').includes(w+zonder.bijn[0]),l+': '+w+zonder.bijn[0])}}
+  // onvolledige sterfdatum dj (besluit Dave 29-12-2026): als overleden, maand + jaar of alleen jaar, zonder waarschijnlijk en zonder leeftijd
+  {const dj=[...DD.players,...(DD.staff||[])].filter(x=>x.dj&&x.id&&!x.dd);ok(dj.length>0,'data heeft een onvolledige sterfdatum dj');
+   const NLM=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+   const verw=(l,x)=>{const [y,m]=x.dj.split('-');return m?(l==='nl'?NLM[m-1]:new Date(2000,m-1,1).toLocaleDateString({de:'de-DE',en:'en-US'}[l],{month:'long'}))+' '+y:y};
+   for(const x of dj.slice(0,3))for(const [l,woord,inw] of [['nl','Overleden',' in '],['de','Gestorben',' in '],['en','Died',' in ']]){
+     const L=l==='nl'?{w:nw}:loadNew('#/speler/'+x.id,l);if(l==='nl')await go(nw,'#/speler/'+x.id);else await sleep(1500);
+     const h=txt(L.w,'#main .hero'),zin=woord+' '+verw(l,x)+(x.dp?inw+x.dp:'');
+     ok(h.includes(zin),l+': '+x.id+' toont "'+zin+'"');ok(!/waarschijnlijk|wahrscheinlich|probably|datum onbekend|Datum unbekannt|date unknown/i.test(h),l+': '+x.id+' zonder waarschijnlijk of onbekend');
+     ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
+   const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
+   const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
   // zoeken: ij en y gelijk, in beide richtingen (Bakhuys/Bakhuijs); NRM zelf (sleutels, sorteren) blijft ongewijzigd
   {ok(n.NRM('Bakhuijs')==='bakhuijs'&&n.ZNRM('Bakhuijs')===n.ZNRM('Bakhuys')&&n.ZNRM('Holthuÿsen')===n.ZNRM('Holthuijsen')&&n.ZNRM('Kliphuis')!==n.ZNRM('Kliphuys'),'ZNRM: ij = y (ook ÿ), NRM ongewijzigd, ui ≠ uy');
    const ps=DD.players.filter(p=>p.id&&ST.spelers[p.id]&&/\S{3,}/.test(p.n));const mIj=ps.find(p=>/ij/i.test(p.n.split(' ').pop())),mY=ps.find(p=>/[^i]y/i.test(p.n.split(' ').pop())&&!/ij/i.test(p.n));

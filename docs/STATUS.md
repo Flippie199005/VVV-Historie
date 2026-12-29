@@ -3043,21 +3043,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **B – Rütt van der Horst (`v-d-horst`), sterfdatum (besluit Dave 29-12-2026):** in `personen_extra.json` `"dj": "1976-05"`,
-  `"dp": "Amsterdam"`, bron Het Parool 20-5-1976 bij `bronnen` en dezelfde naam in `"ds"` (er staan al twee andere bronnen); interne
-  notitie: besluit Dave 29-12-2026, de koppeling is aannemelijk maar niet bewezen, de akte wordt in 2027 openbaar (de zin "Overlijden nog
-  niet bewezen …" aanpassen). Daarna de bouw en `check.py`.
-- **D – onvolledige sterfdatum `dj` tonen:** personenpagina "Overleden: mei 1976, Amsterdam" / "Gestorben: Mai 1976, Amsterdam" / "Died: May
-  1976, Amsterdam" (`dj` "JJJJ-MM" = maandnaam + jaar; "JJJJ" = alleen het jaar; plaats uit `dp`; geen "waarschijnlijk"). Wie `dd` of `dj` heeft:
-  geen leeftijd nu, geen leeftijd bij overlijden behalve uit `stats.json` → `overlijdensleeftijd`, niet als levende in "jarig" (`week.json`
-  zet `overleden: true`). Ook nalopen: elke plek in de frontend die op `dd` kijkt om te bepalen of iemand leeft.
-- ~~**D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
-  (1) wedstrijdlijst: label "Zomertoernooi (Intertoto)" komt al via `soortTxt` (`soort`/`toernooi`), nakijken; (2) wedstrijdpagina: idem,
-  plus notitie; (3) filter "Soort" (`app.js` r.~261, `ks=['C','B','P','E',…]`): `E` weg, het toernooi staat al bij de toernooien;
-  (4) seizoenspagina 1960-61 en 1977-78: de 12 duels bij de oefen-/toernooiduels, niet bij de officiële; (5) spelerspagina: kolom/regel
-  "Europees" en "Eerste Europese duel" (`eerste_per_type.E`) vallen weg, `OFF` in `logic.js` zonder `E`; (6) records en ranglijsten: geen
-  verwijzing meer naar Europees; (7) vertalingen: "Zomertoernooi (Intertoto)" de "Sommerturnier (Intertoto)", en "Summer tournament
-  (Intertoto)", en teksten met "Europees/Europese" in `i18n/de.js` en `en.js` opruimen. De site werkt nu al (test_claude 539/539).~~ (gedaan door D, 28-12-2026)
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
   weigert `E` al.
 - ~~**E – beeldbank:** bijschriften met "Intertoto" kloppen nog, maar b1056 en b1059 (ANP-bulletins VVV – PSG 13-8-1978 en VVV – Tottenham
@@ -3138,6 +3123,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Onvolledige sterfdatum `dj` (29-12-2026, besluit Dave, punt van C): personenpagina "Overleden mei 1976 in Amsterdam" (DE "Gestorben Mai
+  1976", EN "Died May 1976"; alleen een jaar: "Overleden 1976"), zonder "waarschijnlijk" en zonder leeftijd (`fdj` in `logic.js`). `dj`
+  telt als overleden in kruisje (links, selecties, ranglijsten, titel) en in de geboren–overleden-kolom van clubmensen; jarigen volgen
+  `week.json` → `overleden`. De frontend rekent geen leeftijden en sorteert niet op sterfdatum. Getest met de `dj`-personen uit data.json in drie
+  talen; v-d-horst bekeken op 390 en 1366 px (geen overloop). Afgehandelde punten voor B en D uit C's lijst verwijderd. BUILD 2026-12-29-4.
 - Zoeken: ij en y gelijk (29-12-2026, punt van B): aparte zoeknormalisatie `ZNRM`/`zHas` in `logic.js` (NRM blijft voor sleutels en
   sorteren); in het archiefzoeken (personen, clubs, wedstrijden: tegenstander, opstelling, doelpuntenmakers; beeldbijschriften) en de
   zoekvelden van spelers, trainers en clubmensen, en bij bijnamen. Bakhuys ↔ Bakhuijs, Holthuysen ↔ Holthuijsen; ui/uy blijft verschillend.

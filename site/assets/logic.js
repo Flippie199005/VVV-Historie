@@ -15,6 +15,9 @@ const pd=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m
 const fdI=(s,o)=>pd(s).toLocaleDateString(LOC,o);
 const fd=s=>{if(TAAL!=='nl')return fdI(s,{weekday:'short',day:'numeric',month:'short',year:'numeric'});const d=pd(s);return `${DAY[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
 const fds=s=>{if(!s||s==='?')return $t('datum onbekend');if(TAAL!=='nl')return fdI(s,{day:'numeric',month:'short',year:'numeric'});const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
+/* onvolledige sterfdatum dj ("JJJJ" of "JJJJ-MM"): mei 1976 / Mai 1976 / May 1976, of alleen het jaar */
+const MONL=TAAL==='nl'?['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december']:[...Array(12)].map((_,i)=>new Date(2000,i,1).toLocaleDateString(LOC,{month:'long'}));
+const fdj=s=>{const [y,m]=String(s||'').split('-');return m?MONL[Number(m)-1]+' '+y:String(y)};
 const fdk=s=>{if(TAAL!=='nl')return fdI(s,{day:'numeric',month:'short'});const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]}`};
 /* maand en jaar (aug 1976 / Aug. 1976 / Aug 1976) */
 const fmj=(y,m)=>TAAL==='nl'?MON[m-1]+' '+y:new Date(+y,m-1,1).toLocaleDateString(LOC,{month:'short',year:'numeric'});
