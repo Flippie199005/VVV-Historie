@@ -1360,8 +1360,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   opstelling (9): A. Heger (doelman, "Heger"), Van de Perre, Karel Paes, K. Brüll, H. Pannemans, H. van de Ven, C. Schlüter, Klarenbeek
   en Joe van Gasselt (nieuw ID). Ook Gudok–VVV 0-0 (9-5-1926, uit; Tilburgsche Courant en NTC 10-5-1926), doelman Delsing onder `genoemd`.
   `spreeuwenberg` heet nu Ben Spreeuwenberg (Tilburgsche Courant 12-10-1925).
-  - **Voor Dave:** de drie verslagen geven elk andere VVV-doelpuntenmakers (1-1 Schlüter/Klarenbeek, 4-2 Schlüter/Van de Ven, 4-3
-    Klarenbeek/Pannemans/onbekend); ingevoerd zonder maker, de varianten staan per doelpunt in de notitie. Welke krant volgen?
+  - VVV-makers volgens de Tilburgsche Courant (besluit Dave 29-12-2026): 1-1 en 4-2 C. Schlüter, 4-3 Klarenbeek (alleen die krant);
+    varianten van NTC en NVC in de notitie.
   - **Voor Dave:** Joe van Gasselt is een nieuw ID (`joe-van-gasselt`). Mogelijk dezelfde als M. ("Jeu") van Gasselt (1918) of als
     J van Gasselt (bestuur 1962-63); niet gekoppeld.
   - Nog ontbrekende competitieduels 1925-26 (in de kranten gezien maar niet ingevoerd, of niet gevonden): Helmond thuis (18-10-1925

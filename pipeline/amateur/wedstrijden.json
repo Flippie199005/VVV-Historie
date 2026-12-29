@@ -10406,7 +10406,8 @@
       1,
       1
      ],
-     "notitie": "Tilburgsche Courant en NVC: Schlüter; NTC: Klarenbeek"
+     "notitie": "Maker volgens de Tilburgsche Courant (besluit Dave 29-12-2026); NVC ook Schlüter; NTC: Klarenbeek",
+     "p": "C. Schlüter"
     },
     {
      "v": 0,
@@ -10440,7 +10441,8 @@
       4,
       2
      ],
-     "notitie": "Tilburgsche Courant en NTC: Schlüter; NVC: Van de Ven"
+     "notitie": "Maker volgens de Tilburgsche Courant (besluit Dave 29-12-2026); NTC ook Schlüter; NVC: Van de Ven",
+     "p": "C. Schlüter"
     },
     {
      "v": 1,
@@ -10448,10 +10450,11 @@
       4,
       3
      ],
-     "notitie": "Tilburgsche Courant: Klarenbeek; NTC: Pannemans; NVC noemt geen maker (voorzet Van Gasselt)"
+     "notitie": "Maker alleen volgens de Tilburgsche Courant (besluit Dave 29-12-2026); NTC: Pannemans; NVC noemt geen maker (voorzet Van Gasselt)",
+     "p": "Klarenbeek"
     }
    ],
-   "note": "Uitduel in Tilburg (scheidsrechter Van Besooijen). De verslagen spreken elkaar tegen over de doelpuntenmakers; daarom zijn de VVV-doelpunten zonder maker ingevoerd. Een collecte voor een verongelukte T.S.V.-speler bracht ƒ 21,85 op."
+   "note": "Uitduel in Tilburg (scheidsrechter Van Besooijen). De verslagen spreken elkaar tegen over de doelpuntenmakers; de VVV-makers volgen de Tilburgsche Courant (besluit Dave 29-12-2026), de varianten staan per doelpunt. Een collecte voor een verongelukte T.S.V.-speler bracht ƒ 21,85 op."
   },
   {
    "seizoen": "1925-1926",
