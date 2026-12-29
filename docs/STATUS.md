@@ -2680,6 +2680,14 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
 
+**Af 29-12-2026 (Wikipedia één herkomst):** `broncontrole` telt per gegeven het aantal onafhankelijke herkomsten; alle
+Wikipedia-artikelen (elke taal) samen zijn één (`pipeline/herkomst.py`, ook in `beheer_laag._broncontrole` en `build_seizoenstatus.py`;
+het filter "nog niet door twee bronnen bevestigd" leest `broncontrole`). Beide artikelen blijven in `bronnenlijst`. Effect: 23 duels van
+bevestigd naar één bron (22 Teeuwen Memorials 2004-2026 en SC Amersfoort – VVV 17-10-1982); verder geen gegevens anders, stats.json
+gelijk. `_ca_gedekt` (clubarchief schrappen) vraagt één andere bron en blijft gelijk: geen bron terug of weg. CONTROLE.md gelijk;
+SEIZOENSTATUS.md verschuift in de betrokken seizoenen. Vastgelegd in DATAMODEL en AFSPRAKEN (Bronnen). Persbureaukranten tellen in
+`broncontrole` nog wel apart (alleen in de minutenregel samen); niet aangepast, voorleggen aan Dave.
+
 **Af 29-12-2026 (onvolledige sterfdatum `dj`; besluit Dave 29-12-2026):** nieuw veld `dj` bij spelers en clubmensen: tekst `"JJJJ"` of
 `"JJJJ-MM"`, nooit samen met `dd` (`dd` blijft altijd een volledige datum), bron in `ds` (bij meer bronnen in `personen_extra.json` wijst `ds`
 de bron aan). Brondata `personen_extra.json` → `dj`; regels in `pipeline/overlijden.py` (`is_overleden`, `fout_in`, `zet_jaar`), getest in

@@ -11,6 +11,7 @@ import zonder_publiek as _zp
 import gestaakt as _gst
 import besloten as _bsl
 import overlijden as _ovl
+import herkomst as _hk
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
@@ -86,9 +87,7 @@ def _broncontrole(m):
     beheerlaag erbij zet. Zonder dit mist een duel dat via de wachtrij binnenkomt `broncontrole` en lijkt het zonder bronnen."""
     bl = m.get('bronnenlijst') or []
     if not bl: return
-    tel = {}
-    for e in bl:
-        for v in e.get('velden') or []: tel[v] = tel.get(v, 0) + 1
+    tel = _hk.tel_per_veld(bl)   # alle Wikipedia-artikelen samen één herkomst (herkomst.py)
     alle = list(dict.fromkeys(v for e in bl for v in e.get('velden') or []))
     bc = {'uitslag': tel.get('uitslag', 0), 'opstelling': tel.get('opstelling', 0), 'doelpunten': tel.get('doelpunten', 0),
           'verschillen': sum(len(e.get('verschillen') or []) for e in bl if not e.get('beoordeling')),

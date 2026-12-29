@@ -145,5 +145,15 @@ eis('waarnemingen: deel alleen bij cd', g.check_waarnemingen({'a': [{'bron': 'x'
 eis('bron_van: Wikipedia-titel met / in de url',
     wi.bron_van({'bron': 'Wikipedia', 'url': 'https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27'})['naam'] == 'Wikipedia – VVV-Venlo in het seizoen 2026/27')
 
+# herkomst: alle Wikipedia-artikelen samen één herkomst, per gegeven (29-12-2026)
+import herkomst as hk, beheer_laag as bl
+_L = [{'naam': 'Wikipedia – VVV-Venlo in het seizoen 2010/11', 'velden': ['uitslag']},
+      {'naam': 'Wikipedia – Herman & Wiel Teeuwen Memorial', 'velden': ['uitslag', 'doelpunten']},
+      {'naam': 'Wikipedia (de) – Fortuna Köln', 'velden': ['uitslag']}]
+eis('herkomst: drie Wikipedia-artikelen (ook Duits) tellen als één', hk.tel_per_veld(_L) == {'uitslag': 1, 'doelpunten': 1})
+eis('herkomst: Transfermarkt erbij maakt twee', hk.tel_per_veld(_L + [{'naam': 'Transfermarkt', 'velden': ['uitslag']}])['uitslag'] == 2)
+_m = {'bronnenlijst': [dict(x) for x in _L]}; bl._broncontrole(_m)
+eis('herkomst: beheerlaag telt hetzelfde en laat de bronnenlijst staan', _m['broncontrole'].get('uitslag') == 1 and len(_m['bronnenlijst']) == 3)
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

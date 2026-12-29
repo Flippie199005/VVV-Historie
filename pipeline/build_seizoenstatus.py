@@ -10,9 +10,12 @@ Winstpunten (hoe hoger, hoe meer er te verbeteren valt):
   uitslag met maar één bron (geen clubarchief)                    1
   VVV-doelpunt zonder maker                                       1 (oefenduel 0,25)
   officieel duel zonder toeschouwers of scheidsrechter            0,5 per ontbrekend gegeven (alleen betaald voetbal)
-'Gecontroleerd' = elk duel heeft de uitslag in minstens twee bronnen buiten het clubarchief en geen open verschillen.
+'Gecontroleerd' = elk duel heeft de uitslag in minstens twee onafhankelijke bronnen buiten het clubarchief (alle Wikipedia-artikelen
+samen één) en geen open verschillen.
 """
-import collections, json, os
+import collections, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from herkomst import herkomst
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 d = json.load(open(os.path.join(ROOT, 'site', 'data.json'), encoding='utf-8'))
@@ -26,9 +29,9 @@ def seizoen(m):
 
 
 def bronnen_uitslag(m):
-    # een bron met het scoreverloop bevestigt ook de uitslag
-    return [b for b in m.get('bronnenlijst', []) if {'uitslag', 'doelpunten'} & set(b.get('velden', []))
-            and not b['naam'].startswith('Clubarchief')]
+    # een bron met het scoreverloop bevestigt ook de uitslag; per herkomst (alle Wikipedia-artikelen samen één, herkomst.py)
+    return list(dict.fromkeys(herkomst(b['naam']) for b in m.get('bronnenlijst', []) if {'uitslag', 'doelpunten'} & set(b.get('velden', []))
+            and not b['naam'].startswith('Clubarchief')))
 
 
 per = collections.defaultdict(list)

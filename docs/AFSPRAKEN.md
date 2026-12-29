@@ -124,6 +124,9 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - **Profvoetbal:** gegevens altijd controleren met minimaal twee onafhankelijke bronnen. Uitzondering: het aantal toeschouwers (besluit Dave 12-12-2026), de scheidsrechter (14-12-2026) en de kaarten (besluit Dave 19-12-2026) mogen uit één bron komen; latere bronnen dienen als controle (bij kaarten uit één bron toont de site "één bron", `een_bron_velden`).
   Voorbeelden: Wikipedia, Delpher, voetbal.com, Transfermarkt, RSSSF, voetbalarchieven.nl,
   kranten en boeken.
+  Alle Wikipedia-artikelen (elke taal) tellen samen als één herkomst, per gegeven (uitslag, doelpunten, opstelling enz.);
+  twee Wikipedia-artikelen zijn dus geen twee onafhankelijke bronnen. Ze blijven allebei in de bronnenlijst staan
+  (uitwerking van deze regel, 29-12-2026; telling in `pipeline/herkomst.py`).
 - **Amateurtijd:** één bron mag (`een_bron: true`).
 - **Beheerscherm:** wat Dave zelf via het beheerscherm invoert, mag op één bron rusten
   (besluit 07-12-2026). Het krijgt dan de markering voor één bron.

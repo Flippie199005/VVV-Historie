@@ -2,6 +2,7 @@
 import sys, os, re, json, collections, unicodedata
 from datetime import date, datetime, timedelta
 import openpyxl
+import herkomst as _hk   # chat C: herkomst van een bron (twee-bronnenregel)
 import overlijden as _ovl   # chat C: onvolledige sterfdatum (dj)
 import beheer_laag   # beheerlaag (chat C): amateur_overlay voor de brondata van de amateurtijd, toepassen() later
 
@@ -1820,7 +1821,7 @@ for _m in _d['matches']:
     for _e in _bl.values():
         for _x in ('_minuten', '_noemt_minuten', '_soort'): _e.pop(_x, None)
     if _bl:
-        _bc = collections.Counter(v for e in _bl.values() for v in e.get('velden', []))
+        _bc = _hk.tel_per_veld(_bl.values())   # alle Wikipedia-artikelen samen één herkomst (herkomst.py)
         _m['broncontrole'] = {k: v for k, v in {'uitslag': _bc.get('uitslag', 0), 'opstelling': _bc.get('opstelling', 0),
                               'doelpunten': _bc.get('doelpunten', 0),
                               'verschillen': sum(len(e.get('verschillen') or []) for e in _bl.values() if not e.get('beoordeling')),
