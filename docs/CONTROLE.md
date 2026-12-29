@@ -21,7 +21,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Overlijdensdatum verschilt per bron | 6 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 68 |
+| Scoreverloop onvolledig of tegenstrijdig | 67 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 64 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
@@ -65,7 +65,7 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (68)
+## Scoreverloop onvolledig of tegenstrijdig (67)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
@@ -130,7 +130,6 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1947-11-23 VVV - Bleijerheide 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1947-12-07 MVV Maastricht - VVV 4-2: 1 doelpunten in het scoreverloop, uitslag telt 6
 - 1947-12-21 Bleijerheide - VVV 5-4: 1 doelpunten in het scoreverloop, uitslag telt 9
-- 1948-01-04 Helmondia - VVV 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1948-01-18 NOAD - VVV 2-1: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1948-01-25 VVV - Vlissingen 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1948-02-15 VVV - MVV Maastricht 2-1: 1 doelpunten in het scoreverloop, uitslag telt 3
