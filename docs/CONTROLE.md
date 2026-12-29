@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 24 |
-| Bronnen die afwijken van de site | 265 |
+| Bronnen die afwijken van de site | 266 |
 
 ## Geboortedatum verschilt per bron (2)
 
@@ -965,7 +965,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (265)
+## Bronnen die afwijken van de site (266)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1232,5 +1232,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - KSV Horn - VVV: Wikipedia – VVV-Venlo in het seizoen 2016/17: uitslag 1-21 (site: 1-20)
 - VVV - TOP Oss: Transfermarkt: doelpuntenmakers: Johnatan Opoku 17' (site: Ralf Seuntjens 17')
 - VVV - Go Ahead Eagles: Wikipedia – VVV-Venlo in het seizoen 2020/21: scheidsrechter Martens (site: Erwin Blank)
+- VVV - Panathinaikos: Wikipedia – VVV-Venlo in het seizoen 2021/22: doelpunten Panathinaikos: Aitor, Ngbakoto (site: Aitor Cantalapiedra, Yeni N'Gbakoto)
 - Roda JC Kerkrade - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: basis: Wikipedia noemt Verheijen, site Pepijn Doesburg
 - SC Cambuur - VVV: Wikipedia – VVV-Venlo in het seizoen 2025/26: scheidsrechter Van den Kerkhof (site: Joey Kooij)

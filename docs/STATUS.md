@@ -8,6 +8,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Herman & Wiel Teeuwen Memorial apart (29-12-2026, besluit Dave).** De 22 gespeelde edities (2004-2026, 2022 geschrapt) hebben nu `soort: "toernooi"` en `toernooi: "Herman & Wiel Teeuwen Memorial"` via `match_fix.json`; `c` blijft `V`, telt nergens mee (stats.json en week.json ongewijzigd). Notitie per duel: oude naam tot 2024 (Herman Teeuwen Memorial), editienummer en winnaar; "w.n.s." vervangen door "winnaar … na strafschoppen". Strafschoppenseries in `pen`: 2007 PSV 7-8, 2008 4-2, 2009 Feyenoord 4-1, 2012 Osasuna 1-4, 2021 Panathinaikos 3-5. Scoreverloop met minuten uit Wikipedia (Herman & Wiel Teeuwen Memorial) ingevuld; geen van de 22 had er een, dus geen afwijkingen. Datum en uitslag van alle edities gelijk aan Wikipedia. 8e editie VVV – Getafe 2-0 (30-7-2011) had geen notitie, nu wel. Balans: VVV won 10 edities (2 na strafschoppen), verloor 12 (3 na strafschoppen). Voor D: het soortfilter toont "Toernooi – Herman & Wiel Teeuwen Memorial" vanzelf; deze duels staan daardoor niet meer onder "Betaald voetbal – Oefenduel".
 - **Geert ten Berge (29-12-2026, opgave Dave).** Aangevuld in `personen_extra.json`: geboorteplaats Emmen, overleden 2-8-2000 in
   Assen, met Wikipedia als enige bron (`een_bron`, besluit Dave 29-12-2026); geboortedatum 14-8-1916 klopt al. Vergelijking met
   Wikipedia (Sportclub Venlo '54, NBVB: 8 duels, 4 doelpunten): bij ons ook 8 competitieduels en 4 doelpunten (18-9, 26-9, 2-10 en
