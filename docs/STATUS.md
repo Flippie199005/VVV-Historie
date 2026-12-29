@@ -1333,6 +1333,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Hegers (29-12-2026, opdracht Dave). Akten en bidprentjes op Open Archieven gecontroleerd; de data kloppen. Elke notitie zegt
+  "Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen." Weergavenamen en duels zijn niet gewijzigd, en er is niemand samengevoegd.
+  - `s-heger` = Jan Simon Heger (26-4-1903 – 20-1-1969 Venlo), roepnaam Mondje. Het afscheid tegen PSV op 15-8-1937 na 19 jaar staat
+    in Mooi Limburg van 21-8-1937; in november 1937 viel hij nog in. "Gebr. Heger, Mondje of Jan" staat in de NVC van 21-1-1935.
+  - `jan-heger` = Johannes Bernardus Hubertus Heger (5-10-1909 – 1-10-1991 Venlo).
+  - `sef-heger` = Joseph Hubertus Heger (18-10-1919 Venlo – 6-4-1986 Sevenum). Het fotobijschrift "Sef Heger" staat in Mooi Limburg van
+    6-4-1940. De notitie noemt de neef als andere kandidaat.
+  - `a-heger`: alleen een notitie met de kandidaat Drees. "Drees Heger" en "Dries Heger" geven in Delpher niets.
+  - Een familiebericht in de NVC van 8-7-1933 noemt Andries, Simon, Jean en Jos. Heger als broers. Het staat als bron vermeld; namen van
+    ouders staan nergens in de repo.
+  - Open, voor Dave: S. Heger speelt in onze data nog tot 1939, maar Mondje nam in 1937 afscheid. De S. Heger van 1938-39 kan Sef
+    zijn. Welke Heger in januari 1928 naar Staatsmijn Emma ging, zegt de krant (Limburger Koerier 30-1-1928) niet. Of Wiel familie
+    is van Willy, is niet gevonden (alleen 2 treffers, IVO 1969 en Venlosche Boys 1990, niet doorgelezen).
+  - Advies: weergavenaam "Mondje Heger" in plaats van "S. Heger" (de kranten van 1933-1937). Niet gedaan, dat beslist Dave.
 - Rütt van der Horst (`v-d-horst`, 29-12-2026, opdracht Dave; gescande tekst van alle kranten gelezen):
   - Persoon: weergavenaam Rütt van der Horst (roepnaam uit Mooi Limburg 1-1-1938), volledige naam Rudolf van der Horst, geboren
     25-1-1916 in Blerick (geboorteakte gecontroleerd), positie M (spil). De notitie noemt de Limburgse elftallen (geen VVV-duels),
