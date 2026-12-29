@@ -10,6 +10,7 @@ import gezag as _gz
 import zonder_publiek as _zp
 import gestaakt as _gst
 import besloten as _bsl
+import overlijden as _ovl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
@@ -303,6 +304,7 @@ def _toepassen(_d):
                 overschreven.append({'soort': 'persoon', 'sleutel': pid, 'veld': k, 'was': p[k], 'nu': waarde})
             if waarde in (None, ''): p.pop(k, None)
             else: p[k] = waarde
+        _ovl.na_volledige_datum(p)   # een volledige dd uit het beheerscherm vervangt een onvolledige sterfdatum (dj)
         p['pbron'] = sorted({naamloos(x) for x in p.get('pbron', [])} | {b['naam'] for b in rec['bronnen']})
 
     # wedstrijden

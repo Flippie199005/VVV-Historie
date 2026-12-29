@@ -2668,6 +2668,14 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
 
+**Af 29-12-2026 (onvolledige sterfdatum `dj`; besluit Dave 29-12-2026):** nieuw veld `dj` bij spelers en clubmensen: tekst `"JJJJ"` of
+`"JJJJ-MM"`, nooit samen met `dd` (`dd` blijft altijd een volledige datum), bron in `ds` (bij meer bronnen in `personen_extra.json` wijst `ds`
+de bron aan). Brondata `personen_extra.json` → `dj`; regels in `pipeline/overlijden.py` (`is_overleden`, `fout_in`, `zet_jaar`), getest in
+`test_overlijden.py` (eigen testgeval, staat in `tests.sh`). Wie `dd` of `dj` heeft, geldt als overleden: `week.json` → `jarigen` met
+`overleden: true`, geen exacte leeftijd bij overlijden (`overlijdensleeftijd` alleen met `b` en `dd`); een volledige `dd` uit het
+beheerscherm vervangt `dj`. `check.py` geeft een fout bij `dj` met `dd`, een ongeldige vorm, `dj` voor de geboortedatum of zonder bron.
+Geen "waarschijnlijk" en geen apart onzeker-veld (besluit Dave). Geen persoon ingevuld; data.json/stats.json ongewijzigd.
+
 **Af 29-12-2026 (bijnamen; besluit Dave 29-12-2026):** nieuw veld `bijn` uit `personen_extra.json` → `bijnamen` ([{naam, bronnen}]);
 validatie in `build_data.py` (bron verplicht, niet de weergavenaam of voornaam, geen dubbele) en in `check.py`; de bronnen lopen mee in
 `pbron` zonder dubbele namen. Ingevoerd: Mondje (Simon Heger; NVC 21-1-1935, Mooi Limburg 21-8-1937, NVC 8-11-1937), Juupke (Jos Theuws;
@@ -3031,6 +3039,14 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **B – Rütt van der Horst (`v-d-horst`), sterfdatum (besluit Dave 29-12-2026):** in `personen_extra.json` `"dj": "1976-05"`,
+  `"dp": "Amsterdam"`, bron Het Parool 20-5-1976 bij `bronnen` en dezelfde naam in `"ds"` (er staan al twee andere bronnen); interne
+  notitie: besluit Dave 29-12-2026, de koppeling is aannemelijk maar niet bewezen, de akte wordt in 2027 openbaar (de zin "Overlijden nog
+  niet bewezen …" aanpassen). Daarna de bouw en `check.py`.
+- **D – onvolledige sterfdatum `dj` tonen:** personenpagina "Overleden: mei 1976, Amsterdam" / "Gestorben: Mai 1976, Amsterdam" / "Died: May
+  1976, Amsterdam" (`dj` "JJJJ-MM" = maandnaam + jaar; "JJJJ" = alleen het jaar; plaats uit `dp`; geen "waarschijnlijk"). Wie `dd` of `dj` heeft:
+  geen leeftijd nu, geen leeftijd bij overlijden behalve uit `stats.json` → `overlijdensleeftijd`, niet als levende in "jarig" (`week.json`
+  zet `overleden: true`). Ook nalopen: elke plek in de frontend die op `dd` kijkt om te bepalen of iemand leeft.
 - ~~**D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
   (1) wedstrijdlijst: label "Zomertoernooi (Intertoto)" komt al via `soortTxt` (`soort`/`toernooi`), nakijken; (2) wedstrijdpagina: idem,
   plus notitie; (3) filter "Soort" (`app.js` r.~261, `ks=['C','B','P','E',…]`): `E` weg, het toernooi staat al bij de toernooien;

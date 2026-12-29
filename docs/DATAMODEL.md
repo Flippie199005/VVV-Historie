@@ -75,7 +75,8 @@ Type `E` (Europees, Intertoto 1961 en 1978) bestaat sinds fmt 4 niet meer: die d
 | `b` | `"1931-11-02"` | geboortedatum (`""` = onbekend) |
 | `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller. Uit de bronnen of `pipeline/pos_fix.txt`; die geldt voor alle spelers, ook amateurspelers en selectiespelers zonder duel (sinds 29-12-2026); een positie uit de bronnen wordt daardoor niet overschreven |
 | `dd` | `"1994-05-03"` | overlijdensdatum |
-| `ds` | `"historiesite"` | bron van de overlijdensdatum |
+| `dj` | `"1976-05"` | onvolledige sterfdatum als de volledige datum onbekend is (besluit Dave 29-12-2026): tekst `"JJJJ"` of `"JJJJ-MM"`, nooit samen met `dd` (`dd` is altijd een volledige datum `JJJJ-MM-DD`); bron in `ds`. Uit `pipeline/personen_extra.json` (veld `dj`, minstens één bron; bij meer bronnen wijst `ds` aan welke de sterfdatum geeft). Wie `dd` of `dj` heeft, is overleden: geen leeftijd nu, geen sterfdag in een kalender, geen exacte leeftijd bij overlijden (`stats.json` → `overlijdensleeftijd` alleen met `b` en `dd`), in `week.json` → `jarigen` met `overleden: true`. Toon: Overleden: mei 1976, Amsterdam / Gestorben: Mai 1976 / Died: May 1976 (met `dp`); bij alleen een jaar: Overleden: 1976. Een volledige `dd` uit het beheerscherm vervangt `dj`. `check.py` geeft een fout bij `dj` met `dd`, een `dj` dat geen `"JJJJ"`/`"JJJJ-MM"` is, vóór de geboortedatum ligt of geen bron heeft |
+| `ds` | `"historiesite"` | bron van de overlijdensdatum (of van de onvolledige sterfdatum `dj`) |
 | `dn` | tekst | notitie als bronnen verschillen |
 | `du` | `1` | overlijdensdatum onzeker |
 | `fn`, `gp`, `dp`, `l` | `"Jos"`, `"Nigeria"` | volledige naam, geboorte- en overlijdensplaats, land (uit `pipeline/personen_extra.json`, o.a. via het beheerscherm; ook bij `staff` als die het veld nog niet had) |
@@ -83,7 +84,7 @@ Type `E` (Europees, Intertoto 1961 en 1978) bestaat sinds fmt 4 niet meer: die d
 | `pbron` | `["Wikipedia", "Transfermarkt"]` | bronnen van die aanvullende persoonsgegevens |
 | `bijn` | `["Mondje"]` | bijnamen en andere roepnamen (besluit Dave 29-12-2026), bij spelers en clubmensen; uit `pipeline/personen_extra.json` → `bijnamen` (elk met minstens één bron; niet de weergavenaam of de voornaam daarin, geen dubbele). De bronnen staan ook in `pbron`. Toon: Volledige naam: Jan Simon Heger ("Mondje"); zonder `fn`: alleen ("Mondje"). Zoeken vindt de persoon ook op een bijnaam |
 | `zonder_duel` | `true` | speler staat alleen via `pipeline/selectie_extra.json` (een bron, bijv. een kampioensplaat) bij VVV, zonder enig duel: achteraan in `players`, naam uit `personen_ids.tsv`; telt nergens mee en heeft geen blok in `stats.json` → `spelers` (22-12-2026) |
-| `pbron_een` | `1` | die aanvullende persoonsgegevens rusten bewust op één primaire bron (bijv. een bidprentje van het Gemeentearchief Venlo); `personen_extra.json` kan (ook zonder `een_bron`) een ontbrekende geboortedatum `b` en overlijdensdatum `dd` aanvullen (`ds` = die bron), nooit overschrijven |
+| `pbron_een` | `1` | die aanvullende persoonsgegevens rusten bewust op één primaire bron (bijv. een bidprentje van het Gemeentearchief Venlo); `personen_extra.json` kan (ook zonder `een_bron`) een ontbrekende geboortedatum `b` en overlijdensdatum `dd` of een onvolledige sterfdatum `dj` aanvullen (`ds` = die bron), nooit overschrijven |
 
 ## Wedstrijd (`matches[id]`)
 
@@ -206,6 +207,7 @@ Bron: `pipeline/club.txt` – alle clubmensen op één plek, één regel per per
 | `rollen` | lijst `{rol, f, s}`: de functies van deze persoon, per functie de soort (`T`, `Z`, `B`, `S`) en de seizoenen. `rol` is vrije tekst in een vaste schrijfwijze (voorzitter, secretaris, penningmeester, technisch directeur, algemeen directeur, elftalleider, masseur, …). `f` en `s` op de persoon zelf blijven het totaal. Ontbreekt als de functie niet bekend is. Bron: 15e kolom van `club.txt` (`rol\|soort\|seizoenen`, meerdere gescheiden door ` ;; `) |
 | `s` | lijst seizoenen in functie |
 | `b`, `dd` | geboorte- en overlijdensdatum |
+| `dj`, `ds` | onvolledige sterfdatum (`"JJJJ"` of `"JJJJ-MM"`) en de bron daarvan; dezelfde regels als bij spelers (`dj`) |
 | `gp`, `dp` | geboorte- en overlijdensplaats |
 | `l` | land |
 | `fn` | volledige naam |

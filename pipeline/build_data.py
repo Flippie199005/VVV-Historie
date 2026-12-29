@@ -2,6 +2,7 @@
 import sys, os, re, json, collections, unicodedata
 from datetime import date, datetime, timedelta
 import openpyxl
+import overlijden as _ovl   # chat C: onvolledige sterfdatum (dj)
 import beheer_laag   # beheerlaag (chat C): amateur_overlay voor de brondata van de amateurtijd, toepassen() later
 
 sys.argv = ['x', 'hist_all.txt']
@@ -1058,6 +1059,8 @@ if os.path.exists('personen_extra.json'):
             _byid[_k]['b'] = _v['b']
         if _v.get('dd') and not _byid[_k].get('dd'):   # overlijdensdatum alleen aanvullen, nooit overschrijven
             _byid[_k]['dd'] = _v['dd']; _byid[_k]['ds'] = _v.get('ds', _v['bronnen'][0]['naam'])
+        # onvolledige sterfdatum (dj: "JJJJ" of "JJJJ-MM", besluit Dave 29-12-2026): nooit samen met dd, met bron (zie overlijden.py)
+        _ovl.zet_jaar(_byid[_k], _v, _v['bronnen'][0]['naam'] if _v.get('bronnen') else None)
         if _v.get('bronnen'): _byid[_k]['pbron'] = [b['naam'] for b in _v['bronnen']]
         if _v.get('een_bron'): _byid[_k]['pbron_een'] = 1
         # bijnamen (besluit Dave 29-12-2026): elk met bron, niet de weergavenaam of de voornaam daarin, geen dubbele

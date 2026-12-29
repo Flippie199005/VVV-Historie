@@ -1036,7 +1036,7 @@ def main():
                         'officieel': wgv(sel_), 'volgend_jubileum_competitie': volgend_jubileum(len(comp_))})
     huidig_niveau = d['levels'].get(seizoen_van(offB[-1][1]))
 
-    # leeftijd bij overlijden (spelers en clubmensen met volledige geboorte- en overlijdensdatum)
+    # leeftijd bij overlijden (spelers en clubmensen met volledige geboorte- en overlijdensdatum; een onvolledige sterfdatum (dj) geeft geen exacte leeftijd)
     overlijdensleeftijd = {}
     for p in list(P) + list(d.get('staff', [])):
         if p.get('dd') and len(p['dd']) == 10 and p.get('id'):

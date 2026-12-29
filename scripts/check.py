@@ -8,6 +8,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 from speelduur import noemt_verlenging   # dezelfde regel als build_stats.py
+from overlijden import fout_in as _ovl_fout   # onvolledige sterfdatum (dj)
 SITE = os.path.join(ROOT, "site")
 errors, warnings = [], []
 
@@ -45,6 +46,9 @@ if data:
         if _bj is None: continue
         if not _bj or len(set(_bj)) != len(_bj) or any(b in (_p["n"], _p["n"].split()[0]) for b in _bj) or not _p.get("pbron"):
             errors.append(f"bijnamen van {_p.get('id')} ongeldig: {_bj} (zie DATAMODEL, bijn)")
+    for _p in data.get("players", []) + data.get("staff", []):   # onvolledige sterfdatum dj (besluit Dave 29-12-2026)
+        _f = _ovl_fout(_p)
+        if _f: errors.append(f"overlijden van {_p.get('id')}: {_f} (zie DATAMODEL, dj)")
     if any("raw" in m for m in data.get("matches", [])):
         errors.append("matches[].raw staat weer in data.json (letterlijke tekst van de oude historiesite, besluit Dave 24-12-2026)")
     np = len(data.get("players", []))
