@@ -1333,6 +1333,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Rütt van der Horst (`v-d-horst`, 29-12-2026, opdracht Dave; gescande tekst van alle kranten gelezen):
+  - Persoon: weergavenaam Rütt van der Horst (roepnaam uit Mooi Limburg 1-1-1938), volledige naam Rudolf van der Horst, geboren
+    25-1-1916 in Blerick (geboorteakte gecontroleerd), positie M (spil). De notitie noemt de Limburgse elftallen (geen VVV-duels),
+    SVB in 1944 en "overlijden nog niet bewezen" (akte 1976, openbaar 2027).
+  - Hij staat er nu in 12 extra officiële duels: 59 officieel, 4 doelpunten. Zijn eerste doelpunt is nu 25-10-1936 (De Baronie). De
+    strafschop 2-2 bij Wilhelmina 13-12-1936 staat in twee kranten.
+  - Bij de duels uit de opdracht zijn ook de andere spelers ingevuld die eenduidig bij één persoon horen; de rest staat in `genoemd`.
+    Waar het verslag het hele scoreverloop gaf, staat het er nu in: 9-2-1936, 20-9-1936, 8-11-1936, 13-12-1936, 25-4-1937,
+    6-4-1942, 12-4-1942, 30-8-1942 en 6-9-1942.
+  - VVV–SVB stond op 5-4-1942, maar werd op Tweede Paasdag 6-4-1942 gespeeld: datum gecorrigeerd. Het duel van 11-1-1942 tegen SVB
+    ging niet door (blijft `uitslag ontbreekt`); de NVC van 12-1-1942 noemt het nog als te spelen.
+  - VVV–LONGA 12-4-1942 (huldiging): uitslag 1-2 uit de NVC van 13-4-1942, met de opstelling volgens het verslag.
+  - Juliana 27-6-1937 niet aangevuld: volgens het verslag speelde Jans in de middenlinie, dus de aangekondigde halflinie klopt niet.
+  - Voorletters alleen vastgelegd, niets omgehangen: M. en Th. Holthuijzen (1942-43), G. Brinkman (3-10-1943), J. Lamberights,
+    Th. van Roij, P. van Oijen en J. Heger (1943) staan in de opstellingsnotities en in `genoemd`.
 - Wikipedia 1948/49-1953/54 ingevoerd (besluit Dave 29-12-2026, "voer in uit wiki, als wij al uitslag hebben check welke bron"):
   - 39 ontbrekende duels ingevoerd als oefenduel (c V, één bron: de Wikipedia-seizoenspagina, `een_bron`), met de bestaande
     clubnamen. Zilveren Bal Sparta 22-8-1948 (3-3, strafschoppen 1-2) en Heracles 17-8-1952 (1-1, strafschoppen 0-3) als
@@ -2415,6 +2430,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **D – `pipeline/test_claude.js` r. 94 (29-12-2026):** de Kliphuis-test verwacht "één doorlopende periode vanaf 1942" en "1942–1948". Kliphuis
+  staat nu terecht ook in VVV-SVB van 28-9-1941 (aangekondigde opstelling); de site toont 1941–1948 en 15 officiële duels. Dat klopt
+  met het artikel uit 1953: in 1941 van PEC naar VVV. De verwachting graag uit `stats.json` laten lezen. tests.sh geeft 560/561.
 - ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de

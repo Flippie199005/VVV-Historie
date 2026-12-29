@@ -21694,12 +21694,76 @@
      "velden": [
       "uitslag",
       "verslag"
-     ]
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "VVV speelde zonder S. Heger, J. Heger, Tax en Kueter. ESV kwam na twintig minuten op 1-0. Herman Bouten speelde linkshalf, P. Bouten in de voorhoede."
+   "note": "VVV speelde zonder S. Heger, J. Heger, Tax en Kueter. ESV kwam na twintig minuten op 1-0. Herman Bouten speelde linkshalf, P. Bouten in de voorhoede.",
+   "spelers": [
+    "Weber",
+    "Simons",
+    "H. Bouten",
+    "v.d. Horst",
+    "Alberts",
+    "Van Beek",
+    "Jans",
+    "Pierre Bouten"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "20"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Alberts"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Steenis"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Elands"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Van Beek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      3
+     ],
+     "m": "85",
+     "p": "Jans",
+     "notitie": "nog ongeveer vijf minuten te spelen"
+    }
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag in de Nieuwe Venlosche Courant van 12-2-1936 in het spel noemt; opstelling onvolledig (VVV speelde met vier invallers)."
   },
   {
    "seizoen": "1935-1936",
@@ -22178,9 +22242,101 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-09-21",
+     "rubriek": "Verpletterd E.S.V., 0-7",
+     "delpher": "MMGAVL01:000025616:mpeg21:a0025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025616:mpeg21:a0025",
+     "velden": [
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Weber",
+    "Tax",
+    "Grosveld",
+    "v.d. Horst",
+    "S. Heger",
+    "Jan Heger",
+    "Van Beek",
+    "Jans",
+    "Simons",
+    "Pierre Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Bouten",
+     "Verschuren (verving de geblesseerde Tax)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "50",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      5
+     ],
+     "m": "75",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      6
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      7
+     ],
+     "notitie": "maker niet eenduidig (Simons of een medespeler, na een pass van Jans)"
+    }
+   ],
+   "spelers_notitie": "Volgens het verslag in de Nieuwe Venlosche Courant van 21-9-1936 (beide elftallen volledig): alleen de VVV-spelers die eenduidig bij één persoon horen. Tax viel uit en werd door Verschuren vervangen. Een doelpunt van Heger werd afgekeurd (buitenspel)."
   },
   {
    "seizoen": "1936-1937",
@@ -22359,7 +22515,25 @@
      ],
      "p": "Simons"
     }
-   ]
+   ],
+   "spelers": [
+    "Weber",
+    "Tax",
+    "v.d. Horst",
+    "Grosveld",
+    "Van Beek",
+    "Simons",
+    "Jans"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Verschuren",
+     "Heger (rechtshalf)",
+     "Heger (rechtsbinnen)",
+     "Bouten"
+    ]
+   },
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant (zie notitie); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1936-1937",
@@ -22388,7 +22562,8 @@
      "delpher": "MMGAVL01:000028328:mpeg21:a0079",
      "velden": [
       "uitslag"
-     ]
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     },
     {
      "naam": "De Volkskrant",
@@ -22419,7 +22594,64 @@
     }
    ],
    "status": "bevestigd",
-   "plaats": "Eindhoven"
+   "plaats": "Eindhoven",
+   "spelers": [
+    "Weber",
+    "Tax",
+    "Grosveld",
+    "v.d. Horst",
+    "Idink",
+    "Jans",
+    "Simons",
+    "Van Beek",
+    "Pannemans"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Verschuren",
+     "Bouten"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Van Velthoven"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "Tax van VVV trapte de bal in eigen doel"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      0
+     ]
+    }
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant van 9-11-1936: Weber; Tax, Verschuren; Grossveld, v.d. Horst, Idink; Bouten, Jans, Simons, Van Beek, Pannemans (VVV miste de gebroeders Heger). Jans miste een strafschop."
   },
   {
    "seizoen": "1936-1937",
@@ -22477,6 +22709,17 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-11-16",
+     "rubriek": "Helmond—V.V.V. 3—1",
+     "delpher": "MMGAVL01:000028338:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000028338:mpeg21:a0042",
+     "velden": [
+      "verslag"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -22511,7 +22754,23 @@
       1
      ]
     }
-   ]
+   ],
+   "spelers": [
+    "v.d. Horst",
+    "Jans",
+    "Van Beek",
+    "Idink",
+    "Simons",
+    "Pannemans",
+    "Tax"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Verschuren",
+     "Bouten"
+    ]
+   },
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag in de Nieuwe Venlosche Courant van 16-11-1936 in het spel noemt; VVV speelde met drie invallers, opstelling onvolledig."
   },
   {
    "seizoen": "1936-1937",
@@ -22662,10 +22921,98 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's-Hertogenbossche courant",
+     "datum": "1936-12-14",
+     "delpher": "MMSADB01:000017335:mpeg21:a0065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000017335:mpeg21:a0065",
+     "velden": [
+      "opstelling",
+      "verslag",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1936-12-14",
+     "rubriek": "Wilhelmina—V.V.V. 2—3",
+     "delpher": "MMRHCE01:000047031:mpeg21:a0054",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000047031:mpeg21:a0054",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
-   "note": "VVV probeerde een nieuwe opstelling met Simons als rechtsback en Jan Heger als middenvoor. Scheidsrechter Segelaar (Breda) stuurde de Bossche grensrechter van het veld omdat die Wilhelmina-spelers aanwijzingen gaf (Nieuwe Venlosche Courant)."
+   "note": "VVV probeerde een nieuwe opstelling met Simons als rechtsback en Jan Heger als middenvoor. Scheidsrechter Segelaar (Breda) stuurde de Bossche grensrechter van het veld omdat die Wilhelmina-spelers aanwijzingen gaf (Nieuwe Venlosche Courant).",
+   "spelers": [
+    "Weber",
+    "Simons",
+    "Idink",
+    "Grosveld",
+    "v.d. Horst",
+    "S. Heger",
+    "Jans",
+    "Jan Heger",
+    "Van Beek",
+    "Pannemans"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Bouten"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Dodemont"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "'t Geene"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "m": "73",
+     "p": "Van Beek",
+     "notitie": "nog zeventien minuten te spelen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "v.d. Horst",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "p": "Pannemans",
+     "notitie": "enkele minuten voor het einde"
+    }
+   ],
+   "spelers_notitie": "Opstelling volgens de Provinciale Noordbrabantsche Courant van 14-12-1936: Weber; Simons, Iddink; Grossfeldt, v.d. Horst, S. Heger; Bouten, Jans, J. Heger, (v.) Beek, Pannemans. De strafschop van Van der Horst (2-2) staat ook in De Zuid-Willemsvaart van 14-12-1936."
   },
   {
    "seizoen": "1936-1937",
@@ -23203,7 +23550,54 @@
    ],
    "status": "bevestigd",
    "note": "Vriendschappelijke wedstrijd aan De Kraal tegen U.V.V. uit Utrecht, een 2e klasser uit de westelijke afdeling. Aangekondigde opstelling VVV (NVC 24-4): Weber; Simons, Everaets; Grosveldt, v.d. Horst, W. van Beek; Jans, Bakhuijs, J. Heger, Bouten, Pannemans (Bakhuys en Everaerts voor het eerst bij VVV). De aangekondigde opstelling en het verslag (NVC 26-4) noemen Gijs Nass niet.",
-   "plaats": "Venlo"
+   "plaats": "Venlo",
+   "spelers": [
+    "Weber",
+    "Simons",
+    "Everaerts",
+    "Grosveld",
+    "v.d. Horst",
+    "Van Beek",
+    "Jans",
+    "Beb Bakhuys",
+    "Pannemans"
+   ],
+   "genoemd": {
+    "VVV": [
+     "J. Heger",
+     "Bouten"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Jans",
+     "notitie": "uit een voorzet van Pannemans"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Beb Bakhuys",
+     "notitie": "kopbal, voor rust"
+    }
+   ],
+   "ht": "2-1",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 24-4-1937, zie notitie); het verslag (NVC 26-4-1937) noemt Jans, Pannemans, Bakhuys, Simons, Weber en Van Beek (linkshalf). Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1936-1937",
@@ -26518,9 +26912,14 @@
     "Jans",
     "Jan Hofstede",
     "Pierre Bouten",
-    "Holthuysen"
+    "Holthuysen",
+    "Johan Niessen",
+    "Everaerts",
+    "Grosveld",
+    "v.d. Horst",
+    "Schreurs"
    ],
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (Jans viel uit, minuut onbekend; vervangen werd hij niet); opstelling onvolledig. Voornamen onbekend tenzij genoemd. Gijs Nass speelde niet mee: de opstelling in de Helmondsche Courant (16-5-1938) is Niessen; Simons, Everards; Grosfeld, v.d. Horst, Schreurs; Bouten, Jansen, Heger jr., Heger sr., Holthuyzen.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (Jans viel uit, minuut onbekend; vervangen werd hij niet); opstelling onvolledig. Voornamen onbekend tenzij genoemd. Gijs Nass speelde niet mee: de opstelling in de Helmondsche Courant (16-5-1938) is Niessen; Simons, Everards; Grosfeld, v.d. Horst, Schreurs; Bouten, Jansen, Heger jr., Heger sr., Holthuyzen. Niessen, Everaerts, Grosveld, Van der Horst en Schreurs uit die opstelling toegevoegd (29-12-2026).",
    "uitgevallen": [
     {
      "naam": "Jans"
@@ -32357,10 +32756,24 @@
     }
    ],
    "status": "bevestigd",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aankondiging: Nieuwe Venlosche Courant 1941-09-26.",
+   "spelers_notitie": "Aangekondigde opstelling (Nieuwe Venlosche Courant 26-9-1941): Weber; v. Gaal, Holthuyzen; Schreurs, R. v.d. Horst, Huskens; Kliphuis, Hofstede, Tusveld, Nass, Berg. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Gijs Nass",
+    "Weber",
+    "Gaal",
+    "Schreurs",
+    "v.d. Horst",
+    "Huskens",
+    "Kliphuis",
+    "Tusveld"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Holthuyzen",
+     "Hofstede",
+     "Berg"
+    ]
+   }
   },
   {
    "seizoen": "1941-1942",
@@ -32972,10 +33385,21 @@
      "delpher": "ddd:010309483:mpeg21:a0088",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309483:mpeg21:a0088",
      "velden": []
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1942-01-12",
+     "rubriek": "Wat moet nog gespeeld worden in de 2e klasse C",
+     "delpher": "ddd:010309485:mpeg21:a0093",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309485:mpeg21:a0093",
+     "velden": [
+      "verslag"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "uitslag ontbreekt",
-   "note": "Aangekondigde oefenwedstrijd aan De Kraal; niet gevonden of de wedstrijd doorging."
+   "note": "Aangekondigd als competitieduel (2e klasse C) aan De Kraal, met opstelling. Niet gespeeld: de Nieuwe Venlosche Courant van 12-1-1942 noemt VVV–SVB nog bij de duels die gespeeld moeten worden. Het duel werd op 6-4-1942 (Tweede Paasdag) gespeeld (VVV–SVB 2-1)."
   },
   {
    "seizoen": "1941-1942",
@@ -33045,7 +33469,7 @@
    "c": "C",
    "h": 1,
    "o": "SVB",
-   "d": "1942-04-05",
+   "d": "1942-04-06",
    "gf": 2,
    "ga": 1,
    "plaats": "Venlo",
@@ -33074,13 +33498,72 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1942-04-07",
+     "rubriek": "N.V.B. 2e Klasse V.V.V.—S.V.B. 2—1",
+     "delpher": "ddd:010309554:mpeg21:a0067",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309554:mpeg21:a0067",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aankondiging: Nieuwe Venlosche Courant 1942-04-04.",
+   "spelers_notitie": "Aangekondigde opstelling (Nieuwe Venlosche Courant 4-4-1942): Weber; H. Gaal, M. Holthuijzen; L. Schreurs, R. v.d. Horst, Th. van Rooij; P. Pleunis, Th. Holthuijzen, W. Tusveld, G. Nass, H. Kliphuis. Het verslag (NVC 7-4-1942) noemt Tusveld, Kliphuis, Weber en Holthuysen. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Gijs Nass",
+    "Weber",
+    "Gaal",
+    "Schreurs",
+    "v.d. Horst",
+    "Pleunis",
+    "Tusveld",
+    "Kliphuis"
+   ],
+   "datum_notitie": "Gespeeld op Tweede Paasdag, maandag 6-4-1942 (Nieuwe Venlosche Courant 4-4 en 7-4-1942); stond eerder op 5-4-1942.",
+   "genoemd": {
+    "VVV": [
+     "M. Holthuijzen",
+     "Th. van Rooij",
+     "Th. Holthuijzen"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "5",
+     "p": "Tusveld",
+     "notitie": "kopbal"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Tusveld",
+     "notitie": "kort na rust, uit een voorzet van Kliphuis"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "70",
+     "p": "Hinssen",
+     "notitie": "kopbal na een fout van Holthuysen"
+    }
+   ],
+   "ht": "1-0"
   },
   {
    "seizoen": "1941-1942",
@@ -33098,10 +33581,83 @@
      "delpher": "ddd:010309557:mpeg21:a0070",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309557:mpeg21:a0070",
      "velden": []
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1942-04-13",
+     "rubriek": "V.V.V.—LONGA 1—2 (Vriendschappelijk)",
+     "delpher": "ddd:010309559:mpeg21:a0083",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309559:mpeg21:a0083",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1942-04-14",
+     "rubriek": "V.V.V.—LONGA 1—2 (overgenomen uit de Nieuwe Venlosche Courant)",
+     "delpher": "ddd:010316211:mpeg21:a0069",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010316211:mpeg21:a0069",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
-   "status": "uitslag ontbreekt",
-   "note": "Aangekondigde huldigingswedstrijd; geen verslag of uitslag gevonden."
+   "status": "één bron",
+   "note": "Huldigingswedstrijd voor het kampioenschap en de promotie naar de eerste klasse. LONGA stond binnen tien minuten met 0-2 voor; Nass benutte een strafschop. Na afloop kregen de LONGA-spelers een diner aangeboden.",
+   "gf": 1,
+   "ga": 2,
+   "een_bron": true,
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "notitie": "binnen tien minuten 0-2"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Gijs Nass",
+     "f": "pen"
+    }
+   ],
+   "spelers": [
+    "Weber",
+    "v.d. Horst",
+    "Huskens",
+    "Kliphuis",
+    "Gijs Nass",
+    "Tusveld",
+    "Van der Veen",
+    "Pleunis"
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. Holthuijzen",
+     "Th. Holthuijsen",
+     "Th. van Roy"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling (NVC 10-4-1942): Weber; M. Holthuijzen, H. Gaal; Th. van Roy, R. van der Horst, L. Schreurs; H. Kliphuis, G. Nass, W. Tusveld, Th. Holthuijzen, P. Pleunis. Volgens het verslag (NVC 13-4-1942) ontbraken Schreurs en Gaal: Huskes verving Schreurs, Th. Holthuijsen speelde op de plaats van Gaal en Van der Veen linksbinnen. Pleunis staat alleen in de aankondiging. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1941-1942",
@@ -33379,9 +33935,33 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1942-06-25",
+     "rubriek": "V.V.V.—Maurits 0—0",
+     "delpher": "ddd:010309655:mpeg21:a0077",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309655:mpeg21:a0077",
+     "velden": [
+      "verslag"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "v.d. Horst",
+    "Kliphuis",
+    "Weber",
+    "Huys",
+    "Gaal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Holthuysen (rechtsback)"
+    ]
+   },
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag in de Nieuwe Venlosche Courant van 25-6-1942 noemt; opstelling onvolledig. Een doelpunt van Kliphuis (ongeveer tien minuten voor het einde) werd na overleg afgekeurd; VVV protesteerde."
   },
   {
    "seizoen": "1942-1943",
@@ -33463,10 +34043,74 @@
      ]
     }
    ],
-   "spelers_notitie": "Gijs Nass speelde niet mee: Aangekondigd met Nass, maar 'V.V.V. verscheen met een drietal invallers voor Nass, Kliphuijs en Schreurs'.",
+   "spelers_notitie": "Gijs Nass speelde niet mee: Aangekondigd met Nass, maar 'V.V.V. verscheen met een drietal invallers voor Nass, Kliphuijs en Schreurs' (NVC 2-9-1942). Aangekondigde opstelling (NVC 29-8-1942): J. Lamberights; M. Holthuijzen, Jan Heger; Th. van Roij, R. v.d. Horst, P. van Oijen; H. Kliphuijs, G. Nass, J. Joosten, F. v.d. Veen, J. Berg (reserve H. Gaal). Zonder Nass en Kliphuis ingevoerd; spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd. VVV verscheen met drie invallers voor Nass, Kliphuis en Schreurs."
+   "note": "Oefenwedstrijd. VVV verscheen met drie invallers voor Nass, Kliphuis en Schreurs.",
+   "spelers": [
+    "Lamberights",
+    "Jan Heger",
+    "v.d. Horst",
+    "Van Oyen",
+    "Joosten",
+    "Van der Veen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. Holthuijzen",
+     "Th. van Roij",
+     "Berg",
+     "W. Groenendaal (invaller)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "Berg, uit een pass van Holthuijzen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "notitie": "W. Groenendaal, uit een vrije trap"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      3
+     ],
+     "notitie": "uit een scrimmage"
+    }
+   ]
   },
   {
    "seizoen": "1942-1943",
@@ -33503,24 +34147,44 @@
      "delpher": "MMRHCE01:000048179:mpeg21:a0020",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000048179:mpeg21:a0020",
      "velden": [
-      "opstelling",
-      "doelpunten"
-     ]
+      "doelpunten",
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Lamberights",
+    "Tusveld",
+    "Van Oyen",
+    "v.d. Horst",
+    "Kliphuis",
+    "Joosten",
+    "Van der Veen",
+    "Rouleaux"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt uit hoekschoppen de 1-1 (na een kwartier) en kopt de 2-1 in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 5-9-1942): J. Lamberights; M. Holthuijzen, W. Tusveld; Th. van Roij, P. van Oijen, R. van der Horst; H. Kliphuis, G. Nass, J. Joosten, Frans v.d. Veen, C. Rouleaux. Het verslag in De Zuid-Willemsvaart van 7-9-1942 noemt Nass en Joosten. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "50",
+     "p": "Berkers",
+     "notitie": "kopbal, vijf minuten na rust"
+    },
     {
      "v": 1,
      "s": [
       1,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "uit een corner"
     },
     {
      "v": 1,
@@ -33528,9 +34192,26 @@
       2,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "kopbal uit een corner"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "87",
+     "p": "Joosten",
+     "notitie": "drie minuten voor tijd; volgens het verslag gescoord terwijl het spel stillag"
     }
-   ]
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. Holthuijzen",
+     "Th. van Roij"
+    ]
+   }
   },
   {
    "seizoen": "1942-1943",
@@ -35153,10 +35834,24 @@
     }
    ],
    "status": "bevestigd",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aankondiging: Nieuwe Venlosche Courant 1943-10-01.",
+   "spelers_notitie": "Aangekondigde opstelling (Nieuwe Venlosche Courant 1-10-1943): G. Brinkman; M. Holthuijzen, L. Schreurs; Th. v. Roij, P. v. Ooijen, R. v.d. Horst; H. Kliphuis, G. Nass, J. Heger, J. Joosten, W. Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Gijs Nass",
+    "Schreurs",
+    "Van Oyen",
+    "v.d. Horst",
+    "Kliphuis",
+    "Joosten",
+    "Willy Carlier"
+   ],
+   "genoemd": {
+    "VVV": [
+     "G. Brinkman",
+     "M. Holthuijzen",
+     "Th. van Roij",
+     "J. Heger"
+    ]
+   }
   },
   {
    "seizoen": "1943-1944",
