@@ -1,0 +1,12 @@
+{
+  "_uitleg": "Samengevoegde personen (chat C, 29-12-2026): oud persoons-ID → het ID waaronder de persoon nu staat. Het oude ID blijft in personen_ids.tsv (nooit hergebruiken) en wordt door niemand meer gebruikt; build_data.py controleert dat, ook dat het nieuwe ID bestaat en dat er geen kring is. In data.json: id_samengevoegd, zodat een oude link doorstuurt. Alleen aantoonbaar dezelfde persoon; vullen: de rol die samenvoegt (A/B), schema C.",
+  "samengevoegd": {
+    "bouten": {"id": "pierre-bouten", "datum": "2026-12-14", "reden": "De Bouten van 1937-38 is P. Bouten, Pierre Bouten; alle duels staan nu op Pierre Bouten."},
+    "p-bouten": {"id": "pierre-bouten", "datum": "2026-12-14", "reden": "P. Bouten is Pierre Bouten."},
+    "nass": {"id": "gijs-nass", "reden": "Nass is Gijs Nass; alle duels staan op Gijs Nass."},
+    "jos-rutten-ii": {"id": "jos-rutten", "datum": "2026-12-19", "reden": "Dezelfde Jos Rutten als oud-speler en clubmens; één profiel."},
+    "paes": {"id": "karel-paes", "datum": "2026-12-22", "reden": "Paes in 1922-23 is Karel Paes (de kampioensplaat noemt K. Paes)."},
+    "jan-holthuysen": {"id": "jeu-holthuijsen", "datum": "2026-12-29", "reden": "Het clubarchief noemt Jan Holthuysen; dat is Jeu Holthuijsen."},
+    "buskes": {"id": "th-buskes", "datum": "2026-12-29", "reden": "De speler Buskes (1910-11) is Theodorus Buskes, ook clubmens."}
+  }
+}

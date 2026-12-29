@@ -2024,6 +2024,21 @@ if os.path.exists('personen_tijdlijn.json'):
 _ovl_peil = date.fromisoformat(os.environ['PEILDATUM']) if os.environ.get('PEILDATUM') else datetime.now(ZoneInfo('Europe/Amsterdam')).date()
 _ovl_n = _ovl.markeer_ovl(list(_d['players']) + list(_d.get('staff', [])), _ovl_peil)
 print('overleden zonder sterfdatum (ovl, 110+):', len(_ovl_n))
+# ---------- samengevoegde personen (chat C, 29-12-2026): oud ID → nieuw ID, zodat een oude link doorstuurt ----------
+_sv = json.load(open('personen_samengevoegd.json', encoding='utf-8'))['samengevoegd']
+_sv_reg = {l.split('\t')[0] for l in open('personen_ids.tsv', encoding='utf-8') if l.strip() and not l.startswith('#')}
+_sv_ids = {p['id'] for p in list(_d['players']) + list(_d.get('staff', []))}
+for _o, _x in _sv.items():
+    assert _o in _sv_reg, f'personen_samengevoegd.json: {_o} staat niet in personen_ids.tsv'
+    assert _o not in _sv_ids, f'personen_samengevoegd.json: {_o} is nog in gebruik (speler of clubmens)'
+    assert _x.get('id') and _x.get('reden'), f'personen_samengevoegd.json {_o}: id en reden zijn verplicht'
+    _n, _pad = _x['id'], [_o]
+    while _n in _sv:   # keten volgen tot het ID dat bestaat; een kring stopt de bouw
+        assert _n not in _pad, f'personen_samengevoegd.json: kring {" → ".join(_pad + [_n])}'
+        _pad.append(_n); _n = _sv[_n]['id']
+    assert _n in _sv_ids, f'personen_samengevoegd.json {_o}: nieuw ID {_n} bestaat niet'
+    _d.setdefault('id_samengevoegd', {})[_o] = {k: v for k, v in (('id', _n), ('reden', _x['reden']), ('datum', _x.get('datum'))) if v}
+print('samengevoegde personen (id_samengevoegd):', len(_sv))
 # ---------- publicatiefilter (chat C, besluit Dave 29-12-2026): interne opmerkingen niet in het gepubliceerde bestand ----------
 import publicatie as _pub
 _d = _pub.publiceer(_d, 'data.json', ids={p['id'] for p in list(_d['players']) + list(_d.get('staff', []))})

@@ -171,6 +171,12 @@ for _t in _bronteksten(data):
 if _dave:
     warnings.append(f"naam van Dave in een bronvermelding ({len(_dave)}): " + "; ".join(sorted(_dave)[:4]) + (" …" if len(_dave) > 4 else "")
                     + " (AFSPRAKEN: noem de bron zelf, bijv. de krant met datum, of \"beheerder\")")
+# samengevoegde personen: oud ID door niemand gebruikt, nieuw ID bestaat (build_data.py stopt al; dit vangt een handmatige data.json)
+if data:
+    _pids = {p.get("id") for p in data.get("players", []) + data.get("staff", [])}
+    for _o, _x in (data.get("id_samengevoegd") or {}).items():
+        if _o in _pids or _x.get("id") not in _pids:
+            errors.append(f"id_samengevoegd {_o} → {_x.get('id')}: oud ID nog in gebruik of nieuw ID bestaat niet")
 # interne opmerkingen in de gepubliceerde bestanden (publicatiefilter pipeline/publicatie.py; besluit Dave 29-12-2026)
 from publicatie import interne_resten as _intern
 for _naam, _obj in (("data.json", data), ("media.json", media), ("stats.json", load("stats.json")), ("week.json", load("week.json")),

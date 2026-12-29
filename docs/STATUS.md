@@ -2887,6 +2887,14 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 29-12-2026 (oude links naar samengevoegde personen):** nieuw `pipeline/personen_samengevoegd.json` (oud ID → nieuw ID, reden,
+datum) → `data.json` `id_samengevoegd` (DATAMODEL, Top-level; fmt blijft 4). De bouw stopt als het oude ID niet in `personen_ids.tsv`
+staat of nog in gebruik is, als het nieuwe niet bestaat of bij een kring; `check.py` controleert het nog eens. Zeven doorverwijzingen,
+elk met een vastgelegde samenvoeging: bouten en p-bouten → pierre-bouten (besluit Dave 14-12-2026), nass → gijs-nass, jos-rutten-ii →
+jos-rutten (19-12-2026), paes → karel-paes (kampioensplaat 1922-23), jan-holthuysen → jeu-holthuijsen, buskes → th-buskes (B, 29-12-2026).
+Niet doorverwezen: `p-sleven` (voorlopig gekoppeld aan Hans Sleven, "nog na te gaan") en `henk-de-meulemeester` (opdracht Dave). Verder
+heeft elk ID in `personen_ids.tsv` een persoon.
+
 **Af 29-12-2026 (interne opmerkingen van de site; besluit Dave 29-12-2026):** nieuw `pipeline/publicatie.py`, als laatste stap toegepast
 op `data.json`, `stats.json`, `week.json`, `beelden.json` en `media.json` (alleen tekstvelden; nooit `id`, `p`, `n`, `url`/`link`/`src`,
 datums en codes). Weg: "besluit/aanwijzing/bevestigd door Dave <datum>", `[[intern: …]]`, "onderzoek <datum> (docs/antwoorden)",
@@ -3325,6 +3333,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – oude links (29-12-2026):** een link naar een persoons-ID uit `data.json` `id_samengevoegd` (bijv. `#/speler/buskes`) graag
+  doorsturen naar `id_samengevoegd[oud].id` (nu 7, o.a. buskes → th-buskes, nass → gijs-nass). `reden` is niet bedoeld om te tonen.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
