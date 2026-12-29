@@ -655,10 +655,18 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1948/49",
      "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:572a1ab0-b641-ef76-310d-c0dcf2afb66b"
     }
    ],
    "een_bron": true,
-   "notitie": "Geboortedatum 09-11-1927 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd)."
+   "notitie": "Geboortedatum 09-11-1927 uit de selectielijst op Wikipedia (VVV in het seizoen 1948/49); één bron (amateurtijd). Overleden 11-1-1994 te Venlo, geboren te Venlo, volgens het bidprentje (Gemeentearchief Venlo, via Open Archieven, zelf gelezen 29-12-2026); de geboortedatum op het bidprentje is gelijk aan de onze. Sterfdatum en plaatsen op één primaire bron (besluit Dave 29-12-2026).",
+   "dd": "1994-01-11",
+   "gp": "Venlo",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje (Open Archieven)"
   },
   "nol-verbruggen": {
    "b": "1924-08-12",
@@ -1744,6 +1752,255 @@
     }
    ],
    "notitie": "Overleden 17-12-2026 te Grubbenvorst, 74 jaar; geboren in Den Haag. Beide pagina's door ons alleen via zoekresultaten gelezen (sites hier niet bereikbaar). De club noemt 75 competitieduels, 5 doelpunten en debuut 12-8-1973 bij SC Amersfoort: gelijk aan onze gegevens. Loopbaan: jeugd ADO, in 1973 van FC Den Haag naar FC VVV, bij VVV 1973-1976."
+  },
+  "beau-vilters": {
+   "b": "1997-04-17",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2014/15",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2014/15"
+    },
+    {
+     "naam": "voetbal.com"
+    },
+    {
+     "naam": "L1 Nieuws – De doden van 2015",
+     "link": "https://www.l1nieuws.nl/nieuws/1310240/de-doden-van-2015"
+    },
+    {
+     "naam": "1Limburg 17-6-2015",
+     "link": "https://www.1limburg.nl/nieuws/1349047/afscheid-verongelukte-vvv-speler-in-de-koel"
+    }
+   ],
+   "notitie": "Geboortedatum 17-4-1997 volgens Wikipedia – VVV-Venlo in het seizoen 2014/15, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar). Overleden 14-6-2015 te Roermond volgens L1 Nieuws (De doden van 2015) en 1Limburg 17-6-2015; door ons niet zelf gelezen (sites hier niet bereikbaar).",
+   "dd": "2015-06-14",
+   "dp": "Roermond",
+   "ds": "L1 Nieuws"
+  },
+  "roy-oomen": {
+   "b": "1997-05-17",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2016/17",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2016/17"
+    },
+    {
+     "naam": "voetbal.com"
+    },
+    {
+     "naam": "Voetbalzone"
+    }
+   ],
+   "notitie": "Geboortedatum 17-5-1997 volgens Wikipedia – VVV-Venlo in het seizoen 2016/17, voetbal.com, Voetbalzone (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "sem-custers": {
+   "b": "2000-05-09",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2016/17",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2016/17"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 9-5-2000 volgens Wikipedia – VVV-Venlo in het seizoen 2016/17, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "reno-kochanowski": {
+   "b": "1998-04-01",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2016/17",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2016/17"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 1-4-1998 volgens Wikipedia – VVV-Venlo in het seizoen 2016/17, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "jeffrey-rijkers": {
+   "b": "1998-11-13",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2016/17",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2016/17"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 13-11-1998 volgens Wikipedia – VVV-Venlo in het seizoen 2016/17, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "vincent-bogaerts": {
+   "b": "1998-01-04",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2016/17",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2016/17"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 4-1-1998 volgens Wikipedia – VVV-Venlo in het seizoen 2016/17, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "jelle-van-rijswijk": {
+   "b": "1996-11-18",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – Jelle van Rijswijk",
+     "link": "https://nl.wikipedia.org/wiki/Jelle_van_Rijswijk"
+    },
+    {
+     "naam": "voetbal.com"
+    },
+    {
+     "naam": "ESPN"
+    }
+   ],
+   "notitie": "Geboortedatum 18-11-1996 volgens Wikipedia – Jelle van Rijswijk, voetbal.com, ESPN (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "bram-verbong": {
+   "b": "1999-12-23",
+   "bronnen": [
+    {
+     "naam": "voetbal.com"
+    },
+    {
+     "naam": "Voetbalzone"
+    }
+   ],
+   "notitie": "Geboortedatum 23-12-1999 volgens voetbal.com, Voetbalzone (besluit Dave 29-12-2026). Beide bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "tim-schrick": {
+   "b": "2003-09-25",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2022/23",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2022/23"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 25-9-2003 volgens Wikipedia – VVV-Venlo in het seizoen 2022/23, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "berkan-bartu": {
+   "b": "2003-07-08",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2022/23",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2022/23"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 8-7-2003 volgens Wikipedia – VVV-Venlo in het seizoen 2022/23, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "luuk-vosselman": {
+   "b": "2004-05-20",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2022/23",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2022/23"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 20-5-2004 volgens Wikipedia – VVV-Venlo in het seizoen 2022/23, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "melano-thier": {
+   "b": "2002-06-07",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2022/23",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2022/23"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 7-6-2002 volgens Wikipedia – VVV-Venlo in het seizoen 2022/23, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "slone-matondo": {
+   "b": "2003-03-26",
+   "bronnen": [
+    {
+     "naam": "ESPN"
+    },
+    {
+     "naam": "weltfussball.de"
+    }
+   ],
+   "notitie": "Geboortedatum 26-3-2003 volgens ESPN, weltfussball.de (besluit Dave 29-12-2026). Beide bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "jari-horsten": {
+   "b": "2007-02-07",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2025/26",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2025/26"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 7-2-2007 volgens Wikipedia – VVV-Venlo in het seizoen 2025/26, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "emiel-koops": {
+   "b": "2006-05-13",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2025/26",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2025/26"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 13-5-2006 volgens Wikipedia – VVV-Venlo in het seizoen 2025/26, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "pepijn-vallen": {
+   "b": "2005-10-04",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2025/26",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2025/26"
+    },
+    {
+     "naam": "worldfootball.net"
+    }
+   ],
+   "notitie": "Geboortedatum 4-10-2005 volgens Wikipedia – VVV-Venlo in het seizoen 2025/26, worldfootball.net (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "kyan-korsten": {
+   "b": "2007-04-11",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2025/26",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2025/26"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 11-4-2007 volgens Wikipedia – VVV-Venlo in het seizoen 2025/26, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "finn-van-der-sterren": {
+   "b": "2007-04-25",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2024/25",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2024/25"
+    },
+    {
+     "naam": "voetbal.com"
+    }
+   ],
+   "notitie": "Geboortedatum 25-4-2007 volgens Wikipedia – VVV-Venlo in het seizoen 2024/25, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
   }
  }
 }
