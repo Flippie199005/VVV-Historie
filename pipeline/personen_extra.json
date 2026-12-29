@@ -504,10 +504,24 @@
     {
      "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0559)",
      "url": "https://collecties.venlo.nl/detail.php?id=940408"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1913 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:be801935-e18c-ea9f-8fbb-aa3162b4dc81"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje 'Jan Idink' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:f9679012-2d1e-f835-2f92-fcad273f1526"
     }
    ],
    "een_bron": true,
-   "notitie": "Voornaam uit het bijschrift van een foto van zijn afscheid als actief voetballer, 10-6-1946 (beeld b0559, Gemeentearchief Venlo); de kranten (1936-1940) noemen alleen Idink. Eén bron (amateurtijd)."
+   "notitie": "Voornaam uit het bijschrift van een foto van zijn afscheid als actief voetballer, 10-6-1946 (beeld b0559, Gemeentearchief Venlo); de kranten (1936-1940) noemen alleen Idink. Eén bron (amateurtijd). Het bidprentje staat op naam 'Jan Idink', met dezelfde geboortedatum en -plaats als de akte. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "fn": "Johannes Hendrikus Idink",
+   "b": "1913-11-01",
+   "gp": "Venlo",
+   "dd": "1995-02-06",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "van-oyen": {
    "naam": "P. van Oyen",
@@ -565,10 +579,17 @@
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1901 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:bd1e26b7-8076-2145-a343-b3a814e3bd04"
     }
    ],
    "een_bron": true,
-   "notitie": "De doelpuntenmaker Delsing (1922-1928) is M. Delsing (besluit Dave 22-12-2026, kampioensplaat 1922-23 met J. en M. Delsing); doelman J. Delsing heeft een eigen ID (j-delsing)."
+   "notitie": "De doelpuntenmaker Delsing (1922-1928) is M. Delsing (besluit Dave 22-12-2026, kampioensplaat 1922-23 met J. en M. Delsing); doelman J. Delsing heeft een eigen ID (j-delsing). Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "fn": "Mathieu Pierre Leonard Delsing",
+   "b": "1901-06-05",
+   "gp": "Venlo"
   },
   "j-delsing": {
    "bronnen": [
@@ -1333,10 +1354,24 @@
      "delpher": "ddd:010362426:mpeg21:a0166",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362426:mpeg21:a0166",
      "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'S. Kueter'"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1907 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:d6464034-a190-81ba-5cdb-683c30422fa2"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:2fb0ec9c-d354-6fde-89a0-4744dc8d6f38"
     }
    ],
    "een_bron": true,
-   "notitie": "Alleen deze opstelling geeft een voorletter; voornaam nog onbekend."
+   "notitie": "Alleen deze opstelling geeft een voorletter; voornaam nog onbekend. Simon past bij de voorletter S. uit de opstelling van 1936. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "fn": "Simon Theodorus Frederik Kueter",
+   "b": "1907-10-26",
+   "gp": "Venlo",
+   "dd": "1983-11-23",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "pleunis": {
    "naam": "P. Pleunis",
@@ -1558,10 +1593,28 @@
      "delpher": "ddd:010309093:mpeg21:a0057",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309093:mpeg21:a0057",
      "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'C. Rouleaux'"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1917 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:40cacbef-7627-34da-9b07-7bc796182999"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:ae50b955-25dd-4d17-714b-d03842d7259b"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1968 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:c22fbb31-dc34-015b-0476-1a77e6c5e604"
     }
    ],
    "een_bron": true,
-   "notitie": "De opstellingen van het eerste elftal (1942-1944) schrijven 'C. Rouleaux'. Bij de reserves staat in november 1942 een J. Rouleaux (NVC 13-11-1942). Wiel Rouleaux is een latere speler. Voornaam nog onbekend."
+   "notitie": "De opstellingen van het eerste elftal (1942-1944) schrijven 'C. Rouleaux'. Bij de reserves staat in november 1942 een J. Rouleaux (NVC 13-11-1942). Wiel Rouleaux is een latere speler. Voornaam nog onbekend. De kranten schrijven C. Rouleaux, akte en bidprentje Karel. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026).",
+   "fn": "Karel Rouleaux",
+   "b": "1917-05-02",
+   "gp": "Venlo",
+   "dd": "1968-11-28",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "alberts": {
    "naam": "H. Alberts",
@@ -2001,6 +2054,137 @@
     }
    ],
    "notitie": "Geboortedatum 25-4-2007 volgens Wikipedia – VVV-Venlo in het seizoen 2024/25, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
+  },
+  "jo-van-elswijck": {
+   "fn": "Joseph Francis Hubert van Elswijck",
+   "b": "1908-12-25",
+   "gp": "Venlo",
+   "dd": "1950-03-24",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1908 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:fede5021-b4b1-78bd-0779-0113b6ea6280"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:07f3e9ad-42b6-d15e-9836-5325df6a47e7"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "veroliemeulen": {
+   "fn": "Leo Antoon Joseph Jean Veroliemeulen",
+   "b": "1906-11-24",
+   "gp": "Venlo",
+   "dd": "1977-09-03",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1906 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:82730a10-407d-d8e8-25db-684258fa9368"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje 'Leo Veroliemeulen' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:dae4a468-9366-2159-f37e-d1f7c7f34ff6"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De Nieuwe Venlosche Courant van 16-10-1926 noemt een L. Veroliemeulen bij F.C. Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "h-paes": {
+   "fn": "Henri Willem Paes",
+   "b": "1893-01-15",
+   "gp": "Venlo",
+   "dd": "1970-03-21",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1893 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:01ba64ec-cd64-4a41-b625-da9a09a6fd8e"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:32439655-a540-64af-b38a-3cb7b726e43e"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Het bidprentje noemt geen plaats van overlijden; die is daarom niet ingevuld. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "k-brull": {
+   "fn": "Karel Hubert Joseph Brüll",
+   "b": "1902-12-15",
+   "gp": "Venlo",
+   "dd": "1977-11-09",
+   "dp": "Sittard",
+   "ds": "Heemkundevereniging Roerstreek, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1902 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:828b6267-59e3-fd5e-9c49-4387d694a61b"
+    },
+    {
+     "naam": "Heemkundevereniging Roerstreek, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/hvr:d548c05b-fd03-0a7a-9af3-b84299113ae4"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Eén archief geeft 11-9-1977 als sterfdatum; drie andere geven 9-11-1977. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "karel-paes": {
+   "fn": "Karel Maria Antonius Paes",
+   "b": "1902-04-11",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1902 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:3d82c79f-a12f-ffc5-3ec6-a521b735b44b"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "fr-paes": {
+   "fn": "Franciscus Aloijsius Henricus Paes",
+   "b": "1890-10-25",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1890 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:1e5bc44b-b6eb-2e26-9514-cc47c8de97e0"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "h-pannemans": {
+   "fn": "Henri Aloysius Maria Pannemans",
+   "b": "1901-04-28",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1901 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:54254a22-baf7-5edf-ffab-6a4554ae5fce"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "j-tilmans": {
+   "fn": "Jean Henri Hubert Tilmans",
+   "b": "1897-06-14",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1897 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:d435907f-4d9a-a39f-9f34-be2a19669754"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   }
  }
 }
