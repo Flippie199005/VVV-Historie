@@ -2502,9 +2502,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   koppeling omgezet van `jan-holthuysen` naar `jeu-holthuijsen`, anders faalt `build_beelden.py` omdat `jan-holthuysen` geen duels meer heeft.
   Graag bij het bijschrift vermelden dat het archiefbijschrift "Jan" zegt. b1530 (Th.) en b1527 horen bij Thei: `holthuysen`, nu met
   weergavenaam Thei Holthuysen.
-- **D – `pipeline/test_claude.js` r. 94 (29-12-2026):** de Kliphuis-test verwacht "één doorlopende periode vanaf 1942" en "1942–1948". Kliphuis
-  staat nu terecht ook in VVV-SVB van 28-9-1941 (aangekondigde opstelling); de site toont 1941–1948 en 15 officiële duels. Dat klopt
-  met het artikel uit 1953: in 1941 van PEC naar VVV. De verwachting graag uit `stats.json` laten lezen. tests.sh geeft 560/561.
 - ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de
@@ -3024,6 +3021,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   Tests: Kliphuis 1942–1947, Hay Brinkman (gat 1944-46) blijft gescheiden. BUILD 2026-12-29-1.
   Test daarna (29-12-2026, punt van B) losgemaakt van data-aanvullingen: vaste invoerlijsten voor `rng()`/`sluitAan()`; bij echte data alleen nog
   "Kliphuis: één doorlopende periode vanaf 1942" (nu 1942–1948 door het duel van 4-1-1948).
+  Opnieuw losgemaakt (29-12-2026, punt van B, Kliphuis nu 1941–1948): de test leest begin- en eindjaar uit `stats.json` (voorwaarde: alleen
+  1944-1945 als gat) en eist één periode; ook de Gijs Nass-test leest de soort van de eerste wedstrijd en de lijst "niet officieel" uit `stats.json`.
 - Intertoto 1961/1978 = Zomertoernooi (28-12-2026, besluit Dave, punt van C): `OFF` in `logic.js` zonder `E`; soortfilter zonder `E`
   (het zomertoernooi staat bij de toernooien, ook vindbaar via zoeken op "intertoto"); "Eerste Europese duel" en "Europees" weg uit de
   mijlpalen en de duels per type (speler, trainer, tegenstander); de uitlegteksten op spelers-, records- en clubfeitenpagina noemen
