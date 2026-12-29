@@ -150,13 +150,24 @@ eis('trainer: gestaakt/geschrapt duel krijgt de trainer, een gewoon X-duel niet'
 
 # selectie aanvullen met een bron (pipeline/selectie_extra.json, 22-12-2026)
 import tempfile as _tf
-def _se(inhoud):
+def _se(inhoud, delen=None):
     with _tf.NamedTemporaryFile('w', suffix='.json', delete=False) as f: json.dump(inhoud, f)
-    try: return b.selectie_extra({'a-b': 0}, f.name)
+    try: return b.selectie_extra({'a-b': 0}, f.name, delen=delen)
     except SystemExit: return 'stop'
 eis('selectie_extra: bekende ID met bron gaat door', _se({'seizoenen': {'1922-1923': [{'id': 'a-b', 'bron': 'plaat'}]}}) == {'1922-1923': [{'id': 'a-b', 'bron': 'plaat'}]})
 eis('selectie_extra: onbekende ID stopt de bouw', _se({'seizoenen': {'1922-1923': [{'id': 'x', 'bron': 'plaat'}]}}) == 'stop')
 eis('selectie_extra: zonder bron stopt de bouw', _se({'seizoenen': {'1922-1923': [{'id': 'a-b'}]}}) == 'stop')
+# deel per regel (29-12-2026): eigen testgeval, los van de data
+_DL = {'1954-1955': [{'deel': 'NBVB'}, {'deel': 'KNVB-najaar'}, {'deel': 'KNVB'}]}
+_r1 = {'id': 'a-b', 'bron': 'x', 'deel': 'KNVB-najaar'}; _r2 = {'id': 'a-b', 'bron': 'y'}
+eis('selectie_extra: bestaand deel gaat door, ook met een tweede regel zonder deel',
+    _se({'seizoenen': {'1954-1955': [_r1, _r2]}}, _DL) == {'1954-1955': [_r1, _r2]})
+eis('selectie_extra: onbekend deel stopt de bouw', _se({'seizoenen': {'1954-1955': [dict(_r1, deel='KNVB najaar 1954')]}}, _DL) == 'stop'
+    and _se({'seizoenen': {'1953-1954': [_r1]}}, _DL) == 'stop')
+eis('selectie_extra: tegenstrijdige delen van één speler stoppen de bouw', _se({'seizoenen': {'1954-1955': [_r1, dict(_r2, deel='KNVB')]}}, _DL) == 'stop')
+_dz = [r for sz_, r_ in st['seizoenen'].items() for r in r_.get('selectie', []) if r.get('deel')]
+eis('selectie_extra: deel in stats.json alleen bij zonder_duel en een bestaand deel van dat seizoen',
+    all(r.get('zonder_duel') and any(r['deel'] == y.get('deel') for sz_ in st['seizoenen'] if r in st['seizoenen'][sz_].get('selectie', []) for y in dd.get('seizoen_delen', {}).get(sz_, [])) for r in _dz))
 _tl = [e['tekst'] for e in st['tijdlijn'] if e.get('tijdperk') == 'A' and e['soort'] in ('promotie', 'degradatie')]
 eis('tijdlijn: degradatie/promotie met het vorige seizoen erbij (niet los "(degradatie)")',
     _tl and all(', na ' in x and ' uit de ' in x for x in _tl) and any(x.startswith('Seizoen 1922-1923') and 'degradatie uit de 1e klasse' in x.lower() for x in _tl), _tl[:3])

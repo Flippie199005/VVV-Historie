@@ -2724,9 +2724,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **C – deel bij een selectieregel zonder duel (29-12-2026):** René Pijnenburg (`rene-pijnenburg`, 1954-55) hoort volgens Dave bij het
+- ~~**C – deel bij een selectieregel zonder duel (29-12-2026):** René Pijnenburg (`rene-pijnenburg`, 1954-55) hoort volgens Dave bij het
   KNVB-deel najaar 1954. Graag een veld `deel` in de selectieregel van `stats.json` (de pagina van D leest dat al), en een veld in
-  `selectie_extra.json` om het deel op te geven; B vult dat daarna in (nu staat het alleen in de notitie).
+  `selectie_extra.json` om het deel op te geven; B vult dat daarna in (nu staat het alleen in de notitie).~~ (gedaan door C, 29-12-2026: veld `deel` in `selectie_extra.json` en in de selectieregel van `stats.json`; bij Pijnenburg door C ingevuld)
 - ~~**C/D – tests met spelers zonder duel (29-12-2026):** `test_stats.py:166` (C) eist dat A. Schmitz en J. Deltrap `zonder_duel` blijven, en
   `test_claude.js` (D) neemt de eerste twee `zonder_duel`-spelers. Volgens de kranten speelden ze wel: Schmitz en Deltrap in de aangekondigde
   opstelling van 24-9-1922 en in de opstelling van RFC–VVV 29-4-1923 (Limburger Koerier 1-5-1923), Deltrap ook op 2-10-1921 en 22-6-1924.
@@ -2809,6 +2809,12 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 **Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
+
+**Af 29-12-2026 (deel bij een speler zonder duel):** `selectie_extra.json` heeft per regel een optioneel `deel` (sleutel uit
+`seizoen_delen[s][].deel`, bijv. `KNVB-najaar`); `build_stats.py` zet het in de selectieregel van `stats.json` (alleen bij `zonder_duel`).
+Validatie: het deel moet in dat seizoen bestaan; meerdere regels van één speler worden één selectieregel en mogen geen verschillend deel
+hebben; een deel bij een speler met duels stopt de bouw. Ingevuld: René Pijnenburg, 1954-55, `KNVB-najaar` (opgave Dave 29-12-2026).
+De seizoenspagina toont hem nu alleen bij KNVB-najaar (selectie); alleen `stats.json` veranderde. Test los van de data in `test_stats.py`.
 
 **Af 29-12-2026 (andere schrijfwijzen `sw`; besluit Dave 29-12-2026):** nieuw veld `sw` bij spelers en clubmensen uit
 `personen_extra.json` → `schrijfwijzen` (lijst van teksten), alleen om op te zoeken, nooit tonen. Validatie in `build_data.py` en
@@ -3204,6 +3210,9 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – link naar het seizoensdeel van een speler zonder duel (29-12-2026):** de personenpagina van René Pijnenburg linkt naar
+  `#/seizoen/1954-1955/selectie`; dat opent het standaarddeel (KNVB na de fusie), waar hij nu niet meer staat. Graag bij een selectieregel
+  met `deel` (`stats.json` → `seizoenen[s].selectie[]`) linken naar `Ud(sn, deel, 'selectie')`, dus `#/seizoen/1954-1955/knvb-najaar/selectie`.
 - **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
   erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`

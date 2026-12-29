@@ -1,5 +1,5 @@
 {
-  "_uitleg": "Aanvulling van seizoensselecties met een bron (chat C, 22-12-2026; vullen: chat A/B). seizoen -> [{id, bron, notitie?}]. id = bestaande persoons-ID (personen_ids.tsv / data.json players); een onbekende ID of een ontbrekende bron stopt de bouw. Zo'n speler staat in stats.json seizoenen[s].selectie met zonder_duel: true en bronnen; staat hij er al (gespeeld), dan komt alleen de bron erbij. Voorbeeld: \"1922-1923\": [{\"id\": \"j-tilmans\", \"bron\": \"Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)\"}]",
+  "_uitleg": "Aanvulling van seizoensselecties met een bron (chat C, 22-12-2026; vullen: chat A/B). seizoen -> [{id, bron, notitie?, deel?}]. deel = sleutel uit data.json seizoen_delen (bijv. KNVB-najaar), alleen bij spelers zonder duel; meerdere regels van één speler: hetzelfde deel (29-12-2026). id = bestaande persoons-ID (personen_ids.tsv / data.json players); een onbekende ID of een ontbrekende bron stopt de bouw. Zo'n speler staat in stats.json seizoenen[s].selectie met zonder_duel: true en bronnen; staat hij er al (gespeeld), dan komt alleen de bron erbij. Voorbeeld: \"1922-1923\": [{\"id\": \"j-tilmans\", \"bron\": \"Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)\"}]",
   "seizoenen": {
     "1922-1923": [
       {
@@ -50,6 +50,7 @@
     "1954-1955": [
       {
         "id": "rene-pijnenburg",
+        "deel": "KNVB-najaar",
         "bron": "Wikipedia – VVV-Venlo in het seizoen 1954/55 (selectie: aangetrokken uit de VVV-jeugd, zomer 1954; 0 duels)",
         "notitie": "KNVB-deel najaar 1954; opgave beheerder, krant nog te bevestigen. In geen enkele bekende opstelling van de Zilveren Bal, de KNVB-competitie najaar 1954 of na de fusie. Eén gerichte zoekronde in Delpher (Dagblad voor Noord-Limburg en andere kranten, augustus–december 1954; Pijnenburg, Pijnenburgh, Pynenburg) gaf geen VVV-opstelling met zijn naam (29-12-2026)."
       },

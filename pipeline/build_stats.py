@@ -172,15 +172,24 @@ def clubnaam_regels(clubnamen, eerste_officieel):
     return uit
 
 
-def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'selectie_extra.json')):
-    """pipeline/selectie_extra.json: seizoen -> [{id, bron, notitie?}] (chat C, 22-12-2026). Spelers die volgens een bron (bijv. een
-    kampioensplaat) bij de selectie horen, ook zonder bekend duel. Onbekende persoons-ID of ontbrekende bron stopt de bouw."""
+def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'selectie_extra.json'), delen=None):
+    """pipeline/selectie_extra.json: seizoen -> [{id, bron, notitie?, deel?}] (chat C, 22-12-2026). Spelers die volgens een bron (bijv.
+    een kampioensplaat) bij de selectie horen, ook zonder bekend duel. Onbekende persoons-ID of ontbrekende bron stopt de bouw.
+    `deel` (29-12-2026): sleutel uit `delen` (= data.json seizoen_delen); het deel moet in dat seizoen bestaan, en meerdere regels
+    van dezelfde speler in een seizoen mogen geen verschillend deel hebben."""
     if not os.path.exists(pad): return {}
     sz = json.load(open(pad, encoding='utf-8')).get('seizoenen', {})
     for s, L in sz.items():
+        gezien = {}
         for x in L:
             if x.get('id') not in pid: raise SystemExit(f"selectie_extra.json: onbekende persoons-ID {x.get('id')!r} ({s})")
             if not x.get('bron'): raise SystemExit(f"selectie_extra.json: {x['id']} ({s}) zonder bron")
+            if 'deel' in x:
+                if x['deel'] not in [y.get('deel') for y in (delen or {}).get(s, [])]:
+                    raise SystemExit(f"selectie_extra.json: {x['id']} ({s}) deel {x['deel']!r} bestaat niet in dat seizoen")
+                if gezien.get(x['id'], x['deel']) != x['deel']:
+                    raise SystemExit(f"selectie_extra.json: {x['id']} ({s}) tegenstrijdige delen {gezien[x['id']]!r} en {x['deel']!r}")
+                gezien[x['id']] = x['deel']
     return sz
 
 
@@ -874,7 +883,7 @@ def main():
     # seizoenen
     tabellen = d.get('tables', {})
     PID = {p['id']: i for i, p in enumerate(P)}
-    SELECTIE_EXTRA = selectie_extra(PID)
+    SELECTIE_EXTRA = selectie_extra(PID, delen=d.get('seizoen_delen', {}))
     squads_s = (d.get('squads') or {}).get('s', {}); cur_s = (d.get('squads') or {}).get('cur') or d['squad']['s']
     per_sz = collections.defaultdict(list)
     for i, m in enumerate(M): per_sz[seizoen_van(m)].append(i)
@@ -927,10 +936,16 @@ def main():
         # aanvulling met bron (pipeline/selectie_extra.json): spelers zonder (bekend) duel, bijv. van een kampioensplaat
         for x in SELECTIE_EXTRA.get(sz, []):
             r = next((y for y in sel if y['id'] == x['id']), None)
-            if r: r.setdefault('bronnen', []).append(x['bron']); continue
+            if r:
+                r.setdefault('bronnen', []).append(x['bron'])
+                if x.get('deel'):   # deel alleen bij spelers zonder duel; meerdere regels: één deel (gecontroleerd in selectie_extra)
+                    if not r.get('zonder_duel'): raise SystemExit(f"selectie_extra.json: {x['id']} ({sz}) speelde al; deel alleen bij spelers zonder duel")
+                    r['deel'] = x['deel']
+                continue
             pi = PID.get(x['id'])
             sel.append({'id': x['id'], 'naam': P[pi]['n'], **({'pos': P[pi]['pos']} if P[pi].get('pos') else {}), **nul,
-                        'zonder_duel': True, 'bronnen': [x['bron']], **({'notitie': x['notitie']} if x.get('notitie') else {})})
+                        'zonder_duel': True, 'bronnen': [x['bron']], **({'notitie': x['notitie']} if x.get('notitie') else {}),
+                        **({'deel': x['deel']} if x.get('deel') else {})})
         if sel: rec['selectie'] = sel
         top = sorted(((r['goals'], r['naam'], r['id']) for r in sel if r['goals']), key=lambda x: (-x[0], x[1]))[:5]
         if top: rec['topscorers'] = [{'id': i_, 'naam': n_, 'goals': g_} for g_, n_, i_ in top]
