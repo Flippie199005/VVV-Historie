@@ -1370,6 +1370,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Geboortedatums 45 spelers, personen (29-12-2026, antwoord op de prompt van Dave):** van 4 bewezen en 14 waarschijnlijk elke akte,
+  elk bidprentje en het beslissende krantenstuk zelf gelezen (Open Archieven, Delpher); alles klopte met de aanlevering. Ingevoerd in
+  `personen_extra.json` (fn, b, gp, dd/dj, dp, ds, bronnen) en per gegeven in `persoonsbronnen.json`:
+  - bewezen (de bron noemt VVV): Hubertus Tax (1906 Simpelveld – 1940 Roermond), Wiep Holla (1906–1970), Toon Berendsen (1894 Bergen (L.) –
+    nov. 1954 Rotterdam, `dj` 1954-11), Johannes Ebus (1890 Blerick – 1954 Venlo);
+  - waarschijnlijk, met de vaste zin "Koppeling speler-akte waarschijnlijk, ..." en het voorbehoud: Wim Klarenbeek (20-11-1903; akte-index
+    20-12), Johannes van de Perre, Hermanus Alberts (`dj` 1987: 5-4 of 4-5), Carel van Dijck (broer Henri), Wilhelm Dielen, Herman Vallen
+    (vroege duels), Gerard Breuers, J. Delsing (Joseph Peter Antoon), Jac. Deltrap (broer Jan), Hendrik Leenen, Pierre Schatorjé, Wim
+    Vijgenboom, Jacob Drost, Henri Laumen. Van de Perre, Leenen en Laumen hebben geen sterfdatum en krijgen `ovl` (110+).
+  - Weergavenaam volgens de regel; oude vorm in `schrijfwijzen` (niet waar die al in de naam staat). Roepnaam alleen uit een bron die VVV
+    noemt: Wim, Wiep, Toon, Herman, Jac. (Deltrap). Ebus heet Johannes: "Jean" uit de aanlevering staat niet in de gelezen krant (het
+    overlijdensbericht geeft J. H. Th.). Drost heet Jacob: "Jac." komt uit een bericht zonder VVV.
+  - Voorletter uit een VVV-opstelling als weergavenaam: Piet Ramakers (roepnaam, jubileum 1928), G. Peetjens, H. Faessen, A. de Lauwere,
+    J. Martens, H. Staal, J. Stoot, S. v.d. Water, P. Tieleman. Broossens niet: "J. Broossens" staat alleen als atleet van S.V.V.
+  - Twijfel en niet gevonden: geen datums; kandidaten in `docs/ONDERZOEK.md`.
+  - Spelerstotalen ongewijzigd (alleen leeftijden erbij); check 0 fouten, tests 781/781.
+  - **Voor Dave:**
+    - **J. Delsing:** volgens de regel wordt de weergavenaam "Joep Delsing", maar die naam heeft al `joep-delsing` (selectie 1953-54, een
+      ander persoon). Weergavenaam nu "J. Delsing"; graag een besluit (bijv. "Joep Delsing (1896)").
+    - **Drost:** speler `j-drost` en 2e penningmeester `jac-drost` (1914) niet gekoppeld: geen bron zegt dat de speler penningmeester was.
+      Advies: open laten.
+    - **Buskes:** niet ingevoerd. Nieuw: "Th. Buskes" staat op 22-9-1914 in een VVV-elftal (NVC). Advies: speler `buskes` samenvoegen met
+      clubmens Theodorus Buskes (`th-buskes`); de Buskes van 1911 heeft geen voorletter, dus bij samenvoegen een voorbehoud in de notitie.
+    - **Vullinghs:** het verslag van Willem II–VVV (NVC 14-10-1913) noemt F. en A. Vullings. Advies: twee spelers (F. = Francis, A. =
+      Alphons, broers uit Sevenum), per duel volgens de voorletter; duels zonder voorletter bij F. (die staat in 1911 in de opstelling).
+      Niet uitgevoerd.
 - **Jan Tilmans (29-12-2026, besluit Dave "Maak er Jan van"):** `j-tilmans` heet nu Jan Tilmans (roepnaam uit het overlijdensbericht,
   Dagblad voor Noord-Limburg 17-6-1957); fn blijft Jean Henri Hubert Tilmans, ID gelijk, "J. Tilmans" en "Jean Tilmans" in `schrijfwijzen`,
   totalen ongewijzigd (geen koppeling met Sef Tilmans). Regel in AFSPRAKEN: een roepnaam uit een bron die VVV noemt gaat voor de eerste

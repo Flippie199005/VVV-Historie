@@ -539,26 +539,68 @@
   },
   "ramaekers": {
    "schrijfwijzen": [
-    "Ramaekers"
+    "Ramaekers",
+    "P. Ramakers"
    ],
-   "naam": "P. Ramakers",
+   "naam": "Piet Ramakers",
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 13-2-1928",
+     "datum": "1928-02-13",
+     "delpher": "MMGAVL01:000010098:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010098:mpeg21:a0027",
+     "notitie": "gescande tekst (OCR) gelezen; jubileum VVV: \"Piet Ramaekers\" namens de oud-spelers"
     }
    ],
    "een_bron": true,
-   "notitie": "Naam zoals op de kampioensplaat 1922-23 (gedrukt 'P. Ramakers'); de NVC schrijft Ramaekers (5-11-1922) en Ramakers (7-5-1923)."
+   "notitie": "Naam zoals op de kampioensplaat 1922-23 (gedrukt 'P. Ramakers'); de NVC schrijft Ramaekers (5-11-1922) en Ramakers (7-5-1923). Roepnaam Piet uit het verslag van het VVV-jubileum (NVC 13-2-1928)."
   },
   "klarenbeek": {
-   "naam": "W. Klarenbeek",
+   "schrijfwijzen": [
+    "W. Klarenbeek"
+   ],
+   "naam": "Wim Klarenbeek",
+   "fn": "Willem Marinus Petrus Klarenbeek",
+   "b": "1903-11-20",
+   "gp": "Rotterdam",
+   "dd": "1985-01-12",
+   "ds": "Nederlands Bidprentjes Archief, bidprentje",
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    },
+    {
+     "naam": "Gezinskaart Rotterdam, Stadsarchief Rotterdam (Open Archieven)",
+     "url": "https://www.openarchieven.nl/srt:3F59985C-E461-4CB8-8120-F606180DE368"
+    },
+    {
+     "naam": "Geboorteakte Rotterdam 1903, Stadsarchief Rotterdam (Open Archieven)",
+     "url": "https://www.openarchieven.nl/srt:676B718C-D110-4D9B-9B58-3026B6FDE71B"
+    },
+    {
+     "naam": "Nederlands Bidprentjes Archief, bidprentje 'Willem Klarenbeek' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/nba:d908e66d-2112-e883-7467-21c6815b4518"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 16-7-1921",
+     "datum": "1921-07-16",
+     "delpher": "MMGAVL01:000006966:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006966:mpeg21:a0013",
+     "notitie": "gescande tekst (OCR) gelezen; eindexamen R.H.B.S. Venlo: \"W. M. P. Klarenbeek\""
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 4-5-1953",
+     "datum": "1953-05-04",
+     "delpher": "MMCC02:211162028:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162028:mpeg21:a00040",
+     "notitie": "gescande tekst (OCR) gelezen; oud-elftal van VVV bij de prijsvraag: \"Wim Klarenbeek\""
     }
    ],
    "een_bron": true,
-   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt en gesigneerd 'W. Klarenbeek')."
+   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt en gesigneerd 'W. Klarenbeek'). W.M.P. Klarenbeek deed in 1921 eindexamen aan de R.H.B.S. in Venlo; in 1953 staat \"Wim Klarenbeek\" in het oud-elftal van VVV. Gezinskaart en bidprentje geven als geboortedatum 20-11-1903, de index van de Rotterdamse geboorteakte 20-12-1903; 20-11 is aangehouden, de scan van de akte kan uitsluitsel geven. Overlijdensplaats onbekend (het bidprentje komt uit de verzameling Helmond). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "mansvelders": {
    "schrijfwijzen": [
@@ -635,13 +677,34 @@
    "gp": "Venlo"
   },
   "j-delsing": {
+   "fn": "Joseph Peter Antoon Delsing",
+   "b": "1896-06-13",
+   "gp": "Venlo",
+   "dd": "1959-10-27",
+   "dp": "Venlo",
+   "ds": "Overlijdensakte Venlo 1959",
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1896 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:8cd41792-f20a-5bcd-58b4-721f13d08f5b"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1959 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:76ac4112-f3fa-cb5a-0c98-4ca89ae85451"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 27-2-1922",
+     "datum": "1922-02-27",
+     "delpher": "MMGAVL01:000006794:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006794:mpeg21:a0011",
+     "notitie": "gescande tekst (OCR) gelezen; wedstrijdverslag: \"Joep Delsing heeft zijn doel uitmuntend verdedigd\""
     }
    ],
    "een_bron": true,
-   "notitie": "Doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Of hij de J. Delsing is die in april 1914 als doelman werd aangekondigd, is niet bekend."
+   "notitie": "Doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Of hij de J. Delsing is die in april 1914 als doelman werd aangekondigd, is niet bekend. Volgens het verslag van 27-2-1922 heette de doelman Joep Delsing; dat past op Joseph Peter Antoon Delsing (de andere Venlose J. Delsing van die leeftijd heet Johannes). Voorbehoud: dat doelman Joep Delsing en secretaris Jos. Delsing (1923) dezelfde zijn, staat nergens letterlijk. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "gerrit-schencke": {
    "gp": "Breslau (nu Wrocław, Polen)",
@@ -1290,7 +1353,16 @@
    "notitie": "Doelman. De opstellingen van 1935-1942 noemen hem 'M. Weber'; voornaam nog onbekend."
   },
   "tax": {
-   "naam": "H. Tax",
+   "schrijfwijzen": [
+    "H. Tax"
+   ],
+   "naam": "Hubertus Tax",
+   "fn": "Hubertus Josephus Gerardus Tax",
+   "b": "1906-10-19",
+   "gp": "Simpelveld",
+   "dd": "1940-08-09",
+   "dp": "Roermond",
+   "ds": "Overlijdensakte Roermond 1940",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant 22-11-1935",
@@ -1305,10 +1377,25 @@
      "delpher": "ddd:010362426:mpeg21:a0166",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362426:mpeg21:a0166",
      "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'H. Tax'"
+    },
+    {
+     "naam": "Geboorteakte Simpelveld 1906 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:cab5600d-5918-9f8e-3626-fbeddf452607"
+    },
+    {
+     "naam": "Overlijdensakte Roermond 1940 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:d0f6252e-30f7-cca6-aaf5-6c1045aa1237"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 13-8-1940",
+     "datum": "1940-08-13",
+     "delpher": "MMGAVL01:000028798:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000028798:mpeg21:a0012",
+     "notitie": "gescande tekst (OCR) gelezen; begrafenis van H. Tax, met VVV en vaandel; \"vele jaren een trouw lid en bestuurslid\""
     }
    ],
    "een_bron": true,
-   "notitie": "In de opstellingen van 1935-1936 'H. Tax'; voornaam nog onbekend."
+   "notitie": "In de opstellingen van 1935-1936 'H. Tax'. Bij de begrafenis van H. Tax in augustus 1940 was VVV met het vaandel aanwezig; de krant noemt hem vele jaren trouw lid en bestuurslid van VVV. De overlijdensakte (9-8-1940, 33 jaar, geboren in Simpelveld) en de geboorteakte horen bij elkaar."
   },
   "jans": {
    "naam": "M. Jans",
@@ -1676,7 +1763,16 @@
    "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "alberts": {
-   "naam": "H. Alberts",
+   "schrijfwijzen": [
+    "H. Alberts"
+   ],
+   "naam": "Hermanus Alberts",
+   "fn": "Hermanus Henricus Johannes Alberts",
+   "b": "1910-10-29",
+   "gp": "Venlo",
+   "dj": "1987",
+   "dp": "Eindhoven",
+   "ds": "Gemeentearchief Roermond, bidprentje (Open Archieven)",
    "bronnen": [
     {
      "naam": "Limburger Koerier 1-8-1936",
@@ -1684,10 +1780,29 @@
      "delpher": "ddd:010362438:mpeg21:a0237",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362438:mpeg21:a0237",
      "notitie": "gescande tekst (OCR) gelezen; KNVB-overschrijving 'H. H. J. Alberts, van VVV naar E S V'"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1910 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:069ee878-a827-cba5-aa6e-bf47dbe73b4f"
+    },
+    {
+     "naam": "Gemeentearchief Roermond, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rmd:EDD06309-96C9-4F6A-814D-A87B55C74823"
+    },
+    {
+     "naam": "Geschied- en Heemkundige Kring De Goede Stede Hamont, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/haa:fd2da3ca-81a7-d148-a846-873ce747b5f3"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 7-7-1934",
+     "datum": "1934-07-07",
+     "delpher": "MMGAVL01:000015359:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000015359:mpeg21:a0017",
+     "notitie": "gescande tekst (OCR) gelezen; burgerlijke stand: huwelijksaangifte H. H. J. Alberts"
     }
    ],
    "een_bron": true,
-   "notitie": "Voorletters H.H.J. uit de KNVB-overschrijving van VVV naar ESV per 1-8-1936; zijn laatste duel voor VVV is van het seizoen 1935-36. Voornaam nog onbekend."
+   "notitie": "Voorletters H.H.J. uit de KNVB-overschrijving van VVV naar ESV per 1-8-1936; zijn laatste duel voor VVV is van het seizoen 1935-36. De voorletters H.H.J. passen op één Venlonaar; hij woonde vanaf 1934 in Eindhoven, wat past bij de overschrijving naar ESV in 1936. Sterfdatum: de ene index van bidprentjes geeft 5-4-1987, de andere 4-5-1987; daarom alleen het jaar. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "heidens": {
    "naam": "H. Heidens",
@@ -2303,6 +2418,646 @@
    ],
    "een_bron": true,
    "notitie": "Weergavenaam met de voornaam uit het bidprentje (Theodorus Henricus Buskes); de kranten schrijven Th. Buskes. Koppeling met het bidprentje waarschijnlijk, niet letterlijk bewezen (besluit Dave 29-12-2026). Levensdata en functies staan in club.txt."
+  },
+  "van-de-perre": {
+   "schrijfwijzen": [
+    "J. v.d. Perre"
+   ],
+   "naam": "Johannes van de Perre",
+   "fn": "Johannes Hubertus van de Perre",
+   "b": "1900-06-10",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1900 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:0cf131cd-4ffd-2e0b-1abb-0eb36e69b539"
+    },
+    {
+     "naam": "Huwelijksakte Venlo 1924 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:2e5d84cc-e8b9-f1e5-d2b2-58b485223696"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 16-10-1926",
+     "datum": "1926-10-16",
+     "delpher": "MMGAVL01:000014028:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014028:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"J. v. d. Perre\""
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 27-4-1953",
+     "datum": "1953-04-27",
+     "delpher": "MMCC02:211162022:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162022:mpeg21:a00047",
+     "notitie": "gescande tekst (OCR) gelezen; gouden VVV: \"J. van der Perre\" onderscheiden"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De opstellingen schrijven J. v.d. Perre. Van de drie Venlose Johannes Hubertus van de Perre's van die leeftijd overleed één in 1904 en één in februari 1948, terwijl VVV J. van der Perre in april 1953 nog onderscheidde; over blijft die van 10-6-1900. Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "holla": {
+   "schrijfwijzen": [
+    "J. Holla",
+    "J.G. Holla"
+   ],
+   "naam": "Wiep Holla",
+   "fn": "Johannes Gerardus Holla",
+   "b": "1906-04-06",
+   "gp": "Venlo",
+   "dd": "1970-06-14",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1906 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:64d286d5-d77d-e3f0-e45b-c6a8cea8375a"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje 'Wiep Johannes Gerardus Holla' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:60c3d771-42bf-9774-4dc5-30a7d4578052"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 15-6-1949",
+     "datum": "1949-06-15",
+     "delpher": "MMCC02:211146062:mpeg21:a00039",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211146062:mpeg21:a00039",
+     "notitie": "gescande tekst (OCR) gelezen; zilveren onderwijsjubileum van schoolhoofd Holla: 30 jaar lid van VVV, jarenlang doelverdediger van het eerste"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 4-5-1953",
+     "datum": "1953-05-04",
+     "delpher": "MMCC02:211162028:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162028:mpeg21:a00040",
+     "notitie": "gescande tekst (OCR) gelezen; oud-elftal van VVV bij de prijsvraag: \"Wiep Holla\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Doelman. Bij zijn zilveren onderwijsjubileum in 1949 schreef de krant dat schoolhoofd Holla 30 jaar lid van VVV was en jarenlang doelverdediger van het eerste elftal; het bidprentje van Wiep Johannes Gerardus Holla noemt hem oud-hoofd van de openbare lagere school. In 1953 staat \"Wiep Holla\" in het oud-elftal van VVV."
+  },
+  "v-dijck": {
+   "schrijfwijzen": [
+    "v. Dijck",
+    "K. v. Dijck"
+   ],
+   "naam": "Carel van Dijck",
+   "fn": "Carel Henri Johan van Dijck",
+   "b": "1892-02-07",
+   "gp": "Venlo",
+   "dd": "1924-12-27",
+   "dp": "Venlo",
+   "ds": "Overlijdensakte Venlo 1924",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1892 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:4562fff1-15b4-bcdf-f7c0-97f8ac93105b"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1924 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:bb7af7ae-70cb-92fd-3924-58feb0979a08"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 9-2-1911",
+     "datum": "1911-02-09",
+     "delpher": "MMGAVL01:000004243:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004243:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"K. v. Dijck\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "VVV speelde op 9-2-1911 met K. v. Dijck; de enige Karel/Carel van Dijck van passende leeftijd in de Venlose akten is Carel Henri Johan. Voorbehoud: zijn broer Henri Alexander (Venlo 8-6-1893 – 4-10-1957) had ook de leeftijd, en de opstellingen van 1913-1914 noemen geen voorletter; een deel van de duels kan van hem zijn. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "berendsen": {
+   "schrijfwijzen": [
+    "A. Berendsen"
+   ],
+   "naam": "Toon Berendsen",
+   "fn": "Antonius Wilhelmus Hubertus Marie Berendsen",
+   "b": "1894-02-28",
+   "gp": "Bergen (L.)",
+   "dj": "1954-11",
+   "dp": "Rotterdam",
+   "ds": "Dagblad voor Noord-Limburg 12-11-1954",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Bergen (L.) 1894 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:60c75120-243e-1eed-9ec6-a208e39d09e8"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 12-11-1954",
+     "datum": "1954-11-12",
+     "delpher": "MMCC02:211168035:mpeg21:a00073",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211168035:mpeg21:a00073",
+     "notitie": "gescande tekst (OCR) gelezen; \"Toon Berendsen\": A. W. H. M. Berendsen, 60 jaar, overleden te Rotterdam; maakte in zijn jeugd deel uit van V.V.V."
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-11-1954",
+     "datum": "1954-11-29",
+     "delpher": "MMCC02:211168049:mpeg21:a00073",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211168049:mpeg21:a00073",
+     "notitie": "gescande tekst (OCR) gelezen; Oud-VVV herdenkt het overlijden van A. Berendsen te Rotterdam"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 8-9-1914",
+     "datum": "1914-09-08",
+     "delpher": "MMGAVL01:000009130:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009130:mpeg21:a0026",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"A. Berendsen\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Het overlijdensbericht van Toon Berendsen (A.W.H.M. Berendsen, 60 jaar, schoolhoofd in Rotterdam) zegt dat hij in zijn jeugd in Venlo woonde en deel uitmaakte van VVV; Oud-VVV herdacht hem in november 1954. De opstellingen van 1914 geven A. Berendsen. De exacte sterfdag is niet gevonden: kort vóór 12-11-1954."
+  },
+  "dielen": {
+   "schrijfwijzen": [
+    "W. Dielen"
+   ],
+   "naam": "Wilhelm Dielen",
+   "fn": "Wilhelm Ludwig Maria Dielen",
+   "b": "1892-02-28",
+   "gp": "Venlo",
+   "dd": "1970-02-18",
+   "dp": "Tilburg",
+   "ds": "Overlijdensakte Tilburg 1970 (BHIC)",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1892 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:33a86922-1e68-8ad0-3f6c-5fcbefd475b4"
+    },
+    {
+     "naam": "Overlijdensakte Tilburg 1970, Brabants Historisch Informatie Centrum (Open Archieven)",
+     "url": "https://www.openarchieven.nl/bhi:89524c4c-8726-4626-c5a0-aaeeee961026"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 9-2-1911",
+     "datum": "1911-02-09",
+     "delpher": "MMGAVL01:000004243:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004243:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"W. Dielen\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 8-9-1914",
+     "datum": "1914-09-08",
+     "delpher": "MMGAVL01:000009130:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009130:mpeg21:a0026",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"W. Dielen\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De opstellingen geven tussen 1909 en 1920 steeds W. Dielen; in Venlo is er één W. Dielen van passende leeftijd. De andere Dielens bij VVV (oprichter Louis Dielen, Sef Dielen) hebben een andere voorletter. Niet gekoppeld aan het bestuurslid W. Dielen van 1914. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "vallen": {
+   "schrijfwijzen": [
+    "H. Vallen"
+   ],
+   "naam": "Herman Vallen",
+   "fn": "Herman Johan Wilhelm Jozef Vallen",
+   "b": "1905-03-08",
+   "gp": "Venlo",
+   "dd": "1968-06-21",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1905 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:27f5b869-e672-4ac3-b237-7f3254fda196"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:463351f3-e2d8-bce1-e82f-70e5bd8cacaa"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 4-5-1953",
+     "datum": "1953-05-04",
+     "delpher": "MMCC02:211162028:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162028:mpeg21:a00040",
+     "notitie": "gescande tekst (OCR) gelezen; oud-elftal van VVV bij de prijsvraag: \"Herman Vallen\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 15-12-1923",
+     "datum": "1923-12-15",
+     "delpher": "MMGAVL01:000007682:mpeg21:a0030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007682:mpeg21:a0030",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV-reserves: \"H. Vallen\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De krant noemt H. Vallen (1923-1928); in 1953 staat \"Herman Vallen\" in het oud-elftal van VVV. Er is één Herman Vallen van passende leeftijd in Venlo. Voorbehoud: de vroegste duels (1922) kunnen van een andere H. Vallen zijn; een H. Vallen speelde al in 1920 mee, toen Herman 15 was. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "breuers": {
+   "schrijfwijzen": [
+    "G. Breuers"
+   ],
+   "naam": "Gerard Breuers",
+   "fn": "Gerard Jozef Hubert Breuers",
+   "b": "1896-07-26",
+   "gp": "Venlo",
+   "dd": "1946-08-14",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:ccdbcfd1-262f-94f6-51ea-256273214458"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 20-5-1914",
+     "datum": "1914-05-20",
+     "delpher": "MMGAVL01:000007984:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007984:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"G. Breuers\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 5-10-1920",
+     "datum": "1920-10-05",
+     "delpher": "MMGAVL01:000007319:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007319:mpeg21:a0015",
+     "notitie": "gescande tekst (OCR) gelezen; \"onze oud-eerste elftalspeler G. Breuers\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De opstelling van mei 1914 geeft G. Breuers, in 1920 \"oud-eerste-elftalspeler G. Breuers\". Van de twee Venlose G. Breuers was de andere (geboren 1899) in 1913-1914 pas 14. De geboortedatum komt van het bidprentje; de geboorteakte is niet in de index gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "j-deltrap": {
+   "schrijfwijzen": [
+    "J. Deltrap"
+   ],
+   "naam": "Jac. Deltrap",
+   "fn": "Jacobus Johannes Deltrap",
+   "b": "1896-10-03",
+   "gp": "Venlo",
+   "dd": "1962-03-03",
+   "dp": "Eygelshoven",
+   "ds": "Overlijdensakte Eygelshoven 1962",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1896 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:0cb6d299-728a-9c13-3983-7b780fcd0443"
+    },
+    {
+     "naam": "Overlijdensakte Eygelshoven 1962 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:b67bae87-effd-fcd9-7eeb-7789107c4e3e"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 29-9-1923",
+     "datum": "1923-09-29",
+     "delpher": "MMGAVL01:000007615:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007615:mpeg21:a0042",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"Jac. Deltra[p]\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 13-2-1928",
+     "datum": "1928-02-13",
+     "delpher": "MMGAVL01:000010098:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010098:mpeg21:a0027",
+     "notitie": "gescande tekst (OCR) gelezen; jubileum VVV: \"Jac. Deltrap\" namens de oud-spelers"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 15-12-1923",
+     "datum": "1923-12-15",
+     "delpher": "MMGAVL01:000007682:mpeg21:a0030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007682:mpeg21:a0030",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV-reserves: \"Jan Deltrap\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "VVV had twee broers Deltrap: Jac. stond op 29-9-1923 in het eerste en werd in 1928 en 1953 als oud-speler genoemd; Jan (Johannes Andreas Maria) stond in december 1923 bij de reserves. Voorbehoud: een enkel duel van \"J. Deltrap\" kan van Jan zijn. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "ebus": {
+   "schrijfwijzen": [
+    "J. Ebus"
+   ],
+   "naam": "Johannes Ebus",
+   "fn": "Johannes Hubertus Theodorus Ebus",
+   "b": "1890-08-23",
+   "gp": "Blerick",
+   "dd": "1954-11-17",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Maasbree 1890 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:4a4ed744-68ed-8ce6-2e6a-62d22bcf4da7"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:be984f6d-07fd-5709-a863-805bbb6937fa"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 18-11-1954",
+     "datum": "1954-11-18",
+     "delpher": "MMCC02:211168040:mpeg21:a00133",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211168040:mpeg21:a00133",
+     "notitie": "gescande tekst (OCR) gelezen; overlijdensbericht J. H. Th. Ebus, 64 jaar, geboren te Maasbree, overleden te Venlo"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-11-1954",
+     "datum": "1954-11-29",
+     "delpher": "MMCC02:211168049:mpeg21:a00073",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211168049:mpeg21:a00073",
+     "notitie": "gescande tekst (OCR) gelezen; Oud-VVV herdenkt het plotselinge overlijden van \"J. A. Th. Ebus\", trouw lid en pionier"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 9-2-1911",
+     "datum": "1911-02-09",
+     "delpher": "MMGAVL01:000004243:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004243:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"J. Ebus\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Oud-VVV herdacht in november 1954 het plotselinge overlijden van J. Ebus, trouw lid en pionier van de vereniging; tien dagen eerder was J.H.Th. Ebus, 64 jaar, in Venlo overleden. De krant schreef bij Oud-VVV de voorletters J.A.Th.; de enige andere J. Ebus met een A leefde tot 1980. Blerick hoorde toen bij de gemeente Maasbree."
+  },
+  "leenen": {
+   "schrijfwijzen": [
+    "H.F. Leenen"
+   ],
+   "naam": "Hendrik Leenen",
+   "fn": "Hendrik Ferdinand Felix Leenen",
+   "b": "1891-11-19",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:94782393-de48-5d12-aae4-529c303d62df"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 18-3-1911",
+     "datum": "1911-03-18",
+     "delpher": "MMGAVL01:000004283:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004283:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; Noordelijk elftal: \"H. F. Leenen, (V. V. V.) doel\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Doelman; in het Noordelijk elftal van maart 1911 \"H. F. Leenen (V.V.V.)\". In Venlo past dat op één man, Hendrik Ferdinand Felix. Tot 1914 ook penningmeester van VVV. Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "p-schatorje": {
+   "schrijfwijzen": [
+    "P. Schatorjé"
+   ],
+   "naam": "Pierre Schatorjé",
+   "fn": "Pierre Hendrik Christiaan Schatorie",
+   "b": "1905-10-05",
+   "gp": "Venlo",
+   "dd": "1988-07-11",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1905 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:261e42b2-9717-7e2a-ba41-e98ca4bf0659"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:31038b35-e816-fdeb-f8cf-78d5ecef1fdd"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 16-10-1926",
+     "datum": "1926-10-16",
+     "delpher": "MMGAVL01:000014028:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014028:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-reserves: \"P. Schattorjê\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "P. Schatorjé staat op 16-10-1926 als reserve bij VVV; in Venlo en omgeving is er één P. met deze naam (akte en bidprentje: Schatorie). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "vijgenboom": {
+   "schrijfwijzen": [
+    "W. Vijgenboom"
+   ],
+   "naam": "Wim Vijgenboom",
+   "fn": "Wilhelmus Antonius Vijgenboom",
+   "b": "1908-02-03",
+   "gp": "Overasselt",
+   "dd": "1975-01-07",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Overasselt 1908, Gelders Archief (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gld:0311665F-526D-4BBB-B1FB-3EB15F0B9738"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje 'Wim Vijgenboom' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:5ddd9fa3-36d0-33b2-d12e-e78012eac17f"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 16-1-1930",
+     "datum": "1930-01-16",
+     "delpher": "MMGAVL01:000012709:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012709:mpeg21:a0013",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"W. Vijgenboom\""
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 4-5-1953",
+     "datum": "1953-05-04",
+     "delpher": "MMCC02:211162028:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162028:mpeg21:a00040",
+     "notitie": "gescande tekst (OCR) gelezen; oud-elftal van VVV bij de prijsvraag: \"Wim Vijgenboom\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Opstelling van 16-1-1930: W. Vijgenboom; in 1953 staat \"Wim Vijgenboom\" in het oud-elftal van VVV. Er is één Wim Vijgenboom van passende leeftijd in Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "j-drost": {
+   "schrijfwijzen": [
+    "J. Drost"
+   ],
+   "naam": "Jacob Drost",
+   "fn": "Jacob Simon Maria Drost",
+   "b": "1891-03-17",
+   "gp": "Venlo",
+   "dd": "1935-12-11",
+   "dp": "Venlo",
+   "ds": "Overlijdensakte Venlo 1935",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1891 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:69635943-57e6-c5b8-e27a-a43f86bddaa1"
+    },
+    {
+     "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 15-11-1913",
+     "datum": "1913-11-15",
+     "delpher": "MMGAVL01:000032548:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032548:mpeg21:a0044",
+     "notitie": "gescande tekst (OCR) gelezen; aangekondigde opstelling VVV: \"J. Drost\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In Venlo zijn drie J. Drosts van passende leeftijd geboren; twee stierven als kind. Over blijft Jacob Simon Maria, in een krantenbericht van 1935 \"Jac.\" en \"Jacques\" genoemd; dat bericht noemt VVV niet. Niet gekoppeld aan de 2e penningmeester Jac. Drost van 1914. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "laumen": {
+   "schrijfwijzen": [
+    "H. Laumen"
+   ],
+   "naam": "Henri Laumen",
+   "fn": "Henri Jan Willem Laumen",
+   "b": "1909-01-04",
+   "gp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1909 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:714a6b7d-4628-6020-1c80-f196f6a6c827"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 14-3-1930",
+     "datum": "1930-03-14",
+     "delpher": "MMGAVL01:000012756:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012756:mpeg21:a0020",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV-reserves: \"H. Launen\" (leesfout voor Laumen)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De reserves van maart 1930 geven H. Laumen; er is één H. Laumen van passende leeftijd in de Venlose geboorteakten. Niet gekoppeld aan penningmeester H. Laumen (1955). Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "peetjens": {
+   "naam": "G. Peetjens",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier 16-9-1921",
+     "datum": "1921-09-16",
+     "delpher": "MMKB23:001955212:mpeg21:a00041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001955212:mpeg21:a00041",
+     "notitie": "gescande tekst (OCR) gelezen; elftal VVV: \"G. Peetjens\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 20-4-1920",
+     "datum": "1920-04-20",
+     "delpher": "MMGAVL01:000007147:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007147:mpeg21:a0026",
+     "notitie": "gescande tekst (OCR) gelezen; VVV II: \"G. Peetjens\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit de opstellingen van 1920 en 1921."
+  },
+  "faessen": {
+   "naam": "H. Faessen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 14-3-1912",
+     "datum": "1912-03-14",
+     "delpher": "MMGAVL01:000005790:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005790:mpeg21:a0012",
+     "notitie": "gescande tekst (OCR) gelezen; Limburgsch elftal: \"H. Faessen (V. V. V.)\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 15-11-1913",
+     "datum": "1913-11-15",
+     "delpher": "MMGAVL01:000032548:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032548:mpeg21:a0044",
+     "notitie": "gescande tekst (OCR) gelezen; elftal van Nederlands-Limburg: \"H. Faessen (V.V.V.)\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit het Limburgs elftal (1912) en het elftal van Nederlands-Limburg (1913)."
+  },
+  "de-lauwere": {
+   "naam": "A. de Lauwere",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 16-10-1926",
+     "datum": "1926-10-16",
+     "delpher": "MMGAVL01:000014028:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014028:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"A. de Lauwere\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit de opstelling van 16-10-1926."
+  },
+  "martens": {
+   "naam": "J. Martens",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 20-4-1920",
+     "datum": "1920-04-20",
+     "delpher": "MMGAVL01:000007147:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007147:mpeg21:a0026",
+     "notitie": "gescande tekst (OCR) gelezen; VVV II: \"J. Martens\""
+    },
+    {
+     "naam": "Limburger Koerier 16-9-1921",
+     "datum": "1921-09-16",
+     "delpher": "MMKB23:001955212:mpeg21:a00041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001955212:mpeg21:a00041",
+     "notitie": "gescande tekst (OCR) gelezen; elftal VVV: \"J. Martens\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit de opstellingen van 1920 en 1921."
+  },
+  "staal": {
+   "naam": "H. Staal",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 27-3-1919",
+     "datum": "1919-03-27",
+     "delpher": "MMGAVL01:000007151:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007151:mpeg21:a0020",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"H. Staal\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 4-5-1921",
+     "datum": "1921-05-04",
+     "delpher": "MMGAVL01:000038388:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038388:mpeg21:a0017",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"H. Staal\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit de opstellingen van 1919 en 1921."
+  },
+  "stoot": {
+   "naam": "J. Stoot",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 20-4-1920",
+     "datum": "1920-04-20",
+     "delpher": "MMGAVL01:000007147:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007147:mpeg21:a0026",
+     "notitie": "gescande tekst (OCR) gelezen; VVV II: \"J. Stoot\""
+    },
+    {
+     "naam": "Limburger Koerier 16-9-1921",
+     "datum": "1921-09-16",
+     "delpher": "MMKB23:001955212:mpeg21:a00041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001955212:mpeg21:a00041",
+     "notitie": "gescande tekst (OCR) gelezen; elftal VVV: \"J. Stoot\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit de opstellingen van 1920 en 1921."
+  },
+  "v-d-water": {
+   "naam": "S. v.d. Water",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 9-2-1911",
+     "datum": "1911-02-09",
+     "delpher": "MMGAVL01:000004243:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004243:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV: \"S. v. d. Water\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit de opstelling van 9-2-1911; of het Van de of Van der Water is, staat er niet."
+  },
+  "tieleman": {
+   "naam": "P. Tieleman",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 18-3-1911",
+     "datum": "1911-03-18",
+     "delpher": "MMGAVL01:000004283:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004283:mpeg21:a0007",
+     "notitie": "gescande tekst (OCR) gelezen; Noordelijk elftal: \"P. Tieleman, (V. V. V.) midden half\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit het Noordelijk elftal van maart 1911."
   }
  }
 }

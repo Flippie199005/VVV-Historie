@@ -19,7 +19,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | Geboortedatum verschilt per bron | 2 |
 | Overlijdensdatum verschilt per bron | 6 |
-| Sterfdatum ontbreekt (geldt als overleden) | 10 |
+| Sterfdatum ontbreekt (geldt als overleden) | 13 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 69 |
@@ -54,14 +54,17 @@ Op de site staat bij deze spelers "Bronnen verschillen".
 - John Taihuttu: 2016-01-17, 2016-01-18
 - Willy Heesakkers: 2006-09-29, 2006-10-01
 
-## Sterfdatum ontbreekt (geldt als overleden) (10)
+## Sterfdatum ontbreekt (geldt als overleden) (13)
 
 Overleden zonder datum: een bron noemt de speler overleden maar geeft geen datum (dd leeg), of geen dd/dj en een geboortedatum van 110 jaar of langer geleden (veld ovl). De site toont ze als overleden zonder datum; de sterfdatum zoeken blijft open.
 
 - Franciscus Paes (fr-paes), geboren 1890-10-25: 110 jaar of ouder (ovl)
+- Hendrik Leenen (leenen), geboren 1891-11-19: 110 jaar of ouder (ovl)
+- Johannes van de Perre (van-de-perre), geboren 1900-06-10: 110 jaar of ouder (ovl)
 - Henri Pannemans (h-pannemans), geboren 1901-04-28: 110 jaar of ouder (ovl)
 - Mathieu Delsing (delsing), geboren 1901-06-05: 110 jaar of ouder (ovl)
 - Karel Paes (karel-paes), geboren 1902-04-11: 110 jaar of ouder (ovl)
+- Henri Laumen (laumen), geboren 1909-01-04: 110 jaar of ouder (ovl)
 - Piet Vallen (piet-vallen), geboren 1915-02-17: 110 jaar of ouder (ovl)
 - Gerrit Schencke (gerrit-schencke), geboren 1926-08-18: overleden volgens Wikipedia, datum onbekend
 - Dick Schenkel (dick-schenkel), geboren 1933-07-27: overleden volgens Wikipedia, datum onbekend
