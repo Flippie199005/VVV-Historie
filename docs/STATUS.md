@@ -1370,6 +1370,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Opstellingen ingevoerd (29-12-2026, vervolg geb45):** vijf duels uit de krant aangevuld in `wedstrijden.json` (opstelling, scoreverloop,
+  makers, ruststand, bronnen); namen zonder voorletter die op meer spelers passen (twee Delsings, twee Deltraps, Lamberts, Paes) onder `genoemd`.
+  - VVV–Willem II 1-1 (1-12-1918, NVC 3-12): 7 spelers + 4 genoemd; 0-1 na een kwartier, 1-1 Tilmans. Status nu bevestigd.
+  - NOAD–VVV 1-1 (29-2-1920, NVC 2-3): 7 spelers + 4 genoemd (F. Vullinghs als `vullinghs`, niet gesplitst); 1-1 Martens (kopbal).
+  - VVV–Longa 0-3 (30-9-1923): aangekondigde opstelling NVC 29-9 (8 spelers; doelman "Van Deuteborn" onzeker in de OCR, Paes en Delsing
+    onder genoemd); makers Konings 10', Jansen 20', Pallandt (Nieuwe Tilburgsche Courant 1-10), scheidsrechter Mathyssen. Niet meer één bron.
+  - VVV–Wilhelmina 0-2 (12-2-1928, `V`): aangekondigde opstelling NVC 11-2 (11), invaller Maquiné na rust voor Tilmans (NVC 13-2).
+  - VVV–Helmond 2-1 (19-1-1930): aangekondigde opstelling NVC 16-1 (10; J. Heger als Jan Heger, K. Schluter onder genoemd want of hij
+    C. Schlüter is staat niet vast); 1-0 na 10 minuten (maker in de kranten alleen "de middenvoor", niet ingevuld).
+  - Nieuwe ID's: `h-lamberts`, `hovens`, `j-heynen`, `j-smeets`. Geen tegenspraak over VVV-makers.
+  - **Niet ingevoerd:** de aangekondigde opstelling van 16-11-1913 hoort bij VVV II–MVV II (2e klasse, 4-2, Limburger Koerier 17-11-1913),
+    niet bij het eerste; het eerste speelde op 23-11 bij MVV. Helmond I–VVV-combinatie 2-1 (22-3-1914) was een vriendschappelijk duel van
+    een combinatie van eerste- en tweede-elftalspelers (NVC 21-3 en 24-3-1914): **voor Dave**, invoeren als `V` of niet?
 - **Geboortedatums 45 spelers, personen (29-12-2026, antwoord op de prompt van Dave):** van 4 bewezen en 14 waarschijnlijk elke akte,
   elk bidprentje en het beslissende krantenstuk zelf gelezen (Open Archieven, Delpher); alles klopte met de aanlevering. Ingevoerd in
   `personen_extra.json` (fn, b, gp, dd/dj, dp, ds, bronnen) en per gegeven in `persoonsbronnen.json`:

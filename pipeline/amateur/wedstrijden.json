@@ -7608,9 +7608,65 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-12-03",
+     "rubriek": "V.V.V.—Willem II 1—1. Een fraaie wedstrijd. (verslag met opstelling)",
+     "delpher": "MMGAVL01:000013149:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013149:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "doelpuntenmaker",
+      "opstelling",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "ht": "0-1",
+   "spelers": [
+    "L. van Gasselt",
+    "A. Schmitz",
+    "M. van Gasselt",
+    "J. Tilmans",
+    "Breuers",
+    "Hovens",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Delsing (doel)",
+     "Delsing (middenlinie)",
+     "Lamberts (middenlinie)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling volgens het verslag (NVC 3-12-1918): Delsing; L. v. Gasselt, Schmitz; Lamberts, M. v. Gasselt, Delsing; Paes, Tilmann, Breuers, Hovens, Dielen. Schmitz als A. Schmitz en Tilmann als J. Tilmans (de enige van die namen in deze jaren). De twee Delsings, Lamberts en Paes staan zonder voorletter en zijn niet aan één speler toe te wijzen: onder genoemd. Volgens het verslag was Jeu van Gasselt op de spilplaats niet te vervangen.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "15",
+     "notitie": "na een kwartier spelen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "J. Tilmans",
+     "notitie": "in de tweede helft"
+    }
+   ],
+   "note": "Willem II (kampioen) was compleet en leidde bij rust met 0-1; na rust was VVV sterker. Drie minuten na de gelijkmaker werd een tweede VVV-doelpunt afgekeurd wegens buitenspel."
   },
   {
    "seizoen": "1918-1919",
@@ -8040,9 +8096,63 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-03-02",
+     "rubriek": "N. O. A. D. — V. V. V. 1—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000007103:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007103:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "doelpuntenmaker",
+      "opstelling",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Tilburg",
+   "ht": "1-1",
+   "spelers": [
+    "De Lauwere",
+    "A. Schmitz",
+    "Vullinghs",
+    "Ramaekers",
+    "Martens",
+    "Peetjens",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Delsing (doel)",
+     "Delsing (middenlinie)",
+     "Deltrap (middenlinie)",
+     "Deltrap (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling volgens het verslag (NVC 2-3-1920): Delsing; De Lauwere, Schmitz; Deltrap, F. Vullinghs, Delsing; Ramakers, Deltrap, Martens, Peetjens, Dielen. VVV vertrok met tien man en invallers; oud-speler Frans Vullinghs maakte het elftal compleet. Schmitz als A. Schmitz. Twee keer Delsing en twee keer Deltrap zonder voorletter: niet aan één speler toe te wijzen, onder genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "een bal ontsnapte aan doelman Delsing"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Martens",
+     "notitie": "kopbal, voor rust"
+    }
+   ]
   },
   {
    "seizoen": "1919-1920",
@@ -14654,19 +14764,21 @@
    "ga": 2,
    "ht": "0-1",
    "rf": "de Haart",
-   "genoemd": {
-    "VVV": [
-     "Tilmans (oud-aanvoerder, voor de aftrap gehuldigd bij zijn afscheid, na rust vervangen door Veroliemeulen)",
-     "Holla (doel)",
-     "Maquiné"
-    ]
-   },
    "note": "Jubileumwedstrijd 25 jaar VVV aan De Kraal, bij onaangenaam weer.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1928-02-13",
-     "rubriek": "Het jubileum van V.V.V. – verslag"
+     "rubriek": "Het jubileum van V.V.V. – verslag",
+     "delpher": "MMGAVL01:000010098:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010098:mpeg21:a0027",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter",
+      "verslag"
+     ]
     },
     {
      "naam": "Provinciale Noordbrabantsche en 's-Hertogenbossche Courant",
@@ -14677,9 +14789,60 @@
      "naam": "Limburger Koerier",
      "datum": "1928-02-14",
      "rubriek": "Het 25 jarig bestaan van V.V.V. Venlo"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1928-02-11",
+     "rubriek": "Het feestprogramma van V.V.V. (aankondiging met opstelling)",
+     "delpher": "MMGAVL01:000010096:mpeg21:a0047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010096:mpeg21:a0047",
+     "velden": [
+      "aankondiging",
+      "opstelling",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Holla",
+    "J. Tilmans",
+    "Delsing",
+    "Veroliemeulen",
+    "H. Pannemans",
+    "C. Schlüter",
+    "De Lauwere",
+    "Vijgenboom",
+    "J. Smeets",
+    "H. van de Ven",
+    "Driessen"
+   ],
+   "invallers": [
+    {
+     "naam": "Maquiné",
+     "voor": "J. Tilmans",
+     "m": "46"
+    }
+   ],
+   "spelers_notitie": "Aangekondigde opstelling; spelers die het verslag niet noemt, gelden voorlopig als speler van dit duel (besluit Dave 16-12-2026). Aangekondigd (NVC 11-2-1928): J. Holla; J. Tilmans, M. Delsing; L. Veroliemeulen, H. Pannemans, C. Schlüter; A. de Lauwere, W. Vijgenboom, J. Smeets, H. v.d. Ven, J. Driessen. Volgens het verslag (NVC 13-2-1928) werd oud-aanvoerder Tilmans, die voor de aftrap bij zijn afscheid werd gehuldigd, na rust vervangen door Veroliemeulen, die zijn plaats als rechtshalf aan Maquiné afstond; Holla stond op doel.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "na een fout van de VVV-backs, voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "notitie": "goed schot van rechts, na rust"
+    }
+   ]
   },
   {
    "seizoen": "1927-1928",
@@ -16788,6 +16951,17 @@
       "uitslag",
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1930-01-16",
+     "rubriek": "V.V.V.—Helmond (aankondiging met opstelling)",
+     "delpher": "MMGAVL01:000012709:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012709:mpeg21:a0013",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
     }
    ],
    "ev": [
@@ -16797,7 +16971,8 @@
       1,
       0
      ],
-     "notitie": "de middenvoor, langs de keeper van afstand"
+     "notitie": "de middenvoor, van afstand langs de keeper (Limburger Koerier); na tien minuten, via de paal (De Zuid-Willemsvaart)",
+     "m": "10"
     },
     {
      "v": 1,
@@ -16805,7 +16980,7 @@
       2,
       0
      ],
-     "p": "Van de Ven"
+     "p": "H. van de Ven"
     },
     {
      "v": 0,
@@ -16816,7 +16991,25 @@
      "p": "Van Stiphout"
     }
    ],
-   "note": "VVV had één invaller, Helmond meerdere."
+   "note": "VVV had één invaller, Helmond meerdere.",
+   "spelers": [
+    "Holla",
+    "J. Heynen",
+    "Van de Perre",
+    "S. Heger",
+    "P. Haenen",
+    "Vijgenboom",
+    "De Lauwere",
+    "Jan Heger",
+    "H. van de Ven",
+    "Driessen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "K. Schluter (aangekondigd als rechtshalf; of hij C. Schlüter is, staat niet vast)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling; spelers die het verslag niet noemt, gelden voorlopig als speler van dit duel (besluit Dave 16-12-2026). Aangekondigd (NVC 16-1-1930): J. Holla; J. Heynen, J. v.d. Perre; K. Schluter, S. Heger, P. Haenen; W. Vijgenboom, A. de Lauwere, J. Heger, H. v.d. Ven, J. Driessen. Volgens de Limburger Koerier had VVV één invaller (niet genoemd), stond Holla op doel, speelde kanthalf Heger als spil voor de ontbrekende Ruyssenaars en speelde Van de Ven vaak als vierde halfspeler. J. Heger als Jan Heger, zoals in de opstellingen vanaf 1931; K. Schluter onder genoemd."
   },
   {
    "seizoen": "1929-1930",
@@ -54283,12 +54476,96 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1923-09-29",
+     "rubriek": "V. V. V.—LONGA I (aankondiging met opstelling)",
+     "delpher": "MMGAVL01:000007615:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007615:mpeg21:a0042",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1923-10-01",
+     "rubriek": "2e klasse B (verslag en uitslagen)",
+     "delpher": "MMGAVL01:000007616:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007616:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1923-10-01",
+     "rubriek": "V. V. V.-LONGA 0-3 (verslag)",
+     "delpher": "ddd:010233997:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010233997:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 02-10-1923 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 30-09-1923."
+   "status": "bevestigd",
+   "note": "Het pas gepromoveerde Longa won verdiend; bij rust stond het al 0-2.",
+   "ht": "0-2",
+   "rf": "Mathyssen",
+   "spelers": [
+    "J. Tilmans",
+    "A. Schmitz",
+    "J. Deltrap",
+    "H. Lamberts",
+    "S. Heger",
+    "Klarenbeek",
+    "Mansvelders",
+    "Spreeuwenberg"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Van Deuteborn (doel; naam zo in de gescande tekst, onzeker)",
+     "Paes (voorhoede; \"Fase\" in de gescande tekst)",
+     "Delsing (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling; spelers die het verslag niet noemt, gelden voorlopig als speler van dit duel (besluit Dave 16-12-2026). Aangekondigd (NVC 29-9-1923): Van Deuteborn (OCR); J. Tilmans, A. Schmitz; Jac. Deltrap, H. Lamberts, S. Heger; Paes, Klarenbeek, Mansfelders, Delsing, Spreeuwenberg; reserve Martens en v.d. Ven. De verslagen noemen geen VVV-spelers. Doelman (naam onzeker), Paes en Delsing (zonder voorletter) onder genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10",
+     "p": "Konings"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "m": "20",
+     "p": "Jansen"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Pallandt",
+     "notitie": "in de tweede helft, aangegeven door Jansen"
+    }
+   ]
   },
   {
    "seizoen": "1923-1924",
