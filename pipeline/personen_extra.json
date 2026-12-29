@@ -1114,6 +1114,209 @@
     }
    ],
    "notitie": "Aanvaller (midvoor). Loopbaan: Quick Boys; op 22 februari 1959 naar VVV (eerste seizoen in het reserveteam, debuut in het eerste elftal in een oefenduel tegen Wormatia Worms op De Kraal, profdebuut 23-8-1959 tegen SC Enschede); 1962 naar Sittardia; 1963 van Sittardia naar DOS; 1964 van DOS terug naar VVV; 1965 overschrijving naar Quick Boys aangevraagd. De krant van juli 1964 spreekt van twee seizoenen bij DOS (het was er één) en die van juni 1965 noemt hem 38 (hij was 28). Geboortedatum: Wikipedia; de krant van 29-8-1959 (23e verjaardag die week) en de burgerlijke stand (geboorte in Venlo, aangiften 21-27 augustus 1936) passen erbij maar noemen de dag niet. Overlijdensplaats Venlo alleen volgens Wikipedia (één bron). Broer van Henk de Meulemeester, die ook voor VVV speelde."
+  },
+  "weber": {
+   "naam": "M. Weber",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 22-11-1935",
+     "datum": "1935-11-22",
+     "delpher": "MMGAVL01:000030354:mpeg21:a0073",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000030354:mpeg21:a0073",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Weber'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 26-9-1941",
+     "datum": "1941-09-26",
+     "delpher": "MMGAVL01:000027292:mpeg21:a0025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000027292:mpeg21:a0025",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Weber'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 10-4-1942",
+     "datum": "1942-04-10",
+     "delpher": "ddd:010309557:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309557:mpeg21:a0070",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Weber'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Doelman. De opstellingen van 1935-1942 noemen hem 'M. Weber'; voornaam nog onbekend."
+  },
+  "tax": {
+   "naam": "H. Tax",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 22-11-1935",
+     "datum": "1935-11-22",
+     "delpher": "MMGAVL01:000030354:mpeg21:a0073",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000030354:mpeg21:a0073",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'H. Tax'"
+    },
+    {
+     "naam": "Limburger Koerier 18-7-1936",
+     "datum": "1936-07-18",
+     "delpher": "ddd:010362426:mpeg21:a0166",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362426:mpeg21:a0166",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'H. Tax'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de opstellingen van 1935-1936 'H. Tax'; voornaam nog onbekend."
+  },
+  "jans": {
+   "naam": "M. Jans",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 18-7-1936",
+     "datum": "1936-07-18",
+     "delpher": "MMGAVL01:000025533:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025533:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Jans'"
+    },
+    {
+     "naam": "De Zuid-Willemsvaart 30-3-1937",
+     "datum": "1937-03-30",
+     "delpher": "MMRHCE01:000045592:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000045592:mpeg21:a0052",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Jans'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de opstellingen 'M. Jans'; de Limburger Koerier van 18-7-1936 schrijft bij hetzelfde toernooi 'H. Jans'. Voornaam nog onbekend."
+  },
+  "simons": {
+   "naam": "M. Simons",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 18-7-1936",
+     "datum": "1936-07-18",
+     "delpher": "MMGAVL01:000025533:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025533:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Simons'"
+    },
+    {
+     "naam": "De Zuid-Willemsvaart 30-3-1937",
+     "datum": "1937-03-30",
+     "delpher": "MMRHCE01:000045592:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000045592:mpeg21:a0052",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'M. Simons'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de opstellingen van 1936-1937 'M. Simons'; voornaam nog onbekend."
+  },
+  "grosveld": {
+   "naam": "J. Grosveld",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 18-7-1936",
+     "datum": "1936-07-18",
+     "delpher": "MMGAVL01:000025533:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025533:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'J. Grosfeldt'"
+    },
+    {
+     "naam": "De Zuid-Willemsvaart 30-3-1937",
+     "datum": "1937-03-30",
+     "delpher": "MMRHCE01:000045592:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000045592:mpeg21:a0052",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'J. Grosfeld'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De kranten schrijven ook Grosfeld, Grosfeldt en Grossfeldt; voorletter J. Voornaam nog onbekend."
+  },
+  "tusveld": {
+   "naam": "W. Tusveld",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 10-4-1942",
+     "datum": "1942-04-10",
+     "delpher": "ddd:010309557:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309557:mpeg21:a0070",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'W. Tusveld'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 19-9-1942",
+     "datum": "1942-09-19",
+     "delpher": "ddd:010309684:mpeg21:a0120",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309684:mpeg21:a0120",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'W. Tusveld'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de opstellingen van 1942 'W. Tusveld' (ook NVC 4-4-1942 en 5-9-1942); de NVC van 25-10-1940 schrijft één keer 'H. Tusveld'. Voornaam nog onbekend."
+  },
+  "kueter": {
+   "naam": "S. Kueter",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier 18-7-1936",
+     "datum": "1936-07-18",
+     "delpher": "ddd:010362426:mpeg21:a0166",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362426:mpeg21:a0166",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'S. Kueter'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Alleen deze opstelling geeft een voorletter; voornaam nog onbekend."
+  },
+  "pleunis": {
+   "naam": "P. Pleunis",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 10-4-1942",
+     "datum": "1942-04-10",
+     "delpher": "ddd:010309557:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309557:mpeg21:a0070",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'P. Pleunis'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 4-4-1942",
+     "datum": "1942-04-04",
+     "delpher": "ddd:010309553:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309553:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'P. Pleunis'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de opstellingen van 1942 'P. Pleunis'; voornaam nog onbekend."
+  },
+  "gaal": {
+   "naam": "H. Gaal",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 10-4-1942",
+     "datum": "1942-04-10",
+     "delpher": "ddd:010309557:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309557:mpeg21:a0070",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'H. Gaal'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 4-4-1942",
+     "datum": "1942-04-04",
+     "delpher": "ddd:010309553:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309553:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'H. Gaal'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "In de opstellingen van 1942 'H. Gaal'. Of hij dezelfde is als Hay Gaal (`hay-gaal`), is niet onderzocht; niet samengevoegd."
+  },
+  "kluitenberg": {
+   "naam": "J. Kluitenberg",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 19-8-1944",
+     "datum": "1944-08-19",
+     "delpher": "ddd:010309267:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309267:mpeg21:a0046",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'J. Kluitenberg'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De opstelling van augustus 1944 geeft 'J. Kluitenberg' (doel); voornaam nog onbekend."
   }
  }
 }

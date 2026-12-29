@@ -1343,6 +1343,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Namenronde 1 (29-12-2026, opdracht Dave "spelers met alleen een letter"):
+  - Voorletter uit VVV-opstellingen in Delpher als weergavenaam (`personen_extra`, één bron per krant): Weber → M. Weber, Tax → H. Tax,
+    Jans → M. Jans, Simons → M. Simons, Grosveld → J. Grosveld, Tusveld → W. Tusveld, Kueter → S. Kueter, Pleunis → P. Pleunis,
+    Gaal → H. Gaal, Kluitenberg → J. Kluitenberg. Geen voornamen, geen levensdata, niets samengevoegd.
+  - **Voorstellen voor Dave (niet ingevoerd):**
+    - `schreurs` → "L. Schreurs": NVC 1940, 1942 (2x), 1943 en 1951, en een foto uit 1949 met "Bèr". Maar voetbalarchieven.nl heeft
+      "H Schreurs" (1949), en de reeks 1937-1951 kan uit twee mannen bestaan.
+    - `backus` → "K. Backus" (Karel, 31-3-1924): K. Backus staat ook in de reserves-opstelling van de NVC van 13-11-1942
+      (ddd:010309726:mpeg21:a0078), en in 1951 en 1953. Sjeng Backus (1916, bidprentje met VVV) zit in de weg.
+    - `rouleaux`: C. Rouleaux (NVC 5-9-1942, eerste elftal) en J. Rouleaux (reserves, NVC 13-11-1942).
+    - `huys`: Pr. Huijs (reserves, 1942) en T. Huys (1943); bij Tegelen speelden ook een H. en een P. Huys.
+    - `everaerts`: P. Everaerts speelde in juli 1936 nog bij SVB (Limburger Koerier en NVC 18-7-1936). Er is geen VVV-bron met een
+      voorletter.
+    - Niet dezelfde: J. Tilmans (1926-27) en Sef Tilmans (geb. 1928); Vallen (1922-28) en Piet Vallen (geb. 1915). L. Driessen en
+      Driessen: onbekend.
+  - Nog zonder voornaam in data.json: 43 met alleen voorletters, 58 met alleen een achternaam.
 - Simon Heger, Deckers, SVB 1942 en Henk (29-12-2026, opdracht Dave):
   - `s-heger` heeft nu de weergavenaam Simon Heger (fn Jan Simon Heger, akte); "Mondje" staat alleen als bijnaam in de notitie.
     Familiebericht NVC 8-7-1933 (roepnaam Simon) erbij als bron. In mijn eigen spelersnotities is "ingevoerd als S. Heger" nu
