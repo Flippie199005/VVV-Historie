@@ -3210,9 +3210,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – link naar het seizoensdeel van een speler zonder duel (29-12-2026):** de personenpagina van René Pijnenburg linkt naar
-  `#/seizoen/1954-1955/selectie`; dat opent het standaarddeel (KNVB na de fusie), waar hij nu niet meer staat. Graag bij een selectieregel
-  met `deel` (`stats.json` → `seizoenen[s].selectie[]`) linken naar `Ud(sn, deel, 'selectie')`, dus `#/seizoen/1954-1955/knvb-najaar/selectie`.
 - **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
   erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
@@ -3295,6 +3292,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Link naar het seizoensdeel van een speler zonder duel (29-12-2026, punt van C): heeft de selectieregel in `stats.json` een `deel`, dan linkt
+  de personenpagina naar de selectie van dat deel, met het deel erbij ("1954-1955 (KNVB (najaar 1954))" → `#/seizoen/1954-1955/knvb-najaar/selectie`);
+  anders zoals voorheen. Andere links naar een seizoensselectie (seizoensnavigatie, tabbladen, teamfoto's) gaan over het hele seizoen en
+  blijven zo. Test: kaart met bron op de pagina van het juiste deel, en de link van de personenpagina, voor elke speler met `deel`. BUILD 2026-12-29-7.
 - Spelers zonder duel in seizoenen met delen (29-12-2026, punt van B): oorzaak was de pagina. Een seizoen met `seizoen_delen` (1954-1955)
   toont per deel de selectie uit `data.json` → `seizoen_delen[].selectie`. Daarin staan alleen spelers met een duel; de `zonder_duel`-spelers
   uit `stats.json` → `seizoenen[s].selectie` werden daar nooit getoond. Nu staat bij de selectie van een deel een blok "Zonder bekend duel"

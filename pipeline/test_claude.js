@@ -10,7 +10,7 @@ const files={'stats.json':rd('site/stats.json'),'week.json':rd('site/week.json')
 const fetchStub=u=>{const k=Object.keys(files).find(f=>u.includes(f));if(!k)return Promise.resolve({ok:false,json:()=>Promise.resolve(null),text:()=>Promise.resolve('')});
   return Promise.resolve({ok:true,text:()=>Promise.resolve(files[k]),json:()=>Promise.resolve(JSON.parse(files[k]))})};
 let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  FOUT:',msg)}};
-const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let ZDLIJST=[];const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const norm=s=>String(s).replace(/\(overleden\)/g,'').replace(/\s+/g,' ').trim();
 const ST=JSON.parse(files['stats.json']),WK=JSON.parse(files['week.json']),DD=JSON.parse(files['data.json']);
 function loadNew(hash,taal,voor){
@@ -123,8 +123,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
   // alle spelers zonder duel in alle seizoenen (ook seizoenen met delen) staan als kaart "volgens een bron" in de selectie
   {const Z=Object.entries(ST.seizoenen).flatMap(([sn,z])=>(z.selectie||[]).filter(r=>r.zonder_duel).map(r=>[sn,r]));ok(Z.length>0,'stats.json heeft spelers zonder duel');const mis=[];
-   for(const sn of [...new Set(Z.map(x=>x[0]))]){await go(nw,'#/seizoen/'+sn+'/selectie');
-     for(const [,r] of Z.filter(x=>x[0]===sn)){const c=nw.document.querySelector(`#main a.sq[href="#/speler/${r.id}"]`);if(!(c&&/volgens een bron/.test(c.textContent)&&(!(r.bronnen||[]).length||/Bron:/.test(c.title||''))))mis.push(sn+' '+r.id)}}
+   for(const [sn,r] of Z){await go(nw,'#/seizoen/'+sn+(r.deel?'/'+r.deel.toLowerCase():'')+'/selectie');
+     {const c=nw.document.querySelector(`#main a.sq[href="#/speler/${r.id}"]`);if(!(c&&/volgens een bron/.test(c.textContent)&&(!(r.bronnen||[]).length||/Bron:/.test(c.title||''))))mis.push(sn+' '+r.id)}}
    ok(!mis.length,'zonder duel: kaart in de selectie van elk seizoen'+(mis.length?' (mist: '+mis.slice(0,5).join(', ')+')':''));
    const DL=Object.keys(DD.seizoen_delen||{}).filter(sn=>Z.some(x=>x[0]===sn));for(const sn of DL)for(const y of DD.seizoen_delen[sn]){await go(nw,'#/seizoen/'+sn+'/'+y.deel.toLowerCase()+'/selectie');
      const ids=new Set(y.wedstrijden||[]),ms=DD.matches.filter(m=>ids.has(m.wid||m.d)),vvv=!ms.length||ms.some(m=>!m.ploeg);
@@ -410,9 +410,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    // geen W/G/V-bolletje bij gestaakte duels (besluit Dave 22-12-2026: geen eindstand)
    for(const g of G){const sn=g.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+g.d.slice(0,4),+g.d.slice(5,7));await go(nw,'#/seizoen/'+sn);const tr=nw.document.querySelector(`#main tr[data-href="#/wedstrijd/${g.wid||g.d}"]`);ok(tr&&!tr.querySelector('.res'),'gestaakt '+(g.wid||g.d)+': geen bolletje')}
    // spelers zonder duel (alleen via een bron bij de selectie): nette pagina met seizoen en bron, kaart in de selectie
-   for(const zp of DD.players.filter(x=>x.zonder_duel).slice(0,2)){await go(nw,'#/speler/'+zp.id);const m=txt(nw,'#main');
+   {const zd=DD.players.filter(x=>x.zonder_duel),metDeel=zd.filter(x=>Object.values(ST.seizoenen).some(z=>(z.selectie||[]).some(q=>q.id===x.id&&q.deel)));ZDLIJST=[...new Set([...zd.slice(0,2),...metDeel])]}
+   for(const zp of ZDLIJST){await go(nw,'#/speler/'+zp.id);const m=txt(nw,'#main');
      ok(/Speler/.test(m)&&/geen officieel duel bekend/.test(m)&&/Bron:/.test(m)&&!N.errs.length,'zonder duel: pagina '+zp.id);
-     const sl=nw.document.querySelector('#main .sub a[href^="#/seizoen/"]');if(sl){await go(nw,sl.getAttribute('href'));const c=nw.document.querySelector(`#main a.sq[href="#/speler/${zp.id}"]`);ok(c&&/volgens een bron/.test(c.textContent)&&/Bron:/.test(c.title||''),'zonder duel: selectiekaart '+zp.id)}else ok(false,'zonder duel: link naar selectie '+zp.id)}
+     const sl=nw.document.querySelector('#main .sub a[href^="#/seizoen/"]');const zr=Object.entries(ST.seizoenen).map(([k,z])=>[k,(z.selectie||[]).find(q=>q.id===zp.id&&q.zonder_duel)]).find(x=>x[1]);
+     if(zr&&sl)ok(sl.getAttribute('href')==='#/seizoen/'+zr[0]+(zr[1].deel?'/'+zr[1].deel.toLowerCase():'')+'/selectie','zonder duel: link naar de selectie'+(zr[1].deel?' van deel '+zr[1].deel:'')+' '+zp.id);
+     if(sl){await go(nw,sl.getAttribute('href'));const c=nw.document.querySelector(`#main a.sq[href="#/speler/${zp.id}"]`);ok(c&&/volgens een bron/.test(c.textContent)&&/Bron:/.test(c.title||''),'zonder duel: selectiekaart '+zp.id)}else ok(false,'zonder duel: link naar selectie '+zp.id)}
    await go(nw,'#/wedstrijden');for(const se of nw.document.querySelectorAll('#main select[data-f]'))if(se.value&&se.dataset.k!=='c'){se.value='';se.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(5)}{const os=[...nw.document.querySelectorAll('#main select option')].map(o=>o.value+'='+o.textContent);ok(os.some(o=>/gestaakt/.test(o)),'filter: soort gestaakt: '+os.filter(o=>/^[A-Z]/.test(o)).join(', '))}}
   // VVV-pagina: logo's door de jaren (clublogos.json → VVV-Venlo) en clubkleuren (data.json → clubkleuren), alleen vastgelegde periodes
   {await go(nw,'#/vvv');const doc=nw.document;const LV=(JSON.parse(files['clublogos.json'])['VVV-Venlo']||{});const fc=[...doc.querySelectorAll('#main .logohist figcaption')].map(x=>x.textContent);

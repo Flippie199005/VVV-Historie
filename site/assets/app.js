@@ -732,7 +732,7 @@ function pPersoon(id){
   else if(inSq)html+=`<p class="sub">${$t("Speler van de selectie {0}; nog geen officieel duel voor VVV gespeeld.",[esc(D.squad.s)])}</p>`;
   else if(p&&p.zonder_duel){/* alleen via een bron bij de selectie (selectie_extra; stats.json → seizoenen[s].selectie[] met zonder_duel en bronnen) */
     const zs=Object.entries(SS().seizoenen||{}).map(([s,z])=>[s,(z.selectie||[]).find(q=>q.id===id)]).filter(([,q])=>q);const bs=[...new Set(zs.flatMap(([,q])=>q.bronnen||[]))];
-    html+=`<p class="sub">${$t("Stond bij de selectie van {0}; geen officieel duel bekend.",[zs.length?zs.map(([s])=>`<a href="${U.sel(s)}">${esc(s)}</a>`).join(', '):'VVV'])}</p>${bs.length?`<p class="small muted">${$t("Bron: {0}.",[bs.map(esc).join('; ')])}</p>`:''}`}
+    html+=`<p class="sub">${$t("Stond bij de selectie van {0}; geen officieel duel bekend.",[zs.length?zs.map(([s,q])=>{const y=q.deel&&(delenVan(s)||[]).find(d=>d.deel===q.deel);return y?`<a href="${Ud(s,y.deel,'selectie')}">${esc(s)} (${esc(deelLabel(y))})</a>`:`<a href="${U.sel(s)}">${esc(s)}</a>`}).join(', '):'VVV'])}</p>${bs.length?`<p class="small muted">${$t("Bron: {0}.",[bs.map(esc).join('; ')])}</p>`:''}`}
   else if(S.alleen_niet_officieel)html+=`<p class="sub">${$t("Speelde alleen niet-officiële duels voor VVV (oefen- of toernooiduels); die tellen niet mee.")}</p>`;
   html+='</div></div></section><div class="wrap">';
   const LL=(p&&p.levensloop&&p.levensloop.length?p.levensloop:(st.find(s=>s.levensloop&&s.levensloop.length)||{}).levensloop)||[];
