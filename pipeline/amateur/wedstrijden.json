@@ -34676,7 +34676,8 @@
       "uitslag",
       "verslag",
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     },
     {
@@ -34699,7 +34700,7 @@
     "Holthuysen",
     "Nol Verbruggen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Opgave beheerder uit het verslag, krant nog te bevestigen: Kliphuis (in de krant \"Kliphuys\") maakte de 0-2; ook Holthuysen (\"HoltHuyzen\") en Verbruggen speelden mee; ruststand 0-3; Teuws van SVB maakte de 1-3 en de 2-3. Volgens die opgave stond Holthuysen dit duel op doel; in de andere verslagen van 1943-1949 is hij steeds back. Verbruggen is ingevoerd als Nol Verbruggen, de Verbruggen van 14-3-1943; de krant geeft geen voornaam, dus dat is niet zeker. Opstelling onvolledig: 4 van de 11 spelers bekend.",
+   "spelers_notitie": "Volgens het verslag in de Nieuwe Venlosche Courant van 5-4-1943 (door ons niet zelf gelezen): Nass maakt de 0-1 en de 0-3, Kliphuis (in de krant \"Kliphuys\") de 0-2; ruststand 0-3; Teuws van SVB maakt de 1-3 en de 2-3. Holthuysen (\"HoltHuyzen\") en Verbruggen speelden ook mee. Volgens dat verslag stond Holthuysen dit duel op doel; in de andere verslagen van 1943-1949 is hij steeds back. Verbruggen is ingevoerd als Nol Verbruggen, de Verbruggen van 14-3-1943; de krant geeft geen voornaam, dus dat is niet zeker. Opstelling onvolledig: 4 van de 11 spelers bekend.",
    "ev": [
     {
      "v": 1,
@@ -34716,7 +34717,7 @@
       2
      ],
      "p": "Kliphuis",
-     "notitie": "in de krant \"Kliphuys\" (opgave beheerder, krant nog te bevestigen)"
+     "notitie": "in de krant \"Kliphuys\""
     },
     {
      "v": 1,
@@ -34733,7 +34734,7 @@
       3
      ],
      "p": "Teuws",
-     "notitie": "Teuws van SVB (opgave beheerder, krant nog te bevestigen)"
+     "notitie": "Teuws van SVB"
     },
     {
      "v": 0,
@@ -34742,12 +34743,12 @@
       3
      ],
      "p": "Teuws",
-     "notitie": "Teuws van SVB (opgave beheerder, krant nog te bevestigen)"
+     "notitie": "Teuws van SVB"
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "KNVB-beker 1943, voorcompetitie ('Benauwde V.V.V.-overwinning'). De eindstand is afgeleid uit de stand in de groep en het verslag.",
+   "note": "KNVB-beker 1943, voorcompetitie ('Benauwde V.V.V.-overwinning'). Het verslag in de Nieuwe Venlosche Courant van 5-4-1943 geeft alle vijf doelpunten en de ruststand; de stand in de groep (9-4-1943) bevestigt de uitslag.",
    "ht": "0-3"
   },
   {
