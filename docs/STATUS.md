@@ -1370,6 +1370,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **René Pijnenburg (29-12-2026, opgave Dave: KNVB-competitie najaar 1954, na de fusie weg):** één gerichte ronde in Delpher (Dagblad voor
+  Noord-Limburg en andere kranten, aug–dec 1954; Pijnenburg, Pijnenburgh, Pynenburg): geen VVV-opstelling of verslag met zijn naam (wel
+  een Pijnenburg bij SSS, 24-10-1954, en niet-sportberichten). Geen duels ingevoerd; in `selectie_extra.json` de notitie "KNVB-deel najaar
+  1954; opgave beheerder, krant nog te bevestigen". Zie *Klaar voor andere chat* (C).
 - **Weergavenaam = voornaam (29-12-2026, besluit Dave "die H. blijft staan en niet de naam"):** regel in AFSPRAKEN (*Weergavenaam*).
   `personen_extra.json` `naam`: Henri Paes, Franciscus Paes, Jean Tilmans, Mathieu Delsing, Karel Brüll, Henri Pannemans, Leo
   Veroliemeulen, Simon Kueter, Karel Rouleaux en (clubmens) Theodorus Buskes. De oude vorm staat in `schrijfwijzen` (bij Veroliemeulen
@@ -2720,6 +2724,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C – deel bij een selectieregel zonder duel (29-12-2026):** René Pijnenburg (`rene-pijnenburg`, 1954-55) hoort volgens Dave bij het
+  KNVB-deel najaar 1954. Graag een veld `deel` in de selectieregel van `stats.json` (de pagina van D leest dat al), en een veld in
+  `selectie_extra.json` om het deel op te geven; B vult dat daarna in (nu staat het alleen in de notitie).
 - ~~**C/D – tests met spelers zonder duel (29-12-2026):** `test_stats.py:166` (C) eist dat A. Schmitz en J. Deltrap `zonder_duel` blijven, en
   `test_claude.js` (D) neemt de eerste twee `zonder_duel`-spelers. Volgens de kranten speelden ze wel: Schmitz en Deltrap in de aangekondigde
   opstelling van 24-9-1922 en in de opstelling van RFC–VVV 29-4-1923 (Limburger Koerier 1-5-1923), Deltrap ook op 2-10-1921 en 22-6-1924.
