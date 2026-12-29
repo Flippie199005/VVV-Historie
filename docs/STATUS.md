@@ -1346,9 +1346,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Beb Bakhuijs (`beb-bakhuys`, opdracht Dave 29-12-2026): weergavenaam "Beb Bakhuijs", Elisa Hendrik Bakhuijs, 16-4-1909 Pekalongan –
   7-7-1982 Den Haag, aanvaller. Bronnen: Wikipedia en het geboortebericht in De Locomotief 21-4-1909 (nagelezen: zoon Bakhuys,
   Pekalongan 16 april 1909). Overlijden alleen volgens Wikipedia. Opstellingen ("Bakhuys") blijven aan hetzelfde id hangen.
-  - **Klaar voor andere chat (C/D):** zoeken op "Bakhuys" vindt hem niet meer: het zoeken kijkt alleen naar `n` en `bijn`, en
-    `NRM` maakt van ij geen y. Voorstel: ij en y gelijk behandelen bij het zoeken, of een veld voor andere schrijfwijzen. Geen
-    bijnaam gebruikt (opdracht).
+  Geen bijnaam gebruikt (opdracht); zoeken op "Bakhuys" vindt hem weer (ij = y bij zoeken, D 29-12-2026).
 - Seizoen 1934-1935 aangevuld (opdracht Dave 29-12-2026): opstellingen bij RFC thuis 7-10, VOS uit 14-10, Picus uit 11-11,
   Helmond uit 25-11 (nieuwe bron De Zuid-Willemsvaart 26-11-1934), Picus thuis 9-12-1934 en Helmond thuis 24-3-1935, plus het
   oefenduel VVV–Theole 3-1 (26-8-1934). Nu hebben 10 van de 17 competitieduels een opstelling. Van der Horst viel op 7-10-1934 in
@@ -3120,6 +3118,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Zoeken: ij en y gelijk (29-12-2026, punt van B): aparte zoeknormalisatie `ZNRM`/`zHas` in `logic.js` (NRM blijft voor sleutels en
+  sorteren); in het archiefzoeken (personen, clubs, wedstrijden: tegenstander, opstelling, doelpuntenmakers; beeldbijschriften) en de
+  zoekvelden van spelers, trainers en clubmensen, en bij bijnamen. Bakhuys ↔ Bakhuijs, Holthuysen ↔ Holthuijsen; ui/uy blijft verschillend.
+  Er is geen treffermarkering. Test met namen uit data.json. BUILD 2026-12-29-3.
 - Bijnamen tonen (29-12-2026, besluit Dave, punt van C): veld `bijn` (spelers en clubmensen). Met `fn`: "Volledige naam: Jan Simon Heger
   ("Mondje")", meerdere ("A", "B"); zonder `fn`: "Bijnaam: Pierre" / "Bijnamen: …" (de "Spitzname(n)", en "Nickname(s)"); aanhalingstekens
   in alle talen gelijk (recht, zoals de site nu doet). Zoeken en de filterbox van spelers, trainers en clubmensen vinden ook op bijnaam;

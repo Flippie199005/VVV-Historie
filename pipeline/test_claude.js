@@ -22,7 +22,7 @@ function loadNew(hash,taal,voor){
   else w.localStorage.setItem('vvv-taal',taal||'nl'); // jsdom meldt zelf en-US als browsertaal
   const tf='site/assets/i18n/'+taal+'.js';
   if(voor)voor(w);
-  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST,fds,fd,nf,sluitAan,BRUG_SEIZOENEN};window.$t=$t;window.$tv=$tv;');
+  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST,fds,fd,nf,sluitAan,BRUG_SEIZOENEN,NRM,ZNRM};window.$t=$t;window.$tv=$tv;');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -110,6 +110,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const sp=met.find(x=>DD.players.some(p=>p.id===x.id&&ST.spelers[p.id]));if(sp){await go(nw,'#/personen');const q=nw.document.querySelector('#pf input[type=search]');q.value=sp.bijn[0];q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);
      const rows=[...nw.document.querySelectorAll('#pf-res tbody tr')];ok(rows.length>=1&&rows.some(r=>r.textContent.includes(sp.n)&&r.textContent.includes('"'+sp.bijn[0]+'"')),'spelerslijst: filter op bijnaam '+sp.bijn[0]);q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
    for(const [l,w] of [['de','Spitzname: '],['en','Nickname: ']])if(zonder&&zonder.bijn.length===1){const L=loadNew('#/speler/'+zonder.id,l);await sleep(1500);ok(txt(L.w,'#main .hero').includes(w+zonder.bijn[0]),l+': '+w+zonder.bijn[0])}}
+  // zoeken: ij en y gelijk, in beide richtingen (Bakhuys/Bakhuijs); NRM zelf (sleutels, sorteren) blijft ongewijzigd
+  {ok(n.NRM('Bakhuijs')==='bakhuijs'&&n.ZNRM('Bakhuijs')===n.ZNRM('Bakhuys')&&n.ZNRM('Holthuÿsen')===n.ZNRM('Holthuijsen')&&n.ZNRM('Kliphuis')!==n.ZNRM('Kliphuys'),'ZNRM: ij = y (ook ÿ), NRM ongewijzigd, ui ≠ uy');
+   const ps=DD.players.filter(p=>p.id&&ST.spelers[p.id]&&/\S{3,}/.test(p.n));const mIj=ps.find(p=>/ij/i.test(p.n.split(' ').pop())),mY=ps.find(p=>/[^i]y/i.test(p.n.split(' ').pop())&&!/ij/i.test(p.n));
+   for(const [p,van,naar] of [[mIj,/ij/i,'y'],[mY,/([^i])y/i,'$1ij']])if(p){const w=p.n.split(' ').pop().replace(van,naar);
+     await go(nw,'#/zoeken/'+encodeURIComponent(w));ok(txt(nw,'#main').includes(p.n),'zoeken op "'+w+'" vindt '+p.n);
+     await go(nw,'#/personen');const q=nw.document.querySelector('#pf input[type=search]');q.value=w;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);
+     ok([...nw.document.querySelectorAll('#pf-res tbody tr')].some(r=>r.textContent.includes(p.n)),'spelerslijst: filter "'+w+'" vindt '+p.n);q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
+   ok(mIj&&mY,'data heeft namen met ij en met y')}
   // Intertoto in de site (D, 28-12-2026): geen type E meer in OFF of het soortfilter, wel het zomertoernooi; geen Europees meer in teksten en kolommen
   {ok(!n.M.some(m=>m.cnt&&m.toernooi==='Zomertoernooi (Intertoto)'),'Intertoto telt niet als officieel (OFF zonder E)');
    await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');const ov=sel?[...sel.options].map(o=>o.value+'='+o.textContent):[];

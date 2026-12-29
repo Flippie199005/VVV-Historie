@@ -22,6 +22,8 @@ const nf=n=>n==null?'':Number(n).toLocaleString(LOC);
 /* kommagetal uit de data (winstpercentage, gemiddelde): 61,5 / 61.5 */
 const kf=x=>TAAL==='en'?String(x):String(x).replace('.',',');
 const NRM=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+/* alleen voor zoeken (niet voor sorteren of sleutels): ij en y gelijk (ÿ wordt door NRM al y), zodat Bakhuys ook Bakhuijs vindt en omgekeerd */
+const ZNRM=s=>NRM(s).replace(/ij/g,'y');const zHas=(tekst,q)=>{const z=ZNRM(q);return z.length>0&&ZNRM(tekst).includes(z)};
 function seasonOf(d){const y=+d.slice(0,4),m=+d.slice(5,7);return m>=7?y+'-'+(y+1):(y-1)+'-'+y}
 /* seizoenen als periode tonen (1972–1978, 1985–1987): opmaak van een lijst, geen telling */
 /* seizoenen zonder competitie die een periode niet onderbreken (beginjaar). 1944-1945: oorlogswinter, geen competitie; wie ervoor en

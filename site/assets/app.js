@@ -79,7 +79,7 @@ const slink=x=>`<a href="${U.person(x.id)}">${esc(x.n)}</a>${x.dd?CR:''}`;
 const BIJN=id=>{const x=PERS[id];return x?[...new Set([...((x.p&&x.p.bijn)||[]),...(x.st||[]).flatMap(s=>s.bijn||[])])]:[]};
 const bijnTxt=L=>L.map(b=>'"'+esc(b)+'"').join(', ');
 const bijnTag=id=>{const L=BIJN(id);return L.length?` <span class="muted small">(${bijnTxt(L)})</span>`:''};
-const bijnHit=(id,q)=>BIJN(id).some(b=>NRM(b).includes(NRM(q)));
+const bijnHit=(id,q)=>BIJN(id).some(b=>zHas(b,q));
 const RESW={W:$t("winst"),G:$t("gelijk"),V:$t("verlies")};
 const resPillR=r=>r?`<span class="res ${r}" title="${RESW[r]}"><span aria-hidden="true">${r}</span><span class="sr">${RESW[r]}</span></span>`:'';
 const resPill=m=>resPillR(m.res);
@@ -237,7 +237,7 @@ function runFilter(id){const cfg=REG[id],st=FS[id];if(!cfg||!document.getElement
   const pass=(x,ex)=>Object.entries(cfg.preds).every(([k,f])=>k===ex||!st[k]||f(x,st[k]));
   for(const f of cfg.facets)facetFill(id+'-'+f.key,cfg.items,pass,f.key,f.opts(),st[f.key]||'');
   const rows=cfg.items.filter(x=>pass(x,null));cfg._rows=rows;$('#'+id+'-res').innerHTML=fixLinks(cfg.render(rows,st._lim,id));}
-const QSYN={wisselbeker:'wisselschild',zilverenbal:'zilverenbal',beker:'beker'};const qMatch=q=>{q=q.trim().toLowerCase();let qn=NRM(q);for(const [a,b] of Object.entries(QSYN))qn=qn.replace(a,b);return m=>m.o.toLowerCase().includes(q)||m.n.toLowerCase().includes(q)||(qn.length>2&&(NRM(m.toernooi).includes(qn)||NRM(m.competitie).includes(qn)||NRM(soortTxt(m)).includes(qn)||NRM(m.rd).includes(qn)))||m.d.includes(q)||fds(m.d).toLowerCase().includes(q)||(m.lu||[]).some(l=>P[l[0]].n.toLowerCase().includes(q))||(m.ev||[]).some(e=>(e.p||'').toLowerCase().includes(q))||(!!m.teruggetrokken&&q.length>3&&'teruggetrokken · vvv trok zich terug'.includes(q))||(!!m.geschrapt&&q.length>3&&('geschrapt '+$t('geschrapt')).toLowerCase().includes(q))};
+const QSYN={wisselbeker:'wisselschild',zilverenbal:'zilverenbal',beker:'beker'};const qMatch=q=>{q=q.trim().toLowerCase();let qn=NRM(q);for(const [a,b] of Object.entries(QSYN))qn=qn.replace(a,b);return m=>m.o.toLowerCase().includes(q)||m.n.toLowerCase().includes(q)||(qn.length>2&&(NRM(m.toernooi).includes(qn)||NRM(m.competitie).includes(qn)||NRM(soortTxt(m)).includes(qn)||NRM(m.rd).includes(qn)))||m.d.includes(q)||fds(m.d).toLowerCase().includes(q)||(m.lu||[]).some(l=>P[l[0]].n.toLowerCase().includes(q)||(q.length>2&&zHas(P[l[0]].n,q)))||(m.ev||[]).some(e=>(e.p||'').toLowerCase().includes(q)||(q.length>2&&zHas(e.p,q)))||(q.length>2&&(zHas(m.o,q)))||(!!m.teruggetrokken&&q.length>3&&'teruggetrokken · vvv trok zich terug'.includes(q))||(!!m.geschrapt&&q.length>3&&('geschrapt '+$t('geschrapt')).toLowerCase().includes(q))};
 /* bronnen per wedstrijd (data.json → bronnenlijst / broncontrole); regel: twee onafhankelijke bronnen, amateurtijd één */
 const bcU=m=>(m.broncontrole||{}).uitslag||0;const bcV=m=>(m.broncontrole||{}).verschillen||0;
 function bronnenPanel(m){const L=m.bronnenlijst||[];if(!L.length)return '';const bc=m.broncontrole||{};const am=!!m.am;
@@ -609,11 +609,11 @@ function pPersonen(tab){
     const decs=[...new Set(items.filter(r=>r.j).map(r=>Math.floor(r.j[0]/10)*10))].sort();
     const inDec=(r,d)=>!!r.j&&r.j[0]<d+10&&r.j[1]>=d;
     body=filterBlock('pf',{key:'pf',label:$t("Spelers zoeken"),items,lim:300,
-      preds:{pos:(r,v)=>(r.pos||'?')===v,dec:(r,v)=>inDec(r,+v),tp:(r,v)=>v==='b'?!!r.B:v==='a'?!!r.A:v==='ab'?!!r.B&&!!r.A:true,q:(r,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');return r.n.toLowerCase().includes(q)||bmatch(r.p,q)||bijnHit(r.id,q)}},
+      preds:{pos:(r,v)=>(r.pos||'?')===v,dec:(r,v)=>inDec(r,+v),tp:(r,v)=>v==='b'?!!r.B:v==='a'?!!r.A:v==='ab'?!!r.B&&!!r.A:true,q:(r,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');return r.n.toLowerCase().includes(q)||zHas(r.n,q)||bmatch(r.p,q)||bijnHit(r.id,q)}},
       facets:[{key:'pos',label:$t("Positie"),opts:()=>[['',$t("Alle posities")],...['K','V','M','A'].map(k=>[k,$tv(POS[k]),r=>r.pos===k]),['?',$t("Onbekend"),r=>!r.pos]]},{key:'dec',label:$t("Actief in"),opts:()=>[['',$t("Alle periodes")],...decs.map(d=>[String(d),$t("jaren {0}",[String(d).slice(2)]),r=>inDec(r,d)])]},{key:'tp',label:$t("Tijdperk"),opts:()=>[['',$t("Betaald en amateur")],['b',$t("Betaald voetbal (vanaf 1954)"),r=>!!r.B],['a',$t("Amateurtijd (tot 1954)"),r=>!!r.A],['ab',$t("Allebei"),r=>!!r.B&&!!r.A]]}],
       search:{label:$t("Zoek op naam of geboortedatum"),ph:$t("bijv. Graef of 12-3-1965")},render:renderPlayers});
   }else if(t==='staf'){const items=trainerLijst();
-    body=filterBlock('tf',{key:'tf',label:$t("Trainers zoeken"),items,preds:{tp:(r,v)=>v==='b'?!!r.t:v==='a'?!!r.ta:true,q:(r,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');const b=r.info||{};return r.n.toLowerCase().includes(q)||bmatch(b,q)||bijnHit(r.id,q)||(!b.b&&b.by&&String(b.by)===q)}},
+    body=filterBlock('tf',{key:'tf',label:$t("Trainers zoeken"),items,preds:{tp:(r,v)=>v==='b'?!!r.t:v==='a'?!!r.ta:true,q:(r,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');const b=r.info||{};return r.n.toLowerCase().includes(q)||zHas(r.n,q)||bmatch(b,q)||bijnHit(r.id,q)||(!b.b&&b.by&&String(b.by)===q)}},
       facets:[{key:'tp',label:$t("Tijdperk"),opts:()=>[['',$t("Alle trainers")],['b',$t("Betaald voetbal"),r=>!!r.t],['a',$t("Amateurtijd"),r=>!!r.ta]]}],
       search:{label:$t("Zoek op naam of geboortedatum"),ph:$t("bijv. Silz of 6-12-1958")},render:renderTrainers});
     const SS2=ST.filter(x=>x.f==='S');if(SS2.length)body+=`<h2>${$t("Ondersteunende staf")}</h2>${clubmensFilter('sf2',SS2,`<p class="small muted">${$t("Assistent-trainers, keeperstrainers, masseurs en andere staf.")}</p>`)}`;
@@ -652,7 +652,7 @@ function clubmensFilter(id,items,uitleg){
   const rollen=[...new Set(items.flatMap(x=>rollenVan(x).map(r=>r.rol)))].sort();
   const first=x=>sVan(x)[0]||'9999';const heeft=(x,r)=>rollenVan(x).some(y=>y.rol===r);
   return filterBlock(id,{key:id,label:$t("Clubmensen zoeken"),items,
-    preds:{rol:(x,v)=>heeft(x,v),dec:(x,v)=>sVan(x).some(s=>Math.floor(+s.slice(0,4)/10)*10===+v),q:(x,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');return x.n.toLowerCase().includes(q)||bmatch(x,q)||bijnHit(x.id,q)||(!x.b&&x.by&&String(x.by)===q)}},
+    preds:{rol:(x,v)=>heeft(x,v),dec:(x,v)=>sVan(x).some(s=>Math.floor(+s.slice(0,4)/10)*10===+v),q:(x,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');return x.n.toLowerCase().includes(q)||zHas(x.n,q)||bmatch(x,q)||bijnHit(x.id,q)||(!x.b&&x.by&&String(x.by)===q)}},
     facets:[...(rollen.length>1?[{key:'rol',label:$t("Functie"),opts:()=>[['',$t("Alle functies")],...rollen.map(r=>[r,$tv(r),x=>heeft(x,r)])]}]:[]),{key:'dec',label:$t("Actief in"),opts:()=>[['',$t("Alle periodes")],...decs.map(d=>[String(d),$t("jaren {0}",[String(d).slice(2)]),x=>sVan(x).some(s=>Math.floor(+s.slice(0,4)/10)*10===d)])]}],
     search:{label:$t("Zoek op naam of geboortedatum"),ph:$t("bijv. Hovers of 1935")},
     render:rows=>{rows=[...rows].sort((a,b)=>first(a)<first(b)?-1:first(a)>first(b)?1:a.n.localeCompare(b.n));
@@ -1056,11 +1056,11 @@ function pHome(){
 function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
   const form=`<form class="ux-search big" role="search" data-zoek><label class="sr" for="zq">${$t("Zoek in het hele archief")}</label><input id="zq" type="search" name="q" value="${esc(q)}" placeholder="${$t("Speler, tegenstander, seizoen of foto")}" autocomplete="off"><button type="submit">${$t("Zoeken")}</button></form>`;
   if(qn.length<2)return head($t("Zoeken"),$t("Zoek op speler, trainer, tegenstander, seizoen, wedstrijd of foto."))+`<section class="sec wrap">${form}</section>`;
-  const pers=Object.values(PERS).filter(x=>NRM(x.n).includes(qn)||(qn.length>2&&bijnHit(x.id,qn))).sort((a,b)=>a.n.localeCompare(b.n));
-  const clubs=Object.keys(SS().tegenstanders||{}).filter(o=>NRM(o).includes(qn)).sort();
+  const pers=Object.values(PERS).filter(x=>NRM(x.n).includes(qn)||zHas(x.n,q)||(qn.length>2&&bijnHit(x.id,qn))).sort((a,b)=>a.n.localeCompare(b.n));
+  const clubs=Object.keys(SS().tegenstanders||{}).filter(o=>NRM(o).includes(qn)||zHas(o,q)).sort();
   const ss=allSeasons().filter(s=>s.includes(q)).reverse();
   const ms=M.filter(qMatch(q)).reverse();
-  const bs=BB.beelden.filter(b=>NRM(b.bijschrift).includes(qn)).map(b=>({...b,cap:kortCap(b.bijschrift)}));
+  const bs=BB.beelden.filter(b=>NRM(b.bijschrift).includes(qn)||(qn.length>2&&zHas(b.bijschrift,q))).map(b=>({...b,cap:kortCap(b.bijschrift)}));
   const sec=(t,n,body)=>n?`<section class="sec"><h2>${t}</h2>${body}</section>`:'';
   const niets=!pers.length&&!clubs.length&&!ss.length&&!ms.length&&!bs.length;
   return head(`${$t("Zoeken: {0}",[esc(q)])}`)+`<div class="wrap"><section class="sec">${form}</section>${niets?`<p class="empty">${$t("Niets gevonden. Probeer een andere schrijfwijze of een deel van de naam.")}</p>`:''}
