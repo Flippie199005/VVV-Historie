@@ -121,6 +121,15 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // overleden zonder sterfdatum: ovl (110+, besluit Dave 29-12-2026) en dd "" (bron: overleden, datum onbekend): kruisje overal, geen leeftijd
+  {const O=[...DD.players,...(DD.staff||[]).filter(x=>x.id)].filter(x=>x.ovl&&x.id);ok(O.length>0,'data heeft personen met ovl');const L0=DD.players.filter(x=>x.dd===''&&x.id);
+   for(const x of [...O.slice(0,3),...L0.slice(0,2)])for(const [l,zin] of [['nl','Overleden, datum onbekend'],['de','Gestorben, Datum unbekannt'],['en','Died, date unknown']]){
+     const L=l==='nl'?{w:nw}:loadNew('#/speler/'+x.id,l);if(l==='nl')await go(nw,'#/speler/'+x.id);else await sleep(1500);const h=txt(L.w,'#main .hero');
+     ok(h.includes(zin)&&/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' "'+zin+'" met kruisje');ok(!/\(\d+ (jaar|Jahre|years)\)/.test(h),l+': '+x.id+' geen leeftijd')}
+   for(const x of O.slice(0,3)){await go(nw,'#/zoeken/'+encodeURIComponent(x.n));const li=[...nw.document.querySelectorAll('#main li')].find(e=>e.textContent.includes(x.n));ok(li&&li.querySelector('.cross'),'zoeken: kruisje bij '+x.id)}
+   const sz=O.map(x=>[x,Object.entries(ST.seizoenen).find(([,z])=>(z.selectie||[]).some(q=>q.id===x.id))]).find(y=>y[1]);
+   if(sz){const [x,[sn,z]]=sz;const q=z.selectie.find(q=>q.id===x.id);await go(nw,'#/seizoen/'+sn+(q.deel?'/'+q.deel.toLowerCase():'')+'/selectie');const c=nw.document.querySelector(`#main a.sq[href="#/speler/${x.id}"]`);ok(!c||/†/.test(c.textContent),'selectiekaart: kruisje bij '+x.id+' ('+sn+')')}
+   const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>O.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' als overleden')}
   // alle spelers zonder duel in alle seizoenen (ook seizoenen met delen) staan als kaart "volgens een bron" in de selectie
   {const Z=Object.entries(ST.seizoenen).flatMap(([sn,z])=>(z.selectie||[]).filter(r=>r.zonder_duel).map(r=>[sn,r]));ok(Z.length>0,'stats.json heeft spelers zonder duel');const mis=[];
    for(const [sn,r] of Z){await go(nw,'#/seizoen/'+sn+(r.deel?'/'+r.deel.toLowerCase():'')+'/selectie');

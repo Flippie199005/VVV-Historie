@@ -3218,9 +3218,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – `ovl` tonen (29-12-2026):** bij `players[].ovl` / `staff[].ovl` het kruisje achter de naam, overal waar het nu bij `dd`/`dj` staat
-  (`plink`, `idlink`, `slink`, selectiekaarten, personenpagina), en op de personenpagina "Overleden, datum onbekend" / "Gestorben, Datum
-  unbekannt" / "Died, date unknown". Geen leeftijd nu. Nu bij Franciscus Paes, Henri Pannemans, Mathieu Delsing, Karel Paes en Piet Vallen.
 - **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
   erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
@@ -3303,6 +3300,14 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Overleden zonder sterfdatum, `ovl` (29-12-2026, besluit Dave, punt van C): één gedeelde regel `isOverleden(id)` (met `doodP` voor spelers en
+  `doodS` voor clubmensen) in `app.js` voor het kruisje in plink, idlink, slink, selectiekaarten (ook per seizoensdeel), lijsten, zoeken en de
+  titel; personenpagina "Overleden, datum onbekend" / "Gestorben, Datum unbekannt" / "Died, date unknown"; jarigen tonen geen leeftijd als
+  `week.json` → `overleden` of data.json de persoon overleden noemt. Spelers met `dd: ""` (nu 5: Gerrit Schencke, Piet Schroemges, Dick Schenkel
+  uit `deaths_wp.txt` met "?", Friedhelm Frontzeck en Bob Vousden uit de overledenenlijst `deaths_vb.txt` zonder datum): de bron noemt ze
+  overleden zonder datum; de pagina toonde dat al zo en dat blijft (geen nieuwe betekenis). Bij clubmensen is `dd: ""` gewoon onbekend en
+  telt niet. **Voor C:** `overlijden.py` → `is_overleden` telt `dd: ""` bij spelers niet mee, dus `week.json` kan hen als levend met leeftijd
+  geven; de site verbergt die leeftijd nu. BUILD 2026-12-29-8.
 - Link naar het seizoensdeel van een speler zonder duel (29-12-2026, punt van C): heeft de selectieregel in `stats.json` een `deel`, dan linkt
   de personenpagina naar de selectie van dat deel, met het deel erbij ("1954-1955 (KNVB (najaar 1954))" → `#/seizoen/1954-1955/knvb-najaar/selectie`);
   anders zoals voorheen. Andere links naar een seizoensselectie (seizoensnavigatie, tabbladen, teamfoto's) gaan over het hele seizoen en
