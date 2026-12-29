@@ -2,6 +2,7 @@
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import overlijden as o
+from datetime import date
 
 fout = 0
 def ok(c, t):
@@ -19,7 +20,10 @@ p = {'id': 'test-persoon', 'n': 'Test Persoon', 'b': '1914-03-02', 'dd': ''}
 o.zet_jaar(p, {'dj': '1976-05', 'dp': 'Amsterdam', 'bronnen': [{'naam': 'Het Parool'}]}, 'Het Parool')
 ok(p['dj'] == '1976-05' and p['ds'] == 'Het Parool' and not p['dd'], 'dj gezet met bron in ds, dd blijft leeg')
 ok(o.is_overleden(p) and o.fout_in(p) is None, 'met alleen dj geldt de persoon als overleden, zonder fout')
-ok(o.is_overleden({'dd': '1994-05-03'}) and not o.is_overleden({'dd': '', 'b': '1950-01-01'}), 'dd telt als overleden, lege dd niet')
+ok(o.is_overleden({'dd': '1994-05-03'}) and not o.is_overleden({'b': '1950-01-01'}), 'dd telt als overleden, zonder dd niet')
+ok(o.is_overleden({'dd': '', 'b': '1950-01-01'}) and not o.is_overleden({'dd': '', 'b': '1950-01-01', 'f': 'B'}),
+   'speler met dd "" (bron: overleden zonder datum) telt als overleden, clubmens met lege dd niet')
+ok(o.geldt_als_overleden({'dd': '', 'b': '1950-01-01'}, date(2026, 12, 29)), 'speler met dd "": ook in week.json overleden (geen leeftijd)')
 
 # validatie
 ok('samen met dd' in (o.fout_in({'dj': '1976', 'dd': '1976-05-18', 'ds': 'x'}) or ''), 'dj samen met dd is een fout')
@@ -45,20 +49,19 @@ r = {'id': 'x', 'dj': '1976-05', 'ds': 'Het Parool', 'dd': '1976-05-18'}; o.na_v
 ok('dj' not in r and r['dd'] == '1976-05-18', 'volledige dd uit het beheerscherm vervangt dj')
 
 # vermoedelijk overleden: zonder dd/dj 110 jaar of ouder (los van de data)
-from datetime import date
 P = date(2026, 12, 29)
-ok(o.geldt_als_overleden({'b': '1902-04-11', 'dd': ''}, P) and o.geldt_als_overleden({'b': '1890-10-25'}, P), 'geboren 1890/1902, geen sterfdatum: vermoedelijk overleden')
+ok(o.geldt_als_overleden({'b': '1902-04-11', 'f': 'B', 'dd': ''}, P) and o.geldt_als_overleden({'b': '1890-10-25'}, P), 'geboren 1890/1902, geen sterfdatum: vermoedelijk overleden')
 ok(o.geldt_als_overleden({'b': '1916-12-29'}, P) and not o.geldt_als_overleden({'b': '1916-12-30'}, P), 'grens: op de 110e verjaardag wel, de dag ervoor niet')
 ok(not o.geldt_als_overleden({'b': '1950-01-01'}, P) and not o.geldt_als_overleden({'b': ''}, P) and not o.geldt_als_overleden({'b': '1890'}, P),
    'jonger dan 110 of zonder volledige geboortedatum: niet')
 ok(o.geldt_als_overleden({'b': '1980-01-01', 'dd': '2020-01-01'}, P) and o.geldt_als_overleden({'b': '1916-01-25', 'dj': '1976-05', 'ds': 'x'}, P), 'dd of dj blijft overleden')
 ok(not o.is_overleden({'b': '1890-10-25'}), 'is_overleden (data.json, kruisje) blijft alleen dd/dj')
 # ovl in data.json (besluit Dave 29-12-2026), met een vaste datum: de uitkomst hangt van de datum af
-_L = [{'id': 'a', 'b': '1890-10-25', 'dd': ''}, {'id': 'b', 'b': '1916-12-29'}, {'id': 'c', 'b': '1916-12-30'}, {'id': 'd', 'b': ''},
+_L = [{'id': 'a', 'b': '1890-10-25'}, {'id': 'a2', 'b': '1890-10-25', 'dd': ''}, {'id': 'b', 'b': '1916-12-29'}, {'id': 'c', 'b': '1916-12-30'}, {'id': 'd', 'b': ''},
       {'id': 'e', 'b': '1890-01-01', 'dd': '1950-01-01'}, {'id': 'f', 'b': '1890-01-01', 'dj': '1950', 'ds': 'x'}, {'id': 'g', 'b': '1950-01-01', 'ovl': 1}]
 _g = o.markeer_ovl(_L, P)
-ok([x['id'] for x in _g] == ['a', 'b'] and [x.get('ovl') for x in _L] == [1, 1, None, None, None, None, None],
-   'ovl op 29-12-2026: 110+ met geboortedatum en zonder dd/dj; grens op de verjaardag; niet zonder geboortedatum, niet bij dd/dj; oude markering weg')
+ok([x['id'] for x in _g] == ['a', 'b'] and [x.get('ovl') for x in _L] == [1, None, 1, None, None, None, None, None],
+   'ovl op 29-12-2026: 110+ met geboortedatum en zonder dd/dj (speler met dd "" is al overleden); grens op de verjaardag; niet zonder geboortedatum, niet bij dd/dj; oude markering weg')
 ok([x['id'] for x in o.markeer_ovl([dict(x) for x in _L], date(2026, 12, 30))] == ['a', 'b', 'c'], 'een dag later valt ook de volgende geboortedatum eronder')
 ok(o.geldt_als_overleden({'b': '1950-01-01', 'ovl': 1}, P) and 'ovl staat samen' in (o.fout_in({'ovl': 1, 'b': '1890-01-01', 'dd': '1950-01-01'}) or '')
    and 'geboortedatum' in (o.fout_in({'ovl': 1, 'b': ''}) or ''), 'ovl geldt als overleden; niet samen met dd en niet zonder geboortedatum')

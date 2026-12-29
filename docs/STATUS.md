@@ -2810,6 +2810,13 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
 
+**Af 29-12-2026 (spelers met `dd: ""`):** een lege `dd` bij een speler betekent: een bron noemt hem overleden zonder datum (Wikipedia met
+"?" in `deaths_wp.txt`, voetbal.com zonder datum in `deaths_vb.txt`). `is_overleden`/`geldt_als_overleden` in `pipeline/overlijden.py`
+tellen dat nu als overleden (bij clubmensen blijft een lege `dd` onbekend), gelijk aan de site (`isOverleden`, D); zulke spelers krijgen
+geen `ovl`. CONTROLE.md "Sterfdatum ontbreekt (geldt als overleden)" heeft nu 10 regels: de 5 met `ovl` en Schencke, Schenkel,
+Schroemges (Wikipedia), Vousden en Frontzeck (voetbal.com). DATAMODEL (`dd`) bijgewerkt; test in `test_overlijden.py`; data.json,
+stats.json en week.json gelijk.
+
 **Af 29-12-2026 (overleden zonder sterfdatum, `ovl`; besluit Dave 29-12-2026):** wie geen `dd`/`dj` heeft, wel een volledige
 geboortedatum, en op de dag van de bouw 110 jaar of ouder is, krijgt in `data.json` `ovl: 1` (spelers en staff; `markeer_ovl` in
 `pipeline/overlijden.py`, aangeroepen aan het eind van `build_data.py`; `PEILDATUM=JJJJ-MM-DD` voor een vaste datum). Geen verzonnen

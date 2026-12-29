@@ -38,9 +38,11 @@ r = [f"- {n}: {', '.join(ds)}" for n, ds in sorted(bron['overlijden'])]
 secties.append(('Overlijdensdatum verschilt per bron', 'Op de site staat bij deze spelers "Bronnen verschillen".', r))
 
 # 2b. overleden zonder sterfdatum (ovl: 110 jaar of ouder, besluit Dave 29-12-2026): de sterfdatum blijft een onderzoekspunt
-r = [f"- {p['n']} ({p['id']}), geboren {p['b']}" for p in sorted([x for x in P + d.get('staff', []) if x.get('ovl')], key=lambda x: (x['b'], x['n']))]
+# en spelers met dd "" (een bron noemt ze overleden zonder datum, 29-12-2026)
+r = [f"- {p['n']} ({p['id']}), geboren {p['b'] or 'onbekend'}: " + ('110 jaar of ouder (ovl)' if p.get('ovl') else f"overleden volgens {p.get('ds') or 'een bron'}, datum onbekend")
+     for p in sorted([x for x in P if x.get('ovl') or x.get('dd') == ''] + [x for x in d.get('staff', []) if x.get('ovl')], key=lambda x: (x.get('b') or '9999', x['n']))]
 r = list(dict.fromkeys(r))
-secties.append(('Sterfdatum ontbreekt (110 jaar of ouder, geldt als overleden)', 'Geen dd of dj, wel een geboortedatum van 110 jaar of langer geleden (veld ovl). De site toont ze als overleden zonder datum; de sterfdatum zoeken blijft open.', r))
+secties.append(('Sterfdatum ontbreekt (geldt als overleden)', 'Overleden zonder datum: een bron noemt de speler overleden maar geeft geen datum (dd leeg), of geen dd/dj en een geboortedatum van 110 jaar of langer geleden (veld ovl). De site toont ze als overleden zonder datum; de sterfdatum zoeken blijft open.', r))
 
 # 3. mogelijk dubbele spelers (zelfde geboortedatum en achternaam)
 def kaal(s): return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode())

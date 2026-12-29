@@ -13,9 +13,15 @@ VERMOEDELIJK_OVERLEDEN = 110   # jaren: wie zonder dd/dj zo oud zou zijn, geldt 
 JAAR = re.compile(r'^\d{4}(-(0[1-9]|1[0-2]))?$')   # JJJJ of JJJJ-MM
 
 
+def is_speler(p):
+    """Spelersrecord (data.json players): geen functie `f`, die hebben alleen clubmensen (staff)."""
+    return 'f' not in p
+
+
 def is_overleden(p):
-    """True als de persoon een overlijdensdatum (`dd`) of alleen een onvolledige sterfdatum (`dj`) heeft."""
-    return bool(p.get('dd') or p.get('dj'))
+    """True als de persoon een overlijdensdatum (`dd`) of alleen een onvolledige sterfdatum (`dj`) heeft, of als speler `dd: ""`
+    (een bron noemt hem overleden zonder datum; bij clubmensen is een lege `dd` gewoon onbekend; 29-12-2026)."""
+    return bool(p.get('dd') or p.get('dj')) or (is_speler(p) and p.get('dd') == '')
 
 
 def zou_zijn(p, peil):
@@ -51,7 +57,7 @@ def markeer_ovl(personen, peil):
 def fout_in(p):
     """Eerste fout in de overlijdensvelden van persoon p (dict), of None."""
     dj = p.get('dj')
-    if p.get('ovl') and (p.get('dd') or dj is not None): return 'ovl staat samen met een sterfdatum (dd of dj)'
+    if p.get('ovl') and (p.get('dd') or dj is not None or (is_speler(p) and p.get('dd') == '')): return 'ovl staat samen met een sterfdatum (dd of dj)'
     if p.get('ovl') and zou_zijn(p, date.today()) is None: return 'ovl zonder volledige geboortedatum'
     if dj is None: return None
     if not isinstance(dj, str) or not JAAR.match(dj):

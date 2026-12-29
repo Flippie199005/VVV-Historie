@@ -19,7 +19,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | Geboortedatum verschilt per bron | 2 |
 | Overlijdensdatum verschilt per bron | 6 |
-| Sterfdatum ontbreekt (110 jaar of ouder, geldt als overleden) | 5 |
+| Sterfdatum ontbreekt (geldt als overleden) | 10 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 69 |
@@ -54,15 +54,20 @@ Op de site staat bij deze spelers "Bronnen verschillen".
 - John Taihuttu: 2016-01-17, 2016-01-18
 - Willy Heesakkers: 2006-09-29, 2006-10-01
 
-## Sterfdatum ontbreekt (110 jaar of ouder, geldt als overleden) (5)
+## Sterfdatum ontbreekt (geldt als overleden) (10)
 
-Geen dd of dj, wel een geboortedatum van 110 jaar of langer geleden (veld ovl). De site toont ze als overleden zonder datum; de sterfdatum zoeken blijft open.
+Overleden zonder datum: een bron noemt de speler overleden maar geeft geen datum (dd leeg), of geen dd/dj en een geboortedatum van 110 jaar of langer geleden (veld ovl). De site toont ze als overleden zonder datum; de sterfdatum zoeken blijft open.
 
-- Franciscus Paes (fr-paes), geboren 1890-10-25
-- Henri Pannemans (h-pannemans), geboren 1901-04-28
-- Mathieu Delsing (delsing), geboren 1901-06-05
-- Karel Paes (karel-paes), geboren 1902-04-11
-- Piet Vallen (piet-vallen), geboren 1915-02-17
+- Franciscus Paes (fr-paes), geboren 1890-10-25: 110 jaar of ouder (ovl)
+- Henri Pannemans (h-pannemans), geboren 1901-04-28: 110 jaar of ouder (ovl)
+- Mathieu Delsing (delsing), geboren 1901-06-05: 110 jaar of ouder (ovl)
+- Karel Paes (karel-paes), geboren 1902-04-11: 110 jaar of ouder (ovl)
+- Piet Vallen (piet-vallen), geboren 1915-02-17: 110 jaar of ouder (ovl)
+- Gerrit Schencke (gerrit-schencke), geboren 1926-08-18: overleden volgens Wikipedia, datum onbekend
+- Dick Schenkel (dick-schenkel), geboren 1933-07-27: overleden volgens Wikipedia, datum onbekend
+- Bob Vousden (bob-vousden), geboren 1936-08-18: overleden volgens voetbal.com, datum onbekend
+- Friedhelm Frontzeck (friedhelm-frontzeck), geboren 1938-03-15: overleden volgens voetbal.com, datum onbekend
+- Piet Schroemges (piet-schroemges), geboren 1939-07-15: overleden volgens Wikipedia, datum onbekend
 
 ## Mogelijk dubbele spelers (1)
 
