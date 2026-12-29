@@ -121,6 +121,15 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // alle spelers zonder duel in alle seizoenen (ook seizoenen met delen) staan als kaart "volgens een bron" in de selectie
+  {const Z=Object.entries(ST.seizoenen).flatMap(([sn,z])=>(z.selectie||[]).filter(r=>r.zonder_duel).map(r=>[sn,r]));ok(Z.length>0,'stats.json heeft spelers zonder duel');const mis=[];
+   for(const sn of [...new Set(Z.map(x=>x[0]))]){await go(nw,'#/seizoen/'+sn+'/selectie');
+     for(const [,r] of Z.filter(x=>x[0]===sn)){const c=nw.document.querySelector(`#main a.sq[href="#/speler/${r.id}"]`);if(!(c&&/volgens een bron/.test(c.textContent)&&(!(r.bronnen||[]).length||/Bron:/.test(c.title||''))))mis.push(sn+' '+r.id)}}
+   ok(!mis.length,'zonder duel: kaart in de selectie van elk seizoen'+(mis.length?' (mist: '+mis.slice(0,5).join(', ')+')':''));
+   const DL=Object.keys(DD.seizoen_delen||{}).filter(sn=>Z.some(x=>x[0]===sn));for(const sn of DL)for(const y of DD.seizoen_delen[sn]){await go(nw,'#/seizoen/'+sn+'/'+y.deel.toLowerCase()+'/selectie');
+     const ids=new Set(y.wedstrijden||[]),ms=DD.matches.filter(m=>ids.has(m.wid||m.d)),vvv=!ms.length||ms.some(m=>!m.ploeg);
+     const R=Z.filter(x=>x[0]===sn&&(x[1].deel?x[1].deel===y.deel:vvv)&&!(y.selectie||[]).some(q=>(q.i!=null&&DD.players[q.i]&&DD.players[q.i].id===x[1].id)||q.id===x[1].id));
+     ok(R.every(([,r])=>nw.document.querySelector(`#main a.sq[href="#/speler/${r.id}"]`))&&Z.filter(x=>x[0]===sn&&!R.includes(x)&&!(y.selectie||[]).some(q=>q.id===x[1].id||(q.i!=null&&DD.players[q.i]&&DD.players[q.i].id===x[1].id))).every(([,r])=>!nw.document.querySelector(`#main a.sq[href="#/speler/${r.id}"]`)),sn+' deel '+y.deel+': spelers zonder duel in de juiste delen')}}
   // andere schrijfwijzen (sw): vinden in archiefzoeken en lijstfilters, nooit tonen
   {const sw=[...DD.players,...(DD.staff||[]).filter(x=>x.id)].filter(x=>x.sw&&x.sw.length&&x.id);ok(sw.length>0,'data heeft andere schrijfwijzen (sw)');
    const fl=async(route,box,w,naam)=>{await go(nw,route);const q=nw.document.querySelector(box+' input[type=search]');if(!q)return null;q.value=w;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);

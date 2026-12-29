@@ -2704,9 +2704,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   niet als bijnaam tonen. B vult het veld daarna.~~ (C-deel gedaan door C, 29-12-2026: veld `sw` uit `personen_extra.json` → `schrijfwijzen`; het zoeken is voor D, zie C *Klaar voor andere chat*)
 - ~~**D – vertaling functienamen (29-12-2026):** "erevoorzitter" en "2e penningmeester" (bestuur VVV 1914 en 1948) zijn nog niet vertaald in
   `de.js`/`en.js`. Na toevoegen zet B Buskes als erevoorzitter (1948-1949) en Jac. Drost als 2e penningmeester in `club.txt`.~~ (gedaan door D, 5d8e002; ingevuld door B)
-- **D – selectiekaart in seizoen 1954-1955 (29-12-2026):** `test_claude.js` faalt op "zonder duel: selectiekaart rene-pijnenburg". De test neemt
-  nu de eerste `zonder_duel`-speler, René Pijnenburg; `stats.json` heeft hem met `zonder_duel` en bron in de selectie van 1954-1955, maar
-  de seizoenspagina toont geen kaart "volgens een bron" (seizoen met delen?). Graag in de weergave of de test oplossen.
 - ~~**E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
   koppeling omgezet van `jan-holthuysen` naar `jeu-holthuijsen`, anders faalt `build_beelden.py` omdat `jan-holthuysen` geen duels meer heeft.
   Graag bij het bijschrift vermelden dat het archiefbijschrift "Jan" zegt. b1530 (Th.) en b1527 horen bij Thei: `holthuysen`, nu met
@@ -3255,6 +3252,13 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Spelers zonder duel in seizoenen met delen (29-12-2026, punt van B): oorzaak was de pagina. Een seizoen met `seizoen_delen` (1954-1955)
+  toont per deel de selectie uit `data.json` → `seizoen_delen[].selectie`. Daarin staan alleen spelers met een duel; de `zonder_duel`-spelers
+  uit `stats.json` → `seizoenen[s].selectie` werden daar nooit getoond. Nu staat bij de selectie van een deel een blok "Zonder bekend duel"
+  (DE/EN) met kaart, bron en notitie. Komt het in het deel dat de data noemt (veld `deel`, nu nergens gezet), anders bij elk deel dat VVV zelf speelde
+  (duels zonder `ploeg`), dus niet bij Sportclub Venlo '54 (NBVB), met de zin dat het deel niet bekend is. René Pijnenburg staat nu bij
+  KNVB-najaar en KNVB. De test was niet te strikt en is niet versoepeld; nieuwe test loopt alle `zonder_duel`-spelers in alle seizoenen na
+  (en per deel). Wil B het deel vastleggen, dan graag een veld `deel` bij de selectieregel (C). BUILD 2026-12-29-6.
 - Andere schrijfwijzen `sw` (29-12-2026, punt van C): meegezocht zoals `bijn` (`naamHit` in `app.js`) in het archiefzoeken en de zoekvelden
   van spelers, trainers en clubmensen, met ij = y; nooit getoond (Spreeuwenberg → Ben en Theo Spreuwenberg, Kliphuys → Harry Kliphuis).
   Vertalingen: erevoorzitter (Ehrenvorsitzender / honorary chairman), 2e penningmeester (2. Schatzmeister / 2nd treasurer), tweede
