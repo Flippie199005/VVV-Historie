@@ -1343,6 +1343,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Simon Heger, Deckers, SVB 1942 en Henk (29-12-2026, opdracht Dave):
+  - `s-heger` heeft nu de weergavenaam Simon Heger (fn Jan Simon Heger, akte); "Mondje" staat alleen als bijnaam in de notitie.
+    Familiebericht NVC 8-7-1933 (roepnaam Simon) erbij als bron. In mijn eigen spelersnotities is "ingevoerd als S. Heger" nu
+    "Simon Heger"; opstellingen en krantencitaten met "S. Heger" zijn gebleven.
+  - `a-de-meulemeester`: fn is nu "A.A.H. de Meulemeester" (Gazet van Limburg 13-3-1950 als bron erbij; A.A. in de overschrijving
+    van 1951). Het bidprentje noemt alleen "Henk"; een geboorteakte van 1928 is nog niet openbaar. Doopnamen dus nog onbekend.
+  - Leen/Leon Deckers: niet hernoemd. Hij had maar 3 officiële duels omdat de verslagen hem wel noemden ("spil Deckers"), maar hij
+    nooit was ingevuld. Nu toegevoegd aan 23 officiële duels uit verslagen of aankondigingen (1948-1952): 26 officiële duels in
+    totaal. "Deckers" in `genoemd` bij 2-1-1949 en 10-9-1950 is nu Leen Deckers (DvNL 9-9-1950: "Leon Deckers" als spil).
+    Hij ontbrak volgens de kranten op 12-12-1948, 4-9-1949, 5-3-1950 en 2-4-1950. Een doopnaam vond ik niet: de zoekpagina van
+    Open Archieven werkt niet zonder JavaScript. Advies blijft: Leon (Dagblad voor Noord-Limburg 2-11-1948, 3-4-1950, 15-6-1950,
+    4-9-1950, 9-9-1950, 14-9-1950 en 8-12-1951).
+  - VVV–SVB 6-4-1942: de Limburger Koerier van 8-4-1942 erbij. Volgens dat verslag en de NVC van 7-4 scoorde Tusveld de 1-0 en de 2-0.
+    Het fotobijschrift in de NVC van 8-4 geeft het winnende doelpunt aan Th. Holthuysen. De Zuid-Willemsvaart, de Noordbrabantsche
+    courant en De Tijd geven alleen de uitslag. De tegenspraak staat in de notitie; het scoreverloop is niet veranderd.
+  - BVV–VVV 12-10-1952: de zin "Verschil voorgelegd aan Dave" is uit de notitie gehaald. Het punt voor Dave hieronder blijft open.
+  - `piet-gubbels`: de bestandsnaam is uit de notitie gehaald.
 - Henk de Meulemeester (29-12-2026, opdracht Dave, delen 1, 2, 4 en 5; deel 3 Cor is voor A):
   - `a-de-meulemeester` heeft nu de weergavenaam Henk de Meulemeester: 10-2-1928 – 4-6-2010 Venlo (bidprentje op Open Archieven gecontroleerd).
     De voorletters A.A.H. staan in de notitie, samen met broer Cor. `henk-de-meulemeester` in de tsv is niet aangeraakt.
@@ -1367,9 +1384,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - `piet-gubbels`: "Pierre" en "P. H. Gubbels" (KNVB-overschrijving van Irene, 1951) staan in de notitie. Niets wijst op een andere
     persoon.
   - **Leen of Leon Deckers (advies voor Dave):** in Delpher met VVV erbij staat "Leon Deckers" 7 keer (1948-1951) en "Leen Deckers" 1
-    keer (aankondiging 4-9-1948). Advies: Leon. Niet hernoemd. Een doopnaam via Open Archieven kon ik niet vinden: de zoekpagina werkt
-    niet zonder JavaScript. Opvallend: `leen-deckers` heeft maar 3 officiële duels, terwijl de kranten hem in 1948-1950 als vaste spil
-    noemen.
+    keer (aankondiging 4-9-1948). Advies: Leon. Niet hernoemd (zie boven: nu 26 officiële duels).
 - Holthuysen (29-12-2026, besluit Dave "voer Jeu en Thei in"; het eerdere "nog niet samenvoegen" vervalt voor hen):
   - Personen:
     - `holthuysen` is Thei Holthuysen: Theodorus Hubertus, 12-12-1911 – 17-3-1992 Venlo. Koppeling speler-akte waarschijnlijk.
@@ -1410,7 +1425,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Open, voor Dave: S. Heger speelt in onze data nog tot 1939, maar Mondje nam in 1937 afscheid. De S. Heger van 1938-39 kan Sef
     zijn. Welke Heger in januari 1928 naar Staatsmijn Emma ging, zegt de krant (Limburger Koerier 30-1-1928) niet. Of Wiel familie
     is van Willy, is niet gevonden (alleen 2 treffers, IVO 1969 en Venlosche Boys 1990, niet doorgelezen).
-  - Advies: weergavenaam "Mondje Heger" in plaats van "S. Heger" (de kranten van 1933-1937). Niet gedaan, dat beslist Dave.
+  - Weergavenaam: besluit Dave 29-12-2026 is "Simon Heger" (de opgezochte naam); Mondje is alleen een bijnaam. Uitgevoerd.
 - Rütt van der Horst (`v-d-horst`, 29-12-2026, opdracht Dave; gescande tekst van alle kranten gelezen):
   - Persoon: weergavenaam Rütt van der Horst (roepnaam uit Mooi Limburg 1-1-1938), volledige naam Rudolf van der Horst, geboren
     25-1-1916 in Blerick (geboorteakte gecontroleerd), positie M (spil). De notitie noemt de Limburgse elftallen (geen VVV-duels),

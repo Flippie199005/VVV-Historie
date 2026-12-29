@@ -130,7 +130,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Bidprentje Gemeentearchief Venlo (Gubbels_19940417_107756.pdf): Piet Gubbels, geboren 1921-03-31 te Tegelen, overleden 1994-04-17 te Venlo. Geboorte- en sterfdatum gelijk aan onze gegevens. In de kranten ook 'Pierre Gubbels' (Dagblad voor Noord-Limburg 8-12-1951, spil) en 'P. H. Gubbels' (KNVB-overschrijving van Sportclub Irene naar VVV per 1-8-1951, Dagblad voor Noord-Limburg 15-2-1951)."
+   "notitie": "Bidprentje Gemeentearchief Venlo: Piet Gubbels, geboren 1921-03-31 te Tegelen, overleden 1994-04-17 te Venlo. Geboorte- en sterfdatum gelijk aan onze gegevens. In de kranten ook 'Pierre Gubbels' (Dagblad voor Noord-Limburg 8-12-1951, spil) en 'P. H. Gubbels' (KNVB-overschrijving van Sportclub Irene naar VVV per 1-8-1951, Dagblad voor Noord-Limburg 15-2-1951)."
   },
   "herman-teeuwen": {
    "gp": "Venlo",
@@ -883,7 +883,8 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Roepnaam \"Mondje\". Linkshalf en aanvoerder. In het verslag De Valk–VVV van 20-1-1935 heten Mondje en Jan de 'Gebr. Heger'. Volgens Mooi Limburg van 21-8-1937 speelde Mondje Heger 19 jaar in het eerste en was het duel tegen PSV (15-8-1937) zijn afscheid; in november 1937 viel hij nog eens in. Begin 1928 ging een Heger van VVV naar Staatsmijn Emma (Limburger Koerier 30-1-1928); welke, zegt de krant niet. Het familiebericht van 8-7-1933 noemt Andries, Simon, Jean en Jos. Heger als broers. De S. Heger in de opstellingen na augustus 1937 kan ook Sef Heger zijn (zelfde voorletter). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
+   "notitie": "Bijnaam \"Mondje\"; in de opstellingen \"S. Heger\". Weergavenaam Simon, zoals het familiebericht van 8-7-1933 hem noemt (akte: Jan Simon). Linkshalf en aanvoerder. In het verslag De Valk–VVV van 20-1-1935 heten Mondje en Jan de 'Gebr. Heger'. Volgens Mooi Limburg van 21-8-1937 speelde Mondje Heger 19 jaar in het eerste en was het duel tegen PSV (15-8-1937) zijn afscheid; in november 1937 viel hij nog eens in. Begin 1928 ging een Heger van VVV naar Staatsmijn Emma (Limburger Koerier 30-1-1928); welke, zegt de krant niet. Het familiebericht van 8-7-1933 noemt Andries, Simon, Jean en Jos. Heger als broers. De S. Heger in de opstellingen na augustus 1937 kan ook Sef Heger zijn (zelfde voorletter). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen.",
+   "naam": "Simon Heger"
   },
   "jan-heger": {
    "fn": "Johannes Bernardus Hubertus Heger",
@@ -917,7 +918,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Broer van Mondje (S. Heger) volgens het verslag De Valk–VVV van 20-1-1935. Het bidprentje staat op naam 'Jan Heger' met dezelfde geboortedatum als de akte; de index van het prentje vermeldt geslacht 'vrouw', dat is een fout. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
+   "notitie": "Broer van Simon Heger (bijnaam Mondje) volgens het verslag De Valk–VVV van 20-1-1935. Het bidprentje staat op naam 'Jan Heger' met dezelfde geboortedatum als de akte; de index van het prentje vermeldt geslacht 'vrouw', dat is een fout. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
   },
   "sef-heger": {
    "fn": "Joseph Hubertus Heger",
@@ -1040,10 +1041,18 @@
      "delpher": "MMCC02:211164038:mpeg21:a00032",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211164038:mpeg21:a00032",
      "notitie": "gescande tekst (OCR) gelezen; opstelling VVV met 'Henk de Meulemeester'"
+    },
+    {
+     "naam": "Gazet van Limburg 13-3-1950",
+     "datum": "1950-03-13",
+     "delpher": "MMCC01:048023061:mpeg21:a00017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048023061:mpeg21:a00017",
+     "notitie": "gescande tekst (OCR) gelezen; voorletters 'A. A. H.'"
     }
    ],
    "een_bron": true,
-   "notitie": "Voorletters A.A.H.; de volledige doopnamen zijn niet bekend. In de opstellingen 'A. de Meulemeester' en 'Henk de Meulemeester': dezelfde speler (besluit Dave 29-12-2026), zie de KNVB-overschrijving van februari 1951 en de opstellingen van 1952-1953. Aanvaller (rechtsbinnen, ook rechtsbuiten). Kwam in 1951 van Quick Boys (Venlo) en ging later terug naar Quick Boys. Geboortedatum ook in de selectielijsten op Wikipedia (VVV 1951/52, 1952/53 en 1954/55). Broer van Cor de Meulemeester, die ook voor VVV speelde."
+   "notitie": "Voorletters A.A.H. (Gazet van Limburg 13-3-1950; A.A. in de KNVB-overschrijving van 1951); de volledige doopnamen zijn niet bekend. In de opstellingen 'A. de Meulemeester' en 'Henk de Meulemeester': dezelfde speler (besluit Dave 29-12-2026), zie de KNVB-overschrijving van februari 1951 en de opstellingen van 1952-1953. Aanvaller (rechtsbinnen, ook rechtsbuiten). Kwam in 1951 van Quick Boys (Venlo) en ging later terug naar Quick Boys. Geboortedatum ook in de selectielijsten op Wikipedia (VVV 1951/52, 1952/53 en 1954/55). Broer van Cor de Meulemeester, die ook voor VVV speelde.",
+   "fn": "A.A.H. de Meulemeester"
   },
   "cor-de-meulemeester": {
    "gp": "Venlo",
