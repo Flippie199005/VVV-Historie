@@ -8,6 +8,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Bestuur 1914 en Th. Buskes (29-12-2026, besluit Dave, ingevoerd door B in opdracht):** `club.txt`, artikelen zelf gelezen
+  (Nieuwe Venlosche Courant 16-5-1914, Limburger Koerier 13-6-1914). Theo Spreuwenberg (penningmeester, gekozen mei 1914; * 22-3-1890
+  Venlo, † 5-2-1956 Venlo, geboorte- en overlijdensakte) en Th. Buskes (1e secretaris mei 1914, voorzitter genoemd februari 1928;
+  * 29-9-1890 Venlo, † 23-11-1974 Venlo, bidprentje), met de interne notitie "Koppeling waarschijnlijk, niet letterlijk bewezen" en de
+  familieband (broer en zwager van Ben Spreuwenberg). Verder met de naam zoals in de krant, zonder levensdata: Van Straeten (voorzitter,
+  "president"), Reijntjes (tweede secretaris), Jac. Drost (als bestuurslid; de krant: 2e penningmeester), W. Dielen (commissaris).
+  Alleen het seizoen 1914-1915 (Buskes ook 1927-1928); geen einddatums.
+  - Buskes als erevoorzitter (Dagblad voor Noord-Limburg 24-9-1948) staat alleen in de notitie, en "2e penningmeester" is "bestuurslid":
+    die functienamen kent de site nog niet in het Duits en Engels (test faalde). Zie B, *Klaar voor andere chat* (D).
+  - **Niet ingevoerd: H. Paes (commissaris 1914).** `build_data.py` koppelt clubmensen op naam aan spelers, dus "H. Paes" zou meteen de speler
+    `h-paes` worden (Henri Willem Paes, * 1893). Dat is een samenvoeging zonder bewijs. Voor Dave: invoeren als dezelfde persoon, of met een
+    afwijkende naam?
+  - Th. Buskes (`th-buskes`, nieuw ID) is niet samengevoegd met speler `buskes` (één duel, 1910-11); advies onder B.
 - **Drie clubmensen (29-12-2026, opgave Dave, ingevoerd door B in opdracht):** `club.txt` + `persoonsbronnen.json`, bidprentjes
   Gemeentearchief Venlo zelf gelezen via Open Archieven. Sjraar Braem 24-10-1929 Lottum – 15-11-1988 Hout-Blerick; Sten van de Walle
   9-2-1935 Hulst – 21-11-2001 Venlo; Geert Beusker 9-4-1928 – 27-5-1990 (het prentje noemt geen plaatsen, dus overlijdensplaats Venlo
@@ -1355,6 +1368,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Ben Spreuwenberg, persoonsgegevens (29-12-2026, besluit Dave):** `spreeuwenberg` heet nu Ben Spreuwenberg (officiële spelling; de
+  kranten en de kampioensplaat schrijven Spreeuwenberg; het id blijft). Volledige naam Bernard Johan Maria Simon Spreuwenberg,
+  * 8-2-1904 Venlo (geboorteakte), † 6-6-1989 Venlo (bidprentje Gemeentearchief Venlo), beide zelf gelezen via Open Archieven;
+  `persoonsbronnen.json`, `pos_fix` linksbuiten (A). Notitie: koppeling waarschijnlijk, niet letterlijk bewezen; familieband; onderwijzer
+  (één zin); in 1953 door VVV onderscheiden. Geen gegevens van ouders of echtgenote.
+  - **Zoeken op "Spreeuwenberg" vindt hem niet meer:** de zoekfunctie kijkt alleen naar `n` en `bijn`. Zie *Klaar voor andere chat* (C/D).
+  - Afwijking van de opgave: het examenbericht van 31-7-1934 (hoofdakte) noemt "J. M. S. Spreeuwenberg", niet B. J. M. S.; waarschijnlijk
+    een zetfout, maar daarom niet als bron opgenomen.
+  - Buskes: speler `buskes` (één duel, 1910-11, alleen achternaam) en bestuurder Th. Buskes (`th-buskes`) zijn niet samengevoegd. Advies aan
+    Dave: wel samenvoegen is verdedigbaar (het jubileumboek noemt "Th. Buskes" in het eerste NVB-elftal 1911-12, en de bestuurder was toen 20),
+    maar geen bron noemt speler en secretaris samen. Of de LVB-secretaris van ca. 1909 (18 jaar) dezelfde was, is niet bewezen.
 - **1925-26 aangevuld (29-12-2026, knipsel Dave):** Longa–VVV 4-3 (11-10-1925, uit), bronnen Tilburgsche Courant 12-10-1925 (het
   knipsel), Nieuwe Tilburgsche Courant 12-10 en Nieuwe Venlosche Courant 13-10-1925, alle drie gelezen; ruststand 3-1. Onvolledige
   opstelling (9): A. Heger (doelman, "Heger"), Van de Perre, Karel Paes, K. Brüll, H. Pannemans, H. van de Ven, C. Schlüter, Klarenbeek
@@ -2636,6 +2660,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C/D – andere schrijfwijzen in de zoekfunctie (29-12-2026, besluit Dave):** Ben Spreuwenberg (`spreeuwenberg`) moet ook op
+  "Spreeuwenberg" te vinden zijn, Beb Bakhuijs ook op "Bakhuys". De zoekfunctie (`pZoeken`) kijkt alleen naar `n` en `bijn`. Voorstel:
+  een veld voor andere schrijfwijzen in `personen_extra.json` (bijvoorbeeld `ook`: ["Spreeuwenberg"]) dat C doorgeeft en D meezoekt;
+  niet als bijnaam tonen. B vult het veld daarna.
+- **D – vertaling functienamen (29-12-2026):** "erevoorzitter" en "2e penningmeester" (bestuur VVV 1914 en 1948) zijn nog niet vertaald in
+  `de.js`/`en.js`. Na toevoegen zet B Buskes als erevoorzitter (1948-1949) en Jac. Drost als 2e penningmeester in `club.txt`.
 - ~~**E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
   koppeling omgezet van `jan-holthuysen` naar `jeu-holthuijsen`, anders faalt `build_beelden.py` omdat `jan-holthuysen` geen duels meer heeft.
   Graag bij het bijschrift vermelden dat het archiefbijschrift "Jan" zegt. b1530 (Th.) en b1527 horen bij Thei: `holthuysen`, nu met

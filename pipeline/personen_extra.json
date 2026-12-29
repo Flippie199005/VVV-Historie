@@ -565,7 +565,7 @@
    "notitie": "Naam zoals op de kampioensplaat 1922-23: gedrukt 'J. Mansvelder' en zo door hemzelf gesigneerd; de kranten schrijven meestal Mansvelders."
   },
   "spreeuwenberg": {
-   "naam": "Ben Spreeuwenberg",
+   "naam": "Ben Spreuwenberg",
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
@@ -576,10 +576,31 @@
      "delpher": "ddd:010192497:mpeg21:a0027",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192497:mpeg21:a0027",
      "notitie": "verslag Longa–VVV: 'Joe van Gasselt in plaats van Ben Spreeuwenberg' op de linksbuitenplaats"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1904 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:13cdebe8-838f-df49-2e8f-c93718736922"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje 'Ben Spreuwenberg' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:346f9663-0526-4788-e884-45f243025d17"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 27-4-1953",
+     "datum": "1953-04-27",
+     "delpher": "MMCC02:211162022:mpeg21:a00047",
+     "url": "https://resolver.kb.nl/resolve?urn=MMCC02:211162022:mpeg21:a00047",
+     "notitie": "gescande tekst gelezen; 'B. Spreuwenberg' en 'Th. Spreuwenberg' door VVV onderscheiden"
     }
    ],
    "een_bron": true,
-   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt 'B. Spreeuwenberg'). Voornaam Ben uit de Tilburgsche Courant van 12-10-1925 (vaste linksbuiten van VVV, die dag vervangen); past bij de voorletter B."
+   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt 'B. Spreeuwenberg'). Voornaam Ben uit de Tilburgsche Courant van 12-10-1925 (vaste linksbuiten van VVV, die dag vervangen); past bij de voorletter B. Weergavenaam in de officiële spelling Spreuwenberg (besluit Dave 29-12-2026); de kranten en de kampioensplaat schrijven meestal Spreeuwenberg. Volledige naam en levensdata uit de geboorteakte en het bidprentje ('Ben Spreuwenberg', geboren 8-2-1904). Koppeling met de speler waarschijnlijk, niet letterlijk bewezen: voornaam, leeftijd, plaats en familie passen (besluit Dave 29-12-2026); de andere Venlose Ben Spreuwenberg (geboren 1920) was te jong. Broer van Theo Spreuwenberg (penningmeester van VVV, 1914) en zwager van Th. Buskes. Hij was later onderwijzer in Venlo. In 1953 werd 'B. Spreuwenberg' door VVV onderscheiden, vrijwel zeker hij. Linksbuiten, soms linksbinnen.",
+   "fn": "Bernard Johan Maria Simon Spreuwenberg",
+   "b": "1904-02-08",
+   "gp": "Venlo",
+   "dd": "1989-06-06",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "delsing": {
    "naam": "M. Delsing",

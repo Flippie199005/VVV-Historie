@@ -13750,6 +13750,50 @@
      "link": "https://www.openarchieven.nl/gav:99909d4a-0a18-d179-bdd1-cb92d9fa3663"
     }
    ]
+  },
+  "spreeuwenberg": {
+   "fn": [
+    {
+     "naam": "Geboorteakte Venlo 1904 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:13cdebe8-838f-df49-2e8f-c93718736922"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:346f9663-0526-4788-e884-45f243025d17"
+    }
+   ],
+   "b": [
+    {
+     "naam": "Geboorteakte Venlo 1904 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:13cdebe8-838f-df49-2e8f-c93718736922"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:346f9663-0526-4788-e884-45f243025d17"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Geboorteakte Venlo 1904 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:13cdebe8-838f-df49-2e8f-c93718736922"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:346f9663-0526-4788-e884-45f243025d17"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:346f9663-0526-4788-e884-45f243025d17"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:346f9663-0526-4788-e884-45f243025d17"
+    }
+   ]
   }
  },
  "niet_geteld": {
