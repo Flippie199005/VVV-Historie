@@ -1343,6 +1343,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Strafschoppenseries toernooiduels (29-12-2026, opdracht Dave), veld `pen` [VVV, tegenstander]:
+  - 24-8-1947 Feijenoord 2-2 (Zilveren Bal): pen 3-2. Het Binnenhof 25-8-1947: Feijenoord begon, Brandes miste, Rijshouwer en
+    Steenbergen scoorden; VVV drie uit drie (ook De Tijd en de Bredasche Courant).
+  - 18-4-1949 Enschede 0-0 (Zilveren Steen, halve finale): pen 4-3, de derde serie van vijf; de eerste was 4-4, de tweede ook gelijk
+    (DvNL 19-4-1949). Uitleg in de notitie.
+  - 9-7-1949 DOS 3-3 (Barneveld): pen 3-0; Brinkman stopte de eerste van DOS (DvNL 11-7-1949). Carlier 1-0 en 2-0, Klaassens 3-3,
+    ruststand 1-0; Brinkman, Carlier en Klaassens bij de spelers.
+  - 21-8-1949 Enschede 1-1 (Zilveren Bal): pen 2-0 (DvNL 22-8-1949). Opstelling uit De Maasbode 22-8-1949, Sampers na rust voor
+    Holthuijsen, 0-1 Moddejonge sr. (7'), 1-1 Nass uit een pass van Backus, ruststand 0-1. Doelman Simons was een 'nieuweling' (niet
+    M. Simons) en staat met Heger (geen voorletter) in genoemd. **Voor Dave:** wie was deze Simons?
+  - Nagelopen: de andere gelijke toernooiduels hebben een serie (Sparta 1948, Heracles 1952) of geen serie nodig: Venlo-beker
+    VOS 16-8-1936 (competitievorm) en de Simons-toernooifinale tegen Juliana 8-8-1953 (later opnieuw gespeeld).
 - Andreas (Drees) Heger (29-12-2026, besluit Dave "ja voer drees in"): `a-heger` heet nu Andreas Heger, fn Andreas Lambertus Heger,
   14-1-1902 – 22-11-1978 Venlo (akte en bidprentje op Open Archieven gecontroleerd), positie K, bijnaam "Drees" (bidprentje).
   Bronnen: geboorteakte, bidprentje, familiebericht NVC 8-7-1933. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen.

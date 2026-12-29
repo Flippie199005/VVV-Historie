@@ -39784,6 +39784,18 @@
      ],
      "delpher": "MMSARO02:164869048:mpeg21:a00045",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO02:164869048:mpeg21:a00045"
+    },
+    {
+     "naam": "Het Binnenhof",
+     "datum": "1947-08-25",
+     "rubriek": "Feijenoord's captain vergiste zich",
+     "delpher": "MMKB19:000370046:mpeg21:a00019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:000370046:mpeg21:a00019",
+     "velden": [
+      "verslag",
+      "strafschoppen"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "spelers": [
@@ -39839,9 +39851,13 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Zilveren Bal 1947 op het Sparta-terrein in Rotterdam. Na 2-2 won VVV na strafschoppen. Scoreverloop volgens de Bredasche Courant, de enige krant die beide VVV-doelpunten beschrijft: Nass 1-0, Feijenoord 1-1 en 1-2 (ruststand 1-2), Backus 2-2. De verhalen in de kranten verschillen. In de strafschoppenserie benutte VVV drie strafschoppen; het aantal van Feijenoord is niet bekend. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026). De Feijenoord-doelpunten maakten Van Kilsdonk (1-1) en Brandes (1-2) volgens Het Rotterdamsch Parool (augustus 1947, vermoedelijk 25-8; besluit Dave 22-12-2026).",
+   "note": "Zilveren Bal 1947 op het Sparta-terrein in Rotterdam. Na 2-2 won VVV na strafschoppen. Scoreverloop volgens de Bredasche Courant, de enige krant die beide VVV-doelpunten beschrijft: Nass 1-0, Feijenoord 1-1 en 1-2 (ruststand 1-2), Backus 2-2. De verhalen in de kranten verschillen. Strafschoppen 3-2 voor VVV (Het Binnenhof 25-8-1947): Feijenoord begon; Brandes miste, Rijshouwer en Steenbergen scoorden; VVV schoot alle drie raak (ook De Tijd en de Bredasche Courant: 'V.V.V. trof driemaal roos'). Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026). De Feijenoord-doelpunten maakten Van Kilsdonk (1-1) en Brandes (1-2) volgens Het Rotterdamsch Parool (augustus 1947, vermoedelijk 25-8; besluit Dave 22-12-2026).",
    "ht": "1-2",
-   "duur": 60
+   "duur": 60,
+   "pen": [
+    3,
+    2
+   ]
   },
   {
    "seizoen": "1947-1948",
@@ -42504,9 +42520,13 @@
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Zilveren Steen-toernooi, halve finale op Paasmaandag. Na 0-0 won VVV na drie series strafschoppen. VVV miste Sijbers en Klaassens (Nederlands jeugdelftal).",
+   "note": "Zilveren Steen-toernooi, halve finale op Paasmaandag. Na 0-0 won VVV na drie series strafschoppen. VVV miste Sijbers en Klaassens (Nederlands jeugdelftal). Strafschoppen in drie series van vijf (Dagblad voor Noord-Limburg 19-4-1949): eerste serie 4-4, tweede serie opnieuw gelijk, derde serie 4-3 voor VVV (Möhring miste de laatste van Enschede). In `pen` staat de beslissende derde serie.",
    "spelers": [
     "Jeu Holthuijsen"
+   ],
+   "pen": [
+    4,
+    3
    ]
   },
   {
@@ -42737,12 +42757,72 @@
     }
    ],
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Hay Brinkman",
+    "Carlier",
+    "Jan Klaassens"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: In Barneveld (koperen huwelijksfeest van de Koningin). Aanvoerder Gijs Nass neemt de beker in ontvangst. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Gijs Nass volgens de krant: In Barneveld (koperen huwelijksfeest van de Koningin). Aanvoerder Gijs Nass neemt de beker in ontvangst. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Brinkman (doel), Carlier (1-0 en 2-0) en Klaassens (3-3) volgens het Dagblad voor Noord-Limburg van 11-7-1949.",
    "status": "één bron",
    "een_bron": true,
-   "note": "Feestwedstrijd in Barneveld bij het koperen huwelijksfeest van koningin Juliana (zaterdagavond). DOS–VVV 3-3; VVV won de beker na strafschoppen."
+   "note": "Feestwedstrijd in Barneveld bij het koperen huwelijksfeest van koningin Juliana (zaterdagavond). DOS–VVV 3-3; VVV won de beker na strafschoppen. Strafschoppen (Dagblad voor Noord-Limburg 11-7-1949): de eerste drie nemers van VVV scoorden; Brinkman stopte de eerste van DOS, waarmee het duel beslist was. In `pen` dus 3-0.",
+   "pen": [
+    3,
+    0
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Carlier",
+     "notitie": "eerste helft"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Carlier",
+     "notitie": "na solo, tweede helft"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "na 25 minuten in de tweede helft"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "notitie": "hoge bal via de handen van Brinkman"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      3
+     ],
+     "p": "Jan Klaassens",
+     "notitie": "in de laatste minuten"
+    }
+   ],
+   "ht": "1-0"
   },
   {
    "seizoen": "1949-1950",
@@ -42816,26 +42896,74 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1949-08-22",
+     "rubriek": "Inzet bracht sensatie: Sparta door Emma gewipt",
+     "delpher": "MMKB15:000557044:mpeg21:a00041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000557044:mpeg21:a00041",
+     "velden": [
+      "opstelling",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "spelers": [
+    "Jeu Holthuijsen",
+    "Schreurs",
+    "Leen Deckers",
+    "Joosten",
+    "Backus",
     "Gijs Nass",
-    "Jeu Holthuijsen"
+    "Jan Klaassens",
+    "Nol Verbruggen",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Zilveren Bal in Rotterdam (VVV door na strafschoppen). Nass maakt met een hard schot de gelijkmaker. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Opstelling volgens De Maasbode (22-8-1949): Simons; Holthuizen, Schreurs; Heger, Deckers, Joosten; Backus, Nass, Klaassens, Verbruggen, Carlier. Na rust verving Sampers Holthuijsen (Dagblad voor Noord-Limburg 22-8-1949). Doelman Simons was volgens het Dagblad voor Noord-Limburg een 'nieuweling'; hij is dus niet de M. Simons van 1935-1940 en staat in genoemd, net als Heger (geen voorletter).",
    "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "7",
+     "p": "Moddejonge sr.",
+     "notitie": "van grote afstand, na een misser van Holthuijsen"
+    },
     {
      "v": 1,
      "s": [
       1,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "ongeveer 20 minuten na rust, uit een pass van Backus"
     }
    ],
    "status": "bevestigd",
-   "note": "Zilveren Bal 1949 in Rotterdam. Na 1-1 ging VVV door na strafschoppen. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026).",
-   "duur": 60
+   "note": "Zilveren Bal 1949 in Rotterdam (Sparta-terrein). Na 1-1 won VVV de strafschoppenserie met 2-0: Sampers raak, Carlier over, Verbruggen raak; Enschede schoot de eerste naast en de tweede werd gekeerd door doelman Simons (Dagblad voor Noord-Limburg 22-8-1949). VVV ging door naar de tweede ronde tegen Eindhoven. Ruststand 0-1 (De Maasbode; het Dagblad voor Noord-Limburg schrijft abusievelijk '1-0 voorsprong voor V.V.V.'). Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026).",
+   "duur": 60,
+   "pen": [
+    2,
+    0
+   ],
+   "ht": "0-1",
+   "invallers": [
+    {
+     "naam": "Sampers",
+     "voor": "Jeu Holthuijsen",
+     "m": "46"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Simons",
+     "Heger"
+    ]
+   }
   },
   {
    "seizoen": "1949-1950",
