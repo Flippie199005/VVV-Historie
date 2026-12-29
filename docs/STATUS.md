@@ -1343,6 +1343,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Seizoen 1934-1935 aangevuld (opdracht Dave 29-12-2026): opstellingen bij RFC thuis 7-10, VOS uit 14-10, Picus uit 11-11,
+  Helmond uit 25-11 (nieuwe bron De Zuid-Willemsvaart 26-11-1934), Picus thuis 9-12-1934 en Helmond thuis 24-3-1935, plus het
+  oefenduel VVV–Theole 3-1 (26-8-1934). Nu hebben 10 van de 17 competitieduels een opstelling. Van der Horst viel op 7-10-1934 in
+  voor Van Elswijck (80e minuut). Gaal (11-11, 25-11, 24-3) staat onder `genoemd`, niet gekoppeld aan de speler Gaal van 1939-1942.
+  - Nog zonder opstelling, niet gegokt: WSC uit 30-9-1934, De Valk thuis 18-11-1934, RFC uit 16-12-1934, Hero uit 30-12-1934,
+    De Valk uit 20-1-1935, Tegelen uit 24-2-1935, Wilhelmina uit 17-3-1935.
+  - Niet ingevoerd: een "v. d. Horst" in het Nedinsco-elftal (Nieuwe Venlosche Courant 3-5-1935 en 24-7-1935). Niet bewezen dat
+    het Rütt van der Horst is.
+  - **Voor Dave:** de krant van 27-8-1934 noemt de doelman tegen Theole alleen "Heger (doel)". Op Daves aanwijzing ingevoerd als
+    A. Heger (Andreas Heger, bij ons verder alleen doelman in 1926-1927). Dat geeft Andreas een oefenduel in 1934-1935.
 - Van Gasselt (29-12-2026, opdracht Dave): `chr-van-gasselt` = Chrit van Gasselt (Willem Christiaan, 10-10-1890 – 22-4-1970 Venlo),
   `h-van-gasselt` = Henri van Gasselt (Henri Marie, 22-12-1894 – 3-7-1948 Venlo), `l-van-gasselt` = Leo van Gasselt (Leonard Marie Henri,
   21-12-1894 – 17-8-1968 Venlo, bijnaam Lei), zoals aangeleverd. Krantentitels via Delpher bevestigd: Limburgsch Dagblad 19-10-1955,

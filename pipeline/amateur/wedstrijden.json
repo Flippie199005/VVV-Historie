@@ -20489,6 +20489,83 @@
   {
    "seizoen": "1934-1935",
    "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Theole",
+   "d": "1934-08-26",
+   "gf": 3,
+   "ga": 1,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1934-08-27",
+     "delpher": "MMGAVL01:000015860:mpeg21:a0022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000015860:mpeg21:a0022",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "A. Heger",
+    "A. Kuys",
+    "Tax",
+    "S. Heger",
+    "Pannemans",
+    "Grosveld",
+    "Alberts",
+    "Van de Ven",
+    "Jo van Elswijck",
+    "v.d. Horst",
+    "Jan Heger"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag. Er staan drie Hegers in: de doelman is ingevoerd als A. Heger, de half als Simon Heger en de linksbuiten als Jan Heger.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Jo van Elswijck"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Van de Ven"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "75",
+     "p": "v.d. Horst"
+    }
+   ],
+   "note": "Oefenduel voor de competitie. Van der Horst speelde linksbinnen en maakte een kwartier voor tijd de 3-1."
+  },
+  {
+   "seizoen": "1934-1935",
+   "tp": "A",
    "competitie": "2e Klasse B Zuid",
    "c": "C",
    "h": 1,
@@ -20609,7 +20686,8 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000022711:mpeg21:a0016",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "opstelling"
      ]
     },
     {
@@ -20623,7 +20701,28 @@
     }
    ],
    "status": "bevestigd",
-   "note": "RFC kwam uit een strafschop op 0-1."
+   "note": "RFC kwam uit een strafschop op 0-1. Van Elswijck raakte geblesseerd en werd tien minuten voor tijd vervangen door Van der Horst.",
+   "spelers": [
+    "Holla",
+    "A. Kuys",
+    "Tax",
+    "S. Heger",
+    "Pannemans",
+    "Grosveld",
+    "Alberts",
+    "Van de Ven",
+    "Jo van Elswijck",
+    "Jan Heger",
+    "Kueter"
+   ],
+   "invallers": [
+    {
+     "naam": "v.d. Horst",
+     "voor": "Jo van Elswijck",
+     "m": "80"
+    }
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag. Twee keer \"Heger\": half en binnenspeler, ingevoerd als Simon Heger en Jan Heger."
   },
   {
    "seizoen": "1934-1935",
@@ -20645,7 +20744,8 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000024313:mpeg21:a0023",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "opstelling"
      ]
     },
     {
@@ -20658,7 +20758,21 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Holla",
+    "A. Kuys",
+    "Tax",
+    "S. Heger",
+    "Pannemans",
+    "Grosveld",
+    "Alberts",
+    "Van de Ven",
+    "Jo van Elswijck",
+    "Jan Heger",
+    "Kueter"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag. Twee keer \"Heger\": half en binnenspeler, ingevoerd als Simon Heger en Jan Heger."
   },
   {
    "seizoen": "1934-1935",
@@ -20680,13 +20794,32 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000035791:mpeg21:a0051",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "opstelling"
      ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Van de Ven maakte na een kwartier de 0-1. Een invaller speelde voor Pannemans."
+   "note": "Van de Ven maakte na een kwartier de 0-1. Een invaller speelde voor Pannemans.",
+   "spelers": [
+    "Holla",
+    "A. Kuys",
+    "Tax",
+    "S. Heger",
+    "Grosveld",
+    "Alberts",
+    "Van de Ven",
+    "Jo van Elswijck",
+    "Jan Heger",
+    "Kueter"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gaal (invaller voor Pannemans)"
+    ]
+   },
+   "spelers_notitie": "Samengesteld uit de elf VVV-spelers die het verslag noemt; Gaal is de invaller voor Pannemans. Gaal is niet gekoppeld aan de speler Gaal van 1939-1942: niet zeker dat het dezelfde man is."
   },
   {
    "seizoen": "1934-1935",
@@ -20753,6 +20886,17 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1934-11-26",
+     "delpher": "MMRHCE01:000049677:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000049677:mpeg21:a0044",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -20787,7 +20931,25 @@
      ]
     }
    ],
-   "note": "Helmond speelde in het rood."
+   "note": "Helmond speelde in het rood.",
+   "spelers": [
+    "Holla",
+    "A. Kuys",
+    "Tax",
+    "S. Heger",
+    "Grosveld",
+    "Alberts",
+    "Van de Ven",
+    "Jo van Elswijck",
+    "Jan Heger",
+    "Kueter"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gaal (middenlinie, in plaats van Pannemans)"
+    ]
+   },
+   "spelers_notitie": "Opstelling volgens De Zuid-Willemsvaart; Gaal speelde in de middenlinie. Gaal is niet gekoppeld aan de speler Gaal van 1939-1942: niet zeker dat het dezelfde man is."
   },
   {
    "seizoen": "1934-1935",
@@ -20818,7 +20980,8 @@
      "delpher": "MMGAVL01:000035859:mpeg21:a0061",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000035859:mpeg21:a0061",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     }
    ],
@@ -20847,7 +21010,21 @@
      ]
     }
    ],
-   "note": "Een invaller speelde voor Pannemans."
+   "note": "Een invaller speelde voor Pannemans.",
+   "spelers": [
+    "Holla",
+    "A. Kuys",
+    "Tax",
+    "S. Heger",
+    "Jan Heger",
+    "Grosveld",
+    "Alberts",
+    "Van de Ven",
+    "Jo van Elswijck",
+    "Jans",
+    "Kueter"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag: \"Heger, Heger\" in de middenlinie, zoals op 6-1-1935."
   },
   {
    "seizoen": "1934-1935",
@@ -21172,7 +21349,8 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014905:mpeg21:a0027",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "opstelling"
      ]
     },
     {
@@ -21185,7 +21363,25 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Holla",
+    "Jo van Elswijck",
+    "Tax",
+    "S. Heger",
+    "A. Kuys",
+    "Grosveld",
+    "Alberts",
+    "Jan Heger",
+    "Jans",
+    "Kueter"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gaal (rechtsbuiten)"
+    ]
+   },
+   "spelers_notitie": "Opstelling volgens het verslag: Van Elswijck speelde back, Kuys spil, Gaal rechtsbuiten; twee keer \"Heger\": half (Simon) en midvoor (Jan). Gaal is niet gekoppeld aan de speler Gaal van 1939-1942: niet zeker dat het dezelfde man is."
   },
   {
    "seizoen": "1935-1936",
