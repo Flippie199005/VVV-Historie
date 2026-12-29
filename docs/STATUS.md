@@ -1333,6 +1333,33 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Henk de Meulemeester (29-12-2026, opdracht Dave, delen 1, 2, 4 en 5; deel 3 Cor is voor A):
+  - `a-de-meulemeester` heeft nu de weergavenaam Henk de Meulemeester: 10-2-1928 – 4-6-2010 Venlo (bidprentje op Open Archieven gecontroleerd).
+    De voorletters A.A.H. staan in de notitie, samen met broer Cor. `henk-de-meulemeester` in de tsv is niet aangeraakt.
+  - Duels gekoppeld:
+    - Uit verslagen: 16-3-1952 Emma (2-2, debuut als 'nieuweling'), 14-4-1952 Fortuna, 20-4-1952 Xerxes (1-2), 12-10-1952 BVV (1-1),
+      12-4-1953 Brabantia (3-2) en 14-5-1953 Fortuna.
+    - Uit aankondigingen: 27-4-1952 Hermes, 2-11-1952 Brabantia, 22-2-1953 Theole, 8-3-1953 Juliana, 15-11-1953 Heracles en
+      26-9-1954 BVV (KNVB). De andere eenduidige spelers uit die opstellingen zijn ook ingevuld.
+    - Selectie 1953-54 via `selectie_extra` (alleen een oefenduel).
+  - Nu 10 officiële duels en 4 doelpunten; debuut 16-3-1952, laatste duel 26-9-1954.
+  - Vergelijking met Wikipedia: 1951/52 bij ons 3 duels en 2 goals (Wikipedia 5 en 2); 1952/53 5 duels en 2 goals (Wikipedia 11 en 2);
+    1954/55 2 duels en 0 goals (gelijk). Niet aangevuld op grond van alleen de totalen.
+  - **Voor Dave, BVV–VVV 12-10-1952 (1-1):** Het Huisgezin ("Het leek ongevaarlijk omdat De Meulemeester ... een hard schot loste")
+    en Het Parool ("Meulemeester schoot hard langs Saris (1—1)") tegenover de doelpuntenlijst van het Limburgsch Dagblad ("60e min.
+    Nass 1 1"). Advies: De Meulemeester (twee verslagen tegen één lijst). Ingevoerd staat De Meulemeester, met het verschil in de notitie.
+- Gubbels en Deckers 1951 (29-12-2026, knipsel uit het Dagblad voor Noord-Limburg van 8-12-1951, ook in Delpher):
+  - NEC–VVV 4-11-1951: verslag De Tijd erbij; Gubbels, Tilmans, Sijbers en Carlier ingevuld (Verberk staat in genoemd), ruststand 1-0.
+    De Tijd geeft de 1-1 aan Van Rhee in de 57e minuut, Het Huisgezin aan Nass. Het knipsel schrijft "V.V.V.—N.E.C.", maar dit
+    uitduel was het enige tegen NEC.
+  - VVV–Maurits 9-12-1951: Leen Deckers als invaller-spil (aankondiging plus Gazet van Limburg 10-12: "invaller-spil Deckers"), samen
+    met de andere spelers uit de verslagen; ruststand 0-0; minuut van de 0-2.
+  - `piet-gubbels`: "Pierre" en "P. H. Gubbels" (KNVB-overschrijving van Irene, 1951) staan in de notitie. Niets wijst op een andere
+    persoon.
+  - **Leen of Leon Deckers (advies voor Dave):** in Delpher met VVV erbij staat "Leon Deckers" 7 keer (1948-1951) en "Leen Deckers" 1
+    keer (aankondiging 4-9-1948). Advies: Leon. Niet hernoemd. Een doopnaam via Open Archieven kon ik niet vinden: de zoekpagina werkt
+    niet zonder JavaScript. Opvallend: `leen-deckers` heeft maar 3 officiële duels, terwijl de kranten hem in 1948-1950 als vaste spil
+    noemen.
 - Holthuysen (29-12-2026, besluit Dave "voer Jeu en Thei in"; het eerdere "nog niet samenvoegen" vervalt voor hen):
   - Personen:
     - `holthuysen` is Thei Holthuysen: Theodorus Hubertus, 12-12-1911 – 17-3-1992 Venlo. Koppeling speler-akte waarschijnlijk.
@@ -1478,7 +1505,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       "L. Schreurs". Mogelijk zijn het twee personen.
     - Karel Backus 31-3-1924. `backus` heeft ook een duel in 1942-43, en Sjeng Backus (1916) speelde volgens zijn bidprentje ook bij VVV;
       "K. Backus" (1951) past wel bij Karel.
-    - Henk de Meulemeester. In onze data staat alleen A. de Meulemeester (1954-55); de voorletter verschilt.
+    - ~~Henk de Meulemeester: de voorletter verschilt.~~ Opgelost op 29-12-2026: A. de Meulemeester is Henk (besluit Dave).
   - **Willy Heger:** onze datum 26-8-1928 komt van het bidprentje. Wikipedia geeft 24-8-1928; die afwijking staat in zijn notitie en de
     datum is niet gewijzigd.
   - **Selecties** (`selectie_extra.json`, wie volgens Wikipedia minstens één duel speelde; tellingen alleen uit onze eigen duels):

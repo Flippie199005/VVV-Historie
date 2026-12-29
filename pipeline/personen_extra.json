@@ -120,10 +120,17 @@
     {
      "naam": "Gemeentearchief Venlo, bidprentje",
      "bestand": "Gubbels_19940417_107756.pdf"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 8-12-1951",
+     "datum": "1951-12-08",
+     "delpher": "MMCC02:211156059:mpeg21:a00042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211156059:mpeg21:a00042",
+     "notitie": "gescande tekst (OCR) gelezen; 'V.V.V.-spil Pierre Gubbels'"
     }
    ],
    "een_bron": true,
-   "notitie": "Bidprentje Gemeentearchief Venlo (Gubbels_19940417_107756.pdf): Piet Gubbels, geboren 1921-03-31 te Tegelen, overleden 1994-04-17 te Venlo. Geboorte- en sterfdatum gelijk aan onze gegevens."
+   "notitie": "Bidprentje Gemeentearchief Venlo (Gubbels_19940417_107756.pdf): Piet Gubbels, geboren 1921-03-31 te Tegelen, overleden 1994-04-17 te Venlo. Geboorte- en sterfdatum gelijk aan onze gegevens. In de kranten ook 'Pierre Gubbels' (Dagblad voor Noord-Limburg 8-12-1951, spil) en 'P. H. Gubbels' (KNVB-overschrijving van Sportclub Irene naar VVV per 1-8-1951, Dagblad voor Noord-Limburg 15-2-1951)."
   },
   "herman-teeuwen": {
    "gp": "Venlo",
@@ -1000,6 +1007,43 @@
    ],
    "een_bron": true,
    "notitie": "Verdediger (rechtsback, ook linksback en een keer spil). Kwam in december 1939 van SVB uit Blerick naar VVV; afscheid in april 1950. In de kranten meestal 'M. Holthuijzen', een keer 'H.' (aankondiging 11-8-1940) en een keer 'J.' (8-6-1941). De kranten noemen hem met roepnaam en VVV; zijn leeftijd in april 1950 past bij 8-1-1918. Op de teamfoto van 2-10-1949 heet hij 'Jan Holthuysen'. Een ander dan Thei Holthuysen en Hay Holthuijsen. Koppeling zeker (besluit Dave 29-12-2026)."
+  },
+  "a-de-meulemeester": {
+   "naam": "Henk de Meulemeester",
+   "b": "1928-02-10",
+   "gp": "Venlo",
+   "dd": "2010-06-04",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:30aac66b-799d-7421-aa99-58c86e872fd7"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 15-2-1951",
+     "datum": "1951-02-15",
+     "delpher": "MMCC02:211153039:mpeg21:a00024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211153039:mpeg21:a00024",
+     "notitie": "gescande tekst (OCR) gelezen; KNVB-overschrijving 'A. A. de Meulemeester (Quick Boys)' naar VVV per 1-8-1951"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 30-10-1952",
+     "datum": "1952-10-30",
+     "delpher": "MMCC02:211160026:mpeg21:a00035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211160026:mpeg21:a00035",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV met 'Henk de Meulemeester'"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 13-11-1953",
+     "datum": "1953-11-13",
+     "delpher": "MMCC02:211164038:mpeg21:a00032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211164038:mpeg21:a00032",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV met 'Henk de Meulemeester'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletters A.A.H.; de volledige doopnamen zijn niet bekend. In de opstellingen 'A. de Meulemeester' en 'Henk de Meulemeester': dezelfde speler (besluit Dave 29-12-2026), zie de KNVB-overschrijving van februari 1951 en de opstellingen van 1952-1953. Aanvaller (rechtsbinnen, ook rechtsbuiten). Kwam in 1951 van Quick Boys (Venlo) en ging later terug naar Quick Boys. Geboortedatum ook in de selectielijsten op Wikipedia (VVV 1951/52, 1952/53 en 1954/55). Broer van Cor de Meulemeester, die ook voor VVV speelde."
   }
  }
 }

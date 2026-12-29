@@ -47487,7 +47487,32 @@
      "velden": [
       "opstelling",
       "doelpunten"
-     ]
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "De Tijd",
+     "datum": "1951-11-05",
+     "rubriek": "NEC snoept VVV één punt af: 1-1",
+     "delpher": "ddd:011202727:mpeg21:a0091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011202727:mpeg21:a0091",
+     "velden": [
+      "verslag",
+      "doelpunten",
+      "ruststand"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1951-12-08",
+     "rubriek": "V.V.V. ploeg gewijzigd",
+     "delpher": "MMCC02:211156059:mpeg21:a00042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211156059:mpeg21:a00042",
+     "velden": [
+      "verslag"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -47499,7 +47524,8 @@
       1,
       0
      ],
-     "p": "Oerlemans"
+     "p": "Oerlemans",
+     "notitie": "vlak voor rust, na een gewonnen duel met Gubbels (De Tijd 5-11-1951)"
     },
     {
      "v": 1,
@@ -47508,7 +47534,8 @@
       1
      ],
      "p": "Pierre van Rhee",
-     "notitie": "De Provinciale Noord-Brabantsche Courant (Het Huisgezin) van 5-11-1951 geeft de 1-1 aan Gijs Nass ('van dichtbij')."
+     "notitie": "De Provinciale Noord-Brabantsche Courant (Het Huisgezin) van 5-11-1951 geeft de 1-1 aan Gijs Nass ('van dichtbij'). De Tijd van 5-11-1951 geeft Van Rhee, 'in de 12e minuut der tweede helft'.",
+     "m": "57"
     }
    ],
    "src": {
@@ -47516,9 +47543,19 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Pierre van Rhee"
+    "Pierre van Rhee",
+    "Piet Gubbels",
+    "Sef Tilmans",
+    "Jeu Sijbers",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt van dichtbij de 1-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
+   "spelers_notitie": "Volgens de verslagen (Het Huisgezin en De Tijd, 5-11-1951) speelden Tilmans (doel), Gubbels, Sijbers, Carlier, centervoor Verberk, Nass en Van Rhee. Spil Pierre (Piet) Gubbels raakte in dit duel geblesseerd en miste daardoor nog VVV–Maurits op 9-12-1951 (Dagblad voor Noord-Limburg 8-12-1951; de krant schrijft 'V.V.V.—N.E.C.', maar het enige duel tegen NEC dat najaar was dit uitduel in Nijmegen). Opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Verberk (centervoor)"
+    ]
+   },
+   "ht": "1-0"
   },
   {
    "seizoen": "1951-1952",
@@ -47701,8 +47738,46 @@
      "delpher": "MMGAGM01:234886061:mpeg21:a00074",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAGM01:234886061:mpeg21:a00074",
      "velden": [
+      "verslag",
+      "ruststand"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1951-12-08",
+     "rubriek": "V.V.V. ploeg gewijzigd",
+     "delpher": "MMCC02:211156059:mpeg21:a00042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211156059:mpeg21:a00042",
+     "velden": [
       "opstelling"
-     ]
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Gazet van Limburg",
+     "datum": "1951-12-10",
+     "rubriek": "V.V.V. — MAURITS 0—2",
+     "delpher": "MMCC01:048030060:mpeg21:a00061",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048030060:mpeg21:a00061",
+     "velden": [
+      "verslag",
+      "doelpunten",
+      "ruststand"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1951-12-10",
+     "rubriek": "En weer verloor VVV",
+     "delpher": "MMCC02:211156060:mpeg21:a00074",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211156060:mpeg21:a00074",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -47715,7 +47790,8 @@
       0,
       1
      ],
-     "p": "v’t Hoofd"
+     "p": "v’t Hoofd",
+     "notitie": "uit een vrije trap van de rand van het strafschopgebied, na een overtreding van invaller-spil Deckers"
     },
     {
      "v": 0,
@@ -47723,16 +47799,32 @@
       0,
       2
      ],
-     "p": "v’t Hoofd"
+     "p": "v’t Hoofd",
+     "m": "65",
+     "notitie": "nog 25 minuten te spelen; Van 't Hooft omspeelde Tilmans, Teeuwen kon niet meer redden"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Leen Deckers",
+    "Sef Tilmans",
+    "Jeu Sijbers",
+    "Jan Klaassens",
+    "Herman Teeuwen",
+    "Jeu Lommen",
+    "Pierre van Rhee",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De eeuwige strateeg Nass'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Leon (Leen) Deckers speelde als invaller-spil voor de geblesseerde Gubbels (aangekondigd in het Dagblad voor Noord-Limburg van 8-12-1951; het verslag in de Gazet van Limburg van 10-12 noemt 'invaller-spil Deckers'). Verder noemen de verslagen Tilmans, Lommen, Teeuwen, Klaassens, Sijbers, Carlier, Verberk, Nass en Van Rhee. Opstelling niet volledig bekend.",
+   "genoemd": {
+    "VVV": [
+     "Verberk"
+    ]
+   },
+   "ht": "0-0"
   },
   {
    "seizoen": "1951-1952",
@@ -48327,7 +48419,8 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Sijbers",
+     "m": "12"
     },
     {
      "v": 1,
@@ -48351,16 +48444,29 @@
       2,
       2
      ],
-     "p": "Meulemeester"
+     "p": "A. de Meulemeester",
+     "notitie": "na twintig minuten in de tweede helft, aangegeven door Carlier (Dagblad voor Noord-Limburg 17-3-1952)"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "A. de Meulemeester",
+    "Jeu Sijbers",
+    "Carlier",
+    "Herman Teeuwen",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass weer de grote stuwkracht in de middenlinie. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass weer de grote stuwkracht in de middenlinie. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Volgens het verslag in het Dagblad voor Noord-Limburg van 17-3-1952 speelden ook: nieuweling De Meulemeester (rechtsbinnen, in de krant 'de Meulemeester'), Sijbers, Carlier, Teeuwen, Van Rhee (in de slotminuten vervangen door Backus), oud-back Schreurs en Heger.",
+   "genoemd": {
+    "VVV": [
+     "Heger",
+     "Schreurs (oud-back)",
+     "Backus (invaller voor Van Rhee)"
+    ]
+   }
   },
   {
    "seizoen": "1951-1952",
@@ -48387,9 +48493,10 @@
     }
    ],
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "A. de Meulemeester"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Paasmaandag, voor ruim 10.000 toeschouwers. Nass speelt na een blessure van De Meulemeester half. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Gijs Nass volgens de krant: Paasmaandag, voor ruim 10.000 toeschouwers. Nass speelt na een blessure van De Meulemeester half. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. De Meulemeester speelde mee en raakte geblesseerd.",
    "status": "één bron",
    "een_bron": true,
    "note": "Oefenwedstrijd op Paasmaandag voor ruim 10.000 toeschouwers."
@@ -48424,6 +48531,17 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1952-04-19",
+     "rubriek": "XERXES—VVV",
+     "delpher": "MMCC02:211158016:mpeg21:a00091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211158016:mpeg21:a00091",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -48452,7 +48570,7 @@
       1,
       2
      ],
-     "p": "Meulemeester"
+     "p": "A. de Meulemeester"
     },
     {
      "v": 1,
@@ -48468,9 +48586,18 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Pierre van Rhee"
+    "Pierre van Rhee",
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Willy Heger",
+    "Piet Gubbels",
+    "Jeu Sijbers",
+    "Jan Klaassens",
+    "A. de Meulemeester",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass, de VVV-aanvoerder, deed weer voortreffelijk werk'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass, de VVV-aanvoerder, deed weer voortreffelijk werk'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee. Aangekondigde opstelling (Dagblad voor Noord-Limburg 19-4-1952): J. Tilmans; M. Lommen, H. Teeuwen; W. Heger, P. Gubbels, G. Nass; M. Sijbers, J. Klaassens, P. van Rhee, A. de Meulemeester, B. Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1951-1952",
@@ -48502,6 +48629,17 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1952-04-25",
+     "rubriek": "V.V.V.—HERMES D.V.S.",
+     "delpher": "MMCC02:211158021:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211158021:mpeg21:a00047",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "d": "1952-04-27",
@@ -48553,9 +48691,19 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Willy Heger",
+    "Piet Gubbels",
+    "Jeu Sijbers",
+    "A. de Meulemeester",
+    "Pierre van Rhee",
+    "Jan Klaassens",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass en Heger lanceren hun stormlinie met lange passes. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass en Heger lanceren hun stormlinie met lange passes. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Aangekondigde opstelling (Dagblad voor Noord-Limburg 25-4-1952): J. Tilmans; M. Lommen, H. Teeuwen; W. Heger, P. Gubbels, G. Nass; M. Sijbers, A. de Meulemeester, P. van Rhee, J. Klaassens, B. Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1951-1952",
@@ -49087,6 +49235,30 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Provinciale Noord-Brabantsche courant Het huisgezin",
+     "datum": "1952-10-13",
+     "rubriek": "Draw na onbevredigend spel bij de wedstrijd B.V.V—V.V.V.",
+     "delpher": "MMUBTB04:210861011:mpeg21:a00062",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMUBTB04:210861011:mpeg21:a00062",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Het Parool",
+     "datum": "1952-10-13",
+     "rubriek": "BVV-VVV bleef onbeslist 1-1",
+     "delpher": "ABCDDD:010829422:mpeg21:a0131",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010829422:mpeg21:a0131",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -49108,8 +49280,8 @@
       1,
       1
      ],
-     "p": "Meulemeester",
-     "notitie": "Het Limburgsch Dagblad van 13-10-1952 geeft de 1-1 (60e minuut) aan Gijs Nass."
+     "p": "A. de Meulemeester",
+     "notitie": "Het Huisgezin en Het Parool (13-10-1952) geven De Meulemeester ('Meulemeester schoot hard langs Saris'); de doelpuntenlijst in het Limburgsch Dagblad van 13-10-1952 geeft '60e min. Nass 1-1'. Verschil voorgelegd aan Dave."
     }
    ],
    "src": {
@@ -49121,9 +49293,10 @@
     "Jeu Sijbers",
     "Sef Tilmans",
     "Jan Klaassens",
-    "Piet Gubbels"
+    "Piet Gubbels",
+    "A. de Meulemeester"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 1-1 (60e minuut volgens de doelpuntenlijst). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Van Rhee, Sijbers, keeper Tilmans, Jan Klaassens en Gubbels uit het bijschrift van een wedstrijdfoto (beeld b0385; één bron); Gubbels is Piet Gubbels (besluit Dave 20-12-2026). 'Ommen' uit hetzelfde bijschrift staat in genoemd (mogelijk Lommen; niet eenduidig).",
+   "spelers_notitie": "Gijs Nass volgens de doelpuntenlijst van het Limburgsch Dagblad (1-1 in de 60e minuut; twee verslagen geven die aan De Meulemeester). Nass miste volgens Het Huisgezin een kans vanaf de strafschopstip. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Van Rhee, Sijbers, keeper Tilmans, Jan Klaassens en Gubbels uit het bijschrift van een wedstrijdfoto (beeld b0385; één bron); Gubbels is Piet Gubbels (besluit Dave 20-12-2026). 'Ommen' uit hetzelfde bijschrift staat in genoemd (mogelijk Lommen; niet eenduidig).",
    "genoemd": {
     "VVV": [
      "Ommen (bijschrift beeld b0385; mogelijk Lommen)"
@@ -49275,6 +49448,17 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1952-10-30",
+     "rubriek": "Brabantia—V.V.V.",
+     "delpher": "MMCC02:211160026:mpeg21:a00035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211160026:mpeg21:a00035",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -49311,9 +49495,18 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Jeu Sijbers",
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Willy Heger",
+    "Piet Gubbels",
+    "Jan Klaassens",
+    "A. de Meulemeester",
+    "Pierre van Rhee",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een afgemeten voorzet van Nass leidt tot de 1-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een afgemeten voorzet van Nass leidt tot de 1-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Aangekondigde opstelling (Dagblad voor Noord-Limburg 30-10-1952): Sef Tilmans; Jeu Lommen, Herman Teeuwen; Willy Heger, Piet Gubbels, Jan Klaassens; J. Sijbers, Henk de Meulemeester, Pierre van Rhee, Gijs Nass, Jan Schatorjé. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1952-1953",
@@ -49832,6 +50025,17 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-02-21",
+     "rubriek": "VVV met drie invallers naar Tiel",
+     "delpher": "MMCC02:211161044:mpeg21:a00035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211161044:mpeg21:a00035",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -49860,9 +50064,16 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Pierre van Rhee"
+    "Pierre van Rhee",
+    "A. de Meulemeester",
+    "Jacobs"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Linksbinnen Nass maakt in de 32e minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
+   "spelers_notitie": "Gijs Nass volgens de krant: Linksbinnen Nass maakt in de 32e minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee. Volgens het Dagblad voor Noord-Limburg van 21-2-1953 drie wijzigingen: G. Brinkman in doel voor Tilmans, L. Jacobs linksbuiten voor Schatorjé en A. de Meulemeester rechtsbinnen. De rest van de opstelling noemt de krant niet. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "G. Brinkman (doel, voor Tilmans)"
+    ]
+   }
   },
   {
    "seizoen": "1952-1953",
@@ -49955,6 +50166,16 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-03-06",
+     "delpher": "MMCC02:211161055:mpeg21:a00106",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211161055:mpeg21:a00106",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "bevestigd",
@@ -50007,9 +50228,22 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Jeu Sijbers",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Piet Gubbels",
+    "Jan Klaassens",
+    "A. de Meulemeester",
+    "Jacobs"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Sijbers kopt een vrije trap van Nass in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Sijbers kopt een vrije trap van Nass in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Aangekondigde opstelling (Dagblad voor Noord-Limburg 6-3-1953): G. Brinkman; M. Lommen, H. Teeuwen; K. Backus, P. Gubbels, G. Nass; J. Maassen, M. Sijbers, J. Klaassens, A. de Meulemeester, L. Jacobs. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "G. Brinkman",
+     "K. Backus",
+     "J. Maassen"
+    ]
+   }
   },
   {
    "seizoen": "1952-1953",
@@ -50242,7 +50476,7 @@
       3,
       2
      ],
-     "p": "De Meulemeester"
+     "p": "A. de Meulemeester"
     }
    ],
    "src": {
@@ -50258,12 +50492,12 @@
     "Jeu Sijbers",
     "Pierre van Rhee",
     "Jan Schatorjé",
-    "Jacobs"
+    "Jacobs",
+    "A. de Meulemeester"
    ],
    "genoemd": {
     "VVV": [
-     "Gubbels",
-     "De Meulemeester"
+     "Gubbels"
     ]
    }
   },
@@ -50497,7 +50731,6 @@
    "ht": "0-1",
    "genoemd": {
     "VVV": [
-     "de Meulemeester (gaf de voorzet bij 1-2)",
      "Klaassens",
      "Van Rhee",
      "Nass"
@@ -50533,7 +50766,8 @@
    "status": "één bron",
    "een_bron": true,
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "A. de Meulemeester"
    ],
    "spelers_notitie": "Gijs Nass volgens de krant: Hemelvaartsdag. Nass krijgt een kans voor open doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
   },
@@ -54695,11 +54929,36 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-11-13",
+     "rubriek": "Tilmans weer in V.V.V.-doel",
+     "delpher": "MMCC02:211164038:mpeg21:a00032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211164038:mpeg21:a00032",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "gescande tekst (OCR) gelezen"
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina).",
+   "spelers": [
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Janus van Rooij",
+    "Piet Gubbels",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Willy Heger",
+    "Pierre van Rhee",
+    "A. de Meulemeester",
+    "Jan Schatorjé"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling (Dagblad voor Noord-Limburg 13-11-1953): Sef Tilmans; Jeu Lommen, Herman Teeuwen; Janus van Rooij, Piet Gubbels, Gijs Nass; Jeu Sijbers, Willy Heger, Pierre van Rhee, Henk de Meulemeester, Jan Schatorjé. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd."
   },
   {
    "seizoen": "1953-1954",

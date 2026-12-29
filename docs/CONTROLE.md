@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 66 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 67 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 64 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 491 |
@@ -136,7 +136,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (67)
+## Doelpunten in de opstelling kloppen niet met de uitslag (64)
 
 Officiële duels met compleet scoreverloop.
 
@@ -186,17 +186,14 @@ Officiële duels met compleet scoreverloop.
 - 1951-10-14 VVV - Sparta Rotterdam 3-0: spelers samen 2 doelpunten, VVV scoorde 3
 - 1951-12-16 VV Chevremont - VVV 2-4: spelers samen 2 doelpunten, VVV scoorde 4
 - 1951-12-23 VVV - Brabantia 4-1: spelers samen 3 doelpunten, VVV scoorde 4
-- 1952-03-16 Emma (Dordrecht) - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
-- 1952-04-20 Xerxes - VVV 1-3: spelers samen 2 doelpunten, VVV scoorde 3
+- 1952-03-16 Emma (Dordrecht) - VVV 2-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1952-04-27 VVV - Hermes DVS 1-4: spelers samen 0 doelpunten, VVV scoorde 1
 - 1952-05-04 Maurits - VVV 0-5: spelers samen 4 doelpunten, VVV scoorde 5
 - 1952-05-11 VVV - NEC 3-2: spelers samen 1 doelpunten, VVV scoorde 3 (waarvan 1 eigen doelpunt tegenstander)
-- 1952-10-12 BVV - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1952-11-23 Sparta Rotterdam - VVV 2-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1952-11-30 Emma (Dordrecht) - VVV 1-4: spelers samen 3 doelpunten, VVV scoorde 4
 - 1952-12-07 VVV - Excelsior 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1953-01-25 SVV - VVV 4-2: spelers samen 1 doelpunten, VVV scoorde 2
-- 1953-04-12 VVV - Brabantia 3-2: spelers samen 2 doelpunten, VVV scoorde 3
 - 1953-05-25 VVV - MVV Maastricht 3-1: spelers samen 0 doelpunten, VVV scoorde 3
 - 1953-09-13 VV Heerlen '16 - VVV 2-7: spelers samen 6 doelpunten, VVV scoorde 7
 - 1953-10-04 Sparta Rotterdam - VVV 2-3: spelers samen 2 doelpunten, VVV scoorde 3
