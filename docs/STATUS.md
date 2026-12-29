@@ -2508,10 +2508,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
+- ~~**E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
   koppeling omgezet van `jan-holthuysen` naar `jeu-holthuijsen`, anders faalt `build_beelden.py` omdat `jan-holthuysen` geen duels meer heeft.
   Graag bij het bijschrift vermelden dat het archiefbijschrift "Jan" zegt. b1530 (Th.) en b1527 horen bij Thei: `holthuysen`, nu met
-  weergavenaam Thei Holthuysen.
+  weergavenaam Thei Holthuysen.~~ (gedaan door E, 29-12-2026)
 - ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de
@@ -2946,9 +2946,9 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   (Intertoto)", en teksten met "Europees/Europese" in `i18n/de.js` en `en.js` opruimen. De site werkt nu al (test_claude 539/539).~~ (gedaan door D, 28-12-2026)
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
   weigert `E` al.
-- **E – beeldbank:** bijschriften met "Intertoto" kloppen nog, maar b1056 en b1059 (ANP-bulletins VVV – PSG 13-8-1978 en VVV – Tottenham
+- ~~**E – beeldbank:** bijschriften met "Intertoto" kloppen nog, maar b1056 en b1059 (ANP-bulletins VVV – PSG 13-8-1978 en VVV – Tottenham
   10-8-1978) noemen "Intertoto" terwijl de Intertoto van 1978 in mei was; nakijken. `pipeline/beelden/logos_ontbrekend.py` en
-  `docs/LOGOS-ONTBREKEND.md` noemen nog "Europees" bij officiële duels.
+  `docs/LOGOS-ONTBREKEND.md` noemen nog "Europees" bij officiële duels.~~ (gedaan door E, 29-12-2026)
 - ~~**D – Besloten (24-12-2026):** bij `matches[].besloten` bij Toeschouwers "Besloten" tonen (de "nicht öffentlich", en "behind closed
   doors") op de wedstrijdpagina, in het wedstrijdblok en in de lijstkolom Publiek, in plaats van leeg. Nu 32 oefenduels.~~ (gedaan door D, 24-12-2026)
 - ~~**D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
@@ -3356,6 +3356,25 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Holthuysen, Van der Horst, Heger, Intertoto op beelden** (29-12-2026, besluit Dave en verzoeken B/C, afgehandeld):
+  - `b0567`, `b0569`: bijschrift "Jeu Holthuijsen", notitie dat het archiefbijschrift "Jan Holthuysen" zegt; koppeling `jeu-holthuijsen`
+    (van B) klopt (Jeu speelde 1939-1950).
+  - `b1527` (VVV – Tegelen 5-0, 11-12-1938) en `b1530` (Th., 1942): `holthuysen` (Thei), bijschrift met Thei. `b1527` klopt met de
+    wedstrijddata (Thei maakte 1-0 en 2-0). `b1530` niet aan een wedstrijd gekoppeld (zie Klaar voor andere chat, B).
+  - `b1510`: bijschrift "Rütt van der Horst (in de krant "v.d. Horst") neemt een strafschop"; de 1-0 uit een strafschop staat in de
+    wedstrijddata. Koppeling `v-d-horst` stond al.
+  - `b1351` (sigarettenplaatje 1930-31, "J. Heger"): gekoppeld aan `jan-heger` (speelde 1931-1944; Sef pas vanaf 1937).
+  - Geen andere beelden met Holthuysen, Kliphuis (alleen `b0546`, gekoppeld), Leon/Leen Deckers (`b0567`, `b0570`, gekoppeld) of
+    De Meulemeester buiten de goede periode (Cor op `b0466`, `b0672`, `b0689`, `b1358`, `b1840`, `b1887`, `b1888`, `b1900`; geen beeld van
+    Henk 1951-54). Niet gekoppeld: `b0556` "J. Heger" 1946 (Jan of Sef, niet eenduidig) en de drie keer "Heger" op `b0546`.
+  - `b1056`, `b1059`: "(Intertoto)" wordt "(oefenduel)" (duels van augustus 1978; de Intertoto was mei-juli). `logos_ontbrekend.py` en
+    `docs/LOGOS-ONTBREKEND.md`: "Europees" weg, Intertoto 1961/1978 is zomertoernooi.
+  - Bijschriften hebben alleen een Nederlands veld (`bijschrift`); er zijn geen DE/EN-velden in de catalogus.
+  - Portretvoorstel (nog niets uitgesneden): `b2132` (VI, 4960 px) staand 9e van links Ferdi Silz (trainer, geen profielfoto) en staand
+    1e van links Mon Heger (grensrechter, geen persoons-ID). `b0567` noemt 7 personen zonder profielfoto bij positie (Nol Verbruggen,
+    Bèr Schreurs, Jan Sampers, Leon Deckers, Sjraar Brinkman, Jeu Holthuijsen, Boy Joosten), maar is maar 420 × 261 px: te klein.
+    `b0568`–`b0570` (twee personen, ± 410 px) geven geen positie. `b1530` (Thei, één persoon, 543 × 913) misschien bruikbaar als het
+    gezicht herkenbaar is: nog niet bekeken.
 - **Carlier op beelden** (27-12-2026, verzoek B, afgehandeld): `b0546` (elftal 1943-44, bijschrift Gemeentearchief "… en Carlier",
   ongewijzigd) gekoppeld aan `willy-carlier` in plaats van `carlier`; `b1833` (Bart Carlier, AS Monaco, januari 1962) gekoppeld aan
   `carlier` en is nu Barts profielfoto (enige losse portret). Verder alleen `b0567` en `b0570` (2-10-1949, Bart): die kloppen. Geen andere
@@ -3899,6 +3918,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **B – Thei Holthuysen en de promotie van 1942 (29-12-2026):** `b1530` (Nieuwe Venlosche Courant 8-4-1942): "Th. Holthuysen scoort het
+  winnende doelpunt waarmee VVV in 1942 promoveerde". In de data scoorde Tusveld beide doelpunten in VVV – SVB 2-1 (6-4-1942). Welk duel
+  is dit? Ook: "Mon Heger" (grensrechter, `b2132`) heeft geen persoons-ID; "J. Heger" in 1946 (`b0556`) is Jan of Sef?
 - **D – verhalen met een historiesite-beeld (24-12-2026):** `site/verhalen/verhalen.json` verwijst naar `b2378` (in een beeldenlijst) en
   `b2286` (`"beeld"` van het verhaal over de Maldini van De Koel). Die staan offline en alleen privé: graag een ander beeld kiezen of
   weghalen.

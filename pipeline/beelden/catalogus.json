@@ -13638,7 +13638,7 @@
    "origineel": "originelen/b0567.jpg",
    "soort": "teamfoto",
    "datum": "1949-10-02",
-   "bijschrift": "Elftal van VVV bij VVV – Limburgia in De Kraal. Staande v.l.n.r.: Nol Verbruggen, Bèr Schreurs, Jan Sampers, Gijs Nass, Jan Klaassens, Leon Deckers, Bart Carlier, Tij Kimmel (verzorger); zittend: Willy Heger, Sjraar Brinkman, Jan Holthuysen, Boy Joosten.",
+   "bijschrift": "Elftal van VVV bij VVV – Limburgia in De Kraal. Staande v.l.n.r.: Nol Verbruggen, Bèr Schreurs, Jan Sampers, Gijs Nass, Jan Klaassens, Leon Deckers, Bart Carlier, Tij Kimmel (verzorger); zittend: Willy Heger, Sjraar Brinkman, Jeu Holthuijsen, Boy Joosten.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "toestemming": "Gemeentearchief Venlo – niet-commercieel gebruik met bronvermelding",
    "gav_id": "1077520",
@@ -13714,7 +13714,8 @@
      "id": "jeu-holthuijsen",
      "positie": "zittend, 3e van links"
     }
-   ]
+   ],
+   "notitie": "Het bijschrift van het archief noemt \"Jan Holthuysen\"; dat is Jeu Holthuijsen (besluit Dave 29-12-2026)."
   },
   {
    "id": "b0568",
@@ -13762,7 +13763,7 @@
    "origineel": "originelen/b0569.jpg",
    "soort": "teamfoto",
    "datum": "1949-10-02",
-   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Jan Holthuysen en Boy Joosten.",
+   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Jeu Holthuijsen en Boy Joosten.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "toestemming": "Gemeentearchief Venlo – niet-commercieel gebruik met bronvermelding",
    "gav_id": "1077575",
@@ -13790,7 +13791,8 @@
      "type": "persoon",
      "id": "jeu-holthuijsen"
     }
-   ]
+   ],
+   "notitie": "Het bijschrift van het archief noemt \"Jan Holthuysen\"; dat is Jeu Holthuijsen (besluit Dave 29-12-2026)."
   },
   {
    "id": "b0570",
@@ -27840,8 +27842,9 @@
    ],
    "datum": "1978-08-13",
    "bron": "ANP-radiobulletin 13-08-1978, nr. 69 (Delpher)",
-   "bijschrift": "ANP-radiobulletin over VVV – Paris Saint-Germain (1-2), 13 augustus 1978 (Intertoto).",
-   "toestemming": "toestemming via Delpher (KB), 11-12-2026"
+   "bijschrift": "ANP-radiobulletin over VVV – Paris Saint-Germain (1-2), 13 augustus 1978 (oefenduel).",
+   "toestemming": "toestemming via Delpher (KB), 11-12-2026",
+   "notitie": "Geen Intertoto: dat zomertoernooi was in mei-juli 1978; dit was een oefenduel voor het seizoen 1978-79 (wedstrijddata, krantenverslag)."
   },
   {
    "id": "b1057",
@@ -27927,8 +27930,9 @@
    ],
    "datum": "1978-08-10",
    "bron": "ANP-radiobulletin 10-08-1978, nr. 75 (Delpher)",
-   "bijschrift": "ANP-radiobulletin over VVV – Tottenham Hotspur (1-0), 10 augustus 1978 (Intertoto).",
-   "toestemming": "toestemming via Delpher (KB), 11-12-2026"
+   "bijschrift": "ANP-radiobulletin over VVV – Tottenham Hotspur (1-0), 10 augustus 1978 (oefenduel).",
+   "toestemming": "toestemming via Delpher (KB), 11-12-2026",
+   "notitie": "Geen Intertoto: dat zomertoernooi was in mei-juli 1978; dit was een oefenduel voor het seizoen 1978-79 (wedstrijddata, krantenverslag)."
   },
   {
    "id": "b1060",
@@ -34956,6 +34960,10 @@
     {
      "type": "persoon",
      "id": "alberts"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-heger"
     }
    ],
    "opslag": "r2",
@@ -34965,7 +34973,8 @@
     "breed": 1600,
     "hoog": 868
    },
-   "aangeleverd_als": "foto/vvv-1930-1931-sigarettenplaatje.jpg"
+   "aangeleverd_als": "foto/vvv-1930-1931-sigarettenplaatje.jpg",
+   "notitie": "J. Heger is Jan Heger (speelde 1931-1944); Sef Heger kwam pas in 1937 in het eerste."
   },
   {
    "id": "b1352",
@@ -39632,12 +39641,13 @@
     "koppelingen": "wedstrijd:1937-12-26; seizoen:1937-1938; persoon:v-d-horst",
     "status": "gecontroleerd"
    },
-   "bijschrift": "Spelmoment uit VVV – ESV (5-1), 26 december 1937. Op de foto onder anderen v.d. Horst.",
+   "bijschrift": "Spelmoment uit VVV – ESV (5-1), 26 december 1937: Rütt van der Horst (in de krant \"v.d. Horst\") neemt een strafschop.",
    "datum": "1938-01-01",
    "bron": "Mooi Limburg 1938-01-01 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMGAVL01:000032767:mpeg21:a0009",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMGAVL01:000032767:mpeg21:a0009"
+   "delpher_id": "MMGAVL01:000032767:mpeg21:a0009",
+   "notitie": "Van der Horst maakte in de 12e minuut de 1-0 uit een strafschop (wedstrijddata, Limburger Koerier)."
   },
   {
    "id": "b1511",
@@ -40349,12 +40359,13 @@
     "koppelingen": "seizoen:1938-1939",
     "status": "gecontroleerd"
    },
-   "bijschrift": "Derby VVV – Tegelen (5-0), december 1938: Holthuijzen scoort.",
+   "bijschrift": "Derby VVV – Tegelen (5-0), 11 december 1938: Thei Holthuysen (in de krant \"Holthuijzen\") scoort.",
    "datum": "1938-12-17",
    "bron": "Mooi Limburg 1938-12-17 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMGAVL01:000032916:mpeg21:a0005",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMGAVL01:000032916:mpeg21:a0005"
+   "delpher_id": "MMGAVL01:000032916:mpeg21:a0005",
+   "notitie": "Thei Holthuysen maakte in dit duel de 1-0 en 2-0 (wedstrijddata); besluit Dave 29-12-2026."
   },
   {
    "id": "b1528",
@@ -40464,6 +40475,10 @@
     {
      "type": "seizoen",
      "id": "1941-1942"
+    },
+    {
+     "type": "persoon",
+     "id": "holthuysen"
     }
    ],
    "aanlevering": {
@@ -40476,12 +40491,13 @@
     "koppelingen": "seizoen:1941-1942",
     "status": "gecontroleerd"
    },
-   "bijschrift": "Th. Holthuysen scoort het winnende doelpunt waarmee VVV in 1942 promoveerde naar de eerste klasse.",
+   "bijschrift": "Thei (Th.) Holthuysen scoort het winnende doelpunt waarmee VVV in 1942 promoveerde naar de eerste klasse.",
    "datum": "1942-04-08",
    "bron": "Nieuwe Venlosche courant 1942-04-08 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010309555:mpeg21:a0065",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "ddd:010309555:mpeg21:a0065"
+   "delpher_id": "ddd:010309555:mpeg21:a0065",
+   "notitie": "Besluit Dave 29-12-2026: Th. Holthuysen is Thei Holthuysen. Niet aan een wedstrijd gekoppeld: in VVV – SVB (2-1, 6-4-1942) scoorde volgens de wedstrijddata Tusveld beide doelpunten."
   },
   {
    "id": "b1531",
