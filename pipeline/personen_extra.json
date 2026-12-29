@@ -1,5 +1,5 @@
 {
- "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land); naam = weergavenaam op de site (vervangt de naam uit de bronnen, het ID blijft gelijk). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij. 'bijnamen' = [{naam, bronnen: [{naam, url?, datum?, delpher?}]}]: bijnamen en andere roepnamen, elk met minstens één bron; niet gelijk aan de weergavenaam of de voornaam daarin (besluit Dave 29-12-2026). Een persoon met alleen bijnamen hoeft geen eigen 'bronnen' te hebben. → data.json `bijn`; de bronnen lopen mee in `pbron`. 'dj' = onvolledige sterfdatum, tekst \"JJJJ\" of \"JJJJ-MM\", als de volledige datum onbekend is; nooit samen met 'dd'; bij meer bronnen zet 'ds' welke de sterfdatum geeft (een_bron: true bij één bron), zie overlijden.py (besluit Dave 29-12-2026).",
+ "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land); naam = weergavenaam op de site (vervangt de naam uit de bronnen, het ID blijft gelijk). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij. 'bijnamen' = [{naam, bronnen: [{naam, url?, datum?, delpher?}]}]: bijnamen en andere roepnamen, elk met minstens één bron; niet gelijk aan de weergavenaam of de voornaam daarin (besluit Dave 29-12-2026). Een persoon met alleen bijnamen hoeft geen eigen 'bronnen' te hebben. → data.json `bijn`; de bronnen lopen mee in `pbron`. 'schrijfwijzen' = [\"Ben Spreeuwenberg\"]: andere schrijfwijzen van de naam, alleen om op te zoeken (nooit tonen); alleen vormen die met bron in de notitie staan; niet de weergavenaam, volledige naam of een bijnaam (besluit Dave 29-12-2026). → data.json `sw`. 'dj' = onvolledige sterfdatum, tekst \"JJJJ\" of \"JJJJ-MM\", als de volledige datum onbekend is; nooit samen met 'dd'; bij meer bronnen zet 'ds' welke de sterfdatum geeft (een_bron: true bij één bron), zie overlijden.py (besluit Dave 29-12-2026).",
  "personen": {
   "ahmed-musa": {
    "gp": "Jos",
@@ -565,6 +565,9 @@
    "notitie": "Naam zoals op de kampioensplaat 1922-23: gedrukt 'J. Mansvelder' en zo door hemzelf gesigneerd; de kranten schrijven meestal Mansvelders."
   },
   "spreeuwenberg": {
+   "schrijfwijzen": [
+    "Ben Spreeuwenberg"
+   ],
    "naam": "Ben Spreuwenberg",
    "bronnen": [
     {
@@ -762,6 +765,9 @@
    "notitie": "Geboortedatum 16-10-1928 uit de selectielijst op Wikipedia (VVV in het seizoen 1952/53); één bron (amateurtijd)."
   },
   "kliphuis": {
+   "schrijfwijzen": [
+    "Harry Kliphuys"
+   ],
    "b": "1914-12-13",
    "bronnen": [
     {
@@ -1781,6 +1787,9 @@
    "notitie": "Weergavenaam P. Huys: besluit Dave 29-12-2026. In 1943 staat één keer 'T. Huys' (NOAD–VVV 22-8-1943). Bij Tegelen speelden ook een H. en een P. Huys. Voornaam nog onbekend."
   },
   "beb-bakhuys": {
+   "schrijfwijzen": [
+    "Beb Bakhuys"
+   ],
    "naam": "Beb Bakhuijs",
    "fn": "Elisa Hendrik Bakhuijs",
    "b": "1909-04-16",
@@ -2213,6 +2222,12 @@
    ],
    "een_bron": true,
    "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "theo-spreuwenberg": {
+   "schrijfwijzen": [
+    "Theo Spreeuwenberg"
+   ],
+   "notitie": "Andere schrijfwijze: de geboorteakte en de NVC van 16-5-1914 ('de heer Spreeuwenberg') en de Limburger Koerier van 13-6-1914 ('Th. Spreeuwenberg') schrijven Spreeuwenberg (zie club.txt). Alleen om op te zoeken."
   }
  }
 }

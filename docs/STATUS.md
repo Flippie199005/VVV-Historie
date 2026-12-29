@@ -2684,15 +2684,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **C/D – tests met spelers zonder duel (29-12-2026):** `test_stats.py:166` (C) eist dat A. Schmitz en J. Deltrap `zonder_duel` blijven, en
+- ~~**C/D – tests met spelers zonder duel (29-12-2026):** `test_stats.py:166` (C) eist dat A. Schmitz en J. Deltrap `zonder_duel` blijven, en
   `test_claude.js` (D) neemt de eerste twee `zonder_duel`-spelers. Volgens de kranten speelden ze wel: Schmitz en Deltrap in de aangekondigde
   opstelling van 24-9-1922 en in de opstelling van RFC–VVV 29-4-1923 (Limburger Koerier 1-5-1923), Deltrap ook op 2-10-1921 en 22-6-1924.
   B heeft ze daarom voorlopig onder `genoemd` gezet. Graag de tests laten kiezen uit `zonder_duel` zonder vaste namen; dan zet B ze in de
-  opstellingen.
-- **C/D – andere schrijfwijzen in de zoekfunctie (29-12-2026, besluit Dave):** Ben Spreuwenberg (`spreeuwenberg`) moet ook op
+  opstellingen.~~ (gedaan door C, 29-12-2026: `test_stats.py` gebruikt geen vaste namen meer; `test_claude.js` deed dat al niet, D hoeft niets te doen. B kan ze in de opstellingen zetten)
+- ~~**C/D – andere schrijfwijzen in de zoekfunctie (29-12-2026, besluit Dave):** Ben Spreuwenberg (`spreeuwenberg`) moet ook op
   "Spreeuwenberg" te vinden zijn, Beb Bakhuijs ook op "Bakhuys". De zoekfunctie (`pZoeken`) kijkt alleen naar `n` en `bijn`. Voorstel:
   een veld voor andere schrijfwijzen in `personen_extra.json` (bijvoorbeeld `ook`: ["Spreeuwenberg"]) dat C doorgeeft en D meezoekt;
-  niet als bijnaam tonen. B vult het veld daarna.
+  niet als bijnaam tonen. B vult het veld daarna.~~ (C-deel gedaan door C, 29-12-2026: veld `sw` uit `personen_extra.json` → `schrijfwijzen`; het zoeken is voor D, zie C *Klaar voor andere chat*)
 - **D – vertaling functienamen (29-12-2026):** "erevoorzitter" en "2e penningmeester" (bestuur VVV 1914 en 1948) zijn nog niet vertaald in
   `de.js`/`en.js`. Na toevoegen zet B Buskes als erevoorzitter (1948-1949) en Jac. Drost als 2e penningmeester in `club.txt`.
 - ~~**E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
@@ -2766,6 +2766,16 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 **Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
+
+**Af 29-12-2026 (andere schrijfwijzen `sw`; besluit Dave 29-12-2026):** nieuw veld `sw` bij spelers en clubmensen uit
+`personen_extra.json` → `schrijfwijzen` (lijst van teksten), alleen om op te zoeken, nooit tonen. Validatie in `build_data.py` en
+`check.py`: geen dubbele, niet gelijk aan `n`, `fn` of een bijnaam. Gevuld (vormen die met bron in de notitie staan): Ben Spreeuwenberg
+(`spreeuwenberg`), Theo Spreeuwenberg (`theo-spreuwenberg`, clubmens; eigen regel met alleen `schrijfwijzen` en notitie), Harry Kliphuys
+(`kliphuis`), Beb Bakhuys (`beb-bakhuys`). In data.json veranderde alleen `sw` bij die vier. `test_stats.py` steunt niet meer op
+A. Schmitz en J. Deltrap: de test neemt alle spelers zonder duel uit de data.
+Kandidaten, niet ingevuld (voor B): Grothausen (`grothausen`), Ramaekers (`ramaekers`), Mansvelders (`mansvelders`), Lamberights
+(`lamberights`), Grosfeld/Grosfeldt/Grossfeldt (`grosveld`); voorletterverschillen (H. Tusveld, H. Jans, L. Schreurs, C. Rouleaux) zijn geen
+schrijfwijze van de naam.
 
 **Af 29-12-2026 (vermoedelijk overleden; besluit Dave 29-12-2026):** wie zonder `dd`/`dj` 110 jaar of ouder zou zijn, krijgt in
 `week.json` → `jarigen`/`jarigen_nu` `overleden: true` (blijft in de verjaardagen, zonder leeftijd); regel `geldt_als_overleden` in
@@ -3151,6 +3161,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – zoeken op andere schrijfwijzen (29-12-2026):** `players[].sw` en `staff[].sw` (lijst) meezoeken in `pZoeken`, zoals `bijn`; nooit
+  tonen. Nu: Ben Spreeuwenberg, Theo Spreeuwenberg, Harry Kliphuys, Beb Bakhuys. `test_claude.js` hoeft niet aangepast voor de spelers
+  zonder duel (kiest al zonder vaste namen).
+- **D – vertalingen (29-12-2026):** "erevoorzitter" en "2e penningmeester" in `de.js`/`en.js` (zie B *Klaar voor andere chat*).
+- **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
+  erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
   weigert `E` al.
 - ~~**E – beeldbank:** bijschriften met "Intertoto" kloppen nog, maar b1056 en b1059 (ANP-bulletins VVV – PSG 13-8-1978 en VVV – Tottenham

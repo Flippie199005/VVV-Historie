@@ -1054,7 +1054,7 @@ if os.path.exists('personen_extra.json'):
     assert not _onb, f'personen_extra.json: onbekende persoons-ID {_onb}'
     for _k, _v in _PX.items():
         # minstens twee bronnen; een_bron: true = bewust op één (primaire) bron, bijv. een bidprentje (zie DATAMODEL)
-        _alleen_bijn = set(_v) <= {'bijnamen', 'notitie'}   # alleen bijnamen: die hebben elk hun eigen bron
+        _alleen_bijn = set(_v) <= {'bijnamen', 'schrijfwijzen', 'notitie'}   # alleen bijnamen/schrijfwijzen: bron in bijnaam of notitie
         assert _alleen_bijn or len(_v.get('bronnen', [])) >= (1 if _v.get('een_bron') else 2), f'personen_extra.json: {_k} heeft te weinig bronnen'
         for _r in _byid[_k]:
             for _f in ('fn', 'gp', 'dp', 'l'):
@@ -1080,6 +1080,18 @@ if os.path.exists('personen_extra.json'):
                     for _b in _bj['bronnen']:
                         if _b['naam'] not in _r.setdefault('pbron', []): _r['pbron'].append(_b['naam'])
                 _r['bijn'] = _bn
+            # andere schrijfwijzen (besluit Dave 29-12-2026): alleen om op te zoeken, nooit tonen; geen dubbele, niet de naam,
+            # de volledige naam of een bijnaam
+            if _v.get('schrijfwijzen'):
+                _niet = {x.lower() for x in [_v.get('naam') or _r['n'], _r.get('fn') or ''] + list(_r.get('bijn') or []) if x}
+                _sw = []
+                for _x in _v['schrijfwijzen']:
+                    _x = _x.strip() if isinstance(_x, str) else ''
+                    assert _x, f'personen_extra.json: {_k} lege of ongeldige schrijfwijze'
+                    assert _x.lower() not in _niet, f'personen_extra.json: {_k} schrijfwijze {_x!r} is de naam, volledige naam of een bijnaam'
+                    assert _x.lower() not in [y.lower() for y in _sw], f'personen_extra.json: {_k} schrijfwijze {_x!r} dubbel'
+                    _sw.append(_x)
+                _r['sw'] = _sw
     print('personen_extra:', len(_PX))
 with open(_REG, 'w', encoding='utf-8') as _f:
     _f.write('# id\tnaam  (alleen aanvullen, nooit een bestaande id wijzigen of hergebruiken)\n')

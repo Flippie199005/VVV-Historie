@@ -163,8 +163,12 @@ eis('tijdlijn: degradatie/promotie met het vorige seizoen erbij (niet los "(degr
 
 # spelers alleen via selectie_extra.json staan in players (22-12-2026)
 _zd = {p['id'] for p in dd['players'] if p.get('zonder_duel')}
-eis('selectie_extra: a-schmitz en j-deltrap in players (zonder_duel) en in de selectie 1922-23',
-    {'a-schmitz', 'j-deltrap'} <= _zd and {'a-schmitz', 'j-deltrap'} <= {x['id'] for x in st['seizoenen']['1922-1923']['selectie'] if x.get('zonder_duel')})
+# zonder vaste namen (29-12-2026): wie zonder duel in players staat, komt uit selectie_extra.json en staat zonder_duel in die selectie
+import json as _json
+_sx = {(sz, x['id']) for sz, L in _json.load(open('selectie_extra.json', encoding='utf-8')).get('seizoenen', {}).items() for x in L}
+_sel_zd = {(sz, x['id']) for sz, r in st['seizoenen'].items() for x in r.get('selectie', []) if x.get('zonder_duel')}
+eis('selectie_extra: spelers zonder duel komen uit selectie_extra.json en staan zonder_duel in die selectie',
+    bool(_zd) and all(any(i == pid for _, i in _sx) and any((sz, pid) in _sel_zd for sz, i in _sx if i == pid) for pid in _zd), sorted(_zd)[:5])
 _pidx = {p['id']: i for i, p in enumerate(dd['players'])}
 eis('selectie_extra: spelers zonder duel staan in geen opstelling', not any(l[0] in {_pidx[i] for i in _zd} for m in dd['matches'] for l in (m.get('lu') or [])))
 

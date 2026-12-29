@@ -46,6 +46,12 @@ if data:
         if _bj is None: continue
         if not _bj or len(set(_bj)) != len(_bj) or any(b in (_p["n"], _p["n"].split()[0]) for b in _bj) or not _p.get("pbron"):
             errors.append(f"bijnamen van {_p.get('id')} ongeldig: {_bj} (zie DATAMODEL, bijn)")
+    for _p in data.get("players", []) + data.get("staff", []):   # andere schrijfwijzen (besluit Dave 29-12-2026)
+        _sw = _p.get("sw")
+        if _sw is None: continue
+        _niet = {x.lower() for x in [_p["n"], _p.get("fn") or ""] + list(_p.get("bijn") or []) if x}
+        if not _sw or any(not isinstance(x, str) or not x.strip() or x.lower() in _niet for x in _sw) or len({x.lower() for x in _sw}) != len(_sw):
+            errors.append(f"schrijfwijzen van {_p.get('id')} ongeldig: {_sw} (zie DATAMODEL, sw)")
     for _p in data.get("players", []) + data.get("staff", []):   # onvolledige sterfdatum dj (besluit Dave 29-12-2026)
         _f = _ovl_fout(_p)
         if _f: errors.append(f"overlijden van {_p.get('id')}: {_f} (zie DATAMODEL, dj)")
