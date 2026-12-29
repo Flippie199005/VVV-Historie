@@ -54106,6 +54106,140 @@
   {
    "seizoen": "1923-1924",
    "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Lobberich",
+   "d": "1923-08-12",
+   "gf": 1,
+   "ga": 0,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "soort": "toernooi",
+   "toernooi": "VVV-bekertoernooi",
+   "competitie": "VVV-bekertoernooi",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-08-16",
+     "rubriek": "V. V, V.- Lobberich 1—o.",
+     "delpher": "ddd:010346069:mpeg21:a0117",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346069:mpeg21:a0117",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-08-10",
+     "rubriek": "SPORT. Bekerwedstrijden V. V. V.",
+     "delpher": "ddd:010346065:mpeg21:a0116",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346065:mpeg21:a0116",
+     "velden": [
+      "aankondiging",
+      "datum",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "H. van de Ven"
+   ],
+   "spelers_notitie": "Alleen de maker; 'v. d. Ven' ingevoerd als H. van de Ven, die vanaf 1924 bij VVV speelt (aannemelijk, niet bewezen).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "H. van de Ven",
+     "notitie": "listig schot, voor rust"
+    }
+   ],
+   "note": "Jaarlijks bekertoernooi van VVV op De Kraal met VVV, RFC Roermond (bekerhouder), TAC en Fussballspielverein Lobberich. Eerste ronde; daarna RFC–TAC 1-1, TAC door loting naar de finale."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "TAC",
+   "d": "1923-08-12",
+   "gf": 2,
+   "ga": 1,
+   "ht": "1-1",
+   "plaats": "Venlo",
+   "soort": "toernooi",
+   "toernooi": "VVV-bekertoernooi",
+   "competitie": "VVV-bekertoernooi",
+   "verlenging": 15,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-08-16",
+     "rubriek": "V. V, V.- Lobberich 1—o.",
+     "delpher": "ddd:010346069:mpeg21:a0117",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346069:mpeg21:a0117",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-08-10",
+     "rubriek": "SPORT. Bekerwedstrijden V. V. V.",
+     "delpher": "ddd:010346065:mpeg21:a0116",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346065:mpeg21:a0116",
+     "velden": [
+      "aankondiging",
+      "datum",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Alleen de maker van de 1-1.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "boogschot"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "kort voor rust, schot vanaf de linkervleugel"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "in de tweede helft van de verlenging; maker niet genoemd"
+    }
+   ],
+   "prijs": "VVV-bekertoernooi",
+   "note": "Finale van het VVV-bekertoernooi, rond 6 uur gespeeld. Na 1-1 werd 2x7,5 minuut verlengd; VVV won na verlenging (n.v.) en kreeg de beker."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
    "competitie": "2e Klasse B Zuid",
    "c": "C",
    "h": 0,
@@ -55037,13 +55171,24 @@
    "tp": "A",
    "c": "V",
    "h": 1,
-   "o": "Preussen Düsseldorf",
+   "o": "Preussen (Duisburg)",
    "d": "1925-03-15",
    "gf": 2,
    "ga": 0,
    "ht": "1-0",
    "plaats": "Venlo",
    "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-03-12",
+     "rubriek": "SPORT EN SPEL. V. V. V. — Preussen (Duisburg)",
+     "delpher": "MMGAVL01:000010904:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010904:mpeg21:a0009",
+     "velden": [
+      "aankondiging",
+      "tegenstander"
+     ]
+    },
     {
      "naam": "Limburger Koerier",
      "datum": "1925-03-17",
@@ -55057,8 +55202,7 @@
      ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
+   "status": "bevestigd",
    "spelers": [
     "A. Heger",
     "Klarenbeek",
@@ -55086,7 +55230,7 @@
      "notitie": "van dichtbij, na rust"
     }
    ],
-   "note": "Vriendschappelijk tegen een West-Duitse ligaclub, Preussen (plaatsnaam uit slordige OCR: Düsseldorf). Beide elftallen compleet.",
+   "note": "Vriendschappelijk tegen een West-Duitse ligaclub. Tegenstander Preussen uit Duisburg volgens de aankondiging in de NVC van 12-3-1925 ('Preussen (Duisburg)', eerder al eens in Venlo; vgl. 13-4-1914); de slordige OCR van de Limburger Koerier ('Preu-sen (D-weld-rf') leek eerder Düsseldorf. Beide elftallen compleet.",
    "datum_notitie": "Datum afgeleid: 'Zondag j.l.' in de Limburger Koerier van dinsdag 17-3-1925."
   },
   {
@@ -55153,6 +55297,90 @@
     }
    ],
    "note": "Promotiecompetitie (zie VVV – Middelburg 5-4-1925). Scheidsrechter Tromp; zeer veel publiek, ook uit Roermond. Beide doelpunten vielen voor rust; de tweede helft was volgens de krant een van de slechtste die aan De Kraal werden vertoond."
+  },
+  {
+   "seizoen": "1924-1925",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P",
+   "h": 0,
+   "o": "Alliance",
+   "d": "1925-04-26",
+   "gf": 0,
+   "ga": 1,
+   "ht": "0-1",
+   "plaats": "Roosendaal",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-04-28",
+     "rubriek": "ALLIANCE—V. V. V. 1—0.",
+     "delpher": "MMGAVL01:000010951:mpeg21:a0043",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010951:mpeg21:a0043",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "stand"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-04-28",
+     "rubriek": "Alliance-v.v.v. 1—0.",
+     "delpher": "ddd:010347490:mpeg21:a0091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347490:mpeg21:a0091",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1925-04-27",
+     "rubriek": "ALLIANCE -V.V.V. 1-0.",
+     "delpher": "MMKB23:001961097:mpeg21:a00061",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001961097:mpeg21:a00061",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1925-04-27",
+     "rubriek": "Promotie.",
+     "delpher": "ddd:010932752:mpeg21:a0078",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010932752:mpeg21:a0078",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Spreeuwenberg",
+    "Delsing",
+    "J. Tilmans",
+    "Van de Perre",
+    "H. Pannemans",
+    "H. van de Ven"
+   ],
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen (VVV was volledig). Spreeuwenberg (kopte in, de scheidsrechter gaf corner), Delsing (bleef na rust alleen achter), Tilmans en Van der Perre (gingen mee naar voren), Pannemans (schot tegen de lat) en Van der Ven als midvoor (Dagblad van Noord-Brabant).",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Schotsman",
+     "notitie": "vrije trap (Limburger Koerier, Dagblad van Noord-Brabant); NVC: strafschop van circa 25 meter na twintig minuten; Dagblad van Noord-Brabant: vijf minuten voor rust"
+    }
+   ],
+   "note": "Promotiecompetitie (zie VVV – Middelburg 5-4-1925). Scheidsrechter Van Gessel; VVV kreeg bloemen. Een doelpunt van VVV werd afgekeurd (Tilmans speelde de bal met de hand); het laatste kwartier speelde Alliance met tien man. Stand daarna (NVC): Alliance 2-4, Roermond 2-3, VVV 3-2, Middelburg 3-1. Dit is de 0-1 die in de eindstand van de NVC van 8-6-1925 ontbrak.",
+   "datum_notitie": "Zondag 26-4-1925: verslagen in kranten van maandag 27 en dinsdag 28-4-1925."
   },
   {
    "seizoen": "1924-1925",
@@ -55368,7 +55596,7 @@
      "notitie": "LD: een kwartier voor het einde"
     }
    ],
-   "note": "Laatste duel van de promotiecompetitie, van geen belang meer voor de eindstand; weinig publiek door de hitte. De maker van de 1-0 verschilt: Limburger Koerier Spreuwenberg (na een kwartier), Nieuwe Venlosche Courant Delsing (uit een voorzet van rechts); daarom niet ingevuld. Eindstand (NVC): Roermond 6-10 (21-6), Alliance 6-6 (8-11), VVV 6-5 (7-11), Middelburg 6-3 (6-14).",
+   "note": "Laatste duel van de promotiecompetitie, van geen belang meer voor de eindstand; weinig publiek door de hitte. De maker van de 1-0 verschilt: Limburger Koerier Spreuwenberg (na een kwartier), Nieuwe Venlosche Courant Delsing (uit een voorzet van rechts); daarom niet ingevuld (besluit Dave 29-12-2026: open laten). Eindstand (NVC): Roermond 6-10 (21-6), Alliance 6-6 (8-11), VVV 6-5 (7-11), Middelburg 6-3 (6-14).",
    "datum_notitie": "Programma van 7 juni in het Limburgsch Dagblad van 6-6-1925; verslag in de NVC van maandag 8-6-1925."
   },
   {
