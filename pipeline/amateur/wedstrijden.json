@@ -8546,9 +8546,39 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-10-03",
+     "rubriek": "Sport en Spel. VOETBAL.",
+     "delpher": "MMGAVL01:000007028:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007028:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "spelers": [
+    "A. Heger",
+    "Staal",
+    "Stoot",
+    "Spreeuwenberg",
+    "Peetjens",
+    "Ramaekers",
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag: Heger (doel); Staal en Delsing (achter); Stoot, Lamberts en Deltrap (midden); Spreeuwenberg, Peetjes, Ramakers, Klarenbeek en Van Gasselt (voor). Doelman Heger als A. Heger. Delsing, Lamberts en Van Gasselt (zonder voorletter) staan onder genoemd: niet eenduidig aan één speler te koppelen. Deltrap voorlopig ook (zie STATUS B).",
+   "genoemd": {
+    "VVV": [
+     "Delsing (achter)",
+     "Lamberts (midden)",
+     "Van Gasselt (voor)",
+     "Deltrap (midden)"
+    ]
+   }
   },
   {
    "seizoen": "1921-1922",
@@ -8914,10 +8944,38 @@
      "velden": [
       "programma"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-09-23",
+     "rubriek": "V. V. V.— 't TWEEDE.",
+     "delpher": "MMGAVL01:000006319:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006319:mpeg21:a0015",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "note": "Volgens het programma in de Sportkroniek was F. Donkers als scheidsrechter aangewezen; of hij ook floot is niet bevestigd. 't Tweede was het elftal van het in Venlo gelegerde 2e regiment.",
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "J. Delsing",
+    "J. Tilmans",
+    "Ramaekers",
+    "Martens",
+    "Klarenbeek",
+    "Karel Paes",
+    "Delsing",
+    "S. Heger",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling (NVC 23-9-1922): Delsing; Tilmann, Schmitz; Deltrap, Ramakers, Mártens; Klarenbeek, Paes, Delsing, Heger, Spreeuwenberg. Het verslag noemt de spelers niet; zij gelden voorlopig als spelers van dit duel. Koppelingen volgens de kampioensplaat 1922-23: doelman J. Delsing, voorhoede M. Delsing, K. Paes en Heger als S. Heger (de enige Heger op de plaat); Mártens is een nieuw ID (Martens). Schmitz en Deltrap staan voorlopig onder genoemd en niet in de opstelling: de tests van C en D gaan ervan uit dat A. Schmitz en J. Deltrap geen duel hebben (zie STATUS B).",
+   "genoemd": {
+    "VVV": [
+     "Schmitz (back; A. Schmitz van de kampioensplaat 1922-23)",
+     "Deltrap (half; J. Deltrap van de kampioensplaat 1922-23)"
+    ]
+   }
   },
   {
    "seizoen": "1922-1923",
@@ -9091,12 +9149,65 @@
      "rubriek": "2e klasse B: V.V.V.—T.A.C. 4—1",
      "delpher": "MMGAVL01:000006350:mpeg21:a0014",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "doelpunten"
      ]
     }
    ],
-   "note": "Alleen de uitslag en de scheidsrechter zijn bekend.",
-   "status": "bevestigd"
+   "note": "Scoreverloop uit de NVC van 30-10-1922; de krant zegt alleen dat Spreeuwenberg en Delsing na rust elk één keer scoorden.",
+   "status": "bevestigd",
+   "ht": "2-1",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "na een minuut; een voorzet waaide in het doel"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Delsing",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "na rust; volgorde van 3-1 en 4-1 niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Delsing",
+     "notitie": "na rust; volgorde van 3-1 en 4-1 niet genoemd"
+    }
+   ],
+   "spelers": [
+    "Delsing",
+    "Klarenbeek",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de doelpuntenmakers volgens de NVC van 30-10-1922."
   },
   {
    "seizoen": "1922-1923",
@@ -9843,12 +9954,31 @@
       "uitslag",
       "scheidsrechter"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-01",
+     "rubriek": "Roermondia—V. V. V. 2—1.",
+     "delpher": "ddd:010347039:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347039:mpeg21:a0066",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
     }
    ],
    "spelers": [
-    "Mansvelders"
+    "J. Delsing",
+    "J. Tilmans",
+    "Ramaekers",
+    "S. Heger",
+    "Karel Paes",
+    "Klarenbeek",
+    "Mansvelders",
+    "Delsing",
+    "Spreeuwenberg"
    ],
-   "spelers_notitie": "Alleen de VVV-doelpuntenmaker wordt genoemd.",
    "ev": [
     {
      "v": 0,
@@ -9879,7 +10009,14 @@
     }
    ],
    "note": "Eerste duel van VVV in de promotiecompetitie van de drie kampioenen van de 2e klasse Zuid (Alliance, VVV en Roermondia (R.F.C., kampioen 2e klasse Zuid C)) om een plaats in de 1e klasse. Massy profiteerde van een uitlopende doelman, Lommen maakte 2-0; na rust redde Mansvelders de eer. Minuten deels geschat.",
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers_notitie": "Opstelling volgens de Limburger Koerier van 1-5-1923: Delsing (d.); Tilmans, Schmits; Deltrop, Ramakers, Heger; Paes, Klarenbeek, Mansvelder, M. Delsing, Spreuwenberg. Doelman Delsing als J. Delsing, half Heger als S. Heger, Paes als Karel Paes (koppelingen volgens de kampioensplaat 1922-23). Schmitz en Deltrap staan voorlopig onder genoemd en niet in de opstelling: de tests van C en D gaan ervan uit dat A. Schmitz en J. Deltrap geen duel hebben (zie STATUS B).",
+   "genoemd": {
+    "VVV": [
+     "Schmitz (back; A. Schmitz van de kampioensplaat 1922-23)",
+     "Deltrap (half; J. Deltrap van de kampioensplaat 1922-23)"
+    ]
+   }
   },
   {
    "seizoen": "1922-1923",
@@ -54136,6 +54273,57 @@
    "seizoen": "1923-1924",
    "tp": "A",
    "c": "V",
+   "h": 1,
+   "o": "Eicken (Mönchengladbach)",
+   "d": "1924-04-06",
+   "gf": 1,
+   "ga": 0,
+   "ht": "0-0",
+   "plaats": "Venlo",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Bal",
+   "competitie": "Zilveren Bal",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-04-07",
+     "rubriek": "V. V. V.-M. GLADBACH EICKEN 1—0",
+     "delpher": "MMGAVL01:000010739:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010739:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Spreeuwenberg"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Paes (nam even de rechtsbuitenplaats in, gaf de voorzet)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "na rust, uit een voorzet van Paes"
+    }
+   ],
+   "note": "Eerste wedstrijd om de Zilveren Bal, op het terrein van 't Tweede. Tegenstander 'M. Gladbach Eicken'."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "c": "V",
    "h": 0,
    "o": "RFC Roermond",
    "d": "1924-04-13",
@@ -54184,6 +54372,178 @@
    "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 03-05-1924 (pagina 3, zaterdag); de wedstrijd is gespeeld op zondag 27-04-1924."
   },
   {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Eindhoven",
+   "d": "1924-05-11",
+   "gf": 2,
+   "ga": 1,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-05-13",
+     "rubriek": "V. V. V. I— EINDHOVEN I",
+     "delpher": "MMGAVL01:000010768:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010768:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Karel Paes",
+    "S. Heger",
+    "Klarenbeek",
+    "Rietman",
+    "Mansvelders",
+    "Peetjens",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag: Heger; Tilmans, Delsing; Paes, Holthuijzen, Heger; Klarenbeek, Rietman, Mansfelders, Peetjes, Spreeuwenberg. De eerste Heger (doel) als A. Heger, de tweede (half) als S. Heger; Paes als Karel Paes. Delsing (back) en Holthuijzen (spil) staan onder genoemd: welke Delsing of Holthuijzen is niet zeker.",
+   "genoemd": {
+    "VVV": [
+     "Delsing (back)",
+     "Holthuijzen (spil)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Rietman",
+     "m": "20",
+     "notitie": "na een voorzet van Spreeuwenberg en een pass van Mansvelders"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Mansvelders",
+     "notitie": "uit een voorzet van Holthuijzen, voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Van Bree"
+    }
+   ],
+   "note": "Vriendschappelijk tegen het eerste elftal van Eindhoven, met drie invallers. Eindhoven kreeg een strafschop (hands van Delsing), maar de nemer schoot de bal zacht naar de doelman.",
+   "datum_notitie": "Datum afgeleid: verslag in de NVC van dinsdag 13-5-1924, zonder speeldatum; vermoedelijk zondag 11-5-1924."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "NOAD",
+   "d": "1924-06-22",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Bal",
+   "competitie": "Zilveren Bal",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-06-23",
+     "rubriek": "ZILVEREN BAL-FINALE. V. V. V. I—N. O. A. D. I 3—2",
+     "delpher": "MMGAVL01:000010801:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010801:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "J. van Vlodrop",
+    "S. Heger",
+    "Karel Paes",
+    "H. Pannemans",
+    "Mansvelders",
+    "Peetjens",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag: A. Heger; Tilmans, v. d. Perre; J. Deltrap, J. v. Vlodrop, S. Heger; Paes, Pannemans, Mansvelder, Peetjes, Spreeuwenberg (Paes als Karel Paes). J. Deltrap staat voorlopig onder genoemd (zie STATUS B).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Peetjens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Mansvelders",
+     "notitie": "kort na rust, na een aanval van Spreeuwenberg en Peetjes; de krant geeft hier (3-0)"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Mansvelders"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "notitie": "uit een scrimmage, ongeveer tien minuten voor het einde"
+    }
+   ],
+   "note": "Finale om de Zilveren Bal; VVV won. NOAD miste een strafschop (Schellekens tegen de paal). De OCR van de tussenstanden is slordig: na 1-0 meldt de krant '(3-0)' en dan '(2-1)'; de volgorde 1-0, 2-0, 2-1, 3-1, 3-2 past bij de eindstand.",
+   "datum_notitie": "Datum afgeleid: verslag in de NVC van maandag 23-6-1924; vermoedelijk zondag 22-6-1924.",
+   "genoemd": {
+    "VVV": [
+     "J. Deltrap (half)"
+    ]
+   }
+  },
+  {
    "seizoen": "1924-1925",
    "tp": "A",
    "c": "V",
@@ -54213,6 +54573,100 @@
    "seizoen": "1924-1925",
    "tp": "A",
    "c": "V",
+   "h": 0,
+   "o": "Eindhoven",
+   "d": "1924-08-17",
+   "gf": 4,
+   "ga": 2,
+   "ht": "3-1",
+   "plaats": "Eindhoven",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-08-18",
+     "rubriek": "EINDHOVEN 1—V. V. V. 1 — 2—4",
+     "delpher": "MMGAVL01:000008281:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000008281:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "A. Heger",
+    "L. van Gasselt",
+    "Van de Perre",
+    "J. Tilmans",
+    "Mansvelders",
+    "S. Heger",
+    "Karel Paes",
+    "Schampers",
+    "H. van de Ven",
+    "Peetjens",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag: Heger; L. v. Gasselt, v. d. Perre; Tilmans, Mansvelders, Heger; Paes, Schampers, v. d. Ven, Peetjes, Spreuwenberg. De eerste Heger (doel) als A. Heger, de tweede (half) als S. Heger; Paes als Karel Paes. 'L. v. Gasselt' is gekoppeld aan L. van Gasselt (1913-14) op de voorletter; niet verder bevestigd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Peetjens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Schampers",
+     "notitie": "uit een voorzet van Paes"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "notitie": "rechtsbuiten, in het eerste kwartier na rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Spreeuwenberg"
+    }
+   ],
+   "note": "Vriendschappelijk, een week na de nederlaag tegen Roermond (10-8-1924). Eindhoven met twee invallers; scheidsrechter Van Hoek. De krant draait de stand om (Eindhoven eerst): 1-0, 1-1, 1-2, 1-3, 2-3, 2-4."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "c": "V",
    "h": 1,
    "o": "Juliana",
    "d": "1924-09-14",
@@ -54237,6 +54691,88 @@
   },
   {
    "seizoen": "1924-1925",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Eindhoven 2",
+   "d": "1924-09-28",
+   "gf": 4,
+   "ga": 0,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-09-29",
+     "rubriek": "V.V.V.—EINDHOVEN (res.) 4—0",
+     "delpher": "MMGAVL01:000008453:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000008453:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "J. Tilmans",
+    "Van de Perre",
+    "Karel Paes",
+    "Delsing",
+    "S. Heger",
+    "C. Schlüter",
+    "Peetjens",
+    "H. van de Ven",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Onvolledig: negen VVV-spelers die het verslag noemt (doelman niet genoemd). Tilmans en Van de Perre achter; rechtshalf Paes (ingevoerd als Karel Paes, zoals in 1925-26), Delsing en Heger in de middenlinie (Heger als half dus S. Heger); rechtsbuiten Schlüter, Peetjens, Van de Ven (midvoor) en linksbuiten Spreeuwenberg.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Spreeuwenberg",
+     "m": "2"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Peetjens",
+     "m": "42",
+     "notitie": "drie minuten voor de pauze"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "H. van de Ven",
+     "m": "60",
+     "notitie": "kopbal, een kwartier na de hervatting"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "niet lang na de 3-0"
+    }
+   ],
+   "note": "Eerste competitieduel van het seizoen 1924-25. Een kwartier voor het einde moest een speler van Eindhoven het veld verlaten."
+  },
+  {
+   "seizoen": "1924-1925",
    "tp": "A",
    "competitie": "2e Klasse B Zuid",
    "c": "C",
@@ -54254,12 +54790,54 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1924-10-21",
+     "rubriek": "V.O.S.—V.V.V 1—1",
+     "delpher": "KBDDD02:000196935:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000196935:mpeg21:a0052",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Datum afgeleid uit een donderdagkrant (zondag 19-10-1924). Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 23-10-1924 (pagina 2, donderdag); de wedstrijd is gespeeld op zondag 19-10-1924."
+   "status": "bevestigd",
+   "note": "Datum afgeleid uit een donderdagkrant (zondag 19-10-1924). Verslag in de Limburger Koerier van 21-10-1924; scheidsrechter Van Eggelen.",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 23-10-1924 (pagina 2, donderdag); de wedstrijd is gespeeld op zondag 19-10-1924.",
+   "ht": "0-1",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Spreeuwenberg",
+     "m": "40",
+     "notitie": "vijf minuten voor de rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Op 't Broek",
+     "m": "90",
+     "notitie": "op het laatste moment"
+    }
+   ],
+   "spelers": [
+    "J. Tilmans",
+    "Van de Perre",
+    "A. Heger",
+    "H. van de Ven",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Onvolledig: Tillmans en Van de Perre (achter), in laatste instantie Heger (doelman, als A. Heger), Van de Ven en Spreeuwenberg, die het verslag noemt."
   },
   {
    "seizoen": "1924-1925",
@@ -54287,6 +54865,89 @@
    "een_bron": true,
    "note": "Datum afgeleid uit een vrijdagkrant (zondag 26-10-1924). Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
    "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 31-10-1924 (pagina 11, vrijdag); de wedstrijd is gespeeld op zondag 26-10-1924."
+  },
+  {
+   "seizoen": "1924-1925",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Roodborstjes",
+   "d": "1924-11-23",
+   "gf": 4,
+   "ga": 0,
+   "ht": "3-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-11-24",
+     "rubriek": "V.V.V.—ROODBORSTJES 4-0",
+     "delpher": "MMGAVL01:000008544:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000008544:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "H. Pannemans",
+    "Peetjens",
+    "Spreeuwenberg",
+    "Meijer",
+    "H. van de Ven"
+   ],
+   "spelers_notitie": "Onvolledig: vijf VVV-spelers die het verslag noemt (Pannemans als spil, de vier doelpuntenmakers).",
+   "genoemd": {
+    "VVV": [
+     "Heger (houdt tegen het einde de Roodborstjes tegen; doelman of verdediger niet zeker)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Peetjens",
+     "m": "10"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "vrij spoedig na de 1-0; de doelman beoordeelde de bal verkeerd"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Meijer",
+     "m": "30",
+     "notitie": "een kwartier voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "H. van de Ven",
+     "m": "53",
+     "notitie": "kopbal, acht minuten na de pauze"
+    }
+   ],
+   "note": "Scheidsrechter Stabel."
   },
   {
    "seizoen": "1924-1925",
@@ -54333,12 +54994,177 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-02-24",
+     "rubriek": "ROODBORSTJES—V. V. V. 0—2.",
+     "delpher": "MMGAVL01:000010890:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010890:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Datum afgeleid uit een donderdagkrant (zondag 22-02-1925). Verslag in de NVC van 24-2-1925 (scheidsrechter Bezoyen). Voor de aftrap werd VVV gefeliciteerd met het kampioenschap van de 2e klasse B; stand daarna VVV 17-28 (31-9).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-02-1925 (pagina 1, donderdag); de wedstrijd is gespeeld op zondag 22-02-1925.",
+   "ht": "0-2",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Spreeuwenberg",
+     "m": "15"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Klarenbeek",
+     "m": "30",
+     "notitie": "een kwartier later"
+    }
+   ],
+   "spelers": [
+    "Spreeuwenberg",
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Onvolledig: de twee doelpuntenmakers. VVV speelde met twee invallers.",
+   "genoemd": {
+    "VVV": [
+     "Heger (voorhoede, 'Klarenbeek en Heger hebben veel mooie schoten gelost'; welke Heger is niet zeker)"
+    ]
+   }
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Preussen Düsseldorf",
+   "d": "1925-03-15",
+   "gf": 2,
+   "ga": 0,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-03-17",
+     "rubriek": "V. V. V.—Preussen 2—0",
+     "delpher": "ddd:010347455:mpeg21:a0061",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347455:mpeg21:a0061",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Datum afgeleid uit een donderdagkrant (zondag 22-02-1925). Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-02-1925 (pagina 1, donderdag); de wedstrijd is gespeeld op zondag 22-02-1925."
+   "spelers": [
+    "A. Heger",
+    "Klarenbeek",
+    "Spreeuwenberg",
+    "H. van de Ven"
+   ],
+   "spelers_notitie": "Onvolledig: doelman Heger (A. Heger), Klarenbeek, Spreuwenberg en Van de Ven, die het verslag noemt.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "kopbal uit een corner van rechts"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "H. van de Ven",
+     "notitie": "van dichtbij, na rust"
+    }
+   ],
+   "note": "Vriendschappelijk tegen een West-Duitse ligaclub, Preussen (plaatsnaam uit slordige OCR: Düsseldorf). Beide elftallen compleet.",
+   "datum_notitie": "Datum afgeleid: 'Zondag j.l.' in de Limburger Koerier van dinsdag 17-3-1925."
+  },
+  {
+   "seizoen": "1924-1925",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P",
+   "h": 1,
+   "o": "RFC Roermond",
+   "d": "1925-04-19",
+   "gf": 1,
+   "ga": 1,
+   "ht": "1-1",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-04-20",
+     "rubriek": "V.V.V.—Roermond 1-1.",
+     "delpher": "ddd:010347483:mpeg21:a0055",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347483:mpeg21:a0055",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "Karel Paes",
+    "H. Pannemans",
+    "S. Heger",
+    "C. Schlüter",
+    "Klarenbeek",
+    "Meijer",
+    "H. van de Ven",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Opstelling volgens het verslag: Heger; Tillmans, v. d. Perre; Paes, Pannemans, S. Heger; Schlüther, Klarenbeek, Meyer, v. d. Ven, Spreuwenberg. Doelman Heger staat naast S. Heger en is ingevoerd als A. Heger; Meyer (invaller voor Peetjens) als Meijer, die in november 1924 scoorde.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "H. van de Ven",
+     "notitie": "na een schot van Klarenbeek tegen de lat"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Jacobs",
+     "notitie": "na een corner van Lommen"
+    }
+   ],
+   "note": "Promotiecompetitie (zie VVV – Middelburg 5-4-1925). Scheidsrechter Tromp; zeer veel publiek, ook uit Roermond. Beide doelpunten vielen voor rust; de tweede helft was volgens de krant een van de slechtste die aan De Kraal werden vertoond."
   },
   {
    "seizoen": "1924-1925",
@@ -54358,12 +55184,202 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-05-12",
+     "rubriek": "ROERMOND—V. V. V. (7—1).",
+     "delpher": "MMGAVL01:000010965:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010965:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 12-05-1925 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 10-05-1925."
+   "status": "bevestigd",
+   "note": "Verslag in de NVC van 12-5-1925 (scheidsrechter Tromp). De NVC noemt het VVV's 'laatste kans'; zie STATUS B over het soort duel.",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 12-05-1925 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 10-05-1925.",
+   "ht": "1-2",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "volgens de NVC gedeeltelijk met de handen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "notitie": "corner; Van de Perre liet de bal door"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ],
+     "p": "Massy",
+     "notitie": "direct na de aftrap"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      5
+     ],
+     "p": "Lommen",
+     "notitie": "voorzet van Lommen; drie doelpunten in drie minuten"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      6
+     ],
+     "notitie": "volgens de NVC buitenspel"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      7
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "Van de Perre",
+    "J. Tilmans",
+    "S. Heger",
+    "Delsing",
+    "C. Schlüter",
+    "H. van de Ven",
+    "Spreeuwenberg"
+   ],
+   "invallers": [
+    {
+     "naam": "Holla",
+     "voor": "A. Heger",
+     "m": "46"
+    },
+    {
+     "naam": "K. Brüll",
+     "voor": "Spreeuwenberg",
+     "m": "46"
+    }
+   ],
+   "spelers_notitie": "Onvolledig: genoemd in het verslag. Bij rust vielen doelman Heger (A. Heger) en Spreuwenberg uit; Holla (doel) en Brull vielen in, Schlüther ging linksbuiten spelen. 'De half Heger' als S. Heger; 'iMsing' (vrije trap) als Delsing. Paes ontbrak (er speelde een invaller-rechtshalf)."
+  },
+  {
+   "seizoen": "1924-1925",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P",
+   "h": 1,
+   "o": "Alliance",
+   "d": "1925-06-07",
+   "gf": 3,
+   "ga": 0,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-06-08",
+     "rubriek": "V.V V.—ALLIANCE 3—0",
+     "delpher": "MMGAVL01:000010986:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010986:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-06-09",
+     "rubriek": "V. V. V—Allance 3—0.",
+     "delpher": "ddd:010347524:mpeg21:a0145",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347524:mpeg21:a0145",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1925-06-09",
+     "rubriek": "V.V.V.—Alliance 3—0.",
+     "delpher": "ddd:010932786:mpeg21:a0065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010932786:mpeg21:a0065",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "A. Heger",
+    "H. van de Ven",
+    "Klarenbeek",
+    "Spreeuwenberg",
+    "Delsing"
+   ],
+   "spelers_notitie": "Onvolledig: VVV begon met negen man; Pannemans en Paes ontbraken. Ingevoerd wie de verslagen noemen: doelman Heger (A. Heger), Van de Ven (spil), Klarenbeek, Spreuwenberg (linksbinnen) en Delsing. Invaller Van Gasselt (zonder voorletter) en de vervanger van Paes (OCR 'Van Kecken') staan onder genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (invaller, maakte 2-0)",
+     "'Van Kecken' (verving Paes; naam uit slecht leesbare OCR)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "40",
+     "notitie": "Van Gasselt (zonder voorletter), uit een corner; LD: kort voor de pauze, kopbal"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Delsing",
+     "m": "75",
+     "notitie": "LD: een kwartier voor het einde"
+    }
+   ],
+   "note": "Laatste duel van de promotiecompetitie, van geen belang meer voor de eindstand; weinig publiek door de hitte. De maker van de 1-0 verschilt: Limburger Koerier Spreuwenberg (na een kwartier), Nieuwe Venlosche Courant Delsing (uit een voorzet van rechts); daarom niet ingevuld. Eindstand (NVC): Roermond 6-10 (21-6), Alliance 6-6 (8-11), VVV 6-5 (7-11), Middelburg 6-3 (6-14).",
+   "datum_notitie": "Programma van 7 juni in het Limburgsch Dagblad van 6-6-1925; verslag in de NVC van maandag 8-6-1925."
   },
   {
    "seizoen": "1925-1926",
@@ -54490,12 +55506,81 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-03-08",
+     "rubriek": "V. V. V.—ZALTBOMMEL 5—0.",
+     "delpher": "MMGAVL01:000009364:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009364:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 09-03-1926 (pagina 6, dinsdag); de wedstrijd is gespeeld op zondag 07-03-1926."
+   "status": "bevestigd",
+   "note": "Verslag in de NVC van 8-3-1926.",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 09-03-1926 (pagina 6, dinsdag); de wedstrijd is gespeeld op zondag 07-03-1926.",
+   "ht": "3-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "H. Pannemans",
+     "notitie": "al heel gauw na de aftrap"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Spreeuwenberg",
+     "notitie": "kopbal uit een corner van Schlüter"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "De Lauwere",
+     "m": "80",
+     "notitie": "tien minuten voor het einde"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Mansvelders",
+     "m": "89",
+     "notitie": "een minuut voor het einde"
+    }
+   ],
+   "spelers": [
+    "H. Pannemans",
+    "H. van de Ven",
+    "C. Schlüter",
+    "Spreeuwenberg",
+    "Mansvelders",
+    "De Lauwere"
+   ],
+   "spelers_notitie": "Onvolledig: genoemd in het verslag. Spreeuwenberg speelde 'voor het eerst sinds langen tijd weer mee'; Pannemans als spil, Mansvelders na rust middenvoor."
   },
   {
    "seizoen": "1925-1926",
@@ -54517,12 +55602,74 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-03-15",
+     "rubriek": "V.V.V.—G.U.D.O.K. 3—2.",
+     "delpher": "MMGAVL01:000009387:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009387:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 16-03-1926 (pagina 5, dinsdag); de wedstrijd is gespeeld op zondag 14-03-1926."
+   "status": "bevestigd",
+   "note": "Verslag in de NVC van 15-3-1926 ('Een prachtwedstrijd'; scheidsrechter Strauss).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 16-03-1926 (pagina 5, dinsdag); de wedstrijd is gespeeld op zondag 14-03-1926.",
+   "ht": "1-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "uit een misverstand in de VVV-verdediging"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "De Lauwere",
+     "notitie": "uit een voorzet van Spreeuwenberg"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "H. Pannemans",
+     "notitie": "hard laag schot"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "De Lauwere",
+     "notitie": "de doelman liet de bal vallen"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ]
+    }
+   ],
+   "spelers": [
+    "Spreeuwenberg",
+    "De Lauwere",
+    "H. Pannemans"
+   ],
+   "spelers_notitie": "Onvolledig: genoemd in het verslag. Spreeuwenberg raakte na de 3-2 geblesseerd en verliet het veld (geen wissel)."
   },
   {
    "seizoen": "1925-1926",

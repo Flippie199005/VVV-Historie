@@ -1368,6 +1368,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Ben Spreuwenberg, wedstrijden (29-12-2026, opdracht Spreeuwenberg):** alle artikelen zelf gelezen in Delpher; speeldatum uit de krant
+  of afgeleid (staat in `datum_notitie`). `amateur/wedstrijden.json`:
+  - Nieuw, officieel: VVV–Eindhoven 2 4-0 (28-9-1924, NVC), VVV–Roodborstjes 4-0 (23-11-1924, NVC), VVV–RFC Roermond 1-1 (19-4-1925,
+    promotie, Limburger Koerier, volledige opstelling), VVV–Alliance 3-0 (7-6-1925, promotie; NVC, Limburger Koerier, Limburgsch Dagblad).
+  - Nieuw, vriendschappelijk/toernooi (`V`): Zilveren Bal 1924, VVV–Eicken (Mönchengladbach) 1-0 (6-4-1924) en de finale VVV–NOAD 3-2
+    (22-6-1924, `soort: toernooi`); VVV–Eindhoven 2-1 (11-5-1924, datum afgeleid), Eindhoven–VVV 2-4 (17-8-1924), VVV–Preussen Düsseldorf
+    2-0 (15-3-1925).
+  - Aangevuld (scoreverloop, ruststand, opstelling, bron): TAC 29-10-1922, VOS 19-10-1924, Roodborstjes 22-2-1925, RFC 10-5-1925,
+    Zaltbommel 7-3-1926, Gudok 14-3-1926; opstellingen DOSKO 2-10-1921 (verslag), 't Tweede 24-9-1922 (aangekondigd) en RFC 29-4-1923
+    (Limburger Koerier 1-5-1923).
+  - **Ben nu:** 14 officiële duels (was 2), 9 doelpunten; debuut DOSKO–VVV 2-10-1921 (17 jaar), laatste Gudok 14-3-1926. Plus 6 V-duels.
+  - Nieuwe ID's (namen zoals in de krant): Peetjens (ook Peetjes), Meijer (ook Meyer), Rietman, Schampers, Staal, Stoot, Martens
+    ('Mártens'), J. van Vlodrop.
+  - **Heger:** doelman Heger is alleen A. Heger geworden waar het verslag hem als doelman naast de half S. Heger zet of "(doel)" schrijft;
+    "Heger" in de voorhoede (1922-23, op de kampioensplaat alleen S. Heger: als S. Heger; 22-2-1925: onder genoemd). "Van Gasselt" zonder
+    voorletter staat steeds onder genoemd; "L. v. Gasselt" (17-8-1924) is L. van Gasselt.
+  - **Niet ingevuld, voor Dave:** de maker van de 1-0 tegen Alliance (7-6-1925): Limburger Koerier zegt Spreuwenberg, NVC zegt Delsing.
+    Advies: NVC volgen (Venlose krant, beschrijft de goal het meest precies), of open laten.
+  - **Voor Dave: RFC–VVV 7-1 (10-5-1925) is een promotieduel.** Advies: `c` van V naar P. Bewijs: de NVC noemt het VVV's laatste kans;
+    de eindstand van de promotiecompetitie (NVC 8-6-1925) geeft VVV 6 duels, 1-3-2, 7-11. Met 1-1, 1-1, 1-1, 1-7 en 3-0 ontbreekt dan
+    alleen een nederlaag 0-1 tegen Alliance (uit; datum nog niet gevonden).
+  - Niet ingevoerd: TAC-toernooi augustus 1923 (finale VVV–TAC 2-1 na verlenging, gelijkmaker Spreeuwenberg; speeldatum onzeker) en de
+    duels van VVV 2 (1920-21).
+  - A. Schmitz en J. Deltrap staan in de opstellingen van 1921-1924 nu onder `genoemd`, zie *Klaar voor andere chat* (C/D).
 - **Ben Spreuwenberg, persoonsgegevens (29-12-2026, besluit Dave):** `spreeuwenberg` heet nu Ben Spreuwenberg (officiële spelling; de
   kranten en de kampioensplaat schrijven Spreeuwenberg; het id blijft). Volledige naam Bernard Johan Maria Simon Spreuwenberg,
   * 8-2-1904 Venlo (geboorteakte), † 6-6-1989 Venlo (bidprentje Gemeentearchief Venlo), beide zelf gelezen via Open Archieven;
@@ -2660,6 +2684,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C/D – tests met spelers zonder duel (29-12-2026):** `test_stats.py:166` (C) eist dat A. Schmitz en J. Deltrap `zonder_duel` blijven, en
+  `test_claude.js` (D) neemt de eerste twee `zonder_duel`-spelers. Volgens de kranten speelden ze wel: Schmitz en Deltrap in de aangekondigde
+  opstelling van 24-9-1922 en in de opstelling van RFC–VVV 29-4-1923 (Limburger Koerier 1-5-1923), Deltrap ook op 2-10-1921 en 22-6-1924.
+  B heeft ze daarom voorlopig onder `genoemd` gezet. Graag de tests laten kiezen uit `zonder_duel` zonder vaste namen; dan zet B ze in de
+  opstellingen.
 - **C/D – andere schrijfwijzen in de zoekfunctie (29-12-2026, besluit Dave):** Ben Spreuwenberg (`spreeuwenberg`) moet ook op
   "Spreeuwenberg" te vinden zijn, Beb Bakhuijs ook op "Bakhuys". De zoekfunctie (`pZoeken`) kijkt alleen naar `n` en `bijn`. Voorstel:
   een veld voor andere schrijfwijzen in `personen_extra.json` (bijvoorbeeld `ook`: ["Spreeuwenberg"]) dat C doorgeeft en D meezoekt;
