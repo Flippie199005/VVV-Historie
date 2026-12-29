@@ -1367,8 +1367,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     (ook het duel van 1943), het Limburgsch Dagblad van 4-4-1950 "Karel Backus". Sjeng Backus (1916) komt in deze duels niet voor.
   - Voorletter uit een bron bij VVV: Rouleaux → C. Rouleaux (eerste elftal 1942-1944), Alberts → H. Alberts (overschrijving
     VVV–ESV 1936, H.H.J.), Heidens → H. Heidens (overschrijving Hamborn–VVV 1928).
-  - **Voorstellen (niet ingevoerd):** `huys` → P. Huys (P. J. Huijs vroeg in december 1935 overschrijving van Tegelen naar VVV;
-    "Pr. Huijs" bij de VVV-reserves in 1942), maar in 1943 staat er één keer "T. Huys". `everaerts`: P. Everaerts speelde in
+  - `huys` → **P. Huys** (besluit Dave 29-12-2026): P. J. Huijs vroeg in december 1935 overschrijving van Tegelen naar VVV
+    (Limburger Koerier 2-12-1935); "Pr. Huijs" bij de VVV-reserves (NVC 13-11-1942). In 1943 staat één keer "T. Huys".
+  - **Voorstel (niet ingevoerd):** `everaerts`: P. Everaerts speelde in
     1936 bij SVB en VVV-bronnen geven geen voorletter.
   - Heger: de S. Heger van 1938-39 (WSC 22-1-1939) is volgens de NVC "de oude Heger", dus Simon. "J. Heger" bij BVV 17-11-1946 is een
     back en de krant geeft geen voornaam; Jan of Sef blijft open.

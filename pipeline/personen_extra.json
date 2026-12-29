@@ -1653,6 +1653,27 @@
     }
    ],
    "notitie": "Zoon van Jacob Mathijs van Gasselt en Johanna Antonetta Hubertina Charles; geen broer van Chrit en Henri. Koppeling aan de speler: de krant noemt de back Leo en Lei, en in de rouwadvertentie van zijn moeder heet hij Leo. Vrijwel zeker; geen bron noemt speler en geboortedatum samen."
+  },
+  "huys": {
+   "naam": "P. Huys",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier 2-12-1935",
+     "datum": "1935-12-02",
+     "delpher": "ddd:010362132:mpeg21:a0111",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362132:mpeg21:a0111",
+     "notitie": "gescande tekst (OCR) gelezen; overschrijving aangevraagd 'P. J. Huijs, van Tegelen naar V.V.V.'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 13-11-1942",
+     "datum": "1942-11-13",
+     "delpher": "ddd:010309726:mpeg21:a0078",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309726:mpeg21:a0078",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling VVV-reserves met 'Pr. Huijs'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Weergavenaam P. Huys: besluit Dave 29-12-2026. In 1943 staat één keer 'T. Huys' (NOAD–VVV 22-8-1943). Bij Tegelen speelden ook een H. en een P. Huys. Voornaam nog onbekend."
   }
  }
 }
