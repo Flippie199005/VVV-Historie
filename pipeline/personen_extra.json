@@ -1390,6 +1390,45 @@
     }
    ],
    "notitie": "In Delpher-verslagen 1948-1951 meestal 'Leon Deckers' (o.a. Dagblad voor Noord-Limburg 2-11-1948, 3-4-1950, 15-6-1950, 4-9-1950, 9-9-1950, 14-9-1950 en 8-12-1951); 'Leen Deckers' één keer (aankondiging 4-9-1948). Doopnaam onbekend."
+  },
+  "a-heger": {
+   "naam": "Andreas Heger",
+   "fn": "Andreas Lambertus Heger",
+   "b": "1902-01-14",
+   "gp": "Venlo",
+   "dd": "1978-11-22",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1902 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:a1389aa5-0e0d-e23c-a84d-679950cf4544"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje 'Drees Heger' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:e1c24585-620f-4515-3080-78a1bc0aa7ad"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 8-7-1933",
+     "datum": "1933-07-08",
+     "delpher": "MMGAVL01:000014481:mpeg21:a0077",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014481:mpeg21:a0077",
+     "notitie": "gescande tekst (OCR) gelezen; familiebericht dat Andries, Simon, Jean en Jos. Heger als broers noemt"
+    }
+   ],
+   "een_bron": true,
+   "bijnamen": [
+    {
+     "naam": "Drees",
+     "bronnen": [
+      {
+       "naam": "Gemeentearchief Venlo, bidprentje 'Drees Heger' (Open Archieven)",
+       "url": "https://www.openarchieven.nl/gav:e1c24585-620f-4515-3080-78a1bc0aa7ad"
+      }
+     ]
+    }
+   ],
+   "notitie": "Doelman in 1926-27, in de opstellingen 'A. Heger'. Broer van Simon, Jan en Sef Heger, die ook voor VVV speelden (familiebericht NVC 8-7-1933). Het bidprentje staat op naam 'Drees Heger', met dezelfde geboortedatum als de akte. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen (besluit Dave 29-12-2026)."
   }
  }
 }

@@ -1343,6 +1343,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Andreas (Drees) Heger (29-12-2026, besluit Dave "ja voer drees in"): `a-heger` heet nu Andreas Heger, fn Andreas Lambertus Heger,
+  14-1-1902 – 22-11-1978 Venlo (akte en bidprentje op Open Archieven gecontroleerd), positie K, bijnaam "Drees" (bidprentje).
+  Bronnen: geboorteakte, bidprentje, familiebericht NVC 8-7-1933. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen.
 - Namenronde 1 (29-12-2026, opdracht Dave "spelers met alleen een letter"):
   - Voorletter uit VVV-opstellingen in Delpher als weergavenaam (`personen_extra`, één bron per krant): Weber → M. Weber, Tax → H. Tax,
     Jans → M. Jans, Simons → M. Simons, Grosveld → J. Grosveld, Tusveld → W. Tusveld, Kueter → S. Kueter, Pleunis → P. Pleunis,
@@ -1425,8 +1428,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - In de verslagen van 1940-43 staan doelpunten van Holthuysen die bij ons nog geen maker hebben, bijv. 6-10-1940, 13-10-1940 en
       2-3-1941. Die zijn niet ingevoerd.
   - Uit de onderzoekslijst zijn geen andere spelers uit de volledige opstellingen overgenomen.
-- Herstel Hegers (29-12-2026, op verzoek): `a-heger` staat weer uit `personen_extra.json`: een record zonder bron laat de bouw niet toe. De kandidaat Drees Heger
-  (14-1-1902 – 22-11-1978) staat dus alleen hier in STATUS en niet op de site. Krantenbronnen bij Heger, Holthuysen en Van der Horst hebben nu de datum in de naam, zodat de site geen
+- Herstel Hegers (29-12-2026, op verzoek): `a-heger` staat weer uit `personen_extra.json`: een record zonder bron laat de bouw niet toe. Krantenbronnen bij Heger, Holthuysen en Van der Horst hebben nu de datum in de naam, zodat de site geen
   dubbele "Nieuwe Venlosche Courant" meer toont.
 - Hegers (29-12-2026, opdracht Dave). Akten en bidprentjes op Open Archieven gecontroleerd; de data kloppen. Elke notitie zegt
   "Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen." Weergavenamen en duels zijn niet gewijzigd, en er is niemand samengevoegd.
@@ -1435,7 +1437,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - `jan-heger` = Johannes Bernardus Hubertus Heger (5-10-1909 – 1-10-1991 Venlo).
   - `sef-heger` = Joseph Hubertus Heger (18-10-1919 Venlo – 6-4-1986 Sevenum). Het fotobijschrift "Sef Heger" staat in Mooi Limburg van
     6-4-1940. De notitie noemt de neef als andere kandidaat.
-  - `a-heger`: alleen een notitie met de kandidaat Drees. "Drees Heger" en "Dries Heger" geven in Delpher niets.
   - Een familiebericht in de NVC van 8-7-1933 noemt Andries, Simon, Jean en Jos. Heger als broers. Het staat als bron vermeld; namen van
     ouders staan nergens in de repo.
   - Open, voor Dave: S. Heger speelt in onze data nog tot 1939, maar Mondje nam in 1937 afscheid. De S. Heger van 1938-39 kan Sef
