@@ -565,14 +565,21 @@
    "notitie": "Naam zoals op de kampioensplaat 1922-23: gedrukt 'J. Mansvelder' en zo door hemzelf gesigneerd; de kranten schrijven meestal Mansvelders."
   },
   "spreeuwenberg": {
-   "naam": "B. Spreeuwenberg",
+   "naam": "Ben Spreeuwenberg",
    "bronnen": [
     {
      "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    },
+    {
+     "naam": "Tilburgsche Courant 12-10-1925",
+     "datum": "1925-10-12",
+     "delpher": "ddd:010192497:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192497:mpeg21:a0027",
+     "notitie": "verslag Longa–VVV: 'Joe van Gasselt in plaats van Ben Spreeuwenberg' op de linksbuitenplaats"
     }
    ],
    "een_bron": true,
-   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt 'B. Spreeuwenberg')."
+   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt 'B. Spreeuwenberg'). Voornaam Ben uit de Tilburgsche Courant van 12-10-1925 (vaste linksbuiten van VVV, die dag vervangen); past bij de voorletter B."
   },
   "delsing": {
    "naam": "M. Delsing",

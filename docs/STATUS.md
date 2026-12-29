@@ -1355,6 +1355,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **1925-26 aangevuld (29-12-2026, knipsel Dave):** Longa–VVV 4-3 (11-10-1925, uit), bronnen Tilburgsche Courant 12-10-1925 (het
+  knipsel), Nieuwe Tilburgsche Courant 12-10 en Nieuwe Venlosche Courant 13-10-1925, alle drie gelezen; ruststand 3-1. Onvolledige
+  opstelling (9): A. Heger (doelman, "Heger"), Van de Perre, Karel Paes, K. Brüll, H. Pannemans, H. van de Ven, C. Schlüter, Klarenbeek
+  en Joe van Gasselt (nieuw ID). Ook Gudok–VVV 0-0 (9-5-1926, uit; Tilburgsche Courant en NTC 10-5-1926), doelman Delsing onder `genoemd`.
+  `spreeuwenberg` heet nu Ben Spreeuwenberg (Tilburgsche Courant 12-10-1925).
+  - **Voor Dave:** de drie verslagen geven elk andere VVV-doelpuntenmakers (1-1 Schlüter/Klarenbeek, 4-2 Schlüter/Van de Ven, 4-3
+    Klarenbeek/Pannemans/onbekend); ingevoerd zonder maker, de varianten staan per doelpunt in de notitie. Welke krant volgen?
+  - **Voor Dave:** Joe van Gasselt is een nieuw ID (`joe-van-gasselt`). Mogelijk dezelfde als M. ("Jeu") van Gasselt (1918) of als
+    J van Gasselt (bestuur 1962-63); niet gekoppeld.
+  - Nog ontbrekende competitieduels 1925-26 (in de kranten gezien maar niet ingevoerd, of niet gevonden): Helmond thuis (18-10-1925
+    aangekondigd), Longa thuis, VOS thuis, TSV thuis en uit, Zaltbommel uit. Bij ons nu 10 competitieduels.
 - **Waarschijnlijke levensdata (29-12-2026, opgave Dave):** alle akten en bidprentjes zelf gelezen via Open Archieven; data en plaatsen
   gelijk aan de opgave. `personen_extra.json` + `persoonsbronnen.json`, `een_bron`, vaste notitie (koppeling niet rechtstreeks bewezen):
   Idink, Kueter (Simon; site blijft S. Kueter), Jo van Elswijck, Veroliemeulen, H. Paes, K. Brüll (overleden Sittard), Rouleaux
