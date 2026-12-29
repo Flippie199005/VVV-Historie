@@ -1674,6 +1674,29 @@
    ],
    "een_bron": true,
    "notitie": "Weergavenaam P. Huys: besluit Dave 29-12-2026. In 1943 staat één keer 'T. Huys' (NOAD–VVV 22-8-1943). Bij Tegelen speelden ook een H. en een P. Huys. Voornaam nog onbekend."
+  },
+  "beb-bakhuys": {
+   "naam": "Beb Bakhuijs",
+   "fn": "Elisa Hendrik Bakhuijs",
+   "b": "1909-04-16",
+   "gp": "Pekalongan (Nederlands-Indië)",
+   "dd": "1982-07-07",
+   "dp": "Den Haag",
+   "l": "Nederland",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – Beb Bakhuijs",
+     "url": "https://nl.wikipedia.org/wiki/Beb_Bakhuijs"
+    },
+    {
+     "naam": "De Locomotief 1909-04-21, familiebericht",
+     "datum": "1909-04-21",
+     "delpher": "MMKB23:001648134:mpeg21:p00003",
+     "url": "https://resolver.kb.nl/resolve?urn=MMKB23:001648134:mpeg21:p00003",
+     "notitie": "geboorte van een zoon Bakhuys, Pekalongan 16 april 1909 (gescande tekst gelezen); bevestigt datum en plaats, noemt geen voornaam"
+    }
+   ],
+   "notitie": "Aanvaller; 23 interlands met 28 doelpunten (1928-1937, Wikipedia). Kwam in 1937 van HBS naar VVV en werd door de KNVB geschorst wegens schending van de amateurbepalingen (een sigarenzaak die de club hem ter beschikking stelde); daarna profvoetballer bij FC Metz. Bij VVV alleen drie oefenduels in 1937. Overlijdensdatum en -plaats alleen volgens Wikipedia. In de opstellingen staat hij als Bakhuys."
   }
  }
 }

@@ -1343,6 +1343,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Beb Bakhuijs (`beb-bakhuys`, opdracht Dave 29-12-2026): weergavenaam "Beb Bakhuijs", Elisa Hendrik Bakhuijs, 16-4-1909 Pekalongan –
+  7-7-1982 Den Haag, aanvaller. Bronnen: Wikipedia en het geboortebericht in De Locomotief 21-4-1909 (nagelezen: zoon Bakhuys,
+  Pekalongan 16 april 1909). Overlijden alleen volgens Wikipedia. Opstellingen ("Bakhuys") blijven aan hetzelfde id hangen.
+  - **Klaar voor andere chat (C/D):** zoeken op "Bakhuys" vindt hem niet meer: het zoeken kijkt alleen naar `n` en `bijn`, en
+    `NRM` maakt van ij geen y. Voorstel: ij en y gelijk behandelen bij het zoeken, of een veld voor andere schrijfwijzen. Geen
+    bijnaam gebruikt (opdracht).
 - Seizoen 1934-1935 aangevuld (opdracht Dave 29-12-2026): opstellingen bij RFC thuis 7-10, VOS uit 14-10, Picus uit 11-11,
   Helmond uit 25-11 (nieuwe bron De Zuid-Willemsvaart 26-11-1934), Picus thuis 9-12-1934 en Helmond thuis 24-3-1935, plus het
   oefenduel VVV–Theole 3-1 (26-8-1934). Nu hebben 10 van de 17 competitieduels een opstelling. Van der Horst viel op 7-10-1934 in
