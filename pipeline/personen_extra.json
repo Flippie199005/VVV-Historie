@@ -369,6 +369,9 @@
    "notitie": "Bidprentje Gemeentearchief Venlo (VAN RHEE_19891116_126667.pdf): PIERRE VAN RHEE, geboren 1923-11-10 te Tegelen, overleden 1989-11-16 te Venlo. Gevonden op achternaam en geboortedatum; overlijdensdatum alleen uit het bidprentje."
   },
   "grothausen": {
+   "schrijfwijzen": [
+    "J. Grothausen"
+   ],
    "naam": "Jo Grothauzen",
    "b": "1919-03-27",
    "gp": "Venlo",
@@ -382,7 +385,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Gekoppeld op besluit Dave (16-12-2026): de krant schrijft 'Grothausen' / 'J. Grothausen' (1940-41); het bidprentje (Gemeentearchief Venlo, Grothauzen_19960320_110409.pdf) van Jo Grothauzen, geboren 27-03-1919 te Venlo en overleden 20-03-1996 te Venlo, zegt dat hij 'vroeger actief gevoetbald bij V.V.V.' had en voorzitter was van Ald V.V.V. Op de site als Jo Grothauzen, de spelling van het prentje."
+   "notitie": "Gekoppeld op besluit Dave (16-12-2026): de krant schrijft 'Grothausen' / 'J. Grothausen' (1940-41); het bidprentje (Gemeentearchief Venlo) van Jo Grothauzen, geboren 27-03-1919 te Venlo en overleden 20-03-1996 te Venlo, zegt dat hij 'vroeger actief gevoetbald bij V.V.V.' had en voorzitter was van Ald V.V.V. Op de site als Jo Grothauzen, de spelling van het prentje."
   },
   "luizinho": {
    "naam": "Luizinho",
@@ -535,6 +538,9 @@
    "notitie": "Voorletter uit het bijschrift van de teamfoto 1943-44 (beeld b0546, Gemeentearchief Venlo: 'P. van Ooyen') en de opstelling van NOAD–VVV 22-8-1943 ('P. van Oyen'); de kranten spellen ook Van Oijen/Van Ooijen. Voornaam onbekend."
   },
   "ramaekers": {
+   "schrijfwijzen": [
+    "Ramaekers"
+   ],
    "naam": "P. Ramakers",
    "bronnen": [
     {
@@ -555,6 +561,9 @@
    "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt en gesigneerd 'W. Klarenbeek')."
   },
   "mansvelders": {
+   "schrijfwijzen": [
+    "Mansvelders"
+   ],
    "naam": "J. Mansvelder",
    "bronnen": [
     {
@@ -832,6 +841,9 @@
    "notitie": "Voornaam Leo uit de selectielijst op Wikipedia (VVV in het seizoen 1952/53); de enige Jacobs bij VVV in dat seizoen."
   },
   "lamberights": {
+   "schrijfwijzen": [
+    "J. Lamberights"
+   ],
    "naam": "J. Lamberichts",
    "bronnen": [
     {
@@ -1338,6 +1350,10 @@
    "notitie": "In de opstellingen van 1936-1937 'M. Simons'; voornaam nog onbekend."
   },
   "grosveld": {
+   "schrijfwijzen": [
+    "Grosfeld",
+    "Grosfeldt"
+   ],
    "naam": "J. Grosveld",
    "bronnen": [
     {

@@ -8565,18 +8565,18 @@
     "A. Heger",
     "Staal",
     "Stoot",
+    "J. Deltrap",
     "Spreeuwenberg",
     "Peetjens",
     "Ramaekers",
     "Klarenbeek"
    ],
-   "spelers_notitie": "Opstelling volgens het verslag: Heger (doel); Staal en Delsing (achter); Stoot, Lamberts en Deltrap (midden); Spreeuwenberg, Peetjes, Ramakers, Klarenbeek en Van Gasselt (voor). Doelman Heger als A. Heger. Delsing, Lamberts en Van Gasselt (zonder voorletter) staan onder genoemd: niet eenduidig aan één speler te koppelen. Deltrap voorlopig ook (zie STATUS B).",
+   "spelers_notitie": "Opstelling volgens het verslag: Heger (doel); Staal en Delsing (achter); Stoot, Lamberts en Deltrap (midden); Spreeuwenberg, Peetjes, Ramakers, Klarenbeek en Van Gasselt (voor). Doelman Heger als A. Heger, Deltrap als J. Deltrap. Delsing, Lamberts en Van Gasselt (zonder voorletter) staan onder genoemd: niet eenduidig aan één speler te koppelen.",
    "genoemd": {
     "VVV": [
      "Delsing (achter)",
      "Lamberts (midden)",
-     "Van Gasselt (voor)",
-     "Deltrap (midden)"
+     "Van Gasselt (voor)"
     ]
    }
   },
@@ -8961,6 +8961,8 @@
    "spelers": [
     "J. Delsing",
     "J. Tilmans",
+    "A. Schmitz",
+    "J. Deltrap",
     "Ramaekers",
     "Martens",
     "Klarenbeek",
@@ -8969,13 +8971,7 @@
     "S. Heger",
     "Spreeuwenberg"
    ],
-   "spelers_notitie": "Aangekondigde opstelling (NVC 23-9-1922): Delsing; Tilmann, Schmitz; Deltrap, Ramakers, Mártens; Klarenbeek, Paes, Delsing, Heger, Spreeuwenberg. Het verslag noemt de spelers niet; zij gelden voorlopig als spelers van dit duel. Koppelingen volgens de kampioensplaat 1922-23: doelman J. Delsing, voorhoede M. Delsing, K. Paes en Heger als S. Heger (de enige Heger op de plaat); Mártens is een nieuw ID (Martens). Schmitz en Deltrap staan voorlopig onder genoemd en niet in de opstelling: de tests van C en D gaan ervan uit dat A. Schmitz en J. Deltrap geen duel hebben (zie STATUS B).",
-   "genoemd": {
-    "VVV": [
-     "Schmitz (back; A. Schmitz van de kampioensplaat 1922-23)",
-     "Deltrap (half; J. Deltrap van de kampioensplaat 1922-23)"
-    ]
-   }
+   "spelers_notitie": "Aangekondigde opstelling (NVC 23-9-1922): Delsing; Tilmann, Schmitz; Deltrap, Ramakers, Mártens; Klarenbeek, Paes, Delsing, Heger, Spreeuwenberg. Het verslag noemt de spelers niet; zij gelden voorlopig als spelers van dit duel. Koppelingen volgens de kampioensplaat 1922-23: doelman J. Delsing, back Schmitz als A. Schmitz, half Deltrap als J. Deltrap, voorhoede M. Delsing, K. Paes en Heger als S. Heger (de enige Heger op de plaat); Mártens is een nieuw ID (Martens)."
   },
   {
    "seizoen": "1922-1923",
@@ -9971,6 +9967,8 @@
    "spelers": [
     "J. Delsing",
     "J. Tilmans",
+    "A. Schmitz",
+    "J. Deltrap",
     "Ramaekers",
     "S. Heger",
     "Karel Paes",
@@ -10010,13 +10008,7 @@
    ],
    "note": "Eerste duel van VVV in de promotiecompetitie van de drie kampioenen van de 2e klasse Zuid (Alliance, VVV en Roermondia (R.F.C., kampioen 2e klasse Zuid C)) om een plaats in de 1e klasse. Massy profiteerde van een uitlopende doelman, Lommen maakte 2-0; na rust redde Mansvelders de eer. Minuten deels geschat.",
    "status": "bevestigd",
-   "spelers_notitie": "Opstelling volgens de Limburger Koerier van 1-5-1923: Delsing (d.); Tilmans, Schmits; Deltrop, Ramakers, Heger; Paes, Klarenbeek, Mansvelder, M. Delsing, Spreuwenberg. Doelman Delsing als J. Delsing, half Heger als S. Heger, Paes als Karel Paes (koppelingen volgens de kampioensplaat 1922-23). Schmitz en Deltrap staan voorlopig onder genoemd en niet in de opstelling: de tests van C en D gaan ervan uit dat A. Schmitz en J. Deltrap geen duel hebben (zie STATUS B).",
-   "genoemd": {
-    "VVV": [
-     "Schmitz (back; A. Schmitz van de kampioensplaat 1922-23)",
-     "Deltrap (half; J. Deltrap van de kampioensplaat 1922-23)"
-    ]
-   }
+   "spelers_notitie": "Opstelling volgens de Limburger Koerier van 1-5-1923: Delsing (d.); Tilmans, Schmits; Deltrop, Ramakers, Heger; Paes, Klarenbeek, Mansvelder, M. Delsing, Spreuwenberg. Doelman Delsing als J. Delsing, Schmits als A. Schmitz, Deltrop als J. Deltrap, half Heger als S. Heger, Paes als Karel Paes (koppelingen volgens de kampioensplaat 1922-23)."
   },
   {
    "seizoen": "1922-1923",
@@ -54484,6 +54476,7 @@
     "A. Heger",
     "J. Tilmans",
     "Van de Perre",
+    "J. Deltrap",
     "J. van Vlodrop",
     "S. Heger",
     "Karel Paes",
@@ -54492,7 +54485,7 @@
     "Peetjens",
     "Spreeuwenberg"
    ],
-   "spelers_notitie": "Opstelling volgens het verslag: A. Heger; Tilmans, v. d. Perre; J. Deltrap, J. v. Vlodrop, S. Heger; Paes, Pannemans, Mansvelder, Peetjes, Spreeuwenberg (Paes als Karel Paes). J. Deltrap staat voorlopig onder genoemd (zie STATUS B).",
+   "spelers_notitie": "Opstelling volgens het verslag: A. Heger; Tilmans, v. d. Perre; J. Deltrap, J. v. Vlodrop, S. Heger; Paes, Pannemans, Mansvelder, Peetjes, Spreeuwenberg (Paes als Karel Paes).",
    "ev": [
     {
      "v": 1,
@@ -54536,12 +54529,7 @@
     }
    ],
    "note": "Finale om de Zilveren Bal; VVV won. NOAD miste een strafschop (Schellekens tegen de paal). De OCR van de tussenstanden is slordig: na 1-0 meldt de krant '(3-0)' en dan '(2-1)'; de volgorde 1-0, 2-0, 2-1, 3-1, 3-2 past bij de eindstand.",
-   "datum_notitie": "Datum afgeleid: verslag in de NVC van maandag 23-6-1924; vermoedelijk zondag 22-6-1924.",
-   "genoemd": {
-    "VVV": [
-     "J. Deltrap (half)"
-    ]
-   }
+   "datum_notitie": "Datum afgeleid: verslag in de NVC van maandag 23-6-1924; vermoedelijk zondag 22-6-1924."
   },
   {
    "seizoen": "1924-1925",
