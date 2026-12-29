@@ -1370,11 +1370,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **RFC Roermond–VVV 7-1 (10-5-1925) is promotieduel (besluit Dave 29-12-2026):** `c` V → P, competitie "Promotiecompetitie 1e klasse
+  Zuid", plaats Roermond, notitie met de eindstand van de NVC van 8-6-1925 (zes duels, 1-3-2, 7-11). Invallers bij rust zoals in het
+  verslag: Holla voor doelman A. Heger, K. Brüll voor Ben Spreuwenberg. Wedstrijd-ID ongewijzigd; de competitiestand 1924-25 verandert
+  niet (alleen het amateurtotaal van het seizoen: 11 duels, 1 nederlaag erbij, oefenduels 5 → 4).
+  - Nieuwe totalen (officiële amateurduels): Ben Spreuwenberg 15 (9 goals), A. Heger 23, H. van de Ven 23 (14 goals), Delsing 26,
+    S. Heger 44, Van de Perre 24, J. Tilmans 17, C. Schlüter 8, Holla 21 (1 als invaller), K. Brüll 4 (1 als invaller).
+  - **Nog open:** Alliance–VVV 0-1 (uit, promotiecompetitie 1925, datum onbekend; volgt uit de eindstand) en de maker van de 1-0 bij
+    VVV–Alliance 3-0 (7-6-1925): Limburger Koerier Spreuwenberg, NVC Delsing.
 - **Afronding Spreeuwenberg (29-12-2026):** A. Schmitz en J. Deltrap staan nu in de opstellingen waar de kranten ze noemen (Schmitz:
   24-9-1922 en 29-4-1923; Deltrap ook 2-10-1921 en 22-6-1924): A. Schmitz 2 officiële duels, J. Deltrap 3 (plus de Zilveren Bal-finale
   1924). `schrijfwijzen` (alleen zoeken, vormen uit de notities): Grothausen ("J. Grothausen"), Ramaekers, Mansvelders, Lamberights
   ("J. Lamberights"), Grosveld ("Grosfeld", "Grosfeldt"). Bestandsnaam van het bidprentje uit de notitie van `grothausen` gehaald.
-  RFC–VVV 10-5-1925 blijft `V` tot Dave beslist.
+  RFC–VVV 10-5-1925: inmiddels promotieduel (zie boven).
   - **Test faalt (D):** `test_claude.js` "zonder duel: selectiekaart rene-pijnenburg"; de data klopt (`stats.json`: `zonder_duel` met bron
     in de selectie 1954-1955). Zie *Klaar voor andere chat* (D).
 - **Ben Spreuwenberg, wedstrijden (29-12-2026, opdracht Spreeuwenberg):** alle artikelen zelf gelezen in Delpher; speeldatum uit de krant
@@ -1395,9 +1403,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     voorletter staat steeds onder genoemd; "L. v. Gasselt" (17-8-1924) is L. van Gasselt.
   - **Niet ingevuld, voor Dave:** de maker van de 1-0 tegen Alliance (7-6-1925): Limburger Koerier zegt Spreuwenberg, NVC zegt Delsing.
     Advies: NVC volgen (Venlose krant, beschrijft de goal het meest precies), of open laten.
-  - **Voor Dave: RFC–VVV 7-1 (10-5-1925) is een promotieduel.** Advies: `c` van V naar P. Bewijs: de NVC noemt het VVV's laatste kans;
+  - ~~**Voor Dave: RFC–VVV 7-1 (10-5-1925) is een promotieduel.** Advies: `c` van V naar P. Bewijs: de NVC noemt het VVV's laatste kans;
     de eindstand van de promotiecompetitie (NVC 8-6-1925) geeft VVV 6 duels, 1-3-2, 7-11. Met 1-1, 1-1, 1-1, 1-7 en 3-0 ontbreekt dan
-    alleen een nederlaag 0-1 tegen Alliance (uit; datum nog niet gevonden).
+    alleen een nederlaag 0-1 tegen Alliance (uit; datum nog niet gevonden).~~ Besluit Dave 29-12-2026: promotieduel, `c` is nu P (zie boven).
   - Niet ingevoerd: TAC-toernooi augustus 1923 (finale VVV–TAC 2-1 na verlenging, gelijkmaker Spreeuwenberg; speeldatum onzeker) en de
     duels van VVV 2 (1920-21).
   - A. Schmitz en J. Deltrap staan in de opstellingen van 1921-1924 nu onder `genoemd`, zie *Klaar voor andere chat* (C/D).

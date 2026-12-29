@@ -55156,13 +55156,15 @@
   },
   {
    "seizoen": "1924-1925",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
-   "c": "V",
+   "c": "P",
    "h": 0,
    "o": "RFC Roermond",
    "d": "1925-05-10",
    "gf": 1,
    "ga": 7,
+   "plaats": "Roermond",
    "bronnen": [
     {
      "naam": "De Nieuwe Koerier",
@@ -55187,7 +55189,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Verslag in de NVC van 12-5-1925 (scheidsrechter Tromp). De NVC noemt het VVV's 'laatste kans'; zie STATUS B over het soort duel.",
+   "note": "Promotiecompetitie (besluit Dave 29-12-2026; eerder als vriendschappelijk ingevoerd). Past in de eindstand van de promotiecompetitie in de Nieuwe Venlosche Courant van 8-6-1925: VVV zes duels, 1 gewonnen, 3 gelijk, 2 verloren, doelsaldo 7-11. Verslag in de NVC van 12-5-1925 (scheidsrechter Tromp); de NVC noemt het VVV's 'laatste kans'. Bij rust vielen doelman Heger en Ben Spreuwenberg uit; Holla en Brull vielen in.",
    "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 12-05-1925 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 10-05-1925.",
    "ht": "1-2",
    "ev": [
