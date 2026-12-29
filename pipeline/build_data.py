@@ -1050,15 +1050,29 @@ if os.path.exists('personen_extra.json'):
     assert not _onb, f'personen_extra.json: onbekende persoons-ID {_onb}'
     for _k, _v in _PX.items():
         # minstens twee bronnen; een_bron: true = bewust op één (primaire) bron, bijv. een bidprentje (zie DATAMODEL)
-        assert len(_v.get('bronnen', [])) >= (1 if _v.get('een_bron') else 2), f'personen_extra.json: {_k} heeft te weinig bronnen'
+        _alleen_bijn = set(_v) <= {'bijnamen', 'notitie'}   # alleen bijnamen: die hebben elk hun eigen bron
+        assert _alleen_bijn or len(_v.get('bronnen', [])) >= (1 if _v.get('een_bron') else 2), f'personen_extra.json: {_k} heeft te weinig bronnen'
         for _f in ('fn', 'gp', 'dp', 'l'):
             if _v.get(_f) and not _byid[_k].get(_f): _byid[_k][_f] = _v[_f]
         if _v.get('b') and not _byid[_k].get('b'):     # geboortedatum alleen aanvullen, nooit overschrijven
             _byid[_k]['b'] = _v['b']
         if _v.get('dd') and not _byid[_k].get('dd'):   # overlijdensdatum alleen aanvullen, nooit overschrijven
             _byid[_k]['dd'] = _v['dd']; _byid[_k]['ds'] = _v.get('ds', _v['bronnen'][0]['naam'])
-        _byid[_k]['pbron'] = [b['naam'] for b in _v['bronnen']]
+        if _v.get('bronnen'): _byid[_k]['pbron'] = [b['naam'] for b in _v['bronnen']]
         if _v.get('een_bron'): _byid[_k]['pbron_een'] = 1
+        # bijnamen (besluit Dave 29-12-2026): elk met bron, niet de weergavenaam of de voornaam daarin, geen dubbele
+        if _v.get('bijnamen'):
+            _wn = _v.get('naam') or _byid[_k]['n']
+            _bn = []
+            for _bj in _v['bijnamen']:
+                _nm = (_bj.get('naam') or '').strip()
+                assert _nm and _bj.get('bronnen'), f'personen_extra.json: {_k} bijnaam zonder naam of bron'
+                assert _nm.lower() not in (_wn.lower(), _wn.split()[0].lower()), f'personen_extra.json: {_k} bijnaam {_nm!r} is de weergavenaam of de voornaam daarin'
+                assert _nm.lower() not in [x.lower() for x in _bn], f'personen_extra.json: {_k} bijnaam {_nm!r} dubbel'
+                _bn.append(_nm)
+                for _b in _bj['bronnen']:
+                    if _b['naam'] not in _byid[_k].setdefault('pbron', []): _byid[_k]['pbron'].append(_b['naam'])
+            _byid[_k]['bijn'] = _bn
     print('personen_extra:', len(_PX))
 with open(_REG, 'w', encoding='utf-8') as _f:
     _f.write('# id\tnaam  (alleen aanvullen, nooit een bestaande id wijzigen of hergebruiken)\n')

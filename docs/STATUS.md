@@ -2611,6 +2611,12 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
 
+**Af 29-12-2026 (bijnamen; besluit Dave 29-12-2026):** nieuw veld `bijn` uit `personen_extra.json` → `bijnamen` ([{naam, bronnen}]);
+validatie in `build_data.py` (bron verplicht, niet de weergavenaam of voornaam, geen dubbele) en in `check.py`; de bronnen lopen mee in
+`pbron` zonder dubbele namen. Ingevoerd: Mondje (Simon Heger; NVC 21-1-1935, Mooi Limburg 21-8-1937, NVC 8-11-1937), Juupke (Jos Theuws;
+bidprentje), Pierre (Piet Gubbels; DvNL 8-12-1951), Leon (Leen Deckers; DvNL 9-9-1950 en 8-12-1951). Niet: Rütt (zit al in de weergavenaam
+"Rütt van der Horst"), Thij/Tijke/Theo (Holthuysen: de notitie geeft geen bron per vorm). stats.json ongewijzigd.
+
 **Af 29-12-2026 (strafschoppen amateurduels; punten van B):** het amateurblok van `build_data.py` neemt `pen` ([VVV, tegenstander],
 zelfde formaat als profduels) nu over: VVV – Sparta 22-8-1948 [1, 2] en VVV – Heracles 17-8-1952 [0, 3]; wedstrijdpagina (nl/de/en) en
 seizoenslijst tonen de serie in thuis-uitvolgorde (test in `test_claude.js`). stats.json ongewijzigd. Zonder `pen`, maar met een serie in de
@@ -2968,6 +2974,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – bijnamen tonen (besluit Dave 29-12-2026):** nieuw veld `bijn` (lijst) bij `players[]` en `staff[]` (DATAMODEL). Op de
+  personenpagina bij Volledige naam: `fn` + spatie + de bijnamen tussen haakjes met aanhalingstekens, gescheiden door ", ", bijv.
+  `Jan Simon Heger ("Mondje")`; meerdere: `X ("A", "B")`. Zonder `fn`: de regel Volledige naam tonen als `("Pierre")` (of een eigen
+  label "Bijnaam"; keuze aan D). Label in de/en: "Vollständiger Name" / "Full name" (bestaand); aanhalingstekens in alle talen gelijk.
+  Zoeken: een persoon ook vinden op elk woord uit `bijn` (er is geen zoekindex in de pipeline; de site zoekt in `data.json`). Nu 4 personen:
+  `s-heger` Mondje, `jozef-theuws` Juupke, `piet-gubbels` Pierre, `leen-deckers` Leon.
 - ~~**D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
   (1) wedstrijdlijst: label "Zomertoernooi (Intertoto)" komt al via `soortTxt` (`soort`/`toernooi`), nakijken; (2) wedstrijdpagina: idem,
   plus notitie; (3) filter "Soort" (`app.js` r.~261, `ks=['C','B','P','E',…]`): `E` weg, het toernooi staat al bij de toernooien;

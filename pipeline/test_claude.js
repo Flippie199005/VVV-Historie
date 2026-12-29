@@ -302,6 +302,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const sp=DD.matches.find(m=>m.d==='1948-08-22'),he=DD.matches.find(m=>m.d==='1952-08-17');ok(sp&&JSON.stringify(sp.pen)==='[1,2]'&&he&&JSON.stringify(he.pen)==='[0,3]','amateurduels: pen [VVV, tegenstander] uit de brondata');
    for(const [taal,re] of [['nl',/\(strafschoppen 1-2\)/],['de',/\(Elfmeterschießen 1-2\)/],['en',/\(penalties 1-2\)/]]){const L=loadNew('#/wedstrijd/1948-08-22',taal);await sleep(900);ok(re.test(txt(L.w,'#main')),taal+': wedstrijdpagina 1948-08-22 toont de serie');L.w.close()}
    await go(nw,'#/seizoen/1948-1949');ok(/n\.s\. 1-2/.test(txt(nw,'#main')),'seizoenslijst 1948-1949 toont n.s. 1-2')}
+  // bijnamen (besluit Dave 29-12-2026): veld bijn, bronnen in pbron
+  {const by=Object.fromEntries([...DD.players,...DD.staff].map(p=>[p.id,p]));ok(JSON.stringify(by['s-heger'].bijn)==='["Mondje"]'&&by['s-heger'].pbron.includes('Mooi Limburg 21-8-1937')&&JSON.stringify(by['leen-deckers'].bijn)==='["Leon"]'&&JSON.stringify(by['jozef-theuws'].bijn)==='["Juupke"]'&&JSON.stringify(by['piet-gubbels'].bijn)==='["Pierre"]','bijnamen in data.json');
+   ok([...DD.players,...DD.staff].every(p=>!p.bijn||(p.bijn.length&&new Set(p.bijn).size===p.bijn.length&&p.bijn.every(b=>b!==p.n&&b!==p.n.split(' ')[0])&&p.pbron&&new Set(p.pbron).size===p.pbron.length)),'bijnamen: niet de weergavenaam of voornaam, geen dubbele, bronnen zonder dubbele namen')}
   // geen links naar de oude historiesite
   const OUDE=new RegExp(['historie','vvv-venlo','nl'].join('\\.'));
   for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}

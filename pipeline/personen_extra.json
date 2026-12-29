@@ -1,5 +1,5 @@
 {
- "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land); naam = weergavenaam op de site (vervangt de naam uit de bronnen, het ID blijft gelijk). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij.",
+ "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land); naam = weergavenaam op de site (vervangt de naam uit de bronnen, het ID blijft gelijk). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij. 'bijnamen' = [{naam, bronnen: [{naam, url?, datum?, delpher?}]}]: bijnamen en andere roepnamen, elk met minstens één bron; niet gelijk aan de weergavenaam of de voornaam daarin (besluit Dave 29-12-2026). Een persoon met alleen bijnamen hoeft geen eigen 'bronnen' te hebben. → data.json `bijn`; de bronnen lopen mee in `pbron`.",
  "personen": {
   "ahmed-musa": {
    "gp": "Jos",
@@ -85,7 +85,17 @@
      "naam": "voetbal.com (geboorteplaats)"
     }
    ],
-   "notitie": "Volgens het bidprentje heette hij voluit Joseph Marie Lambertus Theuws, roepnaam Jos, in het Venloos 'Juupke'; geboren 15-12-1934 in Blerick (Bliërick), overleden 4-5-2006 in Venlo. Geboorteplaats ook bij voetbal.com. Op de site 'Jos Theuws' (besluit Dave 16-12-2026); de oude historiesite en voetbalarchieven.nl noemen hem Jozef Theuws."
+   "notitie": "Volgens het bidprentje heette hij voluit Joseph Marie Lambertus Theuws, roepnaam Jos, in het Venloos 'Juupke'; geboren 15-12-1934 in Blerick (Bliërick), overleden 4-5-2006 in Venlo. Geboorteplaats ook bij voetbal.com. Op de site 'Jos Theuws' (besluit Dave 16-12-2026); de oude historiesite en voetbalarchieven.nl noemen hem Jozef Theuws.",
+   "bijnamen": [
+    {
+     "naam": "Juupke",
+     "bronnen": [
+      {
+       "naam": "bidprentje"
+      }
+     ]
+    }
+   ]
   },
   "janus-van-rooij": {
    "fn": "Janus van Rooij",
@@ -130,7 +140,21 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Bidprentje Gemeentearchief Venlo: Piet Gubbels, geboren 1921-03-31 te Tegelen, overleden 1994-04-17 te Venlo. Geboorte- en sterfdatum gelijk aan onze gegevens. In de kranten ook 'Pierre Gubbels' (Dagblad voor Noord-Limburg 8-12-1951, spil) en 'P. H. Gubbels' (KNVB-overschrijving van Sportclub Irene naar VVV per 1-8-1951, Dagblad voor Noord-Limburg 15-2-1951)."
+   "notitie": "Bidprentje Gemeentearchief Venlo: Piet Gubbels, geboren 1921-03-31 te Tegelen, overleden 1994-04-17 te Venlo. Geboorte- en sterfdatum gelijk aan onze gegevens. In de kranten ook 'Pierre Gubbels' (Dagblad voor Noord-Limburg 8-12-1951, spil) en 'P. H. Gubbels' (KNVB-overschrijving van Sportclub Irene naar VVV per 1-8-1951, Dagblad voor Noord-Limburg 15-2-1951).",
+   "bijnamen": [
+    {
+     "naam": "Pierre",
+     "bronnen": [
+      {
+       "naam": "Dagblad voor Noord-Limburg 8-12-1951",
+       "datum": "1951-12-08",
+       "delpher": "MMCC02:211156059:mpeg21:a00042",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211156059:mpeg21:a00042",
+       "notitie": "gescande tekst (OCR) gelezen; 'V.V.V.-spil Pierre Gubbels'"
+      }
+     ]
+    }
+   ]
   },
   "herman-teeuwen": {
    "gp": "Venlo",
@@ -884,7 +908,35 @@
    ],
    "een_bron": true,
    "notitie": "Bijnaam \"Mondje\"; in de opstellingen \"S. Heger\". Weergavenaam Simon, zoals het familiebericht van 8-7-1933 hem noemt (akte: Jan Simon). Linkshalf en aanvoerder. In het verslag De Valk–VVV van 20-1-1935 heten Mondje en Jan de 'Gebr. Heger'. Volgens Mooi Limburg van 21-8-1937 speelde Mondje Heger 19 jaar in het eerste en was het duel tegen PSV (15-8-1937) zijn afscheid; in november 1937 viel hij nog eens in. Begin 1928 ging een Heger van VVV naar Staatsmijn Emma (Limburger Koerier 30-1-1928); welke, zegt de krant niet. Het familiebericht van 8-7-1933 noemt Andries, Simon, Jean en Jos. Heger als broers. De S. Heger in de opstellingen na augustus 1937 kan ook Sef Heger zijn (zelfde voorletter). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen.",
-   "naam": "Simon Heger"
+   "naam": "Simon Heger",
+   "bijnamen": [
+    {
+     "naam": "Mondje",
+     "bronnen": [
+      {
+       "naam": "Nieuwe Venlosche Courant 21-1-1935",
+       "datum": "1935-01-21",
+       "delpher": "MMGAVL01:000014817:mpeg21:a0038",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014817:mpeg21:a0038",
+       "notitie": "gescande tekst (OCR) gelezen; verslag De Valk–VVV: 'de Gebr. Heger ... Mondje of Jan'"
+      },
+      {
+       "naam": "Mooi Limburg 21-8-1937",
+       "datum": "1937-08-21",
+       "delpher": "MMGAVL01:000033128:mpeg21:a0015",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033128:mpeg21:a0015",
+       "notitie": "gescande tekst (OCR) gelezen; 'Mondje Heger', 19 jaar in het eerste, afscheidswedstrijd tegen PSV/Philips"
+      },
+      {
+       "naam": "Nieuwe Venlosche Courant 8-11-1937",
+       "datum": "1937-11-08",
+       "delpher": "MMGAVL01:000024411:mpeg21:a0063",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000024411:mpeg21:a0063",
+       "notitie": "gescande tekst (OCR) gelezen; 'Mondje Heger', de oude VVV-aanvoerder, viel in als linkshalf"
+      }
+     ]
+    }
+   ]
   },
   "jan-heger": {
    "fn": "Johannes Bernardus Hubertus Heger",
@@ -1317,6 +1369,27 @@
    ],
    "een_bron": true,
    "notitie": "De opstelling van augustus 1944 geeft 'J. Kluitenberg' (doel); voornaam nog onbekend."
+  },
+  "leen-deckers": {
+   "bijnamen": [
+    {
+     "naam": "Leon",
+     "bronnen": [
+      {
+       "naam": "Dagblad voor Noord-Limburg 9-9-1950",
+       "datum": "1950-09-09",
+       "notitie": "gescande tekst (OCR) gelezen; 'Leon Deckers' als spil"
+      },
+      {
+       "naam": "Dagblad voor Noord-Limburg 8-12-1951",
+       "datum": "1951-12-08",
+       "delpher": "MMCC02:211156059:mpeg21:a00042",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211156059:mpeg21:a00042"
+      }
+     ]
+    }
+   ],
+   "notitie": "In Delpher-verslagen 1948-1951 meestal 'Leon Deckers' (o.a. Dagblad voor Noord-Limburg 2-11-1948, 3-4-1950, 15-6-1950, 4-9-1950, 9-9-1950, 14-9-1950 en 8-12-1951); 'Leen Deckers' één keer (aankondiging 4-9-1948). Doopnaam onbekend."
   }
  }
 }

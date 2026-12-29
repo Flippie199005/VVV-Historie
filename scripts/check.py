@@ -40,6 +40,11 @@ if data:
     _zt = [m for m in data.get("matches", []) if m.get("toernooi") == "Zomertoernooi (Intertoto)"]
     if len(_zt) != 12 or any(m.get("c") != "V" for m in _zt):
         errors.append(f"zomertoernooi (Intertoto): {len(_zt)} duels, verwacht 12 met c V")
+    for _p in data.get("players", []) + data.get("staff", []):   # bijnamen (besluit Dave 29-12-2026)
+        _bj = _p.get("bijn")
+        if _bj is None: continue
+        if not _bj or len(set(_bj)) != len(_bj) or any(b in (_p["n"], _p["n"].split()[0]) for b in _bj) or not _p.get("pbron"):
+            errors.append(f"bijnamen van {_p.get('id')} ongeldig: {_bj} (zie DATAMODEL, bijn)")
     if any("raw" in m for m in data.get("matches", [])):
         errors.append("matches[].raw staat weer in data.json (letterlijke tekst van de oude historiesite, besluit Dave 24-12-2026)")
     np = len(data.get("players", []))
