@@ -52781,6 +52781,125 @@
    "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in Maas- en Roerbode van 26-04-1948 (pagina 4, maandag); de wedstrijd is gespeeld op zondag 25-04-1948.",
    "competitie": "KNVB-beker",
    "rd": "voorcompetitie"
+  },
+  {
+   "seizoen": "1948-1949",
+   "d": "1949-06-09",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Garnizoen Venlo",
+   "gf": 6,
+   "ga": 3,
+   "plaats": "Venlo",
+   "ht": "3-0",
+   "rf": "Timmermans",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1949-06-14",
+     "rubriek": "Voor een militair tehuis. V.V.V. I-Garnizoen 6-3",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten",
+      "ruststand",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1948/49",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1948/49",
+     "velden": [
+      "uitslag",
+      "datum"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "datum_notitie": "De datum 9-6-1949 komt alleen van Wikipedia; het krantenverslag (Dagblad voor Noord-Limburg 14-6-1949, vijf dagen later) noemt geen datum.",
+   "spelers": [
+    "Hay Brinkman",
+    "Holthuysen",
+    "Carlier",
+    "Jan Klaassens",
+    "Gijs Nass",
+    "Kliphuis"
+   ],
+   "spelers_notitie": "Volgens het verslag in het Dagblad voor Noord-Limburg van 14-6-1949: doelman Brinkman, Holthuysen (\"Holthuijzen\", in de verdediging), Carlier, Klaassens, Nass en Kliphuis. Brinkman is ingevoerd als Hay Brinkman, zoals elders bij Brinkman zonder voornaam (Hay of Sjraar is nog open). Heger speelde mee bij het Garnizoen, niet bij VVV. Opstelling onvolledig: 6 van de 11 spelers bekend. Scoreverloop onvolledig: van de laatste twee doelpunten (één voor elke ploeg) zijn maker en volgorde onbekend.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "15",
+     "p": "Carlier",
+     "notitie": "\"na ongeveer een kwartier\", uit een voorzet van Klaassens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Jan Klaassens"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Jan Klaassens",
+     "notitie": "nog voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Gijs Nass",
+     "notitie": "het verslag zegt \"Nass en Kliphuis voerden de stand op tot 5-0\"; volgorde aangenomen"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Kliphuis",
+     "notitie": "volgorde aangenomen, zie 4-0"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      1
+     ],
+     "f": "pen",
+     "notitie": "strafschop na een overtreding van Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "notitie": "maker en volgorde van de laatste twee doelpunten onbekend"
+    },
+    {
+     "v": 0,
+     "notitie": "maker en volgorde van de laatste twee doelpunten onbekend"
+    }
+   ],
+   "note": "Oefenduel ten bate van een militair tehuis. Voor de aftrap nam VVV afscheid van Harry Kliphuis als actief speler. Een doelpunt van het Garnizoen werd afgekeurd wegens buitenspel."
   }
  ],
  "trainers": {

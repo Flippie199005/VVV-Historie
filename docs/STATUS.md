@@ -1333,6 +1333,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Helmondia–VVV 1-3, 4-1-1948 (29-12-2026, krantenknipsel 5-1-1948, titel nog te bevestigen, als bron erbij):
+  - Scoreverloop compleet: 0-1 Van den Berg, 1-1 Verschuren 15', 1-2 Carlier 25', rust 1-2, 1-3 Nass. De minuut van de 1-3 is leeg:
+    het ene verslag zegt 70', het andere 65'.
+  - Spelers erbij: Hay Brinkman (de werkwijze voor Brinkman zonder voornaam), nieuwe persoon `van-den-berg`, Bart Carlier en
+    Harry Kliphuis. Opstelling 5 van 11.
+  - Van den Berg is niet gekoppeld aan Berg/J. Berg/v.d. Berg van 1940-1943, en ook niet aan de Van den Berg die op 5-10-1947 tegen
+    Vlissingen scoorde (staat alleen in de notitie): **Dave beslist**.
+  - In de wedstrijdnotitie: Kliphuis brak voor rust een been. Dit was zijn laatste officiële duel.
+- VVV–Garnizoen Venlo 6-3, oefenduel ten bate van een militair tehuis (Dagblad voor Noord-Limburg 14-6-1949):
+  - Datum 9-6-1949 alleen uit Wikipedia (`datum_notitie`); scheidsrechter Timmermans; rust 3-0.
+  - Doelpunten: 1-0 Carlier 15', 2-0 en 3-0 Klaassens, 4-0 Nass en 5-0 Kliphuis (de volgorde is aangenomen), 5-1 strafschop en 5-2
+    Garnizoen. Van de laatste twee doelpunten zijn maker en volgorde onbekend.
+  - Spelers: Hay Brinkman, Holthuysen, Carlier, Jan Klaassens, Gijs Nass en Kliphuis. Heger speelde mee bij het Garnizoen.
+  - In de notitie: afscheid van Kliphuis voor de aftrap, en een afgekeurd doelpunt wegens buitenspel.
+- Harry Kliphuis, persoonsgegevens:
+  - Volledige naam Henry Ferdinand Kliphuis, geboren in Hengelo, overleden 21-9-1985 in Velsen (70 jaar), uit de Stamboom Kliphuis
+    (noordelingen.nl, zonder link). De exacte sterfdag heeft één bron; een tweede stamboom bevestigt september 1985 (niet zelf gelezen).
+  - Afwijking vastgelegd: een krant uit 1950 noemt Zwolle als geboorteplaats.
+  - Loopbaan uit het Dagblad voor Noord-Limburg van 23-3-1953 (alleen het knipsel gelezen): rechtsbuiten, in 1941 van PEC naar VVV,
+    tot juni 1949. Er is geen veld voor de vorige club, dus dat staat alleen in de notitie.
+  - Tegenstrijdigheid, beide lezingen in de notitie: volgens dat artikel was Helmondia–VVV zijn laatste wedstrijd, terwijl het
+    verslag van juni 1949 hem in het afscheidsduel laat scoren.
+  - Seizoenen op de site: 1942–1948. Oefenduels tellen niet voor de seizoenen of de selectie, dus 1948-49 komt er niet bij, en
+    1941-42 ook niet (geen duel bekend).
+- Inventarisatie Wikipedia 1948/49-1953/54 (oefenduels, Zilveren Bal, beker) in `docs/ONTBREKENDE_DUELS_AMATEUR.md`: 79 duels,
+  waarvan 32 gelijk, 39 ontbrekend, 7 met een andere uitslag en 1 met een andere datum. Niets ingevoerd: **Dave beslist**.
 - SVB–VVV 2-3, 4-4-1943 (29-12-2026, opgave Dave uit het verslag, krant nog te bevestigen):
   - Ruststand 0-3. Het volledige scoreverloop staat erin; Teuws van SVB maakte de 1-3 (niet gekoppeld). De makers van de 0-2 en de 2-3
     zijn onbekend.
@@ -2374,6 +2400,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **D – `pipeline/test_claude.js` r. 96 (29-12-2026):** de test 'Kliphuis: seizoenen 1942–1947' faalt nu, want Kliphuis speelde
+  volgens het krantenverslag op 4-1-1948 bij Helmondia–VVV (1947-48). De pagina toont nu terecht 1942–1948. De verwachting graag
+  aanpassen naar 1942–1948, of uit `stats.json` laten lezen. tests.sh geeft daardoor 554/555.
 - ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de
