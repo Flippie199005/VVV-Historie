@@ -1359,7 +1359,7 @@ if os.path.exists(_AM):
     for _w in _AMJ['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
-        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'a', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026)
+        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'a', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging', 'pen') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026); pen = [VVV, tegenstander] (chat C 29-12-2026)
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
         _trn = _AMJ.get('trainers', {}).get(_w.get('seizoen', ''))
         if _w.get('seizoen') == '1947-1948' and _w.get('d', '') >= '1948-01-01': _trn = 'Toon van Beek'   # vermoedelijk opvolger van Davis

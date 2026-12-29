@@ -2415,11 +2415,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **C – `build_data.py` amateurblok (r. ~1362, 29-12-2026):** het veld `pen` (strafschoppenserie) uit de brondata gaat nog niet
-  mee naar `data.json`. Zilveren Bal Sparta 22-8-1948 (`pen` [1, 2]) en Heracles 17-8-1952 ([0, 3]) hebben het in de brondata; de
-  notitie noemt de serie wel. Graag `pen` toevoegen aan de velden die het amateurblok overneemt.
-- **A – `clubs_meta.txt` (29-12-2026):** door B aangevuld met drie nieuwe tegenstanders, volgens de afspraak "land ten tijde van
-  de duels": Borussia Dortmund, Westfalia Herne en Rhenania (Kempen), allemaal West-Duitsland (alle duels in 1951-1953). Graag controleren.
 - ~~**C – posities van amateurspelers (29-12-2026):** `build_data.py` past `pos_fix.txt` alleen toe op spelers die vóór het amateurblok
   geregistreerd zijn (betaald voetbal). Spelers die alleen in de amateurtijd speelden of alleen via `selectie_extra.json` bestaan
   (`zonder_duel`), krijgen daardoor geen positie, ook al staan ze in `pos_fix.txt`. Daar staan er nu 25 met een positie uit de
@@ -2487,6 +2482,13 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 **Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
+
+**Af 29-12-2026 (strafschoppen amateurduels; punten van B):** het amateurblok van `build_data.py` neemt `pen` ([VVV, tegenstander],
+zelfde formaat als profduels) nu over: VVV – Sparta 22-8-1948 [1, 2] en VVV – Heracles 17-8-1952 [0, 3]; wedstrijdpagina (nl/de/en) en
+seizoenslijst tonen de serie in thuis-uitvolgorde (test in `test_claude.js`). stats.json ongewijzigd. Zonder `pen`, maar met een serie in de
+notitie (melden aan B): Feijenoord 24-8-1947 (Zilveren Bal, VVV wint), Enschede 18-4-1949 (Zilveren Steen, drie series), DOS 9-7-1949 en
+Enschede 21-8-1949 (Zilveren Bal); geen van de notities geeft de score van de serie. `clubs_meta.txt`: Borussia Dortmund, Westfalia Herne en
+Rhenania (Kempen) als West-Duitsland klopt (duels 1951-1953, de Bondsrepubliek bestond vanaf 1949).
 
 **Af 29-12-2026 (posities amateurtijd; verzoek B):** `build_data.py` past `pos_fix.txt` nu op alle spelers toe (op bouwnaam of via het ID
 uit `personen_ids.tsv`), vlak voor de weergavenamen. Alle 29 posities uit de Wikipedia-selecties 1948-54 staan in `data.json` (23 nieuw, 6 waren

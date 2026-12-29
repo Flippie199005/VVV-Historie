@@ -295,6 +295,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const pj=DD.players.find(p=>p.id==='joosten'),pc=DD.players.find(p=>p.id==='carlier');ok(pj&&pj.pos==='M'&&pc&&pc.pos==='A','pos voor amateurspelers zonder betaald duel (Joosten M, Carlier A)');
    await go(nw,'#/speler/joosten');ok(/Middenvelder/i.test(txt(nw,'#main')),'spelerspagina Joosten toont de positie');
    await go(nw,'#/seizoen/1948-1949/selectie');ok(/Joosten/.test(txt(nw,'#main')),'selectie 1948-1949 toont Joosten')}
+  // strafschoppenserie bij amateurduels (Zilveren Bal 1948, 1952), in drie talen (chat C 29-12-2026)
+  {const sp=DD.matches.find(m=>m.d==='1948-08-22'),he=DD.matches.find(m=>m.d==='1952-08-17');ok(sp&&JSON.stringify(sp.pen)==='[1,2]'&&he&&JSON.stringify(he.pen)==='[0,3]','amateurduels: pen [VVV, tegenstander] uit de brondata');
+   for(const [taal,re] of [['nl',/\(strafschoppen 1-2\)/],['de',/\(Elfmeterschießen 1-2\)/],['en',/\(penalties 1-2\)/]]){const L=loadNew('#/wedstrijd/1948-08-22',taal);await sleep(900);ok(re.test(txt(L.w,'#main')),taal+': wedstrijdpagina 1948-08-22 toont de serie');L.w.close()}
+   await go(nw,'#/seizoen/1948-1949');ok(/n\.s\. 1-2/.test(txt(nw,'#main')),'seizoenslijst 1948-1949 toont n.s. 1-2')}
   // geen links naar de oude historiesite
   const OUDE=new RegExp(['historie','vvv-venlo','nl'].join('\\.'));
   for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}
