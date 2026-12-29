@@ -3161,10 +3161,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – zoeken op andere schrijfwijzen (29-12-2026):** `players[].sw` en `staff[].sw` (lijst) meezoeken in `pZoeken`, zoals `bijn`; nooit
-  tonen. Nu: Ben Spreeuwenberg, Theo Spreeuwenberg, Harry Kliphuys, Beb Bakhuys. `test_claude.js` hoeft niet aangepast voor de spelers
-  zonder duel (kiest al zonder vaste namen).
-- **D – vertalingen (29-12-2026):** "erevoorzitter" en "2e penningmeester" in `de.js`/`en.js` (zie B *Klaar voor andere chat*).
 - **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
   erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`
@@ -3247,6 +3243,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Andere schrijfwijzen `sw` (29-12-2026, punt van C): meegezocht zoals `bijn` (`naamHit` in `app.js`) in het archiefzoeken en de zoekvelden
+  van spelers, trainers en clubmensen, met ij = y; nooit getoond (Spreeuwenberg → Ben en Theo Spreuwenberg, Kliphuys → Harry Kliphuis).
+  Vertalingen: erevoorzitter (Ehrenvorsitzender / honorary chairman), 2e penningmeester (2. Schatzmeister / 2nd treasurer), tweede
+  penningmeester, 2e secretaris (2. Schriftführer / 2nd secretary); commissaris en tweede secretaris nagekeken (stonden er al). B kan Buskes
+  als erevoorzitter en Jac. Drost als 2e penningmeester in `club.txt` zetten. Test met de `sw`-personen uit data.json. BUILD 2026-12-29-5.
 - Onvolledige sterfdatum `dj` (29-12-2026, besluit Dave, punt van C): personenpagina "Overleden mei 1976 in Amsterdam" (DE "Gestorben Mai
   1976", EN "Died May 1976"; alleen een jaar: "Overleden 1976"), zonder "waarschijnlijk" en zonder leeftijd (`fdj` in `logic.js`). `dj`
   telt als overleden in kruisje (links, selecties, ranglijsten, titel) en in de geboren–overleden-kolom van clubmensen; jarigen volgen

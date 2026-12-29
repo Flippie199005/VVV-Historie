@@ -121,6 +121,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // andere schrijfwijzen (sw): vinden in archiefzoeken en lijstfilters, nooit tonen
+  {const sw=[...DD.players,...(DD.staff||[]).filter(x=>x.id)].filter(x=>x.sw&&x.sw.length&&x.id);ok(sw.length>0,'data heeft andere schrijfwijzen (sw)');
+   const fl=async(route,box,w,naam)=>{await go(nw,route);const q=nw.document.querySelector(box+' input[type=search]');if(!q)return null;q.value=w;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);
+     const r=[...nw.document.querySelectorAll(box+'-res tbody tr')].filter(r=>r.textContent.includes(naam));q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5);return r};
+   for(const x of sw){const w=x.sw[0];await go(nw,'#/zoeken/'+encodeURIComponent(w));const li=[...nw.document.querySelectorAll('#main li')].filter(l=>l.textContent.includes(x.n));
+     ok(li.length>0&&li.every(l=>!l.textContent.includes(w)),'zoeken op schrijfwijze "'+w+'" vindt '+x.n+' en toont de schrijfwijze niet');
+     await go(nw,'#/speler/'+x.id);ok(!x.sw.some(v=>txt(nw,'#main .hero').includes(v)),x.id+': schrijfwijze niet op de personenpagina');
+     if(DD.players.includes(x)&&ST.spelers[x.id]){const r=await fl('#/personen','#pf',w,x.n);ok(r&&r.length>0&&r.every(t=>!t.textContent.includes(w)),'spelerslijst: filter "'+w+'" vindt '+x.n)}
+     if(DD.staff.includes(x)&&['Z','B'].includes(x.f)){const r=await fl('#/personen/bestuur','#bf',w,x.n);ok(r&&r.length>0,'clubmensen: filter "'+w+'" vindt '+x.n)}}}
+  // functienamen erevoorzitter, 2e penningmeester, 2e secretaris, commissaris vertaald
+  {const I={de:rd('site/assets/i18n/de.js'),en:rd('site/assets/i18n/en.js')};for(const l of ['de','en'])for(const k of ['erevoorzitter','2e penningmeester','2e secretaris','tweede secretaris','commissaris'])ok(I[l].includes('"'+k+'":'),l+': functie "'+k+'" vertaald')}
   // zoeken: ij en y gelijk, in beide richtingen (Bakhuys/Bakhuijs); NRM zelf (sleutels, sorteren) blijft ongewijzigd
   {ok(n.NRM('Bakhuijs')==='bakhuijs'&&n.ZNRM('Bakhuijs')===n.ZNRM('Bakhuys')&&n.ZNRM('Holthuÿsen')===n.ZNRM('Holthuijsen')&&n.ZNRM('Kliphuis')!==n.ZNRM('Kliphuys'),'ZNRM: ij = y (ook ÿ), NRM ongewijzigd, ui ≠ uy');
    const ps=DD.players.filter(p=>p.id&&ST.spelers[p.id]&&/\S{3,}/.test(p.n));const mIj=ps.find(p=>/ij/i.test(p.n.split(' ').pop())),mY=ps.find(p=>/[^i]y/i.test(p.n.split(' ').pop())&&!/ij/i.test(p.n));
