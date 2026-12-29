@@ -1343,6 +1343,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Namenronde 2 (29-12-2026, opdracht Dave; overschrijvingslijsten in [`KNVB-OVERSCHRIJVINGEN.md`](KNVB-OVERSCHRIJVINGEN.md), 36 regels over VVV):
+  - `schreurs` → **Bèr Schreurs**, geb. 18-9-1920 (Wikipedia 1949/50 en 1950/51, één bron). De VVV-opstellingen van 1938-1951 schrijven
+    steeds "L. Schreurs" (back). H. Schreurs is Heini (geb. 1929, `heini-schreurs`), een andere speler.
+    **Voor Dave:** de Schreurs van 1937-38 (o.a. invaller-midvoor met twee doelpunten, PSV 21-8-1937) kan een ander zijn: Bèr was toen 16
+    en "L." staat er pas vanaf februari 1938. En het doelpunt "H Schreurs" (voetbalarchieven.nl) bij Kerkrade–VVV 18-9-1949 is
+    waarschijnlijk van Heini; niet omgezet.
+  - `backus` → **Karel Backus**, geb. 31-3-1924 (Wikipedia 1949/50 en 1950/51). Alle VVV-opstellingen van 1942-1953 schrijven "K. Backus"
+    (ook het duel van 1943), het Limburgsch Dagblad van 4-4-1950 "Karel Backus". Sjeng Backus (1916) komt in deze duels niet voor.
+  - Voorletter uit een bron bij VVV: Rouleaux → C. Rouleaux (eerste elftal 1942-1944), Alberts → H. Alberts (overschrijving
+    VVV–ESV 1936, H.H.J.), Heidens → H. Heidens (overschrijving Hamborn–VVV 1928).
+  - **Voorstellen (niet ingevoerd):** `huys` → P. Huys (P. J. Huijs vroeg in december 1935 overschrijving van Tegelen naar VVV;
+    "Pr. Huijs" bij de VVV-reserves in 1942), maar in 1943 staat er één keer "T. Huys". `everaerts`: P. Everaerts speelde in
+    1936 bij SVB en VVV-bronnen geven geen voorletter.
+  - Heger: de S. Heger van 1938-39 (WSC 22-1-1939) is volgens de NVC "de oude Heger", dus Simon. "J. Heger" bij BVV 17-11-1946 is een
+    back en de krant geeft geen voornaam; Jan of Sef blijft open.
+  - Nog zonder voornaam: 45 met alleen voorletters, 53 met alleen een achternaam.
 - Strafschoppenseries toernooiduels (29-12-2026, opdracht Dave), veld `pen` [VVV, tegenstander]:
   - 24-8-1947 Feijenoord 2-2 (Zilveren Bal): pen 3-2. Het Binnenhof 25-8-1947: Feijenoord begon, Brandes miste, Rijshouwer en
     Steenbergen scoorden; VVV drie uit drie (ook De Tijd en de Bredasche Courant).

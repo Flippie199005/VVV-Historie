@@ -1429,6 +1429,143 @@
     }
    ],
    "notitie": "Doelman in 1926-27, in de opstellingen 'A. Heger'. Broer van Simon, Jan en Sef Heger, die ook voor VVV speelden (familiebericht NVC 8-7-1933). Het bidprentje staat op naam 'Drees Heger', met dezelfde geboortedatum als de akte. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen (besluit Dave 29-12-2026)."
+  },
+  "schreurs": {
+   "naam": "Bèr Schreurs",
+   "b": "1920-09-18",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50"
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51"
+    },
+    {
+     "naam": "Limburger Koerier 24-2-1938",
+     "datum": "1938-02-24",
+     "delpher": "ddd:010985871:mpeg21:a0182",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010985871:mpeg21:a0182",
+     "notitie": "gescande tekst (OCR) gelezen; 'L. Schreurs (V.V.V.)'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 13-11-1942",
+     "datum": "1942-11-13",
+     "delpher": "ddd:010309726:mpeg21:a0078",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309726:mpeg21:a0078",
+     "notitie": "gescande tekst (OCR) gelezen; 'L. Schreurs'"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 7-10-1950",
+     "datum": "1950-10-07",
+     "delpher": "MMCC02:211152006:mpeg21:a00117",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211152006:mpeg21:a00117",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling 'achter: M. Lommen en L. Schreurs'"
+    },
+    {
+     "naam": "Eindhovensch Dagblad 7-4-1951",
+     "datum": "1951-04-07",
+     "delpher": "MMRHCE02:163600006:mpeg21:a00031",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE02:163600006:mpeg21:a00031",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'L. Scheurs'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Back. Wikipedia noemt hem Bèr Schreurs, geboren 18-9-1920, in de selecties van 1949/50 en 1950/51; de kranten van 1938-1951 schrijven 'L. Schreurs' (ook Limburgsch Dagblad 8-4-1940, NVC 1941-1944, Gazet van Limburg 9-9-1950, elftalfoto Limburgsch Dagblad 4-11-1950). Geboortedatum één bron. De Schreurs van 1937-38 (o.a. invaller-midvoor met twee doelpunten tegen PSV, 21-8-1937) is mogelijk een andere speler; de eerste vermelding met 'L.' is van februari 1938. Heini Schreurs (H. Schreurs, geb. 1929) is een andere speler."
+  },
+  "backus": {
+   "naam": "Karel Backus",
+   "b": "1924-03-31",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1949/50",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1949/50"
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1950/51",
+     "url": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1950/51"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 30-1-1943",
+     "datum": "1943-01-30",
+     "delpher": "ddd:010308820:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308820:mpeg21:a0020",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'K. Backus'"
+    },
+    {
+     "naam": "Limburgsch Dagblad 4-4-1950",
+     "datum": "1950-04-04",
+     "delpher": "ddd:010417449:mpeg21:a0093",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010417449:mpeg21:a0093",
+     "notitie": "gescande tekst (OCR) gelezen; 'Karel Backus' bij VVV 2"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 9-9-1950",
+     "datum": "1950-09-09",
+     "delpher": "MMCC02:211151060:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211151060:mpeg21:a00047",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'K. Backus'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Wikipedia noemt hem Karel Backus, geboren 31-3-1924, in de selecties van 1949/50 en 1950/51. De VVV-opstellingen van 1942-1953 schrijven steeds 'K. Backus' (ook NVC 13-11-1942, Dagblad voor Noord-Limburg 1949-1953). Geboortedatum één bron. Sjeng Backus (1916) voetbalde volgens zijn bidprentje ook bij VVV, maar komt in de opstellingen van deze duels niet voor."
+  },
+  "rouleaux": {
+   "naam": "C. Rouleaux",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 5-9-1942",
+     "datum": "1942-09-05",
+     "delpher": "ddd:010309671:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309671:mpeg21:a0066",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'C. Rouleaux'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 30-1-1943",
+     "datum": "1943-01-30",
+     "delpher": "ddd:010308820:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308820:mpeg21:a0020",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'C. Rouleaux'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 21-4-1944",
+     "datum": "1944-04-21",
+     "delpher": "ddd:010309093:mpeg21:a0057",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309093:mpeg21:a0057",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-opstelling met 'C. Rouleaux'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De opstellingen van het eerste elftal (1942-1944) schrijven 'C. Rouleaux'. Bij de reserves staat in november 1942 een J. Rouleaux (NVC 13-11-1942). Wiel Rouleaux is een latere speler. Voornaam nog onbekend."
+  },
+  "alberts": {
+   "naam": "H. Alberts",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier 1-8-1936",
+     "datum": "1936-08-01",
+     "delpher": "ddd:010362438:mpeg21:a0237",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362438:mpeg21:a0237",
+     "notitie": "gescande tekst (OCR) gelezen; KNVB-overschrijving 'H. H. J. Alberts, van VVV naar E S V'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletters H.H.J. uit de KNVB-overschrijving van VVV naar ESV per 1-8-1936; zijn laatste duel voor VVV is van het seizoen 1935-36. Voornaam nog onbekend."
+  },
+  "heidens": {
+   "naam": "H. Heidens",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 4-8-1928",
+     "datum": "1928-08-04",
+     "delpher": "MMGAVL01:000010827:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010827:mpeg21:a0080",
+     "notitie": "gescande tekst (OCR) gelezen; KNVB-overschrijving 'H. Heidens van Hamborn (D.) naar V. V. V. Venlo'"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter H. uit de KNVB-overschrijving van Hamborn (Duitsland) naar VVV (NVC 4-8-1928); zijn duels bij ons zijn van 1926-27, dus hij keerde toen terug. Voornaam nog onbekend."
   }
  }
 }
