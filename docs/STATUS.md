@@ -8,6 +8,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Geert ten Berge (29-12-2026, opgave Dave).** Aangevuld in `personen_extra.json`: geboorteplaats Emmen, overleden 2-8-2000 in
+  Assen, met Wikipedia als enige bron (`een_bron`, besluit Dave 29-12-2026); geboortedatum 14-8-1916 klopt al. Vergelijking met
+  Wikipedia (Sportclub Venlo '54, NBVB: 8 duels, 4 doelpunten): bij ons ook 8 competitieduels en 4 doelpunten (18-9, 26-9, 2-10 en
+  7-11-1954), plus het oefenduel tegen Alkmaar '54 (14-8-1954) dat Wikipedia niet telt. Wikipedia geeft alleen totalen, geen
+  duels; geen verschil, niets gewijzigd.
 - **Cor de Meulemeester (29-12-2026, opdracht deel 3-5).** Data blijven 25-8-1936 en 7-3-2018; geboorte- en overlijdensplaats Venlo
   (`personen_extra.json`; overlijdensplaats alleen Wikipedia, één bron). Bronnen in `persoonsbronnen.json`: geboortedatum ook
   Dagblad voor Noord-Limburg 29-8-1959 (23e verjaardag die week) en de burgerlijke stand van Venlo (aangiften 21-27 augustus 1936),
