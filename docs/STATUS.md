@@ -1396,6 +1396,26 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - **Vullinghs:** het verslag van Willem II–VVV (NVC 14-10-1913) noemt F. en A. Vullings. Advies: twee spelers (F. = Francis, A. =
       Alphons, broers uit Sevenum), per duel volgens de voorletter; duels zonder voorletter bij F. (die staat in 1911 in de opstelling).
       Niet uitgevoerd.
+- **Geboortedatums 45 spelers, wedstrijden (29-12-2026):** niets gewijzigd in `wedstrijden.json`.
+  - `luther`: het Limburgsch Dagblad schrijft bij Bleijerheide 8-5-1927 "Luther" en op 30-5-1927 (OCR "lint-her") weer dezelfde
+    naam, steeds als halfspeler tussen De Lauwere/Heger en Paes. De krant toont geen Schlüter (die was aanvaller); blijft Luther.
+  - `meijer`: Roodborstjes 23-11-1924 (NVC 24-11: "scoort Meijer zeer fraai nummer drie") en RFC 19-4-1925 (NVC 20-4 "Meijer", Limburger
+    Koerier 20-4 "Meyer", naast doelman Heger) noemen hem los van Heger. Geen verschrijving voor Heger; blijft Meijer.
+  - **Opstellingen gevonden bij duels zonder (volledige) opstelling, nog niet ingevoerd (wacht op opdracht):**
+    - Willem II–VVV 1-12-1918 (NVC 3-12-1918): Delsing; L. v. Gasselt, Schmitz; Lamberts, M. v. Gasselt, Delsing; Paes, Tilmans,
+      Breuers, Hovens, Dielen.
+    - NOAD–VVV 29-2-1920 (NVC 2-3-1920, met 10 man en invallers): Delsing; De Lauwere, Schmitz; Deltrap, F. Vullinghs, Delsing;
+      Ramakers, Deltrap, Martens, Peetjens, Dielen.
+    - VVV–Longa 30-9-1923 (NVC 29-9-1923, aangekondigd): Van Deuteborn (OCR, naam na te kijken), J. Tilmans, A. Schmitz, Jac. Deltrap,
+      H. Lamberts, S. Heger, Paes, Klarenbeek, Mansfelders, Delsing, Spreeuwenberg; reserve Martens, v.d. Ven.
+    - VVV–Wilhelmina 12-2-1928, erewedstrijd en afscheid van Tilmans (NVC 11-2-1928, aangekondigd; VVV-deel slecht gescand).
+    - VVV–Helmond 19-1-1930 (NVC 16-1-1930, aangekondigd): J. Holla; J. Heynen, J. v.d. Perre; K. Schluter, S. Heger, P. Haenen;
+      W. Vijgenboom, A. de Lauwere, J. Heger, H. v.d. Ven, J. Driessen.
+    - VVV–Helmond (NVC 15-11-1913, aangekondigd voor zondag 16-11): Delsing; Soetekouw, L. v. Gasselt; Kersten, W. Janssen, W. Dielen;
+      Bongaerts, J. Janssen, Breuers, Ariaens, J. Drost. In de data staat het eerstvolgende duel op 23-11-1913: datum nagaan.
+    - Helmond–VVV-combinatie 1-2 (zondag 22-3-1914, NVC 24-3-1914): Van Dijck; "Kees", Berendsen; Mulders, J. Ebus, J. Ariaens;
+      Soetekouw, Faessen, Breuers, Vink, Dielen. Dit duel staat niet in de data.
+    - Limburger Koerier 16-9-1921 geeft het elftal voor het hele seizoen (geen duel).
 - **Jan Tilmans (29-12-2026, besluit Dave "Maak er Jan van"):** `j-tilmans` heet nu Jan Tilmans (roepnaam uit het overlijdensbericht,
   Dagblad voor Noord-Limburg 17-6-1957); fn blijft Jean Henri Hubert Tilmans, ID gelijk, "J. Tilmans" en "Jean Tilmans" in `schrijfwijzen`,
   totalen ongewijzigd (geen koppeling met Sef Tilmans). Regel in AFSPRAKEN: een roepnaam uit een bron die VVV noemt gaat voor de eerste
