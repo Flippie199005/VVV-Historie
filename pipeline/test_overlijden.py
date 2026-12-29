@@ -53,6 +53,16 @@ ok(not o.geldt_als_overleden({'b': '1950-01-01'}, P) and not o.geldt_als_overled
    'jonger dan 110 of zonder volledige geboortedatum: niet')
 ok(o.geldt_als_overleden({'b': '1980-01-01', 'dd': '2020-01-01'}, P) and o.geldt_als_overleden({'b': '1916-01-25', 'dj': '1976-05', 'ds': 'x'}, P), 'dd of dj blijft overleden')
 ok(not o.is_overleden({'b': '1890-10-25'}), 'is_overleden (data.json, kruisje) blijft alleen dd/dj')
+# ovl in data.json (besluit Dave 29-12-2026), met een vaste datum: de uitkomst hangt van de datum af
+_L = [{'id': 'a', 'b': '1890-10-25', 'dd': ''}, {'id': 'b', 'b': '1916-12-29'}, {'id': 'c', 'b': '1916-12-30'}, {'id': 'd', 'b': ''},
+      {'id': 'e', 'b': '1890-01-01', 'dd': '1950-01-01'}, {'id': 'f', 'b': '1890-01-01', 'dj': '1950', 'ds': 'x'}, {'id': 'g', 'b': '1950-01-01', 'ovl': 1}]
+_g = o.markeer_ovl(_L, P)
+ok([x['id'] for x in _g] == ['a', 'b'] and [x.get('ovl') for x in _L] == [1, 1, None, None, None, None, None],
+   'ovl op 29-12-2026: 110+ met geboortedatum en zonder dd/dj; grens op de verjaardag; niet zonder geboortedatum, niet bij dd/dj; oude markering weg')
+ok([x['id'] for x in o.markeer_ovl([dict(x) for x in _L], date(2026, 12, 30))] == ['a', 'b', 'c'], 'een dag later valt ook de volgende geboortedatum eronder')
+ok(o.geldt_als_overleden({'b': '1950-01-01', 'ovl': 1}, P) and 'ovl staat samen' in (o.fout_in({'ovl': 1, 'b': '1890-01-01', 'dd': '1950-01-01'}) or '')
+   and 'geboortedatum' in (o.fout_in({'ovl': 1, 'b': ''}) or ''), 'ovl geldt als overleden; niet samen met dd en niet zonder geboortedatum')
+ok(all('dd' not in x or x['dd'] in ('', '1950-01-01') for x in _L) and not any('dj' in x and x['id'] != 'f' for x in _L), 'markeer_ovl verzint geen datum of jaar')
 
 # gebouwde data (als die er is): nergens dj samen met dd, overal een geldige "JJJJ" of "JJJJ-MM"; week.json markeert dj als overleden
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
@@ -61,6 +71,7 @@ if os.path.exists(os.path.join(root, 'data.json')):
     pp = d['players'] + d.get('staff', [])
     ok(all(o.fout_in(x) is None for x in pp), 'data.json: alle overlijdensjaren (dj) geldig')
     st = json.load(open(os.path.join(root, 'stats.json'), encoding='utf-8'))
+    ok(not any(x.get('ovl') and x['id'] in st.get('overlijdensleeftijd', {}) for x in pp), 'stats.json: geen leeftijd bij overlijden met alleen ovl')
     ok(not any(x.get('dj') and x['id'] in st.get('overlijdensleeftijd', {}) for x in pp), 'stats.json: geen exacte leeftijd bij overlijden met alleen dj')
     wk = json.load(open(os.path.join(root, 'week.json'), encoding='utf-8'))
     met_dj = {x['id'] for x in pp if x.get('dj')}

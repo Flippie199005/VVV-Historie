@@ -2810,6 +2810,14 @@ of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
 
+**Af 29-12-2026 (overleden zonder sterfdatum, `ovl`; besluit Dave 29-12-2026):** wie geen `dd`/`dj` heeft, wel een volledige
+geboortedatum, en op de dag van de bouw 110 jaar of ouder is, krijgt in `data.json` `ovl: 1` (spelers en staff; `markeer_ovl` in
+`pipeline/overlijden.py`, aangeroepen aan het eind van `build_data.py`; `PEILDATUM=JJJJ-MM-DD` voor een vaste datum). Geen verzonnen
+datum, jaar of leeftijd; zonder geboortedatum niet (Dave beslist nog). Telt als overleden in `week.json` (jarigen) en voor de leeftijden;
+`overlijdensleeftijd` blijft alleen met `dd`. Nieuwe sectie in CONTROLE.md "Sterfdatum ontbreekt (110 jaar of ouder)". `check.py`: `ovl`
+niet samen met `dd`/`dj` en niet zonder geboortedatum. Nu 5: Franciscus Paes (1890), Henri Pannemans (1901), Mathieu Delsing (1901),
+Karel Paes (1902), Piet Vallen (1915). Test met vaste datum in `test_overlijden.py`. DATAMODEL en AFSPRAKEN bijgewerkt.
+
 **Af 29-12-2026 (deel bij een speler zonder duel):** `selectie_extra.json` heeft per regel een optioneel `deel` (sleutel uit
 `seizoen_delen[s][].deel`, bijv. `KNVB-najaar`); `build_stats.py` zet het in de selectieregel van `stats.json` (alleen bij `zonder_duel`).
 Validatie: het deel moet in dat seizoen bestaan; meerdere regels van één speler worden één selectieregel en mogen geen verschillend deel
@@ -3210,6 +3218,9 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – `ovl` tonen (29-12-2026):** bij `players[].ovl` / `staff[].ovl` het kruisje achter de naam, overal waar het nu bij `dd`/`dj` staat
+  (`plink`, `idlink`, `slink`, selectiekaarten, personenpagina), en op de personenpagina "Overleden, datum onbekend" / "Gestorben, Datum
+  unbekannt" / "Died, date unknown". Geen leeftijd nu. Nu bij Franciscus Paes, Henri Pannemans, Mathieu Delsing, Karel Paes en Piet Vallen.
 - **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
   erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`

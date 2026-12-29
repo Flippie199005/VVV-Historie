@@ -19,6 +19,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | Geboortedatum verschilt per bron | 2 |
 | Overlijdensdatum verschilt per bron | 6 |
+| Sterfdatum ontbreekt (110 jaar of ouder, geldt als overleden) | 5 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 69 |
@@ -52,6 +53,16 @@ Op de site staat bij deze spelers "Bronnen verschillen".
 - Herman Teeuwen: 2003-10-09, 2003-10-10
 - John Taihuttu: 2016-01-17, 2016-01-18
 - Willy Heesakkers: 2006-09-29, 2006-10-01
+
+## Sterfdatum ontbreekt (110 jaar of ouder, geldt als overleden) (5)
+
+Geen dd of dj, wel een geboortedatum van 110 jaar of langer geleden (veld ovl). De site toont ze als overleden zonder datum; de sterfdatum zoeken blijft open.
+
+- Franciscus Paes (fr-paes), geboren 1890-10-25
+- Henri Pannemans (h-pannemans), geboren 1901-04-28
+- Mathieu Delsing (delsing), geboren 1901-06-05
+- Karel Paes (karel-paes), geboren 1902-04-11
+- Piet Vallen (piet-vallen), geboren 1915-02-17
 
 ## Mogelijk dubbele spelers (1)
 

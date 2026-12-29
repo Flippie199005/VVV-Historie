@@ -1,6 +1,7 @@
 """Build one consistent dataset (data.json) for the VVV history website."""
 import sys, os, re, json, collections, unicodedata
 from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 import openpyxl
 import herkomst as _hk   # chat C: herkomst van een bron (twee-bronnenregel)
 import overlijden as _ovl   # chat C: onvolledige sterfdatum (dj)
@@ -2019,6 +2020,10 @@ if os.path.exists('personen_tijdlijn.json'):
                                      for _g in sorted(_evs, key=_lsleutel)]
         _LS[_pid] = len(_evs)
     print('levensloop:', _LS)
+# ---------- overleden zonder sterfdatum (chat C, besluit Dave 29-12-2026): 110 jaar of ouder op de dag van de bouw → ovl: 1 ----------
+_ovl_peil = date.fromisoformat(os.environ['PEILDATUM']) if os.environ.get('PEILDATUM') else datetime.now(ZoneInfo('Europe/Amsterdam')).date()
+_ovl_n = _ovl.markeer_ovl(list(_d['players']) + list(_d.get('staff', [])), _ovl_peil)
+print('overleden zonder sterfdatum (ovl, 110+):', len(_ovl_n))
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib
