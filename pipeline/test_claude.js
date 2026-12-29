@@ -101,6 +101,15 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(ky.includes(1943)&&ky.includes(1945)&&gaten.length===1&&gaten[0]===1944,'Kliphuis: data met alleen 1944-1945 als gat (voorwaarde voor de volgende controle): gaten '+JSON.stringify(gaten));
    await go(nw,'#/speler/kliphuis');const kt=txt(nw,'#main .kpis');const per=kt.match(/\d{4}–\d{4}/g)||[];
    ok(per.length===1&&per[0]===ky[0]+'–'+(ky[ky.length-1]+1)&&!/\d{4}–\d{4},/.test(kt),'Kliphuis: één doorlopende periode ('+(ky[0]+'–'+(ky[ky.length-1]+1))+'): '+kt)}
+  // bijnamen (players[].bijn / staff[].bijn, besluit Dave 29-12-2026): bij de volledige naam of als regel "Bijnaam", en vindbaar
+  {const met=[...DD.players,...DD.staff].filter(x=>(x.bijn||[]).length&&x.id);ok(met.length>0,'data heeft personen met een bijnaam');
+   const fnM=met.find(x=>x.fn),zonder=met.find(x=>!x.fn&&!DD.players.concat(DD.staff).some(y=>y.id===x.id&&y.fn));
+   if(fnM){await go(nw,'#/speler/'+fnM.id);ok(txt(nw,'#main .hero').includes('Volledige naam: '+fnM.fn+' ('+fnM.bijn.map(b=>'"'+b+'"').join(', ')+')'),'bijnaam tussen haakjes bij de volledige naam: '+fnM.id)}
+   if(zonder){await go(nw,'#/speler/'+zonder.id);ok(txt(nw,'#main .hero').includes((zonder.bijn.length>1?'Bijnamen: ':'Bijnaam: ')+zonder.bijn.join(', ')),'zonder volledige naam: regel Bijnaam: '+zonder.id)}
+   for(const x of met){await go(nw,'#/zoeken/'+encodeURIComponent(x.bijn[0]));const t=txt(nw,'#main');ok(t.includes(x.n)&&t.includes('"'+x.bijn[0]+'"'),'zoeken op bijnaam '+x.bijn[0]+' vindt '+x.n)}
+   const sp=met.find(x=>DD.players.some(p=>p.id===x.id&&ST.spelers[p.id]));if(sp){await go(nw,'#/personen');const q=nw.document.querySelector('#pf input[type=search]');q.value=sp.bijn[0];q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);
+     const rows=[...nw.document.querySelectorAll('#pf-res tbody tr')];ok(rows.length>=1&&rows.some(r=>r.textContent.includes(sp.n)&&r.textContent.includes('"'+sp.bijn[0]+'"')),'spelerslijst: filter op bijnaam '+sp.bijn[0]);q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
+   for(const [l,w] of [['de','Spitzname: '],['en','Nickname: ']])if(zonder&&zonder.bijn.length===1){const L=loadNew('#/speler/'+zonder.id,l);await sleep(1500);ok(txt(L.w,'#main .hero').includes(w+zonder.bijn[0]),l+': '+w+zonder.bijn[0])}}
   // Intertoto in de site (D, 28-12-2026): geen type E meer in OFF of het soortfilter, wel het zomertoernooi; geen Europees meer in teksten en kolommen
   {ok(!n.M.some(m=>m.cnt&&m.toernooi==='Zomertoernooi (Intertoto)'),'Intertoto telt niet als officieel (OFF zonder E)');
    await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');const ov=sel?[...sel.options].map(o=>o.value+'='+o.textContent):[];

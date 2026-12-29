@@ -2974,12 +2974,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – bijnamen tonen (besluit Dave 29-12-2026):** nieuw veld `bijn` (lijst) bij `players[]` en `staff[]` (DATAMODEL). Op de
-  personenpagina bij Volledige naam: `fn` + spatie + de bijnamen tussen haakjes met aanhalingstekens, gescheiden door ", ", bijv.
-  `Jan Simon Heger ("Mondje")`; meerdere: `X ("A", "B")`. Zonder `fn`: de regel Volledige naam tonen als `("Pierre")` (of een eigen
-  label "Bijnaam"; keuze aan D). Label in de/en: "Vollständiger Name" / "Full name" (bestaand); aanhalingstekens in alle talen gelijk.
-  Zoeken: een persoon ook vinden op elk woord uit `bijn` (er is geen zoekindex in de pipeline; de site zoekt in `data.json`). Nu 4 personen:
-  `s-heger` Mondje, `jozef-theuws` Juupke, `piet-gubbels` Pierre, `leen-deckers` Leon.
 - ~~**D – Intertoto = zomertoernooi (28-12-2026):** type `E` komt niet meer voor (`fmt` 4; `DATA_FMT` en BUILD heb ik al aangepast). Graag:
   (1) wedstrijdlijst: label "Zomertoernooi (Intertoto)" komt al via `soortTxt` (`soort`/`toernooi`), nakijken; (2) wedstrijdpagina: idem,
   plus notitie; (3) filter "Soort" (`app.js` r.~261, `ks=['C','B','P','E',…]`): `E` weg, het toernooi staat al bij de toernooien;
@@ -3067,6 +3061,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Bijnamen tonen (29-12-2026, besluit Dave, punt van C): veld `bijn` (spelers en clubmensen). Met `fn`: "Volledige naam: Jan Simon Heger
+  ("Mondje")", meerdere ("A", "B"); zonder `fn`: "Bijnaam: Pierre" / "Bijnamen: …" (de "Spitzname(n)", en "Nickname(s)"); aanhalingstekens
+  in alle talen gelijk (recht, zoals de site nu doet). Zoeken en de filterbox van spelers, trainers en clubmensen vinden ook op bijnaam;
+  in die lijsten staat de bijnaam tussen haakjes achter de naam, in de zoekresultaten bij een treffer op de bijnaam. Tests lezen de
+  personen uit `data.json` (geen vaste aantallen). Nagekeken: s-heger en piet-gubbels, NL/DE/EN, 1366 en 390 px. BUILD 2026-12-29-2.
 - 1944-1945 onderbreekt geen periode (29-12-2026, besluit Dave): één constante `BRUG_SEIZOENEN` (beginjaar 1944) en `sluitAan()` in
   `logic.js`, gebruikt door `rng()` (tegeltjes "seizoenen" op spelerspagina, spelerslijst, clubmensen, staf) en de "Loopbaan bij VVV".
   Alleen als 1944-1945 het enige gat is. Weergave verandert bij 3 spelers: Gijs Nass, Joosten en Harry Kliphuis (1942–1947). Geen staf-
