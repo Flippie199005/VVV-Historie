@@ -209,6 +209,7 @@ def main():
            'index': {t: dict(sorted(v.items())) for t, v in index.items()},
            'hoofd': {t: {i: h[0] for i, h in v.items()} for t, v in hoofd.items()},
            }
+    import publicatie; out = publicatie.publiceer(out, 'beelden.json')   # interne opmerkingen eruit (chat C, besluit Dave 29-12-2026)
     json.dump(out, open(os.path.join(SITE, 'beelden.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
 
@@ -245,6 +246,7 @@ def main():
             {k: (f"{r2_url}/{v}" if k == 'bestand' and e.get('_r2') else v) for k, v in e.items() if v and k != '_r2'} for e in l]
     json.dump(dict(sorted(logos.items())), open(os.path.join(SITE, 'clublogos.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
+    import publicatie; media = publicatie.publiceer(media, 'media.json')
     json.dump(media, open(os.path.join(SITE, 'media.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     n = collections.Counter(b['soort'] for b in pub)
     print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven, {wacht} wachten op rechten, {afgewezen} afgewezen, {offline} offline, {auto_hoofd} portretten als hoofdbeeld {dict(n)}; koppelingen: " +

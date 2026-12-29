@@ -1126,6 +1126,7 @@ def main():
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,
            'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst, 'voorzitters': voorzitters}
     met_doelsaldo(out)   # wens Dave 21-12-2026: overal sorteren, ook op doelsaldo (de site rekent het niet zelf uit)
+    import publicatie; out = publicatie.publiceer(out, 'stats.json')   # interne opmerkingen eruit (besluit Dave 29-12-2026)
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "
           f"{len(tl)} tijdlijnmomenten; officieel {len(off)}, zonder opstelling {len(zonder_lu)}")

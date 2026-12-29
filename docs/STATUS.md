@@ -2807,6 +2807,16 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 29-12-2026 (interne opmerkingen van de site; besluit Dave 29-12-2026):** nieuw `pipeline/publicatie.py`, als laatste stap toegepast
+op `data.json`, `stats.json`, `week.json`, `beelden.json` en `media.json` (alleen tekstvelden; nooit `id`, `p`, `n`, `url`/`link`/`src`,
+datums en codes). Weg: "besluit/aanwijzing/bevestigd door Dave <datum>", `[[intern: …]]`, "onderzoek <datum> (docs/antwoorden)",
+bestandsnamen (bidprentjes `….pdf`, `stadions.json`), `` `pen` `` in notities, de vertaalopmerking en "(j-tilmans)". Vervangen:
+historiesite/oude site → clubarchief, beheerder → redactie ("opgave aan de redactie"). Deze bouw: data.json 2544 teksten (notitie 1964,
+beoordeling 380, bronnaam 169, note 23, pbron 2, tekst 2), stats.json 1, beelden.json 27, media.json 1, week.json 0. Alleen tekst
+veranderd: geen getal, sleutel of lengte anders; CONTROLE.md en SEIZOENSTATUS.md gelijk. `scripts/check.py`: FOUT bij een interne
+term die er na het filter nog staat; test `test_publicatie.py` (in tests.sh). DATAMODEL *Publicatiefilter*, AFSPRAKEN *Bronvermelding*.
+De brondata is niet aangepast; wie iets alleen intern wil noteren, zet het tussen `[[intern: …]]`.
+
 **Af 24-12-2026 (`pipeline/raw/` opgeruimd; akkoord Dave 24-12-2026):** verwijderd: hA–hD (32), frs (2), luvb (2); geen script, workflow
 of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.txt`. tm_* en wf_* blijven staan (zie Klaar voor andere chat).
 
@@ -3235,6 +3245,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
+  teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
+  vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
+  `wedstrijd_bronnen.json` (220× Dave, 1937× docs/), `club.txt` (37× Dave, 10 pdf-namen); B `amateur/wedstrijden.json` (90× Dave),
+  `personen_extra.json` (62× Dave, 38 pdf-namen), `knvb_najaar1954.json` (6×); E `beelden/catalogus.json` (alleen `toestemming`/`notitie`
+  komen op de site).
 - **B – daarna (29-12-2026):** A. Schmitz en J. Deltrap in de opstellingen (tests staan het nu toe); na D's vertalingen Buskes als
   erevoorzitter (1948) en Jac. Drost als 2e penningmeester in `club.txt`; eventueel `schrijfwijzen` voor de kandidaten hierboven.
 - **F – beheerscherm:** in `beheer/beheer.html` r.108 `['E','Europees']` uit `TYPES` en r.1024 `'E'` uit de telt-lijst; `verwerk_wachtrij.py`

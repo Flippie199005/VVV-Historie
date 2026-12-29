@@ -33,6 +33,9 @@ tail -1 /tmp/test_controle_va.log
 echo "== test_overlijden.py (onvolledige sterfdatum, dj; geen netwerk)"
 python3 test_overlijden.py > /tmp/test_overlijden.log 2>&1 || { grep "^FOUT" /tmp/test_overlijden.log; fout=1; }
 tail -1 /tmp/test_overlijden.log
+echo "== test_publicatie.py (interne opmerkingen uit de gepubliceerde tekst; geen netwerk)"
+python3 test_publicatie.py > /tmp/test_publicatie.log 2>&1 || { grep "^FOUT" /tmp/test_publicatie.log; fout=1; }
+tail -1 /tmp/test_publicatie.log
 echo "== cloudflare/bijdragen (bijdragenformulier: validatie, map.txt, mail; geen netwerk)"
 node ../cloudflare/bijdragen/test.mjs /tmp/bijdragen_map.txt || fout=1
 python3 ../cloudflare/bijdragen/test_inbox.py /tmp/bijdragen_map.txt || fout=1

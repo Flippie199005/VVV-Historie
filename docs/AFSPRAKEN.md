@@ -190,6 +190,11 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   datum, bijvoorbeeld "Venlosche Courant 1954-09-06". Knipsels van Dave komen meestal uit het
   Noord-Limburgs Dagblad of de Venlosche Courant.
 - Doelpuntminuten uit kranten worden als concrete minuut ingevoerd, ook als ze bij benadering zijn.
+- Interne opmerkingen staan niet op de site (besluit Dave 29-12-2026): besluiten met de naam van Dave, verwijzingen naar werkdocumenten
+  en bestanden, "historiesite"/"oude site" (op de site: "clubarchief") en "beheerder" (op de site: "redactie"). De brondata mag ze
+  houden; de bouw haalt ze er bij publicatie uit (`pipeline/publicatie.py`, zie DATAMODEL, Publicatiefilter). Wat alleen intern is,
+  kan in de brondata tussen `[[intern: …]]`. Uitleg voor de lezer ("één bron", "koppeling waarschijnlijk, niet rechtstreeks
+  bewezen") blijft staan.
 
 ### Delpher (via de shell)
 Data-chats mogen zelf krantenverslagen zoeken in Delpher via de SRU-API van de KB, met curl vanuit

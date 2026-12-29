@@ -45,6 +45,17 @@ Algemene afspraken
 | `clubs` | object clubnaam → info | land en status van tegenstanders |
 | `ccol` | object clubnaam → [kleur1, kleur2] | clubkleuren (hex) voor badges |
 
+### Publicatiefilter (chat C, besluit Dave 29-12-2026)
+Alle gepubliceerde bestanden (`data.json`, `stats.json`, `week.json`, `beelden.json`, `media.json`) gaan bij de bouw als laatste stap door
+`pipeline/publicatie.py`. Dat haalt interne opmerkingen uit de tekstvelden (notitie, note, beoordeling, bronnaam, toestemming, …); de
+brondata houdt ze. Weg: "besluit/opdracht/aanwijzing/bevestigd door Dave <datum>" (met de haakjes en leestekens), `[[intern: …]]`,
+"(rest)onderzoek <datum> (docs/…)", bestandsnamen (`….pdf`, `stadions.json`), veldnamen tussen backticks, de vertaalopmerking en een
+persoons-ID tussen haakjes. Vervangen: "(oude) historiesite"/"oude site" → "clubarchief" (bronnaam "Clubarchief VVV-Venlo
+(historiesite)" → "Clubarchief VVV-Venlo"), "beheerder" → "redactie" (pbron/bron "beheerder" → "opgave aan de redactie"; "beheerder
+(geen bron opgegeven)" → "opgave aan de redactie (geen bron opgegeven)"). Nooit op `id`, `p`, `n`, `url`, `link`, `src`, datums en codes
+(lijst `NIET_SLEUTELS`). Een tekst wordt nooit leeg. Het filter verandert geen getallen en geen structuur, alleen tekst; `scripts/check.py`
+geeft een FOUT als er na het filter nog een interne term in een gepubliceerd bestand staat. Geen fmt-verhoging: de velden en hun
+betekenis blijven gelijk.
 
 ### Versies (`fmt`)
 | fmt | sinds | wijziging |

@@ -417,6 +417,7 @@ def main():
            'volgende_wedstrijd': volgende, 'jubilea': jubilea, 'mijlpalen': mijlpalen,
            'deze_week': deze_week, 'weetjes': W, 'weetjes_week': keuze, 'achterstand': achterstand,
            'uitslag_volgt': uitslag_volgt}
+    import publicatie; out = publicatie.publiceer(out, 'week.json')   # interne opmerkingen eruit (besluit Dave 29-12-2026)
     json.dump(out, open(os.path.join(SITE, 'week.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f"week {jaar}-{weeknr} (peil {peil}): {len(jubilea)} jubilea, {len(mijlpalen)} mijlpalen, "
           f"{len(deze_week)} duels deze week, {len(W)} weetjes, {len(jarigen)} jarigen ({len(jarigen_nu)} nu); achterstand {len(achterstand)}")

@@ -2024,6 +2024,9 @@ if os.path.exists('personen_tijdlijn.json'):
 _ovl_peil = date.fromisoformat(os.environ['PEILDATUM']) if os.environ.get('PEILDATUM') else datetime.now(ZoneInfo('Europe/Amsterdam')).date()
 _ovl_n = _ovl.markeer_ovl(list(_d['players']) + list(_d.get('staff', [])), _ovl_peil)
 print('overleden zonder sterfdatum (ovl, 110+):', len(_ovl_n))
+# ---------- publicatiefilter (chat C, besluit Dave 29-12-2026): interne opmerkingen niet in het gepubliceerde bestand ----------
+import publicatie as _pub
+_d = _pub.publiceer(_d, 'data.json', ids={p['id'] for p in list(_d['players']) + list(_d.get('staff', []))})
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

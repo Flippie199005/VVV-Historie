@@ -171,6 +171,14 @@ for _t in _bronteksten(data):
 if _dave:
     warnings.append(f"naam van Dave in een bronvermelding ({len(_dave)}): " + "; ".join(sorted(_dave)[:4]) + (" …" if len(_dave) > 4 else "")
                     + " (AFSPRAKEN: noem de bron zelf, bijv. de krant met datum, of \"beheerder\")")
+# interne opmerkingen in de gepubliceerde bestanden (publicatiefilter pipeline/publicatie.py; besluit Dave 29-12-2026)
+from publicatie import interne_resten as _intern
+for _naam, _obj in (("data.json", data), ("media.json", media), ("stats.json", load("stats.json")), ("week.json", load("week.json")),
+                    ("beelden.json", load("beelden.json"))):
+    _r = _intern(_obj) if _obj else []
+    if _r:
+        errors.append(f"{_naam}: interne opmerking in de gepubliceerde tekst ({len(_r)}): " + "; ".join(f"{p}: {t[:80]}" for p, t in _r[:3])
+                      + " (vul pipeline/publicatie.py aan of pas de brondata aan)")
 try:
     import json as _j, os as _o
     _lp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "beheer_data.json")
