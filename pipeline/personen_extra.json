@@ -852,10 +852,21 @@
      "delpher": "MMGAVL01:000032767:mpeg21:a0009",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032767:mpeg21:a0009",
      "notitie": "gescande tekst (OCR) gelezen; noemt \"Rütt v. d. Horst\""
+    },
+    {
+     "naam": "Het Parool 20-5-1976",
+     "datum": "1976-05-20",
+     "delpher": "ABCDDD:010840384:mpeg21:a0212",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010840384:mpeg21:a0212",
+     "rubriek": "Burgerlijke stand Amsterdam",
+     "notitie": "gescande tekst (OCR) gelezen; onder Overleden: \"Rudolf van der Horst, m.\""
     }
    ],
    "een_bron": true,
-   "notitie": "Spil (stopperspil), soms kanthalf. Roepnaam \"Rütt\" uit Mooi Limburg van 1-1-1938 (bij VVV–ESV 5-1, strafschop); de kranten noemen hem verder \"R. v.d. Horst\". Dat de Rudolf van der Horst uit de geboorteakte (Blerick, 25-1-1916) de VVV-speler is, is vrijwel zeker op grond van naam, voorletter, leeftijd en woonplaats; geen bron zegt het letterlijk. Limburgse elftallen (geen VVV-duels): reserve voor Noord-Limburg in maart 1936 (De Limburger 5-3-1936); in 1939 in het Nederlands-Limburgse elftal tegen Belgisch Limburg in Tongeren (Limburgsch Dagblad 24-4-1939) en in de return (Limburgsch Dagblad 19-5-1939, viel op door goed spel); Limburg–FC Malinois 2-0 op 25-6-1939 (Limburger Koerier 26-6-1939). In mei 1944 aangekondigd als nieuwe spil van SVB in Blerick (Nieuwe Venlosche Courant 20-5-1944). Van al deze kranten lazen wij de gescande tekst. Overlijden nog niet bewezen; te controleren in een akte uit 1976 zodra die openbaar is (2027)."
+   "notitie": "Spil (stopperspil), soms kanthalf. Roepnaam \"Rütt\" uit Mooi Limburg van 1-1-1938 (bij VVV–ESV 5-1, strafschop); de kranten noemen hem verder \"R. v.d. Horst\". Dat de Rudolf van der Horst uit de geboorteakte (Blerick, 25-1-1916) de VVV-speler is, is vrijwel zeker op grond van naam, voorletter, leeftijd en woonplaats; geen bron zegt het letterlijk. Limburgse elftallen (geen VVV-duels): reserve voor Noord-Limburg in maart 1936 (De Limburger 5-3-1936); in 1939 in het Nederlands-Limburgse elftal tegen Belgisch Limburg in Tongeren (Limburgsch Dagblad 24-4-1939) en in de return (Limburgsch Dagblad 19-5-1939, viel op door goed spel); Limburg–FC Malinois 2-0 op 25-6-1939 (Limburger Koerier 26-6-1939). In mei 1944 aangekondigd als nieuwe spil van SVB in Blerick (Nieuwe Venlosche Courant 20-5-1944). Van al deze kranten lazen wij de gescande tekst. Overlijden ingevoerd op besluit van Dave (29-12-2026): Het Parool van 20-5-1976 (Burgerlijke stand Amsterdam) noemt onder Overleden \"Rudolf van der Horst, m.\", zonder dag, geboortedatum of leeftijd; de maand is afgeleid uit de krantendatum. De koppeling is aannemelijk, niet bewezen. Te controleren in de overlijdensakte 1976 (Stadsarchief Amsterdam, archief 5009), openbaar vanaf 2027: geboren 25-1-1916 Blerick/Maasbree moet kloppen. Niet te verwarren met de Rudolf van der Horst die op 6-10-1983 in Nijmegen overleed (geboren 1935).",
+   "dj": "1976-05",
+   "dp": "Amsterdam",
+   "ds": "Het Parool 20-5-1976"
   },
   "s-heger": {
    "fn": "Jan Simon Heger",
