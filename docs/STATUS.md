@@ -1338,6 +1338,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     zijn onbekend.
   - Holthuysen staat er nu als speler bij. Volgens de opgave stond hij op doel, maar elders is hij back, dus geen positie K.
     Opstelling 3 van 11.
+  - Tweede opgave: Kliphuis maakte de 0-2 en Teuws ook de 2-3, dus het scoreverloop is compleet. Nol Verbruggen speelde mee; de
+    krant geeft geen voornaam, dus de koppeling aan Nol is een aanname (zoals bij 14-3-1943). Opstelling nu 4 van 11.
+  - origin/main (nachtelijke herbouw 09fb3d9) is in de branch gemerged; de gegenereerde bestanden zijn opnieuw gebouwd.
 - Onderzoek Holthuysen 1943-1950 (niets gewijzigd, **wacht op Dave**):
   - 10 duels hebben hem alleen in `genoemd`: 6 officieel, 4 vriendschappelijk. Daarnaast noemt de tekst hem in 3 duels die op de site
     staan (19-1-1947, 12-9-1948 met de 5-0 van voetbalarchieven.nl, 29-4-1945 V).

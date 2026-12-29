@@ -34696,9 +34696,10 @@
    "spelers": [
     "Gijs Nass",
     "Kliphuis",
-    "Holthuysen"
+    "Holthuysen",
+    "Nol Verbruggen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Kliphuis (in de krant \"Kliphuys\") en Holthuysen (\"HoltHuyzen\") speelden ook mee, ruststand 0-3 en de 1-3 door Teuws van SVB: opgave beheerder uit het verslag, krant nog te bevestigen. Volgens die opgave stond Holthuysen dit duel op doel; in de andere verslagen van 1943-1949 is hij steeds back. Opstelling onvolledig: 3 van de 11 spelers bekend. De makers van de 0-2 en de 2-3 zijn onbekend.",
+   "spelers_notitie": "Gijs Nass volgens de krant: KNVB-beker, voorcompetitie ('Benauwde V.V.V. overwinning'). Nass maakt de 0-1 en de 0-3. Uitslag afgeleid uit de stand. Opgave beheerder uit het verslag, krant nog te bevestigen: Kliphuis (in de krant \"Kliphuys\") maakte de 0-2; ook Holthuysen (\"HoltHuyzen\") en Verbruggen speelden mee; ruststand 0-3; Teuws van SVB maakte de 1-3 en de 2-3. Volgens die opgave stond Holthuysen dit duel op doel; in de andere verslagen van 1943-1949 is hij steeds back. Verbruggen is ingevoerd als Nol Verbruggen, de Verbruggen van 14-3-1943; de krant geeft geen voornaam, dus dat is niet zeker. Opstelling onvolledig: 4 van de 11 spelers bekend.",
    "ev": [
     {
      "v": 1,
@@ -34714,7 +34715,8 @@
       0,
       2
      ],
-     "notitie": "maker niet bekend"
+     "p": "Kliphuis",
+     "notitie": "in de krant \"Kliphuys\" (opgave beheerder, krant nog te bevestigen)"
     },
     {
      "v": 1,
@@ -34739,7 +34741,8 @@
       2,
       3
      ],
-     "notitie": "maker niet bekend"
+     "p": "Teuws",
+     "notitie": "Teuws van SVB (opgave beheerder, krant nog te bevestigen)"
     }
    ],
    "status": "één bron",
