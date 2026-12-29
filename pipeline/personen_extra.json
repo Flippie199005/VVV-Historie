@@ -2410,14 +2410,31 @@
     "Th. Buskes"
    ],
    "naam": "Theodorus Buskes",
+   "fn": "Theodorus Henricus Buskes",
+   "b": "1890-09-29",
+   "gp": "Venlo",
+   "dd": "1974-11-23",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
    "bronnen": [
+    {
+     "naam": "Geboorteakte Venlo 1890 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:6f76a653-11fb-cd6b-9b69-c579e376b926"
+    },
     {
      "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
      "url": "https://www.openarchieven.nl/gav:3491624a-b7ee-d789-0748-cd02dcfd8ca6"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 22-9-1914",
+     "datum": "1914-09-22",
+     "delpher": "MMGAVL01:000009258:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009258:mpeg21:a0020",
+     "notitie": "gescande tekst (OCR) gelezen; VVV-elftal tegen Constantia te Kaldenkerken: \"Th. Buskee\" in de voorhoede"
     }
    ],
    "een_bron": true,
-   "notitie": "Weergavenaam met de voornaam uit het bidprentje (Theodorus Henricus Buskes); de kranten schrijven Th. Buskes. Koppeling met het bidprentje waarschijnlijk, niet letterlijk bewezen (besluit Dave 29-12-2026). Levensdata en functies staan in club.txt."
+   "notitie": "Weergavenaam met de voornaam uit het bidprentje (Theodorus Henricus Buskes); de kranten schrijven Th. Buskes. Koppeling met het bidprentje waarschijnlijk, niet letterlijk bewezen (besluit Dave 29-12-2026). Speler en clubmens zijn één persoon (besluit Dave 29-12-2026: in die tijd hadden mensen vaak twee rollen): op 22-9-1914 staat Th. Buskes in een VVV-elftal (NVC). Voorbehoud: in 1911 noemt de krant de speler Buskes zonder voorletter. Levensdata en functies staan in club.txt."
   },
   "van-de-perre": {
    "schrijfwijzen": [
@@ -3058,6 +3075,89 @@
    ],
    "een_bron": true,
    "notitie": "Voorletter uit het Noordelijk elftal van maart 1911."
+  },
+  "f-vullinghs": {
+   "naam": "Frans Vullinghs",
+   "fn": "Francis Joannes Leonard Vullinghs",
+   "b": "1890-12-07",
+   "gp": "Sevenum",
+   "dd": "1946-01-21",
+   "dp": "Amsterdam",
+   "ds": "Overlijdensakte 's-Hertogenbosch 1946, extract uit Amsterdam (Open Archieven)",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Sevenum 1890 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:45901aea-894c-c076-d477-79736628de85"
+    },
+    {
+     "naam": "Overlijdensakte 's-Hertogenbosch 1946, extract uit Amsterdam (Open Archieven)",
+     "url": "https://www.openarchieven.nl/bhi:372fefef-baeb-cacd-4484-6e51820c4977"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 2-3-1920",
+     "datum": "1920-03-02",
+     "delpher": "MMGAVL01:000007103:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007103:mpeg21:a0009",
+     "notitie": "gescande tekst (OCR) gelezen; \"Frans Vulllnghs, nog steeds de sympathieke V. V. V.er van altijd\"; in de opstelling \"F. Vullinghs\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 14-10-1913",
+     "datum": "1913-10-14",
+     "delpher": "MMGAVL01:000032516:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032516:mpeg21:a0012",
+     "notitie": "gescande tekst (OCR) gelezen; \"F. Vullings speelde op de spilplaats\"; VVV miste \"A. Vullings\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Er speelden twee broers Vullinghs bij VVV: F. en A. (NVC 14-10-1913); de voorletters passen op twee broers uit Sevenum. Roepnaam Frans uit het verslag van NOAD–VVV (NVC 2-3-1920), dat hem een oud-speler van VVV noemt. Een vaste band met Venlo is niet aangetoond. Hij overleed in Amsterdam (de akte in 's-Hertogenbosch is een extract uit Amsterdam). Alleen duels waarin de krant de voorletter F. geeft, staan bij hem; de andere duels staan bij Vullinghs. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "a-vullinghs": {
+   "naam": "Alphons Vullinghs",
+   "fn": "Alphons Hendrik Hubert Vullinghs",
+   "b": "1892-11-10",
+   "gp": "Sevenum",
+   "dd": "1969-11-24",
+   "dp": "Horst",
+   "ds": "Gemeentearchief Venlo, bidprentje",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Sevenum 1892 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:57c20a74-9bf1-66bb-2943-85dae46b69fd"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 14-10-1913",
+     "datum": "1913-10-14",
+     "delpher": "MMGAVL01:000032516:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032516:mpeg21:a0012",
+     "notitie": "gescande tekst (OCR) gelezen; \"V.V.V. mist H. v. Gasselt, Veith en A. Vullings\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 19-7-1913",
+     "datum": "1913-07-19",
+     "delpher": "MMGAVL01:000032451:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032451:mpeg21:a0009",
+     "notitie": "gescande tekst (OCR) gelezen; eindexamen gymnasium: \"Alphons Vullinghs, Sevenum\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Broer van Frans Vullinghs. In oktober 1913 schrijft de krant dat VVV \"A. Vullings\" miste, dus hij hoorde bij het elftal; geen duel noemt hem met voorletter (de duels zonder voorletter staan bij Vullinghs). Alphons Vullinghs uit Sevenum deed in 1913 eindexamen gymnasium (Rolduc); een vaste band met Venlo is niet aangetoond. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "vullinghs": {
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 14-10-1913",
+     "datum": "1913-10-14",
+     "delpher": "MMGAVL01:000032516:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032516:mpeg21:a0012",
+     "notitie": "gescande tekst (OCR) gelezen; noemt F. Vullings en A. Vullings"
+    }
+   ],
+   "notitie": "Bij VVV speelden twee broers Vullinghs, Frans (F.) en Alphons (A.). Bij deze duels geeft de krant geen voorletter: niet vast te stellen wie van de twee het was (besluit Dave 29-12-2026)."
   }
  }
 }

@@ -1370,6 +1370,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Vullinghs gesplitst en Buskes samengevoegd (29-12-2026, besluiten Dave):**
+  - Nieuwe spelers Frans Vullinghs (`f-vullinghs`, Francis Joannes Leonard, Sevenum 7-12-1890 – Amsterdam 21-1-1946) en Alphons
+    Vullinghs (`a-vullinghs`, Alphons Hendrik Hubert, Sevenum 10-11-1892 – Horst 24-11-1969). De akten en het bidprentje zijn zelf
+    gecontroleerd; de notitie zegt "Koppeling waarschijnlijk". Roepnaam Frans uit NVC 2-3-1920.
+  - F. alleen waar de krant de voorletter geeft: Union Düsseldorf 5-2-1911 (V), VVV–Willem II 12-10-1913 en NOAD–VVV 29-2-1920.
+    Het verslag van 14-10-1913 slaat op het duel van 12-10: F. speelde spil, A. ontbrak juist ("V.V.V. mist ... A. Vullings").
+    A. heeft dus geen duel met voorletter; hij staat zonder duel in de selectie 1913-1914 (`selectie_extra.json`, bron NVC 14-10-1913).
+  - Al het andere blijft bij `vullinghs`, met de notitie dat niet vaststaat wie van de twee het was. Bij Velocitas–VVV 19-10-1913 staan
+    twee keer "Vullings" (onder genoemd); waarschijnlijk de twee broers, maar er staat geen voorletter, dus niet gekoppeld.
+  - Buskes: de speler heet in `wedstrijden.json` nu "Th. Buskes" en krijgt zo het ID van de clubmens (`th-buskes`), zoals bij Jan Tilmans
+    en H. Paes. Theodorus Buskes is nu speler (4 duels in 1910-11, 1 officieel) en clubmens. `personen_extra`: fn, b, dd, bronnen (ook
+    NVC 22-9-1914) en een notitie met het voorbehoud voor 1911. In `personen_ids.tsv` blijft `buskes` staan; daar hoort nu niemand meer bij.
+  - `oprichting.json` noemt Th. Buskes zonder ID (o.a. LVB-secretaris ca. 1909 en speler in 1911-12 volgens het jubileumboek); niets
+    gekoppeld en niets gewijzigd (bestand niet van B).
+  - Totalen: vullinghs 7 → 5, f-vullinghs 2, th-buskes 1 (was buskes 1); alle andere gelijk.
 - **Opstellingen ingevoerd (29-12-2026, vervolg geb45):** vijf duels uit de krant aangevuld in `wedstrijden.json` (opstelling, scoreverloop,
   makers, ruststand, bronnen); namen zonder voorletter die op meer spelers passen (twee Delsings, twee Deltraps, Lamberts, Paes) onder `genoemd`.
   - VVV–Willem II 1-1 (1-12-1918, NVC 3-12): 7 spelers + 4 genoemd; 0-1 na een kwartier, 1-1 Tilmans. Status nu bevestigd.
@@ -2793,6 +2808,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E – beeld met Buskes (29-12-2026):** in `catalogus.json` heeft B de koppeling van het elftalfoto (poststempel 31-5-1913) omgezet van
+  `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
+- **C/D – oud ID `buskes` (29-12-2026):** er is geen voorziening die een oude persoonslink (`buskes`) doorstuurt naar het nieuwe ID
+  (`th-buskes`). Voorstel: een lijst met samengevoegde ID's in data.json die de site gebruikt om door te sturen.
 - **D – vertaling (29-12-2026):** "technische commissie" en "lid van verdienste" (Jan Tilmans, clubmens) staan nog niet in `de.js`/`en.js`.
   Pas als een bron jaartallen geeft, zet B ze als functie in `club.txt`.
 - ~~**C – deel bij een selectieregel zonder duel (29-12-2026):** René Pijnenburg (`rene-pijnenburg`, 1954-55) hoort volgens Dave bij het

@@ -14475,6 +14475,86 @@
      "link": "https://www.openarchieven.nl/gav:714a6b7d-4628-6020-1c80-f196f6a6c827"
     }
    ]
+  },
+  "f-vullinghs": {
+   "b": [
+    {
+     "naam": "Geboorteakte Sevenum 1890 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:45901aea-894c-c076-d477-79736628de85"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Geboorteakte Sevenum 1890 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:45901aea-894c-c076-d477-79736628de85"
+    }
+   ],
+   "fn": [
+    {
+     "naam": "Geboorteakte Sevenum 1890 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:45901aea-894c-c076-d477-79736628de85"
+    },
+    {
+     "naam": "Overlijdensakte 's-Hertogenbosch 1946, extract uit Amsterdam (Open Archieven)",
+     "link": "https://www.openarchieven.nl/bhi:372fefef-baeb-cacd-4484-6e51820c4977"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Overlijdensakte 's-Hertogenbosch 1946, extract uit Amsterdam (Open Archieven)",
+     "link": "https://www.openarchieven.nl/bhi:372fefef-baeb-cacd-4484-6e51820c4977"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "Overlijdensakte 's-Hertogenbosch 1946, extract uit Amsterdam (Open Archieven)",
+     "link": "https://www.openarchieven.nl/bhi:372fefef-baeb-cacd-4484-6e51820c4977"
+    }
+   ]
+  },
+  "a-vullinghs": {
+   "b": [
+    {
+     "naam": "Geboorteakte Sevenum 1892 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:57c20a74-9bf1-66bb-2943-85dae46b69fd"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Geboorteakte Sevenum 1892 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:57c20a74-9bf1-66bb-2943-85dae46b69fd"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    }
+   ],
+   "fn": [
+    {
+     "naam": "Geboorteakte Sevenum 1892 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:57c20a74-9bf1-66bb-2943-85dae46b69fd"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:9430e787-25dd-c126-97f9-f7b9a0102ed1"
+    }
+   ]
   }
  },
  "niet_geteld": {
