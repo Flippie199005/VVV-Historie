@@ -750,15 +750,60 @@
    "notitie": "Doelman. Schrijfwijzen in de kranten: \"Lamberichts\" in het verslag van VVV–Helmondia (Nieuwe Venlosche Courant 25-1-1943) en \"J. Lamberights\" in de aankondiging van VVV–Weert (Nieuwe Venlosche Courant 13-3-1943). We nemen aan dat het dezelfde man is. Weergavenaam J. Lamberichts, de gangbare Limburgse spelling. In beide opstellingen staat hij als eerste genoemd, dus als doelman."
   },
   "holthuysen": {
+   "naam": "Thei Holthuysen",
+   "fn": "Theodorus Hubertus Holthuijsen",
+   "b": "1911-12-12",
+   "gp": "Venlo",
+   "dd": "1992-03-17",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo, bidprentje",
    "bronnen": [
     {
-     "naam": "Nieuwe Venlosche Courant",
-     "datum": "1943-03-13",
-     "delpher": "ddd:010308910:mpeg21:a0048"
+     "naam": "Geboorteakte Venlo 1911, nr. 517 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:b739c57b-c7e6-7db2-5956-78eb941bb0fd"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:0effbe8b-93eb-b400-84e6-311dd4946d54"
+    },
+    {
+     "naam": "Limburger Koerier 8-11-1935",
+     "datum": "1935-11-08",
+     "delpher": "ddd:010362112:mpeg21:a0124",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010362112:mpeg21:a0124",
+     "notitie": "gescande tekst (OCR) gelezen; overschrijving 'Th. H. Holthuysen, van V.O.S. naar M.V.V.'"
+    },
+    {
+     "naam": "De Limburger 2-4-1937",
+     "datum": "1937-04-02",
+     "delpher": "MMKB23:001227077:mpeg21:a00088",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001227077:mpeg21:a00088",
+     "notitie": "gescande tekst (OCR) gelezen; 'Th. Holthuijsen, die Venlonaar is van geboorte'"
+    },
+    {
+     "naam": "Limburgsch Dagblad 19-8-1937",
+     "datum": "1937-08-19",
+     "delpher": "ddd:010933908:mpeg21:a0201",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010933908:mpeg21:a0201",
+     "notitie": "gescande tekst (OCR) gelezen; 'Th. Holthuyzen van MVV naar VVV'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 12-1-1938",
+     "datum": "1938-01-12",
+     "delpher": "MMGAVL01:000014969:mpeg21:a0058",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014969:mpeg21:a0058",
+     "notitie": "gescande tekst (OCR) gelezen; roepnaam 'Thei Holthuysen'"
+    },
+    {
+     "naam": "Gazet van Limburg 14-7-1951",
+     "datum": "1951-07-14",
+     "delpher": "MMCC01:048029012:mpeg21:a00054",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048029012:mpeg21:a00054",
+     "notitie": "gescande tekst (OCR) gelezen; 'Th. Holthuyzen, oud VVV- en MVV-speler'"
     }
    ],
    "een_bron": true,
-   "notitie": "In de aankondiging van VVV–Weert van 14-3-1943 (Nieuwe Venlosche Courant 13-3-1943) staat \"M. Holthuysen\" met voorletter. Of dat deze Holthuysen is, is niet vastgesteld; bij dat duel staat hij daarom onder genoemd."
+   "notitie": "Linksbuiten, soms linksbinnen; in 1942-43 aanvoerder. Roepnaam Thei (ook Thij, Tijke, Theo). Van VOS via MVV (1935) in augustus 1937 naar VVV; laatste verslag met voorletter: Brabantia–VVV 31-1-1943. In de kranten 'Th. Holthuysen/Holthuijzen' en twee keer 'F. Holthuijzen' (aankondigingen 28-7 en 25-8-1940). Dat hij bij VVV speelde is zeker. Dat hij de man uit de geboorteakte is (de enige Theodorus Holthuijsen in de Venlose geboorteakten 1905-1920), zegt geen bron letterlijk. Geen broer van Jeu Holthuijsen. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
   },
   "v-d-horst": {
    "naam": "Rütt van der Horst",
@@ -771,7 +816,7 @@
      "url": "https://www.openarchieven.nl/rhl:c3e66ec7-ead1-5b15-3c6d-80e6e9c42d30"
     },
     {
-     "naam": "Mooi Limburg",
+     "naam": "Mooi Limburg 1-1-1938",
      "datum": "1938-01-01",
      "delpher": "MMGAVL01:000032767:mpeg21:a0009",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032767:mpeg21:a0009",
@@ -802,28 +847,28 @@
      "url": "https://www.openarchieven.nl/gav:08fa4e09-70e0-e22c-8271-80a56a2e5f2c"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
+     "naam": "Nieuwe Venlosche Courant 21-1-1935",
      "datum": "1935-01-21",
      "delpher": "MMGAVL01:000014817:mpeg21:a0038",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014817:mpeg21:a0038",
      "notitie": "gescande tekst (OCR) gelezen; verslag De Valk–VVV: 'de Gebr. Heger ... Mondje of Jan'"
     },
     {
-     "naam": "Mooi Limburg",
+     "naam": "Mooi Limburg 21-8-1937",
      "datum": "1937-08-21",
      "delpher": "MMGAVL01:000033128:mpeg21:a0015",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033128:mpeg21:a0015",
      "notitie": "gescande tekst (OCR) gelezen; 'Mondje Heger', 19 jaar in het eerste, afscheidswedstrijd tegen PSV/Philips"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
+     "naam": "Nieuwe Venlosche Courant 8-11-1937",
      "datum": "1937-11-08",
      "delpher": "MMGAVL01:000024411:mpeg21:a0063",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000024411:mpeg21:a0063",
      "notitie": "gescande tekst (OCR) gelezen; 'Mondje Heger', de oude VVV-aanvoerder, viel in als linkshalf"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
+     "naam": "Nieuwe Venlosche Courant 8-7-1933",
      "datum": "1933-07-08",
      "delpher": "MMGAVL01:000014481:mpeg21:a0077",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014481:mpeg21:a0077",
@@ -850,14 +895,14 @@
      "url": "https://www.openarchieven.nl/gav:fe7ffaf1-0799-7eb9-6212-2a833b4ea683"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
+     "naam": "Nieuwe Venlosche Courant 21-1-1935",
      "datum": "1935-01-21",
      "delpher": "MMGAVL01:000014817:mpeg21:a0038",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014817:mpeg21:a0038",
      "notitie": "gescande tekst (OCR) gelezen; verslag De Valk–VVV: 'de Gebr. Heger ... Mondje of Jan'"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
+     "naam": "Nieuwe Venlosche Courant 8-7-1933",
      "datum": "1933-07-08",
      "delpher": "MMGAVL01:000014481:mpeg21:a0077",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014481:mpeg21:a0077",
@@ -884,14 +929,14 @@
      "url": "https://www.openarchieven.nl/gav:f9568ec7-81b4-2385-2569-3ea339e5ae11"
     },
     {
-     "naam": "Mooi Limburg",
+     "naam": "Mooi Limburg 6-4-1940",
      "datum": "1940-04-06",
      "delpher": "MMGAVL01:000038295:mpeg21:a0007",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038295:mpeg21:a0007",
      "notitie": "gescande tekst (OCR) gelezen; fotobijschrift VVV–WSC: 'Sef Heger'"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
+     "naam": "Nieuwe Venlosche Courant 8-7-1933",
      "datum": "1933-07-08",
      "delpher": "MMGAVL01:000014481:mpeg21:a0077",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014481:mpeg21:a0077",
@@ -901,25 +946,60 @@
    "een_bron": true,
    "notitie": "Het bidprentje staat op naam 'Sef Heger', met dezelfde geboortedatum als de akte. Het familiebericht van 8-7-1933 noemt een Jos. Heger als broer van Simon en Jean. Andere kandidaat: neef Joseph Andreas Heger, geboren Venlo 19-9-1916. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
   },
-  "a-heger": {
+  "jeu-holthuijsen": {
+   "fn": "Mathijs Hubertus Hendrikus Holthuijsen",
+   "b": "1918-01-08",
+   "gp": "Venlo",
+   "dd": "2004-07-06",
+   "dp": "Maastricht",
+   "ds": "Heemkundevereniging Roerstreek, bidprentje",
    "bronnen": [
     {
-     "naam": "Geboorteakte Venlo 1902, Andreas Lambertus Heger (Open Archieven)",
-     "url": "https://www.openarchieven.nl/gav:a1389aa5-0e0d-e23c-a84d-679950cf4544"
+     "naam": "Geboorteakte Venlo 1918, nr. 16 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:5f491978-843e-4695-3dc9-a282f14c3b41"
     },
     {
-     "naam": "Gemeentearchief Venlo, bidprentje 'Drees Heger' (Open Archieven)",
-     "url": "https://www.openarchieven.nl/gav:e1c24585-620f-4515-3080-78a1bc0aa7ad"
+     "naam": "Heemkundevereniging Roerstreek, bidprentje 'Jeu Holthuijsen' (Open Archieven)",
+     "url": "https://www.openarchieven.nl/hvr:37593bb9-e962-1e5d-f624-af5f2c0eeeb4"
     },
     {
-     "naam": "Nieuwe Venlosche Courant",
-     "datum": "1933-07-08",
-     "delpher": "MMGAVL01:000014481:mpeg21:a0077",
-     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014481:mpeg21:a0077",
-     "notitie": "gescande tekst (OCR) gelezen; familiebericht dat Andries, Simon, Jean en Jos. Heger als broers noemt"
+     "naam": "Nieuwe Venlosche Courant 4-12-1939",
+     "datum": "1939-12-04",
+     "delpher": "MMGAVL01:000033514:mpeg21:a0063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033514:mpeg21:a0063",
+     "notitie": "gescande tekst (OCR) gelezen; 'het vertrek van Holthuijzen naar V.V.V.' (van SVB)"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 18-12-1939",
+     "datum": "1939-12-18",
+     "delpher": "MMGAVL01:000033539:mpeg21:a0063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033539:mpeg21:a0063",
+     "notitie": "gescande tekst (OCR) gelezen; 'Holthuysen M. als linksback'"
+    },
+    {
+     "naam": "De Nieuwe Koerier 25-5-1943",
+     "datum": "1943-05-25",
+     "delpher": "ddd:010692449:mpeg21:a0049",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692449:mpeg21:a0049",
+     "notitie": "gescande tekst (OCR) gelezen; 'Jeu Holthuizen'"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 1-4-1950",
+     "datum": "1950-04-01",
+     "delpher": "MMCC02:211150001:mpeg21:a00060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211150001:mpeg21:a00060",
+     "notitie": "gescande tekst (OCR) gelezen; 'De bekende V.V.V. back Jeu Holthuijzen (...) gaat de voetbalsport vaarwel zeggen'"
+    },
+    {
+     "naam": "Limburgsch Dagblad 4-4-1950",
+     "datum": "1950-04-04",
+     "delpher": "ddd:010417449:mpeg21:a0091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010417449:mpeg21:a0091",
+     "notitie": "gescande tekst (OCR) gelezen; afscheid; ruim 32 jaar"
     }
    ],
-   "notitie": "Doelman 1926-27. Kandidaat: Andreas Lambertus \"Drees\" Heger, Venlo 14-1-1902 – Venlo 22-11-1978, broer van Mondje, Jan en Sef (familiebericht 8-7-1933 noemt Andries). Nog geen bron noemt hem doelman of VVV'er; zoekopdrachten op 'Drees Heger' en 'Dries Heger' in Delpher gaven niets. Daarom geen gegevens ingevoerd. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
+   "een_bron": true,
+   "notitie": "Verdediger (rechtsback, ook linksback en een keer spil). Kwam in december 1939 van SVB uit Blerick naar VVV; afscheid in april 1950. In de kranten meestal 'M. Holthuijzen', een keer 'H.' (aankondiging 11-8-1940) en een keer 'J.' (8-6-1941). De kranten noemen hem met roepnaam en VVV; zijn leeftijd in april 1950 past bij 8-1-1918. Op de teamfoto van 2-10-1949 heet hij 'Jan Holthuysen'. Een ander dan Thei Holthuysen en Hay Holthuijsen. Koppeling zeker (besluit Dave 29-12-2026)."
   }
  }
 }

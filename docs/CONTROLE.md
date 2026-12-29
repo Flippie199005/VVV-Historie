@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 66 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 65 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 67 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 491 |
@@ -136,7 +136,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (65)
+## Doelpunten in de opstelling kloppen niet met de uitslag (67)
 
 Officiële duels met compleet scoreverloop.
 
@@ -157,6 +157,7 @@ Officiële duels met compleet scoreverloop.
 - 1937-09-26 Tivoli - VVV 2-5: spelers samen 1 doelpunten, VVV scoorde 5
 - 1937-10-10 Helmond - VVV 3-3: spelers samen 1 doelpunten, VVV scoorde 3
 - 1937-12-26 VVV - ESV 5-1: spelers samen 4 doelpunten, VVV scoorde 5
+- 1938-01-09 TSC - VVV 0-2: spelers samen 0 doelpunten, VVV scoorde 2
 - 1938-01-23 Wilhelmina - VVV 0-3: spelers samen 2 doelpunten, VVV scoorde 3
 - 1938-05-15 Helmondia - VVV 6-3: spelers samen 1 doelpunten, VVV scoorde 3
 - 1938-10-16 VVV - WSC 3-1: spelers samen 2 doelpunten, VVV scoorde 3
@@ -164,8 +165,9 @@ Officiële duels met compleet scoreverloop.
 - 1938-11-27 ESV - VVV 0-4: spelers samen 3 doelpunten, VVV scoorde 4
 - 1938-12-11 VVV - Tegelen 5-0: spelers samen 4 doelpunten, VVV scoorde 5
 - 1945-11-11 Bleijerheide - VVV 6-4: spelers samen 1 doelpunten, VVV scoorde 4 (waarvan 1 eigen doelpunt tegenstander)
+- 1945-12-02 De Spechten - VVV 0-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1946-02-10 PSV - VVV 2-4: spelers samen 3 doelpunten, VVV scoorde 4
-- 1948-09-12 VVV - Brabantia 5-0: spelers samen 3 doelpunten, VVV scoorde 5
+- 1948-09-12 VVV - Brabantia 5-0: spelers samen 4 doelpunten, VVV scoorde 5
 - 1948-09-26 VVV - Helmond 3-0: spelers samen 0 doelpunten, VVV scoorde 3
 - 1948-10-03 TSC - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1948-11-14 VVV - De Spechten 3-0: spelers samen 2 doelpunten, VVV scoorde 3

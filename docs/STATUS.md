@@ -1333,6 +1333,33 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Holthuysen (29-12-2026, besluit Dave "voer Jeu en Thei in"; het eerdere "nog niet samenvoegen" vervalt voor hen):
+  - Personen:
+    - `holthuysen` is Thei Holthuysen: Theodorus Hubertus, 12-12-1911 – 17-3-1992 Venlo. Koppeling speler-akte waarschijnlijk.
+    - Nieuw id `jeu-holthuijsen` voor Jeu Holthuijsen: Mathijs Hubertus Hendrikus, 8-1-1918 Venlo – 6-7-2004 Maastricht.
+    - Akten en bidprentjes zijn op Open Archieven gecontroleerd. `jan-holthuysen` blijft in de tsv staan maar heeft geen duels meer
+      (het duel van 2-10-1949 staat nu bij Jeu).
+  - Duels:
+    - Uit de onderzoekslijst (208 data) gekoppeld: alleen Thei 87, alleen Jeu 89, beiden 26.
+    - Niet gekoppeld, want aangekondigd maar volgens het verslag niet gespeeld: 2-6-1940 Jeu, 28-7-1940 Jeu ("beide backs Simons en
+      Holthuysen ontbraken"), 10-11-1940 beiden, 16-8-1942 Jeu.
+    - Doelpunten: alle bestaande Holthuysen-makers van 1937-39 gaan naar Thei; de 5-0 tegen Brabantia op 12-9-1948 gaat naar Jeu.
+  - Controle: de gescande tekst van alle 81 twijfeldata (beide spelers, geen voorletter in 1939-43, alleen een aankondiging) is gelezen,
+    plus een steekproef van 34 overige regels. Alles klopt. Bij 1937-09-12, 1937-12-19 en 1938-01-16 staat de eerste treffer in de
+    SVB-opstelling (M. Holthuijzen als spil van SVB), maar het VVV-verslag op dezelfde pagina noemt Thei.
+  - SVB–VVV 4-4-1943: "in doel" is weg. Jeu speelde als verdediger; het verslag noemt geen VVV-keeper en spreekt van een massaal publiek.
+  - Voor Dave:
+    - Bij VVV–SVB 6-4-1942 noemt een fotobijschrift (NVC 8-4-1942) het winnende doelpunt van Th. Holthuysen, maar volgens het verslag
+      maakte Tusveld de 1-0 en de 2-0. Het scoreverloop volgt het verslag.
+    - De lijst heeft 21-5-1939, 23-7-1939 en 14-7-1940; wij hebben 20-5-1939 Longa, 22-7-1939 VOS/Tegelen en 13-7-1940 Helmond. Mogelijk
+      hetzelfde duel met een andere datum; nog niet gewijzigd.
+    - Niet bij ons: 19-11-1939, 26-1-1941 en 3-5-1942 (Thei maakte daar volgens het verslag de voorzet voor de 1-0 van Kliphuis).
+    - In de verslagen van 1940-43 staan doelpunten van Holthuysen die bij ons nog geen maker hebben, bijv. 6-10-1940, 13-10-1940 en
+      2-3-1941. Die zijn niet ingevoerd.
+  - Uit de onderzoekslijst zijn geen andere spelers uit de volledige opstellingen overgenomen.
+- Herstel Hegers (29-12-2026, op verzoek): `a-heger` staat weer uit `personen_extra.json`: een record zonder bron laat de bouw niet toe. De kandidaat Drees Heger
+  (14-1-1902 – 22-11-1978) staat dus alleen hier in STATUS en niet op de site. Krantenbronnen bij Heger, Holthuysen en Van der Horst hebben nu de datum in de naam, zodat de site geen
+  dubbele "Nieuwe Venlosche Courant" meer toont.
 - Hegers (29-12-2026, opdracht Dave). Akten en bidprentjes op Open Archieven gecontroleerd; de data kloppen. Elke notitie zegt
   "Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen." Weergavenamen en duels zijn niet gewijzigd, en er is niemand samengevoegd.
   - `s-heger` = Jan Simon Heger (26-4-1903 – 20-1-1969 Venlo), roepnaam Mondje. Het afscheid tegen PSV op 15-8-1937 na 19 jaar staat
@@ -2444,6 +2471,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E – beelden Holthuysen (29-12-2026):** b0567 en b0569 ("Jan Holthuysen") zijn nu Jeu Holthuijsen. B heeft in `catalogus.json` alleen de
+  koppeling omgezet van `jan-holthuysen` naar `jeu-holthuijsen`, anders faalt `build_beelden.py` omdat `jan-holthuysen` geen duels meer heeft.
+  Graag bij het bijschrift vermelden dat het archiefbijschrift "Jan" zegt. b1530 (Th.) en b1527 horen bij Thei: `holthuysen`, nu met
+  weergavenaam Thei Holthuysen.
 - **D – `pipeline/test_claude.js` r. 94 (29-12-2026):** de Kliphuis-test verwacht "één doorlopende periode vanaf 1942" en "1942–1948". Kliphuis
   staat nu terecht ook in VVV-SVB van 28-9-1941 (aangekondigde opstelling); de site toont 1941–1948 en 15 officiële duels. Dat klopt
   met het artikel uit 1953: in 1941 van PEC naar VVV. De verwachting graag uit `stats.json` laten lezen. tests.sh geeft 560/561.
