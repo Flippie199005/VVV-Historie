@@ -1385,6 +1385,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Voorletter uit een VVV-opstelling als weergavenaam: Piet Ramakers (roepnaam, jubileum 1928), G. Peetjens, H. Faessen, A. de Lauwere,
     J. Martens, H. Staal, J. Stoot, S. v.d. Water, P. Tieleman. Broossens niet: "J. Broossens" staat alleen als atleet van S.V.V.
   - Twijfel en niet gevonden: geen datums; kandidaten in `docs/ONDERZOEK.md`.
+  - Correctie (29-12-2026): de negen voorletternamen stonden wel in `personen_extra.json` maar niet in `data.json`, omdat B na de
+    laatste bouw nog had gewijzigd (geen scriptfout). Opnieuw gebouwd; alle negen kloppen nu, totalen gelijk.
   - Spelerstotalen ongewijzigd (alleen leeftijden erbij); check 0 fouten, tests 781/781.
   - **Voor Dave:**
     - **J. Delsing:** volgens de regel wordt de weergavenaam "Joep Delsing", maar die naam heeft al `joep-delsing` (selectie 1953-54, een
