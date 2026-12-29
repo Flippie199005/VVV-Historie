@@ -22,7 +22,7 @@ function loadNew(hash,taal,voor){
   else w.localStorage.setItem('vvv-taal',taal||'nl'); // jsdom meldt zelf en-US als browsertaal
   const tf='site/assets/i18n/'+taal+'.js';
   if(voor)voor(w);
-  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST,fds,fd,nf};window.$t=$t;window.$tv=$tv;');
+  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST,fds,fd,nf,sluitAan,BRUG_SEIZOENEN};window.$t=$t;window.$tv=$tv;');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -91,10 +91,13 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await go(nw,'#/wedstrijd/'+(zt[0].wid||zt[0].d));ok(/Zomertoernooi \(Intertoto\)/.test(txt(nw,'#main')),'wedstrijdpagina toont Zomertoernooi (Intertoto)');
    const th=ST.spelers['t-hol'];ok(th&&th.alleen_niet_officieel&&!th.betaald&&th.eerste_wedstrijd.toernooi==='Zomertoernooi (Intertoto)','Twan Hol: alleen niet-officieel (Intertoto 1978)');await go(nw,'#/speler/t-hol');const tt=txt(nw,'#main');ok(tt.length>40&&!/undefined|NaN/.test(tt),'Twan Hol: profiel laadt')}
   // 1944-1945 (geen competitie) onderbreekt een periode niet, alleen als dat het enige ontbrekende seizoen is (besluit Dave 29-12-2026)
-  {ok(nw.rng(['1942-1943','1943-1944','1945-1946','1946-1947'])==='1942–1947','rng: 1944-1945 als enige gat loopt door');
-   ok(nw.rng(['1942-1943','1943-1944','1946-1947'])==='1942–1944, 1946–1947'&&nw.rng(['1943-1944','1944-1945','1946-1947'])==='1943–1945, 1946–1947','rng: elk ander gat blijft een gat');
-   await go(nw,'#/speler/kliphuis');ok(/1942–1947/.test(txt(nw,'#main .kpis'))&&!/1942–1944/.test(txt(nw,'#main')),'Kliphuis: seizoenen 1942–1947');
-   await go(nw,'#/speler/hay-brinkman');const hb=txt(nw,'#main .kpis');ok(/1943–1944/.test(hb)||/–1944,/.test(hb),'speler met gat 1944-1946 blijft gescheiden: '+hb.slice(0,160))}
+  {// vaste invoer: alleen 1944-1945 ontbreekt = doorlopend; een ander of langer gat = gescheiden
+   ok(nw.rng(['1942-1943','1943-1944','1945-1946','1946-1947'])==='1942–1947'&&nw.rng(['1943-1944','1945-1946'])==='1943–1946','rng: 1944-1945 als enige gat loopt door');
+   ok(nw.rng(['1942-1943','1943-1944','1946-1947'])==='1942–1944, 1946–1947'&&nw.rng(['1943-1944','1944-1945','1946-1947'])==='1943–1945, 1946–1947'&&nw.rng(['1942-1943','1944-1945'])==='1942–1943, 1944–1945'&&nw.rng(['1952-1953','1954-1955'])==='1952–1953, 1954–1955','rng: elk ander gat blijft een gat');
+   {const sa=n.sluitAan;ok(sa(1944,1945)&&sa(1950,1950)&&!sa(1943,1945)&&!sa(1944,1946)&&!sa(1950,1951),'sluitAan: alleen 1944-1945 overbrugt')};
+   // echte data, onafhankelijk van aanvullingen: Kliphuis (1943-44 en 1945-46, zonder 1944-45) heeft één doorlopende periode vanaf 1942
+   const ks=((ST.spelers.kliphuis||{}).amateur||{}).seizoenen||[];ok(ks.includes('1943-1944')&&ks.includes('1945-1946')&&!ks.includes('1944-1945'),'Kliphuis: data met alleen 1944-1945 als gat (voorwaarde voor de volgende controle)');
+   await go(nw,'#/speler/kliphuis');const kt=txt(nw,'#main .kpis');ok(/1942–\d{4}/.test(kt)&&!/1942–\d{4},/.test(kt),'Kliphuis: één doorlopende periode vanaf 1942: '+kt)}
   // Intertoto in de site (D, 28-12-2026): geen type E meer in OFF of het soortfilter, wel het zomertoernooi; geen Europees meer in teksten en kolommen
   {ok(!n.M.some(m=>m.cnt&&m.toernooi==='Zomertoernooi (Intertoto)'),'Intertoto telt niet als officieel (OFF zonder E)');
    await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');const ov=sel?[...sel.options].map(o=>o.value+'='+o.textContent):[];
