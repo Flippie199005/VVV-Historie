@@ -1566,6 +1566,93 @@
    ],
    "een_bron": true,
    "notitie": "Voorletter H. uit de KNVB-overschrijving van Hamborn (Duitsland) naar VVV (NVC 4-8-1928); zijn duels bij ons zijn van 1926-27, dus hij keerde toen terug. Voornaam nog onbekend."
+  },
+  "chr-van-gasselt": {
+   "naam": "Chrit van Gasselt",
+   "fn": "Willem Christiaan van Gasselt",
+   "b": "1890-10-10",
+   "gp": "Venlo",
+   "dd": "1970-04-22",
+   "dp": "Venlo",
+   "l": "Nederland",
+   "bronnen": [
+    {
+     "naam": "Overlijdensakte Venlo 1970, akte 207",
+     "url": "https://archief.venlo.nl/node/631324"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1890, akte 329",
+     "url": "https://archief.venlo.nl/node/554959"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 1953-04-27",
+     "url": "https://resolver.kb.nl/resolve?urn=MMCC02:211162022:mpeg21:a00047"
+    },
+    {
+     "naam": "Limburgsch Dagblad 1955-10-19, Oud-V.V.V. kwam bijeen",
+     "url": "https://resolver.kb.nl/resolve?urn=ddd:010418295:mpeg21:a0129"
+    }
+   ],
+   "notitie": "Zoon van Gerard Hendrik van Gasselt en Maria Catharina Wuts; broer van Henri. Koppeling aan de speler: voorletters, W. Chr. van Gasselt als beschermheer van VVV (1953) en Chrit van Gasselt als voorzitter van Oud-VVV (1955). Vrijwel zeker; geen bron noemt speler en geboortedatum samen."
+  },
+  "h-van-gasselt": {
+   "naam": "Henri van Gasselt",
+   "fn": "Henri Marie van Gasselt",
+   "b": "1894-12-22",
+   "gp": "Venlo",
+   "dd": "1948-07-03",
+   "dp": "Venlo",
+   "l": "Nederland",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg 1948-07-05, overlijdensbericht",
+     "url": "https://resolver.kb.nl/resolve?urn=MMCC02:211143020:mpeg21:a00015"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1894, akte 465",
+     "url": "https://www.openarchieven.nl/gav:aa25eb14-1141-c9fb-d86e-88a4274445d3"
+    },
+    {
+     "naam": "Index bidprentjes Gemeentearchief Venlo",
+     "url": "https://archief.venlo.nl/node/203318"
+    }
+   ],
+   "notitie": "Veearts; broer van Chrit. Bevestigd: het overlijdensbericht noemt hem back in het eerste elftal van VVV van 1912 tot 1920 en erelid tot zijn dood. Niet verwarren met zijn gelijknamige broertje (11-12-1891 – 9-11-1892)."
+  },
+  "l-van-gasselt": {
+   "naam": "Leo van Gasselt",
+   "fn": "Leonard Marie Henri van Gasselt",
+   "b": "1894-12-21",
+   "gp": "Venlo",
+   "dd": "1968-08-17",
+   "dp": "Venlo",
+   "l": "Nederland",
+   "bronnen": [
+    {
+     "naam": "Overlijdensakte Venlo 1968, akte 349",
+     "url": "https://archief.venlo.nl/node/630100"
+    },
+    {
+     "naam": "Geboorteakte Venlo 1894, akte 460",
+     "url": "https://archief.venlo.nl/node/557104"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 1932-11-04, rouwadvertentie",
+     "url": "https://resolver.kb.nl/resolve?urn=MMGAVL01:000014116:mpeg21:a0025"
+    }
+   ],
+   "bijnamen": [
+    {
+     "naam": "Lei",
+     "bronnen": [
+      {
+       "naam": "Nieuwe Venlosche Courant 1920-12-31, Sport en Spel",
+       "url": "https://resolver.kb.nl/resolve?urn=MMGAVL01:000007456:mpeg21:a0044"
+      }
+     ]
+    }
+   ],
+   "notitie": "Zoon van Jacob Mathijs van Gasselt en Johanna Antonetta Hubertina Charles; geen broer van Chrit en Henri. Koppeling aan de speler: de krant noemt de back Leo en Lei, en in de rouwadvertentie van zijn moeder heet hij Leo. Vrijwel zeker; geen bron noemt speler en geboortedatum samen."
   }
  }
 }

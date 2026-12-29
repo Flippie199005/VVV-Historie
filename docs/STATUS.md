@@ -1343,6 +1343,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Van Gasselt (29-12-2026, opdracht Dave): `chr-van-gasselt` = Chrit van Gasselt (Willem Christiaan, 10-10-1890 – 22-4-1970 Venlo),
+  `h-van-gasselt` = Henri van Gasselt (Henri Marie, 22-12-1894 – 3-7-1948 Venlo), `l-van-gasselt` = Leo van Gasselt (Leonard Marie Henri,
+  21-12-1894 – 17-8-1968 Venlo, bijnaam Lei), zoals aangeleverd. Krantentitels via Delpher bevestigd: Limburgsch Dagblad 19-10-1955,
+  Dagblad voor Noord-Limburg 5-7-1948, Nieuwe Venlosche Courant 4-11-1932 en 31-12-1920. Nagelezen: de vijf krantenbronnen en de
+  geboorteakte van Henri (Open Archieven). Niet nagelezen (archief.venlo.nl niet bereikbaar): de akten van Chrit en Leo, de
+  overlijdensakten en de bidprentjesindex. Geen wedstrijden of opstellingen gewijzigd; `v-gasselt` en `j-van-gasselt` niet gekoppeld.
+  - **Open, voor Dave: M. van Gasselt** (`m-van-gasselt`, leeg gelaten). Twee kandidaten: Jacob Mathijs "Tjeu", Venlo 22-09-1893 –
+    15-05-1964, broer van Chrit en Henri (voorkeur); Antonius Johannes Mathijs "Mathieu", Venlo 13-10-1887 – 25-09-1960, broer van
+    Leo. Mathieu Jacques Hubert (1894-1918) valt af: M. ("Jeu") speelde in december 1918 nog. De M. van Gasselt die in 1903 voorzitter
+    was, is niet vanzelf dezelfde als de speler.
+  - **Open: bidprentjes nog nakijken** zodra het gemeentearchief ze weer toont: Chrit node 203342, Henri 203318, Leo 203332.
+  - Opgevallen: de rouwadvertentie van 4-11-1932 noemt ook een Henri en een Mathieu van Gasselt onder de kinderen (dus neven van onze
+    Henri). En de opstelling van 31-12-1920 noemt naast "Lei van Gasselt" een "Dr. ... M. v. Gasselt" (OCR onduidelijk; mogelijk
+    H. M., de veearts). Niets mee gedaan.
 - Namenronde 2 (29-12-2026, opdracht Dave; overschrijvingslijsten in [`KNVB-OVERSCHRIJVINGEN.md`](KNVB-OVERSCHRIJVINGEN.md), 36 regels over VVV):
   - `schreurs` → **Bèr Schreurs**, geb. 18-9-1920 (Wikipedia 1949/50 en 1950/51, één bron). De VVV-opstellingen van 1938-1951 schrijven
     steeds "L. Schreurs" (back). H. Schreurs is Heini (geb. 1929, `heini-schreurs`), een andere speler.
