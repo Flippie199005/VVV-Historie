@@ -161,7 +161,6 @@
   }
  ],
  "standen_uitzonderingen": {
-  "_uitleg": "Clubs in een VVV-stand die bewust niet de naam uit de wedstrijden van dat seizoen krijgen (check.py waarschuwt anders); seizoen|naam → reden.",
-  "1922-1923|TAC (Tegelen)": "De duels van dat seizoen staan als 'TAC', een naam die ook TAC (Tilburg) dekt; niet koppelen voordat de wedstrijden gesplitst zijn (rol B)."
+  "_uitleg": "Clubs in een VVV-stand die bewust niet de naam uit de wedstrijden van dat seizoen krijgen (check.py waarschuwt anders); seizoen|naam → reden."
  }
 }

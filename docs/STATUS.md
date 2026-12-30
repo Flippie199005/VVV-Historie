@@ -1370,6 +1370,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Clubnamen TAC, MVV, Standaard (30-12-2026, punt van C):**
+  - TAC gesplitst: VVV – TAC 4-1 (29-10-1922, 2e klasse Zuid B), TAC – VVV 1-6 (15-4-1923, in Tegelen) en de finale van het
+    VVV-bekertoernooi VVV – TAC 2-1 n.v. (12-8-1923; Limburger Koerier 16-8-1923: "Na de thee valt Tegelen beter aan") heten nu
+    "TAC (Tegelen)", zoals 3-4-1921 en 9-12-1923 al. De tien duels van 1928-34 (in Tilburg en Venlo, 2e Klasse B Zuid) blijven "TAC"
+    (Tilburg, de club met de meeste duels). Uitzondering `1922-1923|TAC (Tegelen)` uit `standen_uitzonderingen`; de wedstrijd-ID's
+    zijn gelijk (de bouw legde 1923-08-12|TAC (Tegelen) vast op het bestaande -2) en de totalen van VVV ook.
+  - MVV niet gesplitst: alle duels tot 1945 zijn MVV uit Maastricht. MVV – VVV 0-1 in Nijmegen (27-8-1939) was het Zilveren
+    Vos-toernooi van Quick; de Provinciale Geldersche en Nijmeegsche Courant (28-8-1939) spreekt van "de Maastrichtenaren".
+  - Standaard 1940-41 (VVV – Standaard 2-4 en Standaard – VVV 8-3) is de Limburgse club uit de 2e klasse B (in de stand
+    "Standaard (I)"). In de amateurdata is er maar één Standaard, dus geen splitsing. Het bekerduel van 16-12-1962 is proftijd (zie A).
+  - Uitduels van dezelfde naam in twee plaatsen (alleen gemeld, geen splitsing): 't Gooi in Hilversum (1916) en Rotterdam (1951, Zilveren
+    Bal, toernooi); Bleijerheide in Kerkrade en Bleijerheide (wijk van Kerkrade); Wilhelmina in Vught (2-11-1913) en 's-Hertogenbosch
+    (1932-38), dezelfde Bossche club, die in 1913 in Vught speelde; MVV in Nijmegen (toernooi, zie boven).
 - **Makers 1916-17 (30-12-2026, besluit Dave):** VVV – Velocitas 2-2 (12-11-1916), 2-0 J. Tilmans (notitie: Nieuwe Tilburgsche
   Courant noemt "Lambers"); Vlissingen – VVV 0-4 (29-4-1917), 0-1 blijft Breuers. AFSPRAKEN: Limburgse beker staat nu als type `R`.
 - **Seizoen 1916-17 (30-12-2026, onderzoek Dave):** promotie-/degradatiecompetitie 1917 compleet met VVV – Vlissingen 0-0 (13-5, aangekondigde
@@ -2892,6 +2905,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **A – Standaard, bekerduel 16-12-1962 (30-12-2026):** VVV – Standaard 6-2 (KNVB-beker, 2e ronde) staat zonder plaats en
+  bron onder dezelfde naam als de Limburgse amateurclub Standaard van 1940-41. Graag nagaan welke club het is en zo nodig een plaats
+  tussen haakjes geven.
 - ~~**C – Limburgse beker als officieel duel (besluit Dave 30-12-2026):** MSV – VVV 7-0 (3-9-1916) moet als officieel duel tellen, zichtbaar
   als "Limburgse beker (LVB)", maar niet als KNVB-beker. Dat kan nu niet: `B` betekent in DATAMODEL "KNVB Beker" (types, filter
   "Amateurtijd – KNVB Beker", bekerkaart per seizoen in app.js, bekertellingen op `c == 'B'`), `C` zou de competitiestand 1916-17 breken
