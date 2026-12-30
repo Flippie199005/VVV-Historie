@@ -701,10 +701,46 @@
      "delpher": "MMGAVL01:000006794:mpeg21:a0011",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006794:mpeg21:a0011",
      "notitie": "gescande tekst (OCR) gelezen; wedstrijdverslag: \"Joep Delsing heeft zijn doel uitmuntend verdedigd\""
+    },
+    {
+     "naam": "Limburgsch Dagblad 30-10-1959",
+     "datum": "1959-10-30",
+     "delpher": "MMKB23:001924025:mpeg21:a00135",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001924025:mpeg21:a00135",
+     "notitie": "gescande tekst (OCR) gelezen; overlijden te Venlo op 63-jarige leeftijd van de heer Delsing, vele jaren doelverdediger in het eerste elftal van VVV, later voorzitter van VVV en van de LVB"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-10-1959",
+     "datum": "1959-10-29",
+     "delpher": "MMCC02:211188025:mpeg21:a00119",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211188025:mpeg21:a00119",
+     "notitie": "gescande tekst (OCR) gelezen; overlijdensbericht Joseph Peter Antoon Delsing, 63 jaar"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "url": "https://www.openarchieven.nl/gav:b6416041-cf0d-607e-2b9a-36c3a62aca6c"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 4-2-1943",
+     "datum": "1943-02-04",
+     "delpher": "ddd:010308823:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308823:mpeg21:a0046",
+     "notitie": "gescande tekst (OCR) gelezen; Jos. Delsing diende VVV 'vele jaren als keeper en later als voorzitter'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 27-11-1931",
+     "datum": "1931-11-27",
+     "delpher": "MMGAVL01:000013976:mpeg21:a0069",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013976:mpeg21:a0069",
+     "notitie": "gescande tekst (OCR) gelezen; 'J. P. A. Delsing (V. V. V.), voorzitter' (LVB)"
     }
    ],
-   "een_bron": true,
-   "notitie": "Doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Of hij de J. Delsing is die in april 1914 als doelman werd aangekondigd, is niet bekend. Volgens het verslag van 27-2-1922 heette de doelman Joep Delsing; dat past op Joseph Peter Antoon Delsing (de andere Venlose J. Delsing van die leeftijd heet Johannes). Voorbehoud: dat doelman Joep Delsing en secretaris Jos. Delsing (1923) dezelfde zijn, staat nergens letterlijk. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+   "notitie": "Doelman van VVV: eerste duel in het eerste elftal 12-4-1914, vaste keeper van september 1915 tot en met 1920-21 en van januari 1922 tot en met 3-6-1923; doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Daarna secretaris (genoemd in 1923 en 1927), voorzitter van januari 1929 tot december 1936 en erelid. Dat doelman, secretaris en voorzitter dezelfde man zijn, staat in de krant: in 1943 had Jos. Delsing VVV 'vele jaren als keeper en later als voorzitter' gediend (Nieuwe Venlosche Courant 4-2-1943), en het Limburgsch Dagblad van 30-10-1959 meldt het overlijden te Venlo, op 63-jarige leeftijd, van de oud-doelverdediger en oud-voorzitter van VVV en de LVB; dat past op de overlijdensakte en het bidprentje van Joseph Peter Antoon Delsing. In de kranten J. Delsing, Joep Delsing en Jos. Delsing, in 1931 J. P. A. Delsing. Broer van de veldspeler Mathieu Delsing (Nieuwe Venlosche Courant 9-11-1920). Ook bestuurder van de Limburgsche Voetbalbond: vanaf 1920 bestuurslid namens VVV, vanaf oktober 1936 voorzitter. Waarschijnlijk de vader van Joep Delsing Jr.; geen bron zegt het letterlijk. Weergavenaam Joep Delsing Sr. (besluit Dave 30-12-2026).",
+   "naam": "Joep Delsing Sr.",
+   "schrijfwijzen": [
+    "J. Delsing",
+    "Jos. Delsing"
+   ]
   },
   "gerrit-schencke": {
    "gp": "Breslau (nu Wrocław, Polen)",
@@ -3192,6 +3228,22 @@
      "notitie": "gescande tekst (OCR) gelezen; opstelling: 'P. Delsing' in de middenlinie"
     }
    ]
+  },
+  "joep-delsing": {
+   "naam": "Joep Delsing Jr.",
+   "b": "1931-05-22",
+   "gp": "Venlo",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant 26-5-1931",
+     "datum": "1931-05-26",
+     "delpher": "MMGAVL01:000014318:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014318:mpeg21:a0020",
+     "notitie": "geboorteadvertentie, gedagtekend Venlo 22-5-1931"
+    }
+   ],
+   "notitie": "Geboortedatum volgens de dagtekening van de geboorteadvertentie; de dag kan iets eerder zijn. Waarschijnlijk de zoon van Joep Delsing Sr.; geen bron zegt het letterlijk. Weergavenaam Joep Delsing Jr. (besluit Dave 30-12-2026)."
   }
  }
 }

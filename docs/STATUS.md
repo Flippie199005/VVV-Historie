@@ -1370,6 +1370,27 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Joep Delsing Sr. en Jr., doelmannen 1914-1923 en 1953-54 (30-12-2026, opdracht en besluiten Dave):**
+  - Drie commits: 0c2bc18 (1953-54), cf8f981 (1914-1923), en deze (persoon en clubfuncties).
+  - 1953-54: opstellingen en doelmannen van 25-5-1953 tot 19-6-1954, Joep Delsing in de duels van 9, 16 en 23 mei 1954, J.H. Delsing
+    in vier duels van augustus/september 1953; nieuw oefenduel VVV – Borussia Mönchengladbach 1-6 (8-8-1954, seizoen 1954-1955, trainer
+    Arend Koolen in `trainers`). `steeghs` samengevoegd met `harrie-steegh`.
+  - 1914-1923: doelman Delsing gekoppeld aan `j-delsing` in 98 duels (83 officiële) van het eerste elftal (12-4-1914 t/m 3-6-1923), met de volledige
+    opstellingen uit de kranten. Namen zonder voorletter die bij meer spelers passen (Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs,
+    de veldspeler Delsing vóór 1922-23) staan in `genoemd`. 19 nieuwe spelers (achternaam, zoals de krant). Bij 22-9-1918 en 2-1-1921 alleen de
+    doelman (VVV speelde met invallers); bij 22-2-1920 alleen op achternaam gekoppeld (plaats voorletters in de scan onzeker).
+  - Twaalf duels erbij (`V`, één bron): 12-9-1915 Helmond 3-2, 1-11-1915 Helmond-VVV 2-1, 19-3-1916 Garnizoen Venlo 4-2,
+    19-5-1918 Blauw-Wit 1-4 (Philips-wedstrijden, toernooi), 18-8-1918 MVV 3-3 (bekerwedstrijden Heerlen, toernooi), 10-8-1919 NOAD 1-3,
+    18-1-1920 Philips SV 1-1 (Philips-voetbalbeker, toernooi), 6-4-1920 Quick (N) 1-1, 15-8-1920 BV Altenessen 2-3,
+    5-5-1921 Limburgsch elftal 6-1, 12-6-1921 Venloosch elftal 4-2, 20-8-1922 Eintracht Mönchengladbach 3-1.
+  - `j-delsing` heet "Joep Delsing Sr." (schrijfwijzen J. Delsing, Jos. Delsing), `joep-delsing` "Joep Delsing Jr." (besluit Dave
+    30-12-2026). "Joep Delsing" staat niet als schrijfwijze: het is een deel van beide weergavenamen (de test eist dat een schrijfwijze niet
+    op de personenpagina staat) en zoeken vindt hem daardoor al. Sr.: bronnen overlijdensbericht LD 30-10-1959, DvNL 29-10-1959,
+    bidprentje, NVC 4-2-1943 en 27-11-1931; `een_bron` weg; notitie zonder voorbehoud, LVB kort. Jr.: geboren 22-5-1931 Venlo volgens de
+    dagtekening van de geboorteadvertentie (NVC 26-5-1931), `een_bron`. Beide: "waarschijnlijk vader/zoon; geen bron zegt het letterlijk".
+  - Clubmens in `club.txt`: nieuwe regel "J. Delsing" (koppelt op ID aan de spelerspagina): secretaris 1922-23 en 1927-28, voorzitter
+    1928-29 t/m 1936-37 (januari 1929 tot december 1936). Erelid (genoemd 1937, 1953, 1954) alleen in de notitie: de functie "erelid"
+    heeft nog geen vertaling (zie *Klaar voor andere chat*, D).
 - **Drost samengevoegd, Helmond 1914 ingevoerd (29-12-2026, besluiten Dave):**
   - Speler J. Drost en clubmens Jac. Drost (2e penningmeester juni 1914) zijn één persoon: `jac-drost`, weergavenaam "Jac. Drost"
     (roepnaam uit het VVV-bestuursbericht, Limburger Koerier 13-6-1914), fn Jacob Simon Maria, 1891–1935. De speler heet in `wedstrijden.json`
@@ -2817,7 +2838,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Noord-Limburgs Dagblad staat niet in Delpher; verslagen daaruit (vooral voor de volgorde van doelpunten en opstellingen)
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
+- **Wacht op Dave (30-12-2026, Delsing-onderzoek):**
+  - Promotie-/degradatiecompetitie 1917: VVV speelde volgens de kranten zes duels (eindstand 6 3 2 1, 8 pt, 11-6, Zuid-Willemsvaart
+    22-5-1917). Bekend: 8-4 MSV 3-1, 22-4 Helmond 3-2 (staat als `V`), 29-4 Vlissingen 0-4, 20-5 Helmond 1-1; twee duels onbekend.
+    Niet als `P` ingevoerd; graag besluit.
+  - Helmond – VVV 0-2 (20-1-1924): competitieduel dat ontbreekt; doelman twijfelachtig. Niet ingevoerd.
+  - Duels zonder uitslag (niet ingevoerd): 17-6-1917, 30-3-1919, 15-6-1919, 28-3-1920, 21-8-1920; twijfel: 14-4-1918 RVV,
+    22-8-1920 MVV en Go Ahead; 2-5-1920 niet gespeeld.
+  - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
+
 **Klaar voor andere chat**
+- **D – functie "erelid" (30-12-2026):** B wil Joep Delsing Sr. de rol `erelid|B|1937-1938,1953-1954,1954-1955` geven in `club.txt`, maar
+  `de.js`/`en.js` kennen "erelid" niet (test faalt). Graag "erelid" → "Ehrenmitglied" / "honorary member"; B zet de rol daarna.
+- **C – Borussia Mönchengladbach 8-8-1954 (30-12-2026):** oefenduel in seizoen 1954-1955 vóór het KNVB-najaar; valt in geen `seizoen_delen`. Graag nalopen.
 - **E – beeld met Buskes (29-12-2026):** in `catalogus.json` heeft B de koppeling van het elftalfoto (poststempel 31-5-1913) omgezet van
   `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
 - **C/D – oud ID `buskes` (29-12-2026):** er is geen voorziening die een oude persoonslink (`buskes`) doorstuurt naar het nieuwe ID

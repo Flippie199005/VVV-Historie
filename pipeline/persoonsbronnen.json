@@ -14185,6 +14185,10 @@
     {
      "naam": "Overlijdensakte Venlo 1959 (Open Archieven)",
      "link": "https://www.openarchieven.nl/rhl:76ac4112-f3fa-cb5a-0c98-4ca89ae85451"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:b6416041-cf0d-607e-2b9a-36c3a62aca6c"
     }
    ],
    "gp": [
@@ -14195,6 +14199,10 @@
     {
      "naam": "Overlijdensakte Venlo 1959 (Open Archieven)",
      "link": "https://www.openarchieven.nl/rhl:76ac4112-f3fa-cb5a-0c98-4ca89ae85451"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:b6416041-cf0d-607e-2b9a-36c3a62aca6c"
     }
    ],
    "fn": [
@@ -14205,18 +14213,42 @@
     {
      "naam": "Overlijdensakte Venlo 1959 (Open Archieven)",
      "link": "https://www.openarchieven.nl/rhl:76ac4112-f3fa-cb5a-0c98-4ca89ae85451"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:b6416041-cf0d-607e-2b9a-36c3a62aca6c"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-10-1959 (overlijdensbericht)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211188025:mpeg21:a00119"
     }
    ],
    "dd": [
     {
      "naam": "Overlijdensakte Venlo 1959 (Open Archieven)",
      "link": "https://www.openarchieven.nl/rhl:76ac4112-f3fa-cb5a-0c98-4ca89ae85451"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:b6416041-cf0d-607e-2b9a-36c3a62aca6c"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-10-1959 (overlijdensbericht)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211188025:mpeg21:a00119"
     }
    ],
    "dp": [
     {
      "naam": "Overlijdensakte Venlo 1959 (Open Archieven)",
      "link": "https://www.openarchieven.nl/rhl:76ac4112-f3fa-cb5a-0c98-4ca89ae85451"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje (Open Archieven)",
+     "link": "https://www.openarchieven.nl/gav:b6416041-cf0d-607e-2b9a-36c3a62aca6c"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 29-10-1959 (overlijdensbericht)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211188025:mpeg21:a00119"
     }
    ]
   },
@@ -14553,6 +14585,20 @@
     {
      "naam": "Overlijdensakte Venlo 1935 (Open Archieven)",
      "link": "https://www.openarchieven.nl/rhl:2e86532b-ae29-5b01-9a5d-575e0b370744"
+    }
+   ]
+  },
+  "joep-delsing": {
+   "b": [
+    {
+     "naam": "Nieuwe Venlosche Courant 26-5-1931 (geboorteadvertentie)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014318:mpeg21:a0020"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Nieuwe Venlosche Courant 26-5-1931 (geboorteadvertentie)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014318:mpeg21:a0020"
     }
    ]
   }

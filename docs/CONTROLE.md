@@ -30,7 +30,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Speelminuten onbekend per speler | 157 |
 | Spelers zonder positie | 30 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 1 |
-| Meerdere voorzitters in één seizoen | 4 |
+| Meerdere voorzitters in één seizoen | 5 |
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 24 |
@@ -937,10 +937,11 @@ Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen 
 
 - 1957-12-26 Tiglieja: voetbalarchieven 1-0 Dahmen, 1-1, 1-2 en 1-3 Ludwig Zorgvliet, 2-3 Huub Peters, 2-4 en 2-5 Jozef Theuws, 2-6 en 2-7 Hans Sleven, 2-8 en 2-9 Faas Wilkes, 2-10 Jan Seelen, 2-11 Gijs Nass
 
-## Meerdere voorzitters in één seizoen (4)
+## Meerdere voorzitters in één seizoen (5)
 
 Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in pipeline/club.txt verkeerd.
 
+- 1936-1937: Jo van Daalen, Joep Delsing Sr.
 - 1959-1960: Jo van Daalen, Pico Tjen Tjauw Min
 - 1962-1963: Leo van Stokkum, Pico Tjen Tjauw Min
 - 1998-1999: Nico van Knippenberg, Gerard Geraeds
