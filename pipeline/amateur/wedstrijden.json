@@ -7249,9 +7249,28 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-10-09",
+     "delpher": "MMKB23:001196015:mpeg21:a00020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001196015:mpeg21:a00020",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1916-10-09",
+     "delpher": "ddd:010652955:mpeg21:a0133",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010652955:mpeg21:a0133",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing",
     "H. van Gasselt",
@@ -7269,7 +7288,53 @@
      "Schmitz (achter)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (De courant 10-10-1916, Nieuwe Venlosche Courant 12-10-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (De courant 10-10-1916, Nieuwe Venlosche Courant 12-10-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
+   "ht": "1-2",
+   "rf": "Zoetjes",
+   "note": "De aangewezen scheidsrechter Werkenbroek kwam niet opdagen; Zoetjes (lid van MVV) floot in overleg. VVV zonder Vullinghs en Lamberts. De makers van de vier MVV-doelpunten worden niet genoemd.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "3",
+     "p": "J. Tilmans",
+     "notitie": "drie minuten na de aftrap"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ],
+     "notitie": "nadat VVV stopte omdat het hands van MVV meende"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7294,6 +7359,16 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-10-17",
+     "delpher": "MMGAVL01:000012008:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012008:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
     }
    ],
    "status": "één bron",
@@ -7314,7 +7389,8 @@
      "Vullinghs (voorhoede)"
     ]
    },
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 14-10-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 14-10-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
+   "ht": "1-0"
   },
   {
    "seizoen": "1916-1917",
@@ -7339,6 +7415,18 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-10-24",
+     "delpher": "MMGAVL01:000012020:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012020:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
@@ -7359,7 +7447,42 @@
      "Vullinghs (voorhoede)"
     ]
    },
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 21-10-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit de aankondiging (Nieuwe Venlosche Courant 21-10-1916), door het verslag van 24-10-1916 bevestigd. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "ht": "1-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "1",
+     "notitie": "in de eerste minuut"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Beltjens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Dielen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ]
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7375,9 +7498,79 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-10-28",
+     "delpher": "MMGAVL01:000012025:mpeg21:a0072",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012025:mpeg21:a0072",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1916-10-30",
+     "delpher": "MMKB19:003537255:mpeg21:a00006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003537255:mpeg21:a00006",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "1-1",
+   "plaats": "Hilversum",
+   "spelers": [
+    "J. Tilmans"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (een van de gebroeders)"
+    ]
+   },
+   "spelers_notitie": "VVV was volgens De Courant volledig, maar de opstelling staat er niet bij; alleen Tilmans (De Courant: \"Tilman\", maker van 1-1) en een van de gebroeders Van Gasselt worden genoemd. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "note": "KNVB-beker, derde ronde, in Hilversum. De makers van 2-1 en van 4-1 tot en met 8-1 worden niet genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "20",
+     "p": "Moret",
+     "notitie": "\"na twintig minuten spelens\""
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "J. Tilmans",
+     "notitie": "meteen daarna, met een onhoudbaar schot"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "J. Sölme",
+     "notitie": "kort na rust"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7420,9 +7613,20 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-11-07",
+     "delpher": "MMGAVL01:000012034:mpeg21:a0029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012034:mpeg21:a0029",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing",
     "M. van Gasselt",
@@ -7440,7 +7644,56 @@
      "Vullings (voorhoede)"
     ]
    },
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens De Telegraaf 6-11-1916, Limburger Koerier 7-11-1916, Nieuwe Venlosche Courant 4-11-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; volgens het verslag (Nieuwe Venlosche Courant 7-11-1916) waren beide elftallen compleet, maar speelde H. van Gasselt spil en Lamberts achter; doelman Delsing ook volgens De Telegraaf 6-11-1916, Limburger Koerier 7-11-1916, Nieuwe Venlosche Courant 4-11-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
+   "ht": "1-1",
+   "rf": "De Jongh",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10",
+     "notitie": "na een fout van de VVV-doelman"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "uit een hoekschop"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      5
+     ]
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7465,13 +7718,81 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-11-14",
+     "delpher": "MMGAVL01:000012040:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012040:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1916-11-13",
+     "delpher": "KBDDD02:000215935:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000215935:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Tilmans",
+    "Beltjens",
+    "Dielen",
+    "Van Dal"
    ],
-   "spelers_notitie": "Doelman Delsing volgens De Telegraaf 13-11-1916: J. Delsing."
+   "spelers_notitie": "Doelman Delsing volgens De Telegraaf 13-11-1916: J. Delsing. De andere namen uit het verslag (Nieuwe Venlosche Courant 14-11-1916; \"Jeu v. Gasselt\" = M. van Gasselt); de volledige opstelling is niet gevonden. VVV begon met tien man; na vijf minuten was Beltjens er ook.",
+   "ht": "1-0",
+   "note": "Een doelpunt van Beltjens werd afgekeurd wegens buitenspel van Dielen; Velocitas schoot een strafschop op de lat.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Beltjens",
+     "notitie": "voor rust, uit een voorzet van Van Dal"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "na rust; de Nieuwe Venlosche Courant noemt Tilmans, de Nieuwe Tilburgsche Courant \"Lambers\" als maker"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "volgens beide kranten buitenspel"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "enkele minuten later"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7487,9 +7808,48 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-11-28",
+     "delpher": "MMGAVL01:000012055:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012055:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-11-28",
+     "delpher": "MMKB23:001196111:mpeg21:a00020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001196111:mpeg21:a00020",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1916-11-27",
+     "delpher": "MMKB19:003537279:mpeg21:a00006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003537279:mpeg21:a00006",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "3-0",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt"
+    ]
+   },
+   "spelers_notitie": "Opstelling niet gevonden. VVV speelde met tien man, onder wie vier invallers; Beltjens, Van Dal en H. van Gasselt waren verhinderd en Grosfeld kwam niet opdagen. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "note": "Makers niet genoemd. Ruststand: Willem II scoorde tot de rust drie keer."
   },
   {
    "seizoen": "1916-1917",
@@ -7514,9 +7874,19 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-12-04",
+     "delpher": "MMKB23:001196121:mpeg21:a00016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001196121:mpeg21:a00016",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing",
     "H. van Gasselt",
@@ -7534,7 +7904,41 @@
      "Vullinghs (midden)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 5-12-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 5-12-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
+   "ht": "2-2",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Dielen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "J. Tilmans"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "door de rechtsbinnen van Middelburg"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7550,9 +7954,66 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-12-12",
+     "delpher": "MMGAVL01:000012067:mpeg21:a0021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012067:mpeg21:a0021",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Het Nieuws van den Dag",
+     "datum": "1916-12-11",
+     "delpher": "MMKB15:000628131:mpeg21:a00010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000628131:mpeg21:a00010",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "2-0",
+   "spelers": [
+    "Van Polvliet"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt"
+    ]
+   },
+   "spelers_notitie": "Opstelling niet gevonden. VVV zonder Lamberts, voor wie Van Polvliet meespeelde (Nieuwe Venlosche Courant 12-12-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Immink"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Linck"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Linck"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7577,13 +8038,103 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Het Vaderland",
+     "datum": "1917-01-08",
+     "delpher": "MMKB23:001516018:mpeg21:a00065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001516018:mpeg21:a00065",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1917-01-08",
+     "delpher": "KBDDD02:000215611:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000215611:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "J. Ariaens"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 9-1-1917: J. Delsing."
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 9-1-1917: J. Delsing. Volledige opstelling niet gevonden; Lamberts en Vullinghs ontbraken in de halflinie, Ariaens speelde linkshalf. De Limburger Koerier schrijft \"Jan Van Gosselt\". Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "ht": "0-1",
+   "genoemd": {
+    "VVV": [
+     "Jan van Gosselt (= Van Gasselt)"
+    ]
+   },
+   "note": "Volgens de Limburger Koerier \"misschien een 150tal betalende toeschouwers\". De makers van 0-2, 0-3 en 0-5 tot en met 0-8 worden niet genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Van Asten",
+     "notitie": "binnen vijf minuten"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      4
+     ],
+     "p": "Jos. van Son",
+     "notitie": "binnen tien minuten na rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      5
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      6
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      7
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      8
+     ]
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7599,9 +8150,85 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-02-24",
+     "delpher": "MMGAVL01:000032625:mpeg21:a0037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032625:mpeg21:a0037",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-02-27",
+     "delpher": "MMGAVL01:000032626:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032626:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-02-23",
+     "delpher": "MMKB23:001180106:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001180106:mpeg21:a00048",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1917-02-26",
+     "delpher": "KBDDD02:000215728:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000215728:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "2-1",
+   "spelers_notitie": "Opstelling niet als gespeeld ingevoerd: aangekondigd waren (Nieuwe Venlosche Courant 24-2-1917) Thomassen; H. van Gasselt, M. van Gasselt; Vullinghs, Schetters, J. Ariaens; Tilmans, Lamberts, Beltjens, Dielen, Van Dal, maar volgens de Nieuwe Venlosche Courant speelde VVV met drie invallers en volgens de Nieuwe Tilburgsche Courant met twee; wie ontbraken, staat er niet bij.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Van Roessel"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Verlegh"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Mertens",
+     "notitie": "even voor het einde"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7617,9 +8244,43 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-03-06",
+     "delpher": "MMGAVL01:000032632:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032632:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1917-03-05",
+     "delpher": "MMKB19:003540054:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003540054:mpeg21:a00048",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-03-06",
+     "delpher": "MMKB23:001180130:mpeg21:a00011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001180130:mpeg21:a00011",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "1-0",
+   "spelers_notitie": "Opstelling niet gevonden. VVV speelde met vier invallers; de rechtshalf viel voor rust geblesseerd uit.",
+   "note": "Makers en scheidsrechter worden niet genoemd. Ruststand: volgens De Courant scoorde MSV voor rust één keer en na rust drie keer."
   },
   {
    "seizoen": "1916-1917",
@@ -7635,9 +8296,100 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-03-13",
+     "delpher": "MMGAVL01:000032635:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032635:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-03-13",
+     "delpher": "MMKB23:001180144:mpeg21:a00076",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001180144:mpeg21:a00076",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "0-3",
+   "spelers": [
+    "Thomassen",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "Schomers",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Breuers",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 13-3-1917): VVV zonder Lamberts (nog aangekondigd op 10-3), met doelman Thomassen. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "note": "0-3 uit een overgenomen strafschop. De makers van de twee VVV-doelpunten worden in geen van beide verslagen genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10",
+     "notitie": "binnen tien minuten"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ],
+     "f": "pen",
+     "notitie": "strafschop, overgenomen nadat de eerste over ging"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      4
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      4
+     ],
+     "notitie": "in de laatste twintig minuten"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      4
+     ]
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7653,9 +8405,78 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-03-22",
+     "delpher": "MMGAVL01:000032642:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032642:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1917-03-19",
+     "delpher": "MMKB19:003540066:mpeg21:a00010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003540066:mpeg21:a00010",
+     "velden": [
+      "uitslag",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1917-03-19",
+     "delpher": "MMKB23:001984059:mpeg21:a00037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001984059:mpeg21:a00037",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "2-1",
+   "rf": "Katoen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Gevers",
+     "notitie": "in het begin van de wedstrijd"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Van Gool"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "door de linksbinnen van VVV, wiens naam niet genoemd wordt"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "nadat de VVV-doelman onvoldoende wegwerkte"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7680,13 +8501,87 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1917-03-26",
+     "delpher": "MMKB19:003540072:mpeg21:a00018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003540072:mpeg21:a00018",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 26-3-1917: J. Delsing."
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 26-3-1917: J. Delsing. Volledige opstelling niet gevonden; er speelden invallers voor M. van Gasselt, Van Dal en Vullinghs. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "ht": "3-1",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Boerma"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Ulrich"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Ensingh"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Haenen"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      1
+     ],
+     "p": "Boerma"
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      1
+     ],
+     "p": "Ensingh"
+    }
+   ]
   },
   {
    "seizoen": "1916-1917",
@@ -7750,7 +8645,7 @@
       3,
       1
      ],
-     "p": "Tilmans",
+     "p": "J. Tilmans",
      "notitie": "nadat de MSV-doelman een schot van Vullinghs slecht stopte; daarna nog een klein kwartier te spelen"
     }
    ],
@@ -7775,11 +8670,22 @@
       "opstelling",
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-04-07",
+     "delpher": "MMGAVL01:000032651:mpeg21:a0060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032651:mpeg21:a0060",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 11-4-1917); VVV zonder Van Dal. Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
-   "note": "Eerste duel van VVV in de promotie-/degradatiecompetitie. In de laatste tien minuten verlieten twee MSV-spelers het veld. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV."
+   "note": "Eerste duel van VVV in de promotie-/degradatiecompetitie. In de laatste tien minuten verlieten twee MSV-spelers het veld. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde.",
+   "rf": "De Jongh"
   },
   {
    "seizoen": "1916-1917",
@@ -7823,7 +8729,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Tweede duel van VVV in de promotie-/degradatiecompetitie. Helmond zonder Konings en Noten. De 2-2 werd op advies van grensrechter Zoetjens toegekend; een derde VVV-doelpunt werd afgekeurd wegens buitenspel. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV.",
+   "note": "Tweede duel van VVV in de promotie-/degradatiecompetitie. Helmond zonder Konings en Noten. De 2-2 werd op advies van grensrechter Zoetjens toegekend; een derde VVV-doelpunt werd afgekeurd wegens buitenspel. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde.",
    "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 24-04-1917 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 22-04-1917.",
    "spelers": [
     "J. Delsing",
@@ -7958,12 +8864,195 @@
       "opstelling",
       "verslag"
      ]
+    },
+    {
+     "naam": "Vlissingse Courant",
+     "datum": "1917-04-30",
+     "url": "https://zoeken.collectiezeeland.nl/issue/vco/1917-04-30/edition/0/page/2?id=335193199",
+     "velden": [
+      "uitslag",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-05-03",
+     "delpher": "MMKB23:001186060:mpeg21:a00045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001186060:mpeg21:a00045",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
+   "status": "bevestigd",
    "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 1-5-1917). Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
-   "note": "Uitduel in Vlissingen. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV."
+   "note": "Uitduel in Vlissingen. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde.",
+   "rf": "Van Bel"
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+   "h": 1,
+   "o": "Vlissingen",
+   "d": "1917-05-13",
+   "gf": 0,
+   "ga": 0,
+   "plaats": "Venlo",
+   "ht": "0-0",
+   "rf": "De Jongh",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Breuers",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-05-12",
+     "delpher": "MMGAVL01:000032666:mpeg21:a0062",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032666:mpeg21:a0062",
+     "velden": [
+      "aankondiging",
+      "opstelling",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-05-19",
+     "delpher": "MMGAVL01:000032670:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032670:mpeg21:a0066",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Vlissingse Courant",
+     "datum": "1917-05-14",
+     "url": "https://zoeken.collectiezeeland.nl/issue/vco/1917-05-14/edition/0/page/2?id=335193472",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-05-14",
+     "delpher": "MMKB23:001186082:mpeg21:a00043",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001186082:mpeg21:a00043",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Middelburgsche Courant",
+     "datum": "1917-05-14",
+     "delpher": "ddd:010681987:mpeg21:a0025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010681987:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt): Nieuwe Venlosche Courant 12-5-1917. De Limburger Koerier noemt VVV \"vrij volledig\", dus er kan iemand ontbroken hebben. Doelman Delsing ook volgens de Vlissingse Courant 14-5-1917. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "note": "Gespeeld bij grote hitte op De Kraal; aanvang twee uur. De scheidsrechter is alleen aangekondigd. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+   "h": 0,
+   "o": "MSV",
+   "d": "1917-05-17",
+   "gf": 0,
+   "ga": 2,
+   "plaats": "Maastricht",
+   "ht": "1-0",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-05-19",
+     "delpher": "MMGAVL01:000032670:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032670:mpeg21:a0066",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-05-18",
+     "delpher": "MMKB23:001186086:mpeg21:a00030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001186086:mpeg21:a00030",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1917-05-18",
+     "delpher": "MMKB19:003540114:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003540114:mpeg21:a00048",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers_notitie": "Volledige opstelling niet gevonden. VVV speelde met drie invallers voor H. van Gasselt, Breuers en Beltjens; hun namen staan er niet bij. Doelman Delsing en midhalf Vullinghs worden in het verslag genoemd. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Felix",
+     "notitie": "voor rust, uit een door Delsing losgelaten bal; volgens de Nieuwe Venlosche Courant en De Courant buitenspel"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "m": "88",
+     "p": "Dirix",
+     "notitie": "twee minuten voor het einde, uit een doorbraak"
+    }
+   ],
+   "note": "Gespeeld op Hemelvaartsdag op het MSV-terrein aan de Meerssenerweg; aanvang drie uur. Scheidsrechter en toeschouwers worden niet genoemd. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde."
   },
   {
    "seizoen": "1916-1917",
@@ -8002,7 +9091,7 @@
       1
      ],
      "m": "15",
-     "notitie": "na een kwartier, na een voorzet van Breuers (Nieuwe Venlosche Courant 24-5-1917); De Zuid-Willemsvaart noemt Breuers als maker (besluit Dave 30-12-2026: Beltjens)",
+     "notitie": "na een kwartier, na een voorzet van Breuers (Nieuwe Venlosche Courant 24-5-1917; ook de Limburger Koerier 23-5-1917 noemt Beltjens); De Zuid-Willemsvaart noemt Breuers als maker (besluit Dave 30-12-2026: Beltjens)",
      "p": "Beltjens"
     },
     {
@@ -8041,11 +9130,23 @@
       "verslag",
       "stand"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-05-23",
+     "delpher": "MMKB23:001186096:mpeg21:a00066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001186096:mpeg21:a00066",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 24-5-1917): VVV zonder H. van Gasselt, vervangen door Schmitz. Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
-   "note": "Beslissend laatste duel in Helmond, voor ongeveer 1500 toeschouwers; drie doelpunten (twee van Helmond, één van VVV) werden afgekeurd wegens buitenspel. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV."
+   "note": "Beslissend laatste duel in Helmond, voor ongeveer 1500 toeschouwers; drie doelpunten (twee van Helmond, één van VVV) werden afgekeurd wegens buitenspel. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde.",
+   "a": 1500
   },
   {
    "seizoen": "1917-1918",
@@ -57418,12 +58519,63 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-09-02",
+     "delpher": "MMGAVL01:000011907:mpeg21:a0063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011907:mpeg21:a0063",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-09-04",
+     "delpher": "MMKB23:001192129:mpeg21:a00033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001192129:mpeg21:a00033",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scheidsrechter",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Voor de start van de competitie (8-10-1916), dus vermoedelijk vriendschappelijk. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 05-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 03-09-1916."
+   "status": "bevestigd",
+   "note": "Finale om de Limburgse beker (beker van de Limburgsche Voetbalbond, niet de KNVB-beker), gespeeld op het terrein van MVV in Maastricht; MSV won de beker voor een jaar. VVV speelde met \"verschillende nieuwe gezichten, meest jongere spelers\"; de opstelling van VVV staat er niet bij. Datum bevestigd: aangekondigd in de Nieuwe Venlosche Courant van zaterdag 2-9-1916 voor \"Zondag\", verslag in de Limburger Koerier van maandag 4-9-1916. De Limburger Koerier van 8-9-1916 noemt \"Zondag 10 September\", maar die krant verscheen vóór de 10e. De makers van 3-0 tot en met 7-0 worden niet genoemd.",
+   "soort": "toernooi",
+   "toernooi": "Limburgse beker (LVB)",
+   "plaats": "Maastricht",
+   "ht": "1-0",
+   "rf": "Zoetjes",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (achter)"
+    ]
+   },
+   "spelers_notitie": "Opstelling van VVV niet gevonden. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz en Vullinghs), staan in genoemd.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "voor rust; volgens de Limburger Koerier ongeldig, omdat de bal al achter de lijn was geweest"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Felix",
+     "notitie": "kort na rust"
+    }
+   ],
+   "rd": "Finale"
   },
   {
    "seizoen": "1916-1917",
@@ -57444,12 +58596,23 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-09-21",
+     "delpher": "MMGAVL01:000011931:mpeg21:a0040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011931:mpeg21:a0040",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Voor de start van de competitie (8-10-1916), dus vermoedelijk vriendschappelijk. Het krantenverslag spreekt van de Roermondse achterhoede. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 19-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 17-09-1916."
+   "status": "bevestigd",
+   "note": "Datum bevestigd: de Nieuwe Venlosche Courant van donderdag 21-9-1916 schrijft dat VVV \"Zondag\" speelde. Het krantenverslag spreekt van de Roermondse achterhoede. Het elftal dat de krant daarna noemt, is een advies van de krant en geen opstelling.",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 19-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 17-09-1916.",
+   "ht": "2-2"
   },
   {
    "seizoen": "1916-1917",
@@ -57479,11 +58642,22 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1916-09-25",
+     "delpher": "MMRHCE01:000056585:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000056585:mpeg21:a0018",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Staat in de lijst onder Vriendschappelijk. De OCR leest \"E.V.V.\"; de tegenstander is niet nader aangeduid. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "status": "bevestigd",
+   "note": "Kwam in de plaats van het uitgestelde competitieduel Velocitas – VVV. Het verslag bevestigt Van Dal, Vullinghs en de beide Van Gasselts; de andere namen komen uit de aankondiging. De maker van 2-0 wordt niet genoemd.",
    "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 24-09-1916.",
    "spelers": [
     "J. Delsing",
@@ -57502,7 +58676,45 @@
      "Vullinghs (voorhoede)"
     ]
    },
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 23-9-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 23-9-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "f": "ed",
+     "notitie": "\"na een half uur\", eigen doelpunt van Leon (EVV) na een schot van de Venlose rechtervleugel"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "zachte schuiver, in het eerste kwartier na rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Vullinghs",
+     "notitie": "uit een voorzet van J. van Dal"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Van Stratum",
+     "notitie": "in de laatste twintig minuten"
+    }
+   ]
   },
   {
    "seizoen": "1923-1924",

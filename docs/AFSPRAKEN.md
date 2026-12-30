@@ -82,6 +82,10 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - De extra competitie van de Eerste divisie in 1983 blijft vriendschappelijk (`c: "V"`). Het gaat
   om SC Cambuur–VVV op 29-1-1983 en VVV–SVV op 3-5-1983 (besluit 07-12-2026).
 - PSV 2 en Jong PSV zijn dezelfde tegenstander.
+- De finale om de Limburgse beker (LVB), MSV – VVV 7-0 op 3-9-1916, telt als **officieel** duel, met "Limburgse beker (LVB)"
+  zichtbaar als competitie/toernooi; het is niet de KNVB-beker en telt niet mee in KNVB-bekertellingen (besluit Dave 30-12-2026).
+  Het besluit geldt alleen deze finale; andere duels om een beker van de LVB liggen nog bij Dave. Zolang er geen c-waarde is voor
+  een officiële beker die niet de KNVB-beker is, staat het duel in de brondata nog als `c: "V"` (verzoek aan rol C in STATUS).
 
 ### Seizoen 1954-55 in drie delen (`seizoen_delen`)
 1. **NBVB**: Sportclub Venlo '54, aug–nov 1954. Telt als profvoetbal (veld `ploeg`).

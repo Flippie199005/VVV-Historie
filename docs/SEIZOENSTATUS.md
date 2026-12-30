@@ -6,9 +6,9 @@ Per seizoen hoe compleet en hoe goed gecontroleerd de wedstrijden zijn. ✔ = ge
 
 Winstpunten: ontbrekend competitieduel 5, officieel duel zonder opstelling 3 (amateurtijd 1), uitslag alleen uit het clubarchief of zonder bron 2, uitslag met één bron 1, VVV-doelpunt zonder maker 1 (oefenduel 0,25), ontbrekende toeschouwers/scheidsrechter 0,5 (betaald voetbal).
 
-## Gecontroleerd (2)
+## Gecontroleerd (3)
 
-1939-1940, 1941-1942
+1916-1917, 1939-1940, 1941-1942
 
 ## Werklijst betaald voetbal (gaat voor), meeste winst eerst
 
@@ -115,7 +115,6 @@ Het lopende seizoen (2026-2027) staat er niet in.
 | 1915-1916 | 18 | 14 (14) | 0 | 10 | 8 | 8 | 13 / 8 | 0 | 49 |
 | 1928-1929 | 17 | 15 (15) | 16 | 1 | 0 | 16 | 32 / 0 | 0 | 49 |
 | 1934-1935 | 18 | 17 (17) | 14 | 4 | 0 | 7 | 38 / 0 | 0 | 49 |
-| 1916-1917 | 22 | 14 (14) | 5 | 10 | 7 | 7 | 16 / 5 | 0 | 48.2 |
 | 1911-1912 | 25 | 8 (8) | 15 | 10 | 0 | 9 | 18 / 42 | 0 | 47.5 |
 | 1927-1928 | 24 | 18 (18) | 21 | 3 | 0 | 19 | 23 / 6 | 0 | 46.5 |
 | 1917-1918 | 18 | 16 (16) | 0 | 12 | 6 | 6 | 16 / 1 | 0 | 46.2 |
@@ -158,7 +157,7 @@ Het lopende seizoen (2026-2027) staat er niet in.
 | 1913-1914 | 20 | 10 (10) | 19 | 1 | 0 | 3 | 7 / 3 | 0 | 11.8 |
 | 1914-1915 | 1 | 0 (12) | 0 | 0 | 1 | 1 | 1 / 0 | 0 | 64 |
 | 1915-1916 | 18 | 14 (14) | 0 | 10 | 8 | 8 | 13 / 8 | 0 | 49 |
-| 1916-1917 | 22 | 14 (14) | 5 | 10 | 7 | 7 | 16 / 5 | 0 | 48.2 |
+| 1916-1917 ✔ | 24 | 14 (14) | 24 | 0 | 0 | 4 | 9 / 4 | 0 | 14 |
 | 1917-1918 | 18 | 16 (16) | 0 | 12 | 6 | 6 | 16 / 1 | 0 | 46.2 |
 | 1918-1919 | 17 | 16 (16) | 1 | 10 | 6 | 6 | 17 / 3 | 0 | 45.8 |
 | 1919-1920 | 22 | 18 (18) | 1 | 17 | 4 | 4 | 14 / 3 | 0 | 43.8 |

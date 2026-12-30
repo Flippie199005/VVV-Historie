@@ -1370,6 +1370,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1916-17 (30-12-2026, onderzoek Dave):** promotie-/degradatiecompetitie 1917 compleet met VVV – Vlissingen 0-0 (13-5, aangekondigde
+  opstelling, scheidsrechter De Jongh aangekondigd) en MSV – VVV 2-0 (17-5, Hemelvaartsdag; drie invallers zonder naam, alleen Delsing en
+  Vullinghs genoemd): `P` 6 duels, 3-2-1, 11-6; de zin "twee duels nog niet gevonden" is uit de notities. Bij de andere duels van 1916-17
+  rust, scoreverloop (makers waar genoemd), scheidsrechter (Zoetjes 3-9 en 8-10, De Jongh 5-11 en 8-4, Katoen 18-3, Van Bel 29-4),
+  toeschouwers (20-5: `a` 1500; 7-1: "misschien een 150tal betalende" alleen in de notitie) en bronnen aangevuld. Nieuw in opstellingen:
+  VVV – NAC 11-3-1917 uit het verslag (doelman Thomassen, nieuwe speler `thomassen`, positie K), Van Polvliet (`van-polvliet`, inviel voor
+  Lamberts, 10-12-1916), genoemde spelers 12-11-1916, 7-1-1917, 29-10-1916 (Tilmans). NAC – VVV 25-2-1917: aangekondigde opstelling niet
+  overgenomen (twee of drie invallers zonder naam), staat in `spelers_notitie`. Het advies-elftal (NVC 21-9-1916) is niet gebruikt.
+  Doelpunten van "Tilmans" telden niet mee (naam niet eenduidig); nu `J. Tilmans` (8-10, 29-10, 3-12-1916, 8-4-1917). 20-5-1917: de
+  Limburger Koerier (23-5) als tweede bron voor Beltjens. MSV – VVV 7-0 (3-9-1916): finale om de Limburgse beker (LVB), datum
+  bevestigd; toernooi "Limburgse beker (LVB)", `rd` Finale, nog `c: "V"` (zie Klaar voor andere chat). Besluit Dave in AFSPRAKEN (Telregels).
+  Competitie 1916-17 ongewijzigd: 14 duels, 0-3-11, 13-60.
 - **Dr. Jos. Quaedvlieg (`quaedvlieg`, 30-12-2026, opgave Dave):** weergavenaam, volledige naam, geboren 6-11-1891 Gronsveld, overleden
   25-12-1921 Eckelrade (akte: gemeente Gronsveld), bronnen per gegeven; toelichting (nl/de/en): arts, reserveofficier van gezondheid
   2e klasse (1917), schoolarts Maastricht (1920), middenhalf en aanvoerder 1917-18, van Hercules, Zuidelijk elftal 26-5-1918, in 1918 en
@@ -2859,21 +2871,39 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Noord-Limburgs Dagblad staat niet in Delpher; verslagen daaruit (vooral voor de volgorde van doelpunten en opstellingen)
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
+- **Wacht op Dave (30-12-2026, seizoen 1916-17):**
+  - Makers waarover kranten elkaar tegenspreken (maker leeg, beide in de notitie): VVV – Velocitas 2-2 (12-11-1916), 2-0: NVC Tilmans,
+    Nieuwe Tilburgsche Courant "Lambers" (advies: Tilmans; de NVC is de Venlose krant en noemt hem uitdrukkelijk, "Lambers" lijkt een
+    verschrijving van Lamberts). Vlissingen – VVV 0-4 (29-4-1917), 0-1: NVC Breuers, Vlissingse Courant "de links-binnen" (blijft zoals nu,
+    Breuers; advies: zo laten, de linksbinnen is geen andere naam). Helmond – VVV 1-1 (20-5-1917): al besloten (Beltjens).
+  - Niet ingevoerd (geen uitslag, niet bewezen gespeeld): EVV – VVV 24-12-1916 (alleen aankondiging NVC 23-12) en VVV – Militair elftal
+    17-6-1917 (aankondiging en advertentie NVC 16-6).
+  - Andere duels om een beker van de LVB (besluit 30-12 geldt alleen de finale van 1916): in de brondata staat verder geen duel om de
+    Limburgse beker. Verwant, alle `c: "V"`, `soort: "toernooi"`: Seriewedstrijden Limburgsche Voetbalbond (Roermond) 20-4-1908;
+    LVB-wisselschild 6-9-1936, 5-9-1937, 12-6, 19-6, 26-6, 4-9 en 11-9-1938. De competitie van de LVB (1e klasse LVB) is `C` (18 duels).
+  - Niet gevonden: opstelling bij MSV 3-9-1916, 't Gooi 29-10, Willem II 26-11 en 7-1, Velocitas 12-11 en 10-12, MSV 4-3, Wilhelmina 18-3,
+    MVV 25-3; Middelburg 15-10 alleen uit de aankondiging (NVC 14-10).
 - **Wacht op Dave (30-12-2026, Quaedvlieg):**
   - Niet bevestigd en niet ingevoerd: Quaedvlieg in MVV – VVV 25-11-1917 (het verslag noemt hem niet; geen aankondiging gevonden).
   - Zonder uitslag gevonden, niet ingevoerd: VVV – Eindhoven 7-10-1917 (aangekondigd, "Quaedvlieg als captain"), VVV – Quick
     (Nijmegen) 12-5-1918 (aangekondigd met Quaedvlieg), VVV – NEC 15-9-1918 (aangekondigd).
   - Opgave zonder eigen bron (alleen in de interne notitie): Hercules 1913-1917.
 - **Wacht op Dave (30-12-2026, Delsing-onderzoek):**
-  - Promotie-/degradatiecompetitie 1917: twee VVV-duels ontbreken nog, VVV – Vlissingen (thuis) en MSV – VVV (uit); De Zuid-Willemsvaart
-    van 24-4-1917 noemt als resterend programma "Maastricht, Vlissingen en Helmond" (uit). Uit de eindstand (VVV 6 3 2 1, 8 pt, 11-6)
-    en de vier bekende duels (3 W, 1 G, 11-4) volgt: samen 1 gelijk en 1 verlies, doelpunten 0-2, dus het ene duel 0-0 en het andere
-    0-2 (welk welk is onbekend). Dave laat ze opzoeken; niet ingevoerd.
   - Duels zonder uitslag (niet ingevoerd): 17-6-1917, 30-3-1919, 15-6-1919, 28-3-1920, 21-8-1920; twijfel: 14-4-1918 RVV,
     22-8-1920 MVV en Go Ahead; 2-5-1920 niet gespeeld.
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **C – Limburgse beker als officieel duel (besluit Dave 30-12-2026):** MSV – VVV 7-0 (3-9-1916) moet als officieel duel tellen, zichtbaar
+  als "Limburgse beker (LVB)", maar niet als KNVB-beker. Dat kan nu niet: `B` betekent in DATAMODEL "KNVB Beker" (types, filter
+  "Amateurtijd – KNVB Beker", bekerkaart per seizoen in app.js, bekertellingen op `c == 'B'`), `C` zou de competitiestand 1916-17 breken
+  en `soort: "toernooi"` is per AFSPRAKEN niet officieel. Nodig: een manier om een officieel bekerduel buiten de KNVB-beker te tellen,
+  bv. een nieuw type (`L` "Regionale beker") of een veld bij `B` (`beker: "LVB"`) dat alle KNVB-bekerweergaven en -tellingen uitsluit
+  en de naam toont, met vertaling (de/en). Het duel staat nu als `V`, `toernooi` "Limburgse beker (LVB)", `rd` Finale; zodra C het
+  schema heeft, zet B het om. Ook: `nacompetitie.json` kent 1916-1917 niet; de eindstand van de promotie-/degradatiecompetitie 1917
+  (VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9; De Zuid-Willemsvaart 22-5-1917, NVC
+  24-5-1917) staat alleen in de notitie, omdat de duels tussen de andere clubs ontbreken. Graag een manier om een stand uit de krant
+  over te nemen zonder alle groepsduels.
 - ~~**C – Borussia Mönchengladbach 8-8-1954 (30-12-2026):** oefenduel in seizoen 1954-1955 vóór het KNVB-najaar; valt in geen `seizoen_delen`. Graag nalopen.~~ (gedaan door C, 30-12-2026: hoort bij KNVB-najaar)
 - **E – beeld met Buskes (29-12-2026):** in `catalogus.json` heeft B de koppeling van het elftalfoto (poststempel 31-5-1913) omgezet van
   `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
