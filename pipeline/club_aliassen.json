@@ -124,12 +124,6 @@
    "tm": "1953-1954"
   },
   {
-   "naam": "RFC Roermond",
-   "wordt": "Roermond",
-   "van": "1945-1946",
-   "tm": "1945-1946"
-  },
-  {
    "naam": "VCV Zeeland",
    "wordt": "Vlissingen",
    "van": "1946-1947",
@@ -239,6 +233,16 @@
    "wordt": "Kaldenkirchen",
    "naam_toen": false,
    "reden": "'I' = eerste elftal, dezelfde club"
+  },
+  "Blauw-Wit (Amsterdam)": {
+   "wordt": "Blauw Wit",
+   "naam_toen": true,
+   "reden": "dezelfde Amsterdamse club: \"Blauw-Wit uit Amsterdam\" (Nieuwe Venlosche Courant 22-5-1918) (besluit Dave 30-12-2026); naam van toen, zodat het duel in Maastricht geen afgeleid Amsterdams stadion krijgt"
+  },
+  "Helmond (HVV Helmond)": {
+   "wordt": "Helmond",
+   "naam_toen": false,
+   "reden": "dezelfde Helmondse club: \"de H.V.V. 'Helmond'\" (Venloosche Courant 20-4-1907) (besluit Dave 30-12-2026)"
   }
  }
 }

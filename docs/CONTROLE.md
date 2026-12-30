@@ -121,7 +121,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1943-01-31 Brabantia - VVV 0-6: 2 doelpunten in het scoreverloop, uitslag telt 6
 - 1943-02-14 VVV - Tivoli 6-0: 2 doelpunten in het scoreverloop, uitslag telt 6
 - 1943-02-21 VIOST - VVV 0-5: 2 doelpunten in het scoreverloop, uitslag telt 5
-- 1943-03-07 Roermond - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1943-03-07 RFC Roermond - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1943-05-16 VVV - Sevenum 5-0: 2 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-05-23 Weert'08 - VVV 0-2: 1 doelpunten in het scoreverloop, uitslag telt 2
 - 1943-09-12 Helmondia - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2

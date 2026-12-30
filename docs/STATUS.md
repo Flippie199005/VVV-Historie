@@ -1370,6 +1370,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Dubbele clubnamen nagelopen (30-12-2026, besluit Dave "Controleer en voeg samen", punt van C):**
+  - Samengevoegd via `samengevoegd` in `club_aliassen.json`: Blauw-Wit (Amsterdam) → Blauw Wit (19-5-1918, Philips-wedstrijden in
+    Maastricht; NVC 22-5-1918: "Blauw-Wit uit Amsterdam"; met naam van toen, anders kreeg het duel in Maastricht het afgeleide
+    Olympisch Stadion) en Helmond (HVV Helmond) → Helmond (14-4-1907; Venloosche Courant 20-4-1907: "de H.V.V. 'Helmond'").
+  - Roermond per duel: 7-3-1943 (De Nieuwe Koerier 8-3-1943: "RFC"), 4-11-1945 en 24-3-1946 (de stand van 1945-46 noemt RFC Roermond)
+    en 15-8-1946 (Helmondsche Courant 19-8-1946: "R.F.C., Roermond") nu "RFC Roermond" in de brondata; standenregel RFC Roermond →
+    Roermond 1945-46 weg. Wedstrijd-ID's, VVV-totalen en spelerstotalen gelijk (alleen per-tegenstander-cijfers verschoven).
 - **1916 en 1922, onderzoek Dave (30-12-2026):**
   - Nieuwe oefenduels (`V`): VVV – NEC 1-0 (14-5-1916, Grosfeld; nieuwe spelers `verduin` en `w-deltrap`, J. Deltrap invaller), seriewedstrijden
     van Avanti in Ophoven (Sittard) 6-8-1916: VVV – Tegelen 4-1 en Quick (Sittard) – VVV 1-5 (`wid` 1916-08-06 en 1916-08-06-2, één bron,
@@ -2897,6 +2904,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Noord-Limburgs Dagblad staat niet in Delpher; verslagen daaruit (vooral voor de volgorde van doelpunten en opstellingen)
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
+- **Wacht op Dave (30-12-2026, dubbele clubnamen):**
+  - Enschede (13-2-1938, 18-4-1949, 21-8-1949) / SC Enschede: de kranten noemen de tegenstander "de Oostelijke eersteklasser Enschede"
+    (NVC 14-2-1938, Dagblad voor Noord-Limburg 19-4-1949), en in 1955 schrijft het Dagblad voor Noord-Limburg ook "Enschede" voor
+    SC Enschede. Geen gelezen bron noemt "Sportclub"; de zoekdienst van Delpher was niet bereikbaar. Advies: samenvoegen met naam van
+    toen zodra één bron "Sportclub Enschede" (of S.C. Enschede) noemt; Enschedese Boys is een andere club en staat apart.
+  - Blerick (KNVB-beker 25-4-1948, Maas- en Roerbode) / SV Blerick: niet samengevoegd. De bron (archieven.nl) was niet te openen en er
+    waren meer Blerickse clubs (in de data ook SVB en de combinatie Irene/Blerick). Ook SVB (9 duels, 1940-44) en SV Blerick lijken
+    één club (1958: "op het terrein van SVB in Blerick"); niet gevraagd, dus niet samengevoegd.
+  - Roermond 31-7 en 7-8-1927 (alleen uitslagenlijst De Nieuwe Koerier, archieven.nl): niet vast te stellen welke club; blijft "Roermond".
+    Roermond 11-1-2000 is proftijd (A).
 - **Wacht op Dave (30-12-2026, 1916 en 1922):**
   - Doelcijfers VVV in de kranten wijken af; de stand blijft zoals hij is: 1915-16 nu 12-48 (voetbalarchieven.nl; Limburger Koerier
     10-5-1916 ook 12-48), De Courant 16-5-1916 12-47, De Telegraaf 15-5-1916 13-45 (slecht leesbaar). 1921-22 nu 17-47 (ook Eindhovensch
@@ -2924,6 +2941,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **A – Roermond 11-1-2000 (30-12-2026):** oefenduel Roermond – VVV 9-1 (zonder bron in de data) staat onder dezelfde naam als de
+  amateurduels van 1927; graag nagaan welke club het is (RFC Roermond of een andere).
 - **D – vertaling van twee standnotities (30-12-2026):** `tables['1915-1916'].notitie` en `tables['1921-1922'].notitie` zijn nieuw (nl).
   Graag in de vertalingen opnemen. Voorstel:
   - 1915-1916 de: "VVV wurde Letzter, konnte aber nicht absteigen: Der NVB beschloss am 12.10.1915, dass die Klasseneinteilung nach der

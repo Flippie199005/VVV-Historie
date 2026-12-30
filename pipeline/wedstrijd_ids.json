@@ -1,6 +1,7 @@
 {
  "_uitleg": "Vaste wedstrijd-ID's voor dagen met meer dan één duel (chat C, besluit Dave 14-12-2026). Sleutel: \"datum|tegenstander\" zoals in data.json; waarde: het ID (de datum, of datum-2, datum-3). Alleen aanvullen, nooit wijzigen: build_data.py (wedstrijd_ids.py) doet dat vanzelf bij een nieuw tweede duel op een dag. Een duel dat niet in dit bestand staat, krijgt het eerstvolgende vrije nummer van die dag. Staan duels op een dag in een andere volgorde dan hun ID, dan zet de bouw ze op volgorde van het ID.",
  "ids": {
+  "1907-04-14|Helmond": "1907-04-14-2",
   "1907-04-14|Helmond (HVV Helmond)": "1907-04-14-2",
   "1907-04-14|Willem II 2 (Tilburg)": "1907-04-14",
   "1916-08-06|Quick (Sittard)": "1916-08-06-2",
