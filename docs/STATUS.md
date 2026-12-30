@@ -1370,6 +1370,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Makers 1916-17 (30-12-2026, besluit Dave):** VVV – Velocitas 2-2 (12-11-1916), 2-0 J. Tilmans (notitie: Nieuwe Tilburgsche
+  Courant noemt "Lambers"); Vlissingen – VVV 0-4 (29-4-1917), 0-1 blijft Breuers. AFSPRAKEN: Limburgse beker staat nu als type `R`.
 - **Seizoen 1916-17 (30-12-2026, onderzoek Dave):** promotie-/degradatiecompetitie 1917 compleet met VVV – Vlissingen 0-0 (13-5, aangekondigde
   opstelling, scheidsrechter De Jongh aangekondigd) en MSV – VVV 2-0 (17-5, Hemelvaartsdag; drie invallers zonder naam, alleen Delsing en
   Vullinghs genoemd): `P` 6 duels, 3-2-1, 11-6; de zin "twee duels nog niet gevonden" is uit de notities. Bij de andere duels van 1916-17
@@ -2872,10 +2874,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 - **Wacht op Dave (30-12-2026, seizoen 1916-17):**
-  - Makers waarover kranten elkaar tegenspreken (maker leeg, beide in de notitie): VVV – Velocitas 2-2 (12-11-1916), 2-0: NVC Tilmans,
-    Nieuwe Tilburgsche Courant "Lambers" (advies: Tilmans; de NVC is de Venlose krant en noemt hem uitdrukkelijk, "Lambers" lijkt een
-    verschrijving van Lamberts). Vlissingen – VVV 0-4 (29-4-1917), 0-1: NVC Breuers, Vlissingse Courant "de links-binnen" (blijft zoals nu,
-    Breuers; advies: zo laten, de linksbinnen is geen andere naam). Helmond – VVV 1-1 (20-5-1917): al besloten (Beltjens).
   - Niet ingevoerd (geen uitslag, niet bewezen gespeeld): EVV – VVV 24-12-1916 (alleen aankondiging NVC 23-12) en VVV – Militair elftal
     17-6-1917 (aankondiging en advertentie NVC 16-6).
   - Andere duels om een beker van de LVB (besluit 30-12 geldt alleen de finale van 1916): in de brondata staat verder geen duel om de
