@@ -121,6 +121,16 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // nacompetitieduels in de gewone lijst van elk seizoen (besluit Dave 30-12-2026): alle P-duels, soort = naam van de nacompetitie, kop = stats.json
+  {const kies=async v=>{const e=nw.document.querySelector('#sf-c');if(!e)return false;e.value=v;e.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15);return true};
+   const nb=()=>+((nw.document.querySelector('#sf-res .summary b')||{}).textContent||'').replace(/\D/g,'');
+   for(const [sn,NC] of Object.entries(DD.nacompetitie||{})){await go(nw,'#/seizoen/'+sn);const P=DD.matches.filter(m=>m.c==='P'&&(NC.wedstrijden||[]).includes(m.wid||m.d));
+     const rows=[...nw.document.querySelectorAll('#sf-res tbody tr')];const zicht=P.filter(m=>rows.some(r=>r.getAttribute('data-href')==='#/wedstrijd/'+(m.wid||m.d)));
+     ok(zicht.length===P.length&&zicht.every(m=>rows.find(r=>r.getAttribute('data-href')==='#/wedstrijd/'+(m.wid||m.d)).textContent.includes(NC.naam.replace(/^(.*\D) (\d{4})$/,'$1'))),sn+': alle P-duels van de nacompetitie in de lijst, met de naam als soort');
+     ok(!!nw.document.querySelector('#main a[href="#/seizoen/'+sn+'/nacompetitie"]'),sn+': verwijzing naar de eindstand');
+     const z=ST.seizoenen[sn]||{};for(const [v,blk] of [['O',z.betaald],['AO',z.amateur]])if(blk&&blk.wedstrijden&&await kies(v))ok(nb()===blk.wedstrijden,sn+': officiële duels in de lijst ('+v+') = stats.json ('+blk.wedstrijden+')');
+     await kies('');const pv=[...nw.document.querySelectorAll('#sf-c option')].some(o=>o.value==='P'||o.value==='a:P');ok(pv,sn+': nacompetitie als eigen keuze in het soortfilter')}
+   for(const [l,w] of [['de','der Endstand steht unter'],['en','the final table is under']]){const L=loadNew('#/seizoen/1990-1991',l);await sleep(1500);ok(txt(L.w,'#main').includes(w),l+': verwijzing naar de eindstand vertaald');const pl=[...L.w.document.querySelectorAll('#main .res [aria-hidden]')].map(e=>e.textContent);ok(pl.length>0&&pl.every(x=>(l==='de'?/^[SUN]$/:/^[WDL]$/).test(x)),l+': resultaatletters vertaald')}}
   // kolomkoppen van standtabellen en andere afkortingen: vertaald in DE/EN met uitleg (abbr title), NL ongewijzigd
   {const sn=Object.keys(DD.tables||{}).find(k=>(DD.tables[k].rows||[]).length);const ncS=Object.keys(DD.nacompetitie||{}).find(k=>(DD.nacompetitie[k].groepen||[]).some(g=>g.stand));
    const V={nl:['Gs','W','G','V','Ptn'],de:['Sp.','S','U','N','Pkt.'],en:['P','W','D','L','Pts']};
@@ -227,7 +237,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // nacompetitie in de amateurtijd (promotiecompetitie 1923)
   await go(nw,'#/seizoen/1922-1923/nacompetitie');{const t=txt(nw,'#main');ok(/Promotiecompetitie 1923/.test(t)&&/Tweepuntensysteem/.test(t)&&/Amateurtijd: deze duels tellen apart/.test(t),'nacompetitie 1922-1923: stand en uitleg');
    ok(nw.document.querySelectorAll('#sfnc-res tbody tr').length===4&&/telt niet mee/.test(txt(nw,'#sfnc-res')),'nacompetitie 1922-1923: ook het ongeldig verklaarde duel (X)')}
-  await go(nw,'#/seizoen/1922-1923');ok(![...nw.document.querySelectorAll('#sf-res tbody tr')].some(r=>/1923/.test(r.textContent)&&/Alliance/.test(r.textContent)&&/21 mei/.test(r.textContent)),'competitie 1922-1923 zonder het duel uit de promotiecompetitie');
+  await go(nw,'#/seizoen/1922-1923');ok([...nw.document.querySelectorAll('#sf-res tbody tr')].some(r=>/1923/.test(r.textContent)&&/Alliance/.test(r.textContent)&&/21 mei/.test(r.textContent)&&/telt niet mee/.test(r.textContent)),'1922-1923: ongeldig duel uit de promotiecompetitie in de lijst, met "telt niet mee" (besluit Dave 30-12-2026)');
   // beelden bij een tegenstander en bij de volgende tegenstander
   {const BJ2=JSON.parse(files['beelden.json']);const want=o=>{const ws=new Set(DD.matches.filter(m=>m.o===o).map(m=>m.d));return BJ2.beelden.filter(b=>b.soort!=='logo'&&(b.koppelingen||[]).some(k=>(k.type==='wedstrijd'&&ws.has(String(k.id).slice(0,10)))||(k.type==='club'&&k.id===o))).length};
    for(const o of ['Ajax','FC Barcelona']){await go(nw,'#/club/'+encodeURIComponent(o));const g=[...nw.document.querySelectorAll('#main .sec')].pop();const n2=g&&/Beeld/.test(g.querySelector('h2').textContent)?g.querySelectorAll('figure').length:0;ok(n2===want(o),'beelden bij '+o+': '+n2+' (verwacht '+want(o)+')')}
@@ -374,7 +384,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      const nst=main.querySelectorAll('table.stand').length,want=nc.groepen.filter(g=>g.stand&&!g.finale).length;
      if(tabOk&&ids.every(i=>linked.has(i))&&nst===want&&main.querySelectorAll('table.ncuit').length===nc.groepen.length)goed++;else bad.push(sn+` tab:${tabOk} gekoppeld:${[...linked].length}/${ids.length} standen:${nst}/${want}`)}
    ok(!bad.length&&goed===Object.keys(NCD).length,'nacompetitie: '+goed+' seizoenen met stand, uitslagen en gekoppelde VVV-duels '+bad.join('; '));
-   await go(nw,'#/seizoen/1990-1991');const cm=txt(nw,'#main');ok(/Competitie/.test(cm)&&/staan onder Nacompetitie/.test(cm)&&!nw.document.querySelector('#main a[href="#/wedstrijd/1991-06-09"]'),'competitietab zonder nacompetitieduels, met verwijzing');
+   await go(nw,'#/seizoen/1990-1991');const cm=txt(nw,'#main');ok(/Competitie/.test(cm)&&/de eindstand staat onder Nacompetitie/.test(cm)&&nw.document.querySelector('#main a[href="#/seizoen/1990-1991/nacompetitie"]')&&nw.document.querySelector('#sf-res a[href="#/wedstrijd/1991-06-09"]'),'competitietab met nacompetitieduels in de lijst en verwijzing naar de eindstand');
    await go(nw,'#/seizoen/1990-1991/nacompetitie');ok(/Finale/.test(txt(nw,'#main'))&&/Tweepuntensysteem/.test(txt(nw,'#main')),'1990-91: finale en tweepuntennoot');
    await go(nw,'#/seizoen/1988-1989/nacompetitie');ok(!/Nacompetitie/.test([...nw.document.querySelectorAll('nav.tabs a')].map(a=>a.textContent).join()),'seizoen zonder nacompetitie: geen tab')}
   // bronnen per wedstrijd (bronnenlijst / broncontrole)

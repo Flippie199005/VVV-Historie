@@ -3467,8 +3467,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 - **B – TAC (30-12-2026):** de duels onder "TAC" zijn deels TAC Tegelen (1922-23, 1923-24) en deels TAC Tilburg (1928-34); graag splitsen
   (bijv. de Tegelse duels als "TAC (Tegelen)", dat al bestaat). Daarna kan de uitzondering in `club_aliassen.json` weg. Zelfde vraag voor
   "MVV" (Maastricht en Nijmegen in de plaatsen) en "Standaard" (1940-41 en een bekerduel in 1962).
-- **D – vertaling notitie nacompetitie 1916-17 (30-12-2026):** de tekst van `stand.notitie` is nu "Alle zes duels van VVV zijn bekend. De
-  eindstand komt uit de krant, omdat de uitslagen van de zes duels tussen de andere clubs nog niet gevonden zijn."; graag de/en bijwerken.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
@@ -3557,6 +3555,14 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Nacompetitieduels in de gewone lijst (30-12-2026, besluit Dave): op de seizoenspagina staan alle `P`-duels van de nacompetitie op datum tussen de
+  andere duels (prof en amateur). Als soort staat de naam van de nacompetitie erbij (`ncNaam`, vertaald: "Promotie-/degradatiecompetitie 1917"
+  / "Auf-/Abstiegsrunde 1917" / "Promotion/relegation competition 1917"), op mobiel als label bij de wedstrijd. In het soortfilter is het een
+  eigen keuze (Play-offs/nacompetitie). De aantallen bij O/AO zijn gelijk aan `stats.json` en de kop. Ongeldige groepsduels (`X`, bv. Alliance 1923)
+  staan er nu ook, met "telt niet mee". Het tabblad met eindstand en duels blijft; de verwijzing luidt "… de eindstand staat onder
+  <tabbladnaam>" (klikbaar, NL/DE/EN). Spelerslijst, topscorer (`stats.json`) en vorige/volgende duel (alle duels) hoefden niet te veranderen.
+  Nieuwe notitie 1916-17 vertaald, de oude weg. De resultaatletters (bolletjes) staan nu in de taal van de lezer (S/U/N, W/D/L). Twee oude
+  tests volgen het besluit. BUILD 2026-12-30-4.
 - Kolomkoppen en afkortingen (30-12-2026): de standtabellen (competitie, tussenstand, nacompetitie, amateur; er is geen periodetabel)
   hadden "W G V" vast in het Nederlands, en "Gs" was in het Engels "GF". Nu staan ze als `<abbr title>` met uitleg via `AB()`: NL Gs W G V Ptn
   (ongewijzigd), DE Sp. S U N Pkt., EN P W D L Pts. Ook uitleg bij W-G-V, In, Min., Plek, Amat., Inval en Am. goals in de andere tabellen.
