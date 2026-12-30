@@ -185,6 +185,15 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   Luizinho blijven.
 - Een roepnaam uit een bron die VVV noemt (bijvoorbeeld een overlijdensbericht) gaat voor de eerste doopnaam (besluit Dave 29-12-2026).
 
+### Levensdata met waarschijnlijke koppeling
+- Passen naam en leeftijd bij een akte of bidprentje, maar noemt geen bron de persoon en deze gegevens samen, dan mogen de levensdata
+  erin met een notitie dat de koppeling waarschijnlijk is (besluit Dave 29-12-2026). Zet dan ook de vlag `koppeling: "waarschijnlijk"`
+  in `pipeline/personen_extra.json` (in data.json `kop`); de site toont bij die persoon één keer de vaste regel "Levensdata
+  waarschijnlijk: naam en leeftijd passen, maar geen bron noemt de speler en deze gegevens samen." in nl/de/en (besluit Dave
+  30-12-2026). Is de koppeling later bewezen (bijv. een overlijdensbericht dat VVV noemt), dan gaat de vlag eraf. `scripts/check.py`
+  waarschuwt als een notitie "koppeling … waarschijnlijk" zegt en de vlag ontbreekt. Een uitleg die alleen bij één persoon hoort,
+  komt in `toelichting` (nl/de/en).
+
 ### Bronvermelding
 - Houd bronvermeldingen schoon: geen naam van Dave en geen bestandsnamen. Noem de krant met de
   datum, bijvoorbeeld "Venlosche Courant 1954-09-06". Knipsels van Dave komen meestal uit het

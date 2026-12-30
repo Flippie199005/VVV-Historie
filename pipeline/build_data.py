@@ -1055,7 +1055,7 @@ if os.path.exists('personen_extra.json'):
     assert not _onb, f'personen_extra.json: onbekende persoons-ID {_onb}'
     for _k, _v in _PX.items():
         # minstens twee bronnen; een_bron: true = bewust op één (primaire) bron, bijv. een bidprentje (zie DATAMODEL)
-        _alleen_bijn = set(_v) <= {'bijnamen', 'schrijfwijzen', 'notitie'}   # alleen bijnamen/schrijfwijzen: bron in bijnaam of notitie
+        _alleen_bijn = set(_v) <= {'bijnamen', 'schrijfwijzen', 'notitie', 'koppeling', 'toelichting'}   # alleen bijnamen/schrijfwijzen: bron in bijnaam of notitie
         assert _alleen_bijn or len(_v.get('bronnen', [])) >= (1 if _v.get('een_bron') else 2), f'personen_extra.json: {_k} heeft te weinig bronnen'
         for _r in _byid[_k]:
             for _f in ('fn', 'gp', 'dp', 'l'):
@@ -1066,8 +1066,19 @@ if os.path.exists('personen_extra.json'):
                 _r['dd'] = _v['dd']; _r['ds'] = _v.get('ds', _v['bronnen'][0]['naam'])
             # onvolledige sterfdatum (dj: "JJJJ" of "JJJJ-MM", besluit Dave 29-12-2026): nooit samen met dd, met bron (zie overlijden.py)
             _ovl.zet_jaar(_r, _v, _v['bronnen'][0]['naam'] if _v.get('bronnen') else None)
+            # toelichting (chat C, 30-12-2026): bewust publieke uitleg bij een persoon, in alle drie de talen; `notitie` blijft intern
+            if _v.get('toelichting') is not None:
+                _tl = _v['toelichting']
+                assert isinstance(_tl, dict) and set(_tl) == {'nl', 'de', 'en'} and all(isinstance(x, str) and x.strip() for x in _tl.values()), \
+                    f'personen_extra.json: {_k} toelichting heeft precies nl, de en en nodig, alle drie ingevuld'
+                _r['toel'] = {t: _tl[t].strip() for t in ('nl', 'de', 'en')}
             if _v.get('bronnen'): _r['pbron'] = [b['naam'] for b in _v['bronnen']]
             if _v.get('een_bron'): _r['pbron_een'] = 1
+            # koppeling met akte of bidprentje waarschijnlijk, niet bewezen (besluit Dave 30-12-2026): vlag; de site toont de vaste regel
+            if _v.get('koppeling') is not None:
+                assert _v['koppeling'] == 'waarschijnlijk', f"personen_extra.json: {_k} koppeling kent alleen 'waarschijnlijk'"
+                assert _r.get('b') or _r.get('dd') or _r.get('dj'), f'personen_extra.json: {_k} koppeling waarschijnlijk zonder levensdata'
+                _r['kop'] = 'waarschijnlijk'
             # bijnamen (besluit Dave 29-12-2026): elk met bron, niet de weergavenaam of de voornaam daarin, geen dubbele
             if _v.get('bijnamen'):
                 _wn = _v.get('naam') or _r['n']
@@ -1527,7 +1538,10 @@ if os.path.exists('sportclub_venlo54.json'):
     _ms_sv = [m for m in _d['matches'] if m.get('ploeg') == _SV['ploeg']]
     _KN = json.load(open('knvb_najaar1954.json', encoding='utf-8')) if os.path.exists('knvb_najaar1954.json') else None
     _kn_d = {w['d'] for w in _KN['wedstrijden']} if _KN else set()
-    _ms_kn = [m for m in _d['matches'] if not m.get('ploeg') and ((m['d'] in _kn_d and m.get('competitie', '').startswith('Eerste Klasse C')) or (m.get('src') or {}).get('m') == 'zilveren_bal_1954')]
+    # KNVB-najaar = elk duel van VVV zelf (geen `ploeg`) in 1954-55 vóór de fusie van 26-11-1954: de competitieduels, de Zilveren Bal
+    # en de oefenduels van de voorbereiding (zoals Borussia Mönchengladbach 8-8-1954; chat C, 30-12-2026). Sportclub Venlo '54 heeft `ploeg`.
+    _ms_kn = [m for m in _d['matches'] if not m.get('ploeg') and ((m['d'] in _kn_d and m.get('competitie', '').startswith('Eerste Klasse C')) or (m.get('src') or {}).get('m') == 'zilveren_bal_1954'
+                                                                  or (_KN and _sz(m) == _sz0 and m['d'] < '1954-11-26'))]
     _ms_vvv = [m for m in _d['matches'] if not m.get('ploeg') and _sz(m) == _sz0 and m not in _ms_kn and m['d'] >= '1954-11-26']
     _rows = []
     for _r in _SV['stand']['rijen']:

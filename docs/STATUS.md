@@ -2850,7 +2850,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 **Klaar voor andere chat**
 - **D – functie "erelid" (30-12-2026):** B wil Joep Delsing Sr. de rol `erelid|B|1937-1938,1953-1954,1954-1955` geven in `club.txt`, maar
   `de.js`/`en.js` kennen "erelid" niet (test faalt). Graag "erelid" → "Ehrenmitglied" / "honorary member"; B zet de rol daarna.
-- **C – Borussia Mönchengladbach 8-8-1954 (30-12-2026):** oefenduel in seizoen 1954-1955 vóór het KNVB-najaar; valt in geen `seizoen_delen`. Graag nalopen.
+- ~~**C – Borussia Mönchengladbach 8-8-1954 (30-12-2026):** oefenduel in seizoen 1954-1955 vóór het KNVB-najaar; valt in geen `seizoen_delen`. Graag nalopen.~~ (gedaan door C, 30-12-2026: hoort bij KNVB-najaar)
 - **E – beeld met Buskes (29-12-2026):** in `catalogus.json` heeft B de koppeling van het elftalfoto (poststempel 31-5-1913) omgezet van
   `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
 - **C/D – oud ID `buskes` (29-12-2026):** er is geen voorziening die een oude persoonslink (`buskes`) doorstuurt naar het nieuwe ID
@@ -2927,6 +2927,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 30-12-2026 (toelichting voor de lezer; Borussia Mönchengladbach 8-8-1954):** nieuw veld `toel` `{nl, de, en}` bij spelers en
+clubmensen, uit `personen_extra.json` `toelichting` (DATAMODEL, Speler; fmt blijft 4). Bewust publiek, los van `notitie` (blijft intern,
+komt niet in data.json); alle drie de talen verplicht (bouw stopt anders, `check.py` FOUT), gaat door het publicatiefilter. Gevuld:
+`joep-delsing` (zoon, geboortedag kan iets eerder zijn) en `j-delsing` (vader, ook als clubmens). Verder niemand: Dave beslist nog over
+een vaste regel. Ter info: 33 spelers in `personen_extra.json` hebben "Koppeling … waarschijnlijk" in hun notitie.
+Oefenduel VVV – Borussia Mönchengladbach 8-8-1954 hoort nu bij `KNVB-najaar`: dat deel is VVV zelf (geen `ploeg`) vóór de fusie van
+26-11-1954, en de oefenduels van augustus 1954 (Zilveren Bal) stonden er al in; NBVB is Sportclub Venlo '54 (`ploeg`), KNVB begint pas
+op 28-11-1954. Regel in `build_data.py`: elk duel zonder `ploeg` in 1954-55 vóór 26-11-1954 → KNVB-najaar. Alleen dit duel kwam erbij
+(14 duels); van/tot, selectie en stats.json ongewijzigd. Punt van B (*C – Borussia Mönchengladbach*) is daarmee af.
+Vlag koppeling waarschijnlijk (besluit Dave 30-12-2026): `personen_extra.json` `koppeling: "waarschijnlijk"` → data.json `kop`
+(DATAMODEL, Speler; AFSPRAKEN *Levensdata met waarschijnlijke koppeling*). Gezet bij 37 personen: de 33 spelers met "Koppeling …
+waarschijnlijk" in de notitie (onder wie Th. Buskes en Jac. Drost, ook clubmens: één bronregel, `kop` in beide records), plus de
+clubmensen Theo Spreuwenberg, Sjraar Braem, Sten van de Walle en Geert Beusker (zin in `club.txt`; de laatste drie hebben in
+`personen_extra.json` alleen de vlag). Niet bij Joep Delsing Sr./Jr., Jan Tilmans, Tax, Holla, Berendsen, Ebus en Henri van Gasselt.
+`check.py` waarschuwt als een notitie (personen_extra.json of club.txt) het zegt en de vlag ontbreekt; nu 0. Geen waarde of telling gewijzigd.
 
 **Af 29-12-2026 (oude links naar samengevoegde personen):** nieuw `pipeline/personen_samengevoegd.json` (oud ID → nieuw ID, reden,
 datum) → `data.json` `id_samengevoegd` (DATAMODEL, Top-level; fmt blijft 4). De bouw stopt als het oude ID niet in `personen_ids.tsv`
@@ -3374,6 +3390,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – toelichting (30-12-2026):** `players[].toel` / `staff[].toel` (`{nl, de, en}`) op de persoonspagina tonen in de taal van de lezer
+  (nu Joep Delsing Sr. en Jr.). En de vertaling van "erelid" (punt van B) in `de.js`/`en.js`.
+- **D – koppeling waarschijnlijk (30-12-2026, besluit Dave):** bij `kop: "waarschijnlijk"` (players en staff; nu 37 personen) op de
+  persoonspagina één keer de regel "Levensdata waarschijnlijk: naam en leeftijd passen, maar geen bron noemt de speler en deze gegevens
+  samen." tonen, in nl/de/en (bij een clubmens past "de persoon" beter dan "de speler"; aan D). Staat een persoon als speler én clubmens,
+  dan maar één keer.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A

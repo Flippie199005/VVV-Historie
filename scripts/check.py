@@ -55,6 +55,9 @@ if data:
     for _p in data.get("players", []) + data.get("staff", []):   # onvolledige sterfdatum dj (besluit Dave 29-12-2026)
         _f = _ovl_fout(_p)
         if _f: errors.append(f"overlijden van {_p.get('id')}: {_f} (zie DATAMODEL, dj)")
+        _tl = _p.get("toel")   # toelichting voor de lezer: precies nl, de en en, alle drie ingevuld
+        if _tl is not None and not (isinstance(_tl, dict) and set(_tl) == {"nl", "de", "en"} and all(isinstance(x, str) and x.strip() for x in _tl.values())):
+            errors.append(f"toelichting van {_p.get('id')} ongeldig: {_tl} (zie DATAMODEL, toel: nl, de en en)")
     if any("raw" in m for m in data.get("matches", [])):
         errors.append("matches[].raw staat weer in data.json (letterlijke tekst van de oude historiesite, besluit Dave 24-12-2026)")
     np = len(data.get("players", []))
@@ -171,6 +174,26 @@ for _t in _bronteksten(data):
 if _dave:
     warnings.append(f"naam van Dave in een bronvermelding ({len(_dave)}): " + "; ".join(sorted(_dave)[:4]) + (" …" if len(_dave) > 4 else "")
                     + " (AFSPRAKEN: noem de bron zelf, bijv. de krant met datum, of \"beheerder\")")
+# koppeling waarschijnlijk (besluit Dave 30-12-2026): zegt de notitie in de brondata dat de koppeling met akte of bidprentje
+# waarschijnlijk is, dan hoort de vlag `koppeling: "waarschijnlijk"` in personen_extra.json (data.json `kop`)
+if data:
+    _KW = re.compile(r"[Kk]oppeling[^.]{0,80}waarschijnlijk")
+    _kop = {p["id"] for p in data.get("players", []) + data.get("staff", []) if p.get("kop")}
+    _zonder = []
+    try:
+        _pe = json.load(open(os.path.join(ROOT, "pipeline", "personen_extra.json"), encoding="utf-8"))["personen"]
+        _zonder += [k for k, v in _pe.items() if _KW.search(v.get("notitie") or "") and k not in _kop]
+        _sn = {x: p["id"] for p in data.get("staff", []) for x in (p.get("fn"), p["n"]) if x}
+        for _l in open(os.path.join(ROOT, "pipeline", "club.txt"), encoding="utf-8"):
+            _c = _l.rstrip("\n").split("¦")
+            if not _l.startswith("#") and len(_c) > 11 and _KW.search(_c[10] + " " + _c[11]):
+                _id = _sn.get(_c[2]) or _sn.get(_c[1], _c[1])
+                if _id not in _kop: _zonder.append(_id)
+    except (OSError, KeyError, ValueError) as _e:
+        warnings.append(f"koppelingsvlag niet te controleren: {_e}")
+    if _zonder:
+        warnings.append(f"notitie zegt 'koppeling waarschijnlijk' maar de vlag ontbreekt ({len(_zonder)}): {', '.join(sorted(set(_zonder))[:6])}"
+                        " (zet koppeling: \"waarschijnlijk\" in personen_extra.json, zie DATAMODEL kop)")
 # samengevoegde personen: oud ID door niemand gebruikt, nieuw ID bestaat (build_data.py stopt al; dit vangt een handmatige data.json)
 if data:
     _pids = {p.get("id") for p in data.get("players", []) + data.get("staff", [])}
