@@ -52056,7 +52056,12 @@
    "spelers": [
     "Gijs Nass"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Doelman Essers keert een fraai schot van Nass. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Doelman Essers keert een fraai schot van Nass. De Delsing die de 1-1 voorbereidde, was een aanvaller (Dagblad voor Noord-Limburg 26-5-1953); welke Delsing, is niet bekend.",
+   "genoemd": {
+    "VVV": [
+     "Delsing (linksbuiten; voornaam niet bekend)"
+    ]
+   }
   },
   {
    "seizoen": "1952-1953",
@@ -52088,6 +52093,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1953-06-08",
+     "delpher": "ddd:110585729:mpeg21:a0220",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110585729:mpeg21:a0220",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -52107,9 +52121,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Gijs Nass",
+    "Janus van Rooij",
+    "Pierre van Rhee",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: De kanthalves Klaassens en aanvoerder Nass beheersen het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: De kanthalves Klaassens en aanvoerder Nass beheersen het middenveld. Opstelling uit het verslag in De Telegraaf van 8-6-1953. Namen die niet eenduidig aan één speler te koppelen zijn (Gubbels, Heger, Brinkman zonder voornaam), staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Brinkman (doel)",
+     "Gubbels (middenlinie)",
+     "Nijholt (voorhoede)",
+     "Delsing (linksbuiten; voornaam niet bekend)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -52159,17 +52187,17 @@
     "Jan Klaassens",
     "Jeu Sijbers",
     "Pierre van Rhee",
-    "Jan Schatorjé"
+    "Jan Schatorjé",
+    "J.H. Delsing"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Finale Mgr. Simons-toernooi, zaterdagavond aan de Kraal (onbeslist). Aangekondigd met Nass; 'Klaassens en Nass stuwden telkens de voorhoede ten aanval'. Aangekondigde opstelling: Aangekondigd: Van Alkemade; Teeuwen, Vaessen; Nass, Gubbels, Klaassens; Sijbers, Heger, Van Rhee, Schatorjé, Delsing. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "spelers_notitie": "Gijs Nass volgens de krant: Finale Mgr. Simons-toernooi, zaterdagavond aan de Kraal (onbeslist). Aangekondigd met Nass; 'Klaassens en Nass stuwden telkens de voorhoede ten aanval'. Aangekondigde opstelling: Aangekondigd: Van Alkemade; Teeuwen, Vaessen; Nass, Gubbels, Klaassens; Sijbers, Heger, Van Rhee, Schatorjé, Delsing. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. De aanvaller Delsing van augustus–september 1953 is J.H. Delsing (Dagblad voor Noord-Limburg 21-8-1953), niet doelman Joep Delsing of P. Delsing.",
    "status": "één bron",
    "een_bron": true,
    "note": "Finale van het Mgr. Dr. Frans Simons-toernooi, zaterdagavond aan De Kraal; onbeslist, later opnieuw gespeeld.",
    "genoemd": {
     "VVV": [
      "Gubbels",
-     "Heger",
-     "Delsing"
+     "Heger"
     ]
    }
   },
@@ -52198,13 +52226,26 @@
       "uitslag",
       "verslag"
      ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1953-08-17",
+     "delpher": "MMKB15:000579090:mpeg21:a00065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000579090:mpeg21:a00065",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
    "note": "Zilveren Bal 1953 in Rotterdam: VVV verloor in de eerste ronde. Schatorjé maakte de 1-1; doelman Van Alkemade. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026).",
-   "spelers_notitie": "Geen opstelling gevonden; of Gijs Nass meespeelde is onbekend.",
-   "duur": 60
+   "spelers_notitie": "Geen opstelling gevonden; of Gijs Nass meespeelde is onbekend. Doelman Van Alkemade (Dagblad voor Noord-Limburg 17-8-1953); Delsing schoot tegen de paal (De Maasbode 17-8-1953). De aanvaller Delsing van augustus–september 1953 is J.H. Delsing (Dagblad voor Noord-Limburg 21-8-1953), niet doelman Joep Delsing of P. Delsing.",
+   "duur": 60,
+   "spelers": [
+    "Van Alkemade",
+    "J.H. Delsing"
+   ]
   },
   {
    "seizoen": "1953-1954",
@@ -52236,6 +52277,24 @@
      "velden": [
       "opstelling",
       "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1953-09-05",
+     "delpher": "ddd:010417806:mpeg21:a0137",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010417806:mpeg21:a0137",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1953-09-07",
+     "delpher": "MMRHCE02:163609058:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE02:163609058:mpeg21:a00040",
+     "velden": [
+      "verslag"
      ]
     }
    ],
@@ -52280,10 +52339,24 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé",
+    "J.H. Delsing"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Linkshalf Nass kopt een vrije trap van Klaassens in: 2-2 (85e minuut). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Linkshalf Nass kopt een vrije trap van Klaassens in: 2-2 (85e minuut). Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Linksbuiten Delsing viel geblesseerd uit en werd vervangen door 'Scheurs' (Eindhovensch Dagblad 7-9-1953); welke Schreurs dat was, is niet bekend. De aanvaller Delsing van augustus–september 1953 is J.H. Delsing (Dagblad voor Noord-Limburg 21-8-1953), niet doelman Joep Delsing of P. Delsing.",
+   "genoemd": {
+    "VVV": [
+     "W. Heger (voorhoede)",
+     "Scheurs (viel in voor Delsing)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -52314,6 +52387,15 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010417777:mpeg21:a0099",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "Gazet van Limburg",
+     "datum": "1953-09-14",
+     "delpher": "MMCC01:047999064:mpeg21:a00039",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:047999064:mpeg21:a00039",
+     "velden": [
+      "verslag"
      ]
     }
    ],
@@ -52401,9 +52483,10 @@
     "Pierre van Rhee",
     "Jeu Sijbers",
     "Jan Schatorjé",
-    "Janus van Rooij"
+    "Janus van Rooij",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass beheerst met Klaassens het middenveld; hij geeft de pass voor de 0-4. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers, Jan Schatorjé, Janus van Rooij."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass beheerst met Klaassens het middenveld; hij geeft de pass voor de 0-4. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers, Jan Schatorjé, Janus van Rooij. Doelman Tilmans volgens Gazet van Limburg 14-9-1953."
   },
   {
    "seizoen": "1953-1954",
@@ -52488,9 +52571,10 @@
    "spelers": [
     "Gijs Nass",
     "Pierre van Rhee",
-    "Jan Schatorjé"
+    "Jan Schatorjé",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass met stuwend werk. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass met stuwend werk. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé. Doelman Tilmans volgens Dagblad voor Noord-Limburg 21-9-1953."
   },
   {
    "seizoen": "1953-1954",
@@ -52574,9 +52658,10 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Pierre van Rhee"
+    "Pierre van Rhee",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De ex-binnenspeler Nass als linkshalf'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De ex-binnenspeler Nass als linkshalf'. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee. Doelman Tilmans volgens De Gooi- en Eemlander 5-10-1953."
   },
   {
    "seizoen": "1953-1954",
@@ -52608,6 +52693,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-10-10",
+     "delpher": "MMCC02:211164009:mpeg21:a00016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211164009:mpeg21:a00016",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -52628,10 +52722,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Sef Tilmans",
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Jan Klaassens",
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé",
+    "Heini Schreurs"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf met Nass; 'de intelligente 32-jarige Nass, de beste speler van het veld'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf met Nass; 'de intelligente 32-jarige Nass, de beste speler van het veld'. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Opstelling uit het verslag in De Telegraaf van 12-10-1953; de linksbuiten heet in de aankondiging (Dagblad voor Noord-Limburg 10-10-1953) H. Schreurs, de enige H. Schreurs van die jaren is Heini Schreurs.",
+   "genoemd": {
+    "VVV": [
+     "Gubbels (middenlinie)",
+     "Heger of De Meulemeester (rechtsbinnen; aangekondigd Heger, in het verslag slecht leesbaar)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -52662,6 +52769,15 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048000016:mpeg21:a00040",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-10-17",
+     "delpher": "MMCC02:211164015:mpeg21:a00030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211164015:mpeg21:a00030",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
@@ -52706,10 +52822,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Janus van Rooij",
+    "Jan Klaassens",
     "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "A. de Meulemeester",
     "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass als architecten van de aanval. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass als architecten van de aanval. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd was doelman Tilmans; het verslag (Gazet van Limburg 19-10-1953) heeft Brinkman in het doel, het verslag gaat voor. De aankondiging zegt dat back H. Teeuwen debuteerde en dat Lommen en (Herman) Teeuwen geblesseerd waren.",
+   "genoemd": {
+    "VVV": [
+     "Brinkman (doel)",
+     "H. Teeuwen (back; volgens de aankondiging een debutant, niet de vaste back Herman Teeuwen)",
+     "Gubbels (middenlinie)",
+     "Heger (voorhoede)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -52742,11 +52871,16 @@
    "spelers": [
     "Gijs Nass"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Beslissende finale Mgr. Simonsbeker (datum bij benadering); de bekers worden uitgereikt aan de aanvoerders Hermans en Nass. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Gijs Nass volgens de krant: Beslissende finale Mgr. Simonsbeker (datum bij benadering); de bekers worden uitgereikt aan de aanvoerders Hermans en Nass. Doelman Brinkman volgens de Gazet van Limburg van 26-10-1953.",
    "status": "één bron",
    "een_bron": true,
    "note": "Beslissende finale om de Mgr. Simonsbeker; Juliana won. De bekers werden uitgereikt aan de aanvoerders Hermans (Juliana) en Nass.",
-   "datum_notitie": "Datum bij benadering (verslag van maandag 26-10-1953)."
+   "datum_notitie": "Datum bij benadering (verslag van maandag 26-10-1953).",
+   "genoemd": {
+    "VVV": [
+     "Brinkman (doel)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -52774,6 +52908,24 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010844446:mpeg21:a0158",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1953-11-09",
+     "delpher": "ddd:110586673:mpeg21:a0214",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110586673:mpeg21:a0214",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1953-11-09",
+     "delpher": "ddd:010417830:mpeg21:a0082",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010417830:mpeg21:a0082",
+     "velden": [
+      "verslag"
      ]
     }
    ],
@@ -52834,12 +52986,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Jan Klaassens",
     "Gijs Nass",
-    "Jan Schatorjé",
     "Jeu Sijbers",
-    "Pierre van Rhee"
+    "Pierre van Rhee",
+    "A. de Meulemeester",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De knappe strateeg Gijs Nass'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Jeu Sijbers, Pierre van Rhee."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De knappe strateeg Gijs Nass'. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Jeu Sijbers, Pierre van Rhee. Opstelling uit het verslag in De Telegraaf van 9-11-1953. Namen die niet eenduidig aan één speler te koppelen zijn (Gubbels, Heger, Brinkman zonder voornaam), staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Brinkman (doel)",
+     "Gubbels (middenlinie)",
+     "Heger (voorhoede)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -52899,9 +53062,10 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Jeu Sijbers",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass beheersen het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass beheersen het middenveld. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Doelman Tilmans volgens Dagblad voor Noord-Limburg 23-11-1953."
   },
   {
    "seizoen": "1953-1954",
@@ -53018,9 +53182,10 @@
    "d": "1953-12-06",
    "rd": "10e speelronde",
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass op het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass op het middenveld. Doelman Tilmans volgens Dagblad voor Noord-Limburg 7-12-1953."
   },
   {
    "seizoen": "1953-1954",
@@ -53051,6 +53216,15 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000577090:mpeg21:a00050",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-12-12",
+     "delpher": "MMCC02:211164063:mpeg21:a00105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211164063:mpeg21:a00105",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
@@ -53096,10 +53270,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Sef Tilmans",
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Harrie Steegh",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
     "Gijs Nass",
     "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass dwingt een eigen doelpunt van Visser af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass dwingt een eigen doelpunt van Visser af. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman Tilmans ook volgens het verslag (De Maasbode 14-12-1953). Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954.",
+   "genoemd": {
+    "VVV": [
+     "W. Heger (voorhoede)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53157,7 +53344,7 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Tilmans; Van Rooij, Teeuwen; Nass, Gubbels, Klaassens; Schatorjé, Steeghs, Van Rhee, Heger, Sijbers. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Tilmans; Van Rooij, Teeuwen; Nass, Gubbels, Klaassens; Schatorjé, Steeghs, Van Rhee, Heger, Sijbers. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954.",
    "spelers": [
     "Sef Tilmans",
     "Janus van Rooij",
@@ -53165,7 +53352,7 @@
     "Gijs Nass",
     "Jan Klaassens",
     "Jan Schatorjé",
-    "Steeghs",
+    "Harrie Steegh",
     "Pierre van Rhee",
     "Jeu Sijbers"
    ],
@@ -53206,6 +53393,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1953-12-28",
+     "delpher": "ddd:110586713:mpeg21:a0201",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110586713:mpeg21:a0201",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -53241,9 +53437,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Sef Tilmans",
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Harrie Steegh",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass 'een van de besten van het veld'; later gaat hij naar voren. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass 'een van de besten van het veld'; later gaat hij naar voren. Opstelling uit het verslag in De Telegraaf van 28-12-1953. Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954.",
+   "genoemd": {
+    "VVV": [
+     "Gubbels (middenlinie)",
+     "Heger (voorhoede)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53295,9 +53505,10 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Jeu Sijbers",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass bereikt in een scrimmage Sijbers, die de 1-0 maakt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass bereikt in een scrimmage Sijbers, die de 1-0 maakt. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Doelman Tilmans volgens Dagblad voor Noord-Limburg 18-1-1954."
   },
   {
    "seizoen": "1953-1954",
@@ -53330,6 +53541,15 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Gazet van Limburg",
+     "datum": "1954-01-25",
+     "delpher": "MMCC01:047997020:mpeg21:a00057",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:047997020:mpeg21:a00057",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -53358,9 +53578,10 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Jan Schatorjé"
+    "Jan Schatorjé",
+    "Sef Tilmans"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass maakt in de 18e minuut met een omhaal de 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass maakt in de 18e minuut met een omhaal de 0-2. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé. Doelman Tilmans volgens Gazet van Limburg 25-1-1954."
   },
   {
    "seizoen": "1953-1954",
@@ -53392,6 +53613,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-02-27",
+     "delpher": "MMCC02:211165049:mpeg21:a00016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211165049:mpeg21:a00016",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -53419,10 +53649,19 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Janus van Rooij",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Willy Heger",
+    "Jan Schatorjé",
+    "Jacques Gubbels",
+    "Pierre van Rhee",
     "Gijs Nass",
     "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass schiet; Gijs Nass en Van Rhee missen kansen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass schiet; Gijs Nass en Van Rhee missen kansen. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). "
   },
   {
    "seizoen": "1953-1954",
@@ -53454,6 +53693,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-03-13",
+     "delpher": "MMCC02:211165061:mpeg21:a00029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211165061:mpeg21:a00029",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -53473,10 +53721,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Sef Tilmans",
+    "Harrie Steegh",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Jeu Sijbers",
     "Gijs Nass",
-    "Jeu Sijbers"
+    "Pierre van Rhee",
+    "Jacques Gubbels",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Haar intelligente rechtsbinnen Nass (opbouwer van formaat)'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Haar intelligente rechtsbinnen Nass (opbouwer van formaat)'. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers. Opstelling uit het verslag in De Telegraaf van 15-3-1954 (de aankondiging in het Dagblad voor Noord-Limburg van 13-3-1954 noemt dezelfde spelers). Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954.",
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53507,6 +53768,15 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:047997068:mpeg21:a00066",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-03-19",
+     "delpher": "MMCC02:211165066:mpeg21:a00121",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211165066:mpeg21:a00121",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
@@ -53551,11 +53821,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass",
+    "Sef Tilmans",
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Jan Schatorjé",
+    "Jacques Gubbels",
     "Pierre van Rhee",
-    "Jan Schatorjé"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een schot van Nass gaat via de rug van Brull in (niet als doelpunt van Nass geteld). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een schot van Nass gaat via de rug van Brull in (niet als doelpunt van Nass geteld). Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). ",
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53586,6 +53868,15 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000564074:mpeg21:a00037",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-03-26",
+     "delpher": "MMCC02:211165072:mpeg21:a00022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211165072:mpeg21:a00022",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
@@ -53638,11 +53929,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass",
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Janus van Rooij",
+    "Jan Klaassens",
+    "Jan Schatorjé",
+    "Jacques Gubbels",
     "Pierre van Rhee",
+    "Gijs Nass",
     "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Nass op de lat leidt tot de 2-2 van Sijbers. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Nass op de lat leidt tot de 2-2 van Sijbers. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman Tilmans ook volgens het verslag (De Maasbode 29-3-1954).",
+   "genoemd": {
+    "VVV": [
+     "Gubbels (middenlinie)",
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53751,11 +54054,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass",
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Janus van Rooij",
+    "Piet Gubbels",
+    "Jan Klaassens",
     "Jeu Sijbers",
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jacques Gubbels",
     "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De ploeg van Gijs Nass'; rechtsbinnen Nass, de motor van de voorhoede. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De ploeg van Gijs Nass'; rechtsbinnen Nass, de motor van de voorhoede. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Jan Schatorjé. Opstelling uit het verslag in De Telegraaf van 12-4-1954 (P. Gubbels en J. Gubbels).",
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53786,6 +54101,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-04-16",
+     "delpher": "MMCC02:211166014:mpeg21:a00086",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166014:mpeg21:a00086",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -53805,10 +54129,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Janus van Rooij",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Jan Schatorjé",
+    "Jacques Gubbels",
+    "Pierre van Rhee",
     "Gijs Nass",
-    "Jacques Gubbels"
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: aanvoerder Nass bereidde het doelpunt voor met een pass op Sijbers en miste daarna een kans. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jacques Gubbels."
+   "spelers_notitie": "Gijs Nass volgens de krant: aanvoerder Nass bereidde het doelpunt voor met een pass op Sijbers en miste daarna een kans. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jacques Gubbels. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman Tilmans ook volgens het verslag (De Gooi- en Eemlander 20-4-1954).",
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53912,6 +54249,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Provinciale Noord-Brabantsche Courant Het Huisgezin",
+     "datum": "1954-04-30",
+     "delpher": "MMUBTB04:210867025:mpeg21:a00026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMUBTB04:210867025:mpeg21:a00026",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -53963,9 +54309,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Sef Tilmans",
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Jeu Sijbers",
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jacques Gubbels",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'VVV was compleet met cracks als Klaassens, Sijbers, Nass, Van Rhee en Schatorjé'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'VVV was compleet met cracks als Klaassens, Sijbers, Nass, Van Rhee en Schatorjé'. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman Tilmans ook volgens het verslag (Het Huisgezin 3-5-1954).",
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -53998,6 +54358,43 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-05-08",
+     "delpher": "MMCC02:211166032:mpeg21:a00120",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166032:mpeg21:a00120",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-05-10",
+     "delpher": "MMCC02:211166033:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166033:mpeg21:a00047",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1954-05-10",
+     "delpher": "ABCDDD:010843740:mpeg21:a0143",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010843740:mpeg21:a0143",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1954-05-10",
+     "delpher": "MMKB15:000569008:mpeg21:a00063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000569008:mpeg21:a00063",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -54010,7 +54407,8 @@
       1,
       0
      ],
-     "p": "Gubbels"
+     "p": "Jacques Gubbels",
+     "notitie": "'Sjaak Gubbels', linksbuiten (De Volkskrant 10-5-1954)"
     },
     {
      "v": 1,
@@ -54059,11 +54457,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass",
+    "Joep Delsing",
+    "Harrie Steegh",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
     "Jan Schatorjé",
+    "Jacques Gubbels",
+    "Pierre van Rhee",
+    "Gijs Nass",
     "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen en aanvoerder Nass maakt de 4-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Jeu Sijbers."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen en aanvoerder Nass maakt de 4-1. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Jeu Sijbers. Opstelling uit de aankondiging (Dagblad voor Noord-Limburg 8-5-1954), met één wijziging volgens de verslagen: in het doel stond niet de aangekondigde Pijnenburg maar de debuterende Delsing (De Maasbode, De Volkskrant en Dagblad voor Noord-Limburg van 10-5-1954; Delsing en Steegh in plaats van Tilmans en Van Rooij). Doelman Delsing is Joep Delsing (Dagblad voor Noord-Limburg 22-5-1954). Pijnenburg speelde dus niet. De 1-0 maakte 'Sjaak Gubbels' als linksbuiten (De Volkskrant 10-5-1954): Jacques Gubbels. Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954.",
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -54095,6 +54505,24 @@
      "velden": [
       "opstelling",
       "doelpunten"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-05-15",
+     "delpher": "MMCC02:211166038:mpeg21:a00059",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166038:mpeg21:a00059",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-05-17",
+     "delpher": "MMCC02:211166039:mpeg21:a00053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166039:mpeg21:a00053",
+     "velden": [
+      "verslag"
      ]
     }
    ],
@@ -54171,11 +54599,23 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass",
+    "Joep Delsing",
+    "Harrie Steegh",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
     "Jan Schatorjé",
-    "Pierre van Rhee"
+    "Jacques Gubbels",
+    "Pierre van Rhee",
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt vlak voor tijd de 2-6. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Pierre van Rhee."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt vlak voor tijd de 2-6. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Pierre van Rhee. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman J. Delsing ook volgens de verslagen (Het Binnenhof en Dagblad voor Noord-Limburg 17-5-1954): Joep Delsing. Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954.",
+   "genoemd": {
+    "VVV": [
+     "W. Heger (middenlinie)"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -54206,6 +54646,15 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166045:mpeg21:a00060",
      "velden": [
       "opstelling"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-05-22",
+     "delpher": "MMCC02:211166044:mpeg21:a00143",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166044:mpeg21:a00143",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
@@ -54243,11 +54692,19 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass",
+    "Joep Delsing",
+    "Harrie Steegh",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Willy Heger",
+    "Jan Schatorjé",
+    "Jacques Gubbels",
     "Pierre van Rhee",
-    "Jan Schatorjé"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kan het doel niet vinden uit een afgemeten voorzet. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass kan het doel niet vinden uit een afgemeten voorzet. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé. Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). De aankondiging noemt de doelman voluit 'Joep Delsing'; ook in het verslag (Dagblad voor Noord-Limburg 24-5-1954) doelman Delsing. Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954."
   },
   {
    "seizoen": "1916-1917",
@@ -57339,11 +57796,47 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-08-01",
+     "delpher": "MMCC02:211163028:mpeg21:a00112",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211163028:mpeg21:a00112",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-08-03",
+     "delpher": "MMCC02:211163029:mpeg21:a00071",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211163029:mpeg21:a00071",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina).",
+   "spelers": [
+    "Van Alkemade",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Gijs Nass",
+    "A. de Meulemeester",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé",
+    "J.H. Delsing"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gubbels (middenlinie)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Het verslag (Dagblad voor Noord-Limburg 3-8-1953) noemt onder meer Delsing als doelpuntenmaker. De aanvaller Delsing van augustus–september 1953 is J.H. Delsing (Dagblad voor Noord-Limburg 21-8-1953), niet doelman Joep Delsing of P. Delsing. Namen die niet eenduidig aan één speler te koppelen zijn (Gubbels, Heger, Brinkman zonder voornaam), staan in genoemd."
   },
   {
    "seizoen": "1953-1954",
@@ -57383,11 +57876,48 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-08-21",
+     "delpher": "MMCC02:211163044:mpeg21:a00098",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211163044:mpeg21:a00098",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-08-24",
+     "delpher": "MMCC02:211163046:mpeg21:a00060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211163046:mpeg21:a00060",
+     "velden": [
+      "verslag",
+      "uitslag"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina).",
+   "spelers": [
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé",
+    "J.H. Delsing"
+   ],
+   "genoemd": {
+    "VVV": [
+     "C. Faessen (achter)",
+     "W. Heger (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Volgens het verslag (Dagblad voor Noord-Limburg 24-8-1953) keepte Tilmans en maakte linksbuiten Delsing de 0-3; de kop van dat verslag meldt 2-2, de tekst 1-3. C. Faessen is niet te koppelen (Pierre Faessen heeft voorletter P.); W. Heger: Willy of Wiel niet te onderscheiden. De aanvaller Delsing van augustus–september 1953 is J.H. Delsing (Dagblad voor Noord-Limburg 21-8-1953), niet doelman Joep Delsing of P. Delsing."
   },
   {
    "seizoen": "1953-1954",
@@ -57405,11 +57935,24 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-08-31",
+     "delpher": "MMCC02:211163052:mpeg21:a00064",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211163052:mpeg21:a00064",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina).",
+   "spelers": [
+    "Sef Tilmans"
+   ],
+   "spelers_notitie": "Alleen doelman Tilmans bekend (Dagblad voor Noord-Limburg 31-8-1953)."
   },
   {
    "seizoen": "1953-1954",
@@ -57496,11 +58039,88 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-06-19",
+     "delpher": "MMCC02:211166066:mpeg21:a00152",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211166066:mpeg21:a00152",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina)."
+   "note": "Oefenwedstrijd; alleen datum, tegenstander en uitslag uit Wikipedia (seizoenspagina).",
+   "spelers": [
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Harrie Steegh",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Jacques Gubbels",
+    "Jan Schatorjé",
+    "Pierre van Rhee",
+    "Gijs Nass",
+    "Jeu Sijbers"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Heger (middenlinie)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Steegh/Steeghs is Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954."
+  },
+  {
+   "seizoen": "1954-1955",
+   "d": "1954-08-08",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Borussia Mönchengladbach",
+   "gf": 1,
+   "ga": 6,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-08-07",
+     "delpher": "MMCC02:211167033:mpeg21:a00112",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211167033:mpeg21:a00112",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1954-08-09",
+     "rubriek": "VVV niet opgewassen tegen Borussia (1-6)",
+     "delpher": "MMCC02:211167034:mpeg21:a00035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211167034:mpeg21:a00035",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel aan De Kraal tegen de Oberliga-club Borussia, om de West-Duitse Zilveren bokaal (Dagblad voor Noord-Limburg 7-8-1954); geen toernooi.",
+   "spelers": [
+    "Joep Delsing",
+    "Janus van Rooij",
+    "Jeu Lommen",
+    "Willy Heger",
+    "Harrie Steegh",
+    "Gijs Nass",
+    "A. de Meulemeester",
+    "Jacques Gubbels",
+    "Boy Nijholt",
+    "Wiel Heger",
+    "Jan Schatorjé"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman Delsing ook volgens het verslag (Dagblad voor Noord-Limburg 9-8-1954). W. Heger I is Willy Heger, W. Heger II Wiel Heger, A. Nijholt Boy Nijholt en Steeghs Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954. Het VVV-doelpunt (1-0, na tien minuten, uit een pass van Schatorjé) is in de scan niet aan een speler toe te wijzen."
   }
  ],
  "trainers": {
@@ -57513,7 +58133,9 @@
   "1952-1953": "Toon van Beek",
   "1953-1954": "Toon van Beek",
   "_notitie_1947-1948": "Tom Davis vanaf juli 1947, ongeveer een half jaar (geen vestigingsvergunning van de gemeente Venlo). Daarna vermoedelijk Toon van Beek (verwachting redactie, nog niet bevestigd). Per duel geldt: vóór 1948 Davis, vanaf 1948 vermoedelijk Van Beek.",
-  "_uitleg": "Trainer per seizoen in de amateurtijd (opgave redactie; levensdata via nl.wikipedia)."
+  "_uitleg": "Trainer per seizoen in de amateurtijd (opgave redactie; levensdata via nl.wikipedia).",
+  "1954-1955": "Arend Koolen",
+  "_notitie_1954-1955": "Alleen voor de amateurduels van VVV vóór de fusie (augustus–november 1954), zoals in pipeline/knvb_najaar1954.json: trainer van VVV (amateurs) in 1954 tot november (opgave redactie)."
  },
  "standen": {
   "1911-1912": {

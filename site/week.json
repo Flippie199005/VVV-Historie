@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-29",
- "gebouwd_met": "2026-12-29",
+ "peildatum": "2026-12-30",
+ "gebouwd_met": "2026-12-30",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -111,39 +111,30 @@
  ],
  "jarigen_nu": [
   {
-   "id": "roger-polman",
-   "naam": "Roger Polman",
-   "d": "2026-12-28",
-   "jaren": 59,
-   "rol": "speler",
-   "wedstrijden": 241,
-   "dag": "gisteren"
-  },
-  {
-   "id": "martijn-van-galen",
-   "naam": "Martijn van Galen",
-   "d": "2026-12-28",
-   "jaren": 56,
-   "rol": "speler",
-   "wedstrijden": 46,
-   "dag": "gisteren"
-  },
-  {
-   "id": "magnus-kaastrup",
-   "naam": "Magnus Kaastrup",
-   "d": "2026-12-28",
-   "jaren": 26,
-   "rol": "speler",
-   "wedstrijden": 33,
-   "dag": "gisteren"
-  },
-  {
    "id": "jan-versleijen",
    "naam": "Jan Versleijen",
    "d": "2026-12-29",
    "jaren": 71,
    "rol": "trainer",
-   "dag": "vandaag"
+   "dag": "gisteren"
+  },
+  {
+   "id": "harrie-schreurs",
+   "naam": "Harrie Schreurs",
+   "d": "2026-12-31",
+   "jaren": 72,
+   "rol": "speler",
+   "wedstrijden": 94,
+   "dag": "morgen"
+  },
+  {
+   "id": "danny-holla",
+   "naam": "Danny Holla",
+   "d": "2026-12-31",
+   "jaren": 39,
+   "rol": "speler",
+   "wedstrijden": 20,
+   "dag": "morgen"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
@@ -176,7 +167,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 10,
+  "dagen": 9,
   "feiten": [
    {
     "kop": "Stand",
@@ -586,7 +577,7 @@
   },
   {
    "kop": "21-0",
-   "tekst": "De grootste zege in een oefenduel: EVV - FC VVV 0-21 (1984). In totaal staan er 1.304 oefenwedstrijden in de database.",
+   "tekst": "De grootste zege in een oefenduel: EVV - FC VVV 0-21 (1984). In totaal staan er 1.305 oefenwedstrijden in de database.",
    "w": "1984-07-18"
   },
   {

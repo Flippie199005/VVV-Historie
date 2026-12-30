@@ -745,7 +745,7 @@
     }
    ],
    "een_bron": true,
-   "notitie": "Geboortedatum uit de selectie op Wikipedia (VVV-Venlo in het seizoen 1954/55: aangetrokken uit de VVV-jeugd, zomer 1954; 0 duels, ook na de fusie). Geen geboorteplaats bekend. Leefde volgens Dave in 2024 nog (geen sterfdatum). In september 2023 met Wiel Heger in De Koel geëerd als lid van het Zilveren Bal-team van 1954 (L1 Nieuws)."
+   "notitie": "Geboortedatum uit de selectie op Wikipedia (VVV-Venlo in het seizoen 1954/55: aangetrokken uit de VVV-jeugd, zomer 1954; 0 duels, ook na de fusie). Geen geboorteplaats bekend. Leefde volgens Dave in 2024 nog (geen sterfdatum). In september 2023 met Wiel Heger in De Koel geëerd als lid van het Zilveren Bal-team van 1954 (L1 Nieuws). Het Dagblad voor Noord-Limburg van 8-5-1954 kondigde een doelman Pijnenburg (zonder voorletter) aan voor VVV–Xerxes van 9-5-1954; hij speelde niet, volgens de verslagen keepte Delsing (aangekondigd, speelde niet). Of dat René Pijnenburg was, staat niet in de krant. In Delpher (Dagblad voor Noord-Limburg, januari–augustus 1954) is hij verder niet in het doel van VVV genoemd."
   },
   "willy-carlier": {
    "naam": "Willy Carlier",
@@ -3166,6 +3166,32 @@
    ],
    "een_bron": true,
    "notitie": "In Venlo zijn drie J. Drosts van passende leeftijd geboren; twee stierven als kind. Over blijft Jacob Simon Maria, in een krantenbericht van 1935 \"Jac.\" en \"Jacques\" genoemd; dat bericht noemt VVV niet. Speler en 2e penningmeester van 1914 zijn waarschijnlijk dezelfde man (besluit Dave 29-12-2026): naam en periode passen, maar geen bron noemt speler en penningmeester samen. Weergavenaam Jac. uit het bestuursbericht van VVV (Limburger Koerier 13-6-1914). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
+  },
+  "j-h-delsing": {
+   "een_bron": true,
+   "notitie": "Aanvaller (linksbuiten) van VVV in augustus en september 1953. Voorletters J.H. uit de aangekondigde opstelling voor FC Wageningen–VVV (Dagblad voor Noord-Limburg 21-8-1953); in het Limburgsch Dagblad van 5-9-1953 J. Delsing. Niet doelman Joep Delsing (mei 1954) en niet P. Delsing. Een Delsing staat al in de voorhoede op 25-5 en 7-6-1953; welke Delsing dat was, is niet bekend (die duels staan bij genoemd).",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg 21-8-1953",
+     "datum": "1953-08-21",
+     "delpher": "MMCC02:211163044:mpeg21:a00098",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211163044:mpeg21:a00098",
+     "notitie": "gescande tekst (OCR) gelezen; aangekondigde opstelling: 'J. H. Delsing'"
+    }
+   ]
+  },
+  "p-delsing": {
+   "een_bron": true,
+   "notitie": "P. Delsing stond in april 1952 in de middenlinie van een VVV-elftal met jonge spelers (Dagblad voor Noord-Limburg 3-4-1952). Wikipedia (VVV in het seizoen 1953/54) geeft hem één duel; de aanvaller Delsing van 1953-54 heet in de kranten J.H. Delsing (21-8-1953), dus dat duel is waarschijnlijk van J.H. Delsing.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg 3-4-1952",
+     "datum": "1952-04-03",
+     "delpher": "MMCC02:211158003:mpeg21:a00130",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211158003:mpeg21:a00130",
+     "notitie": "gescande tekst (OCR) gelezen; opstelling: 'P. Delsing' in de middenlinie"
+    }
+   ]
   }
  }
 }
