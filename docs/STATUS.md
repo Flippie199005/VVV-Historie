@@ -3453,10 +3453,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – type `R` (30-12-2026):** `R` ("Regionale beker", nu alleen MSV – VVV 7-0, 3-9-1916) bij `OFF` in `logic.js` (officieel), in de
-  filters/legenda als eigen soort; tonen met de naam uit `competitie`: nl "Limburgse beker (LVB)", de "Limburgischer Pokal (LVB)", en
-  "Limburg Cup (LVB)"; label van `types.R` "Regionale beker" / "Regionalpokal" / "Regional cup". Niet in de KNVB-bekerkaart of het
-  bekerfilter. Nacompetitie 1916-1917 heeft `stand.notitie` (eindstand uit de krant, uitslagen onvolledig): tonen bij de stand.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
@@ -3545,6 +3541,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Type `R` regionale beker en stand uit de krant (30-12-2026, punt van C): `R` hoort bij `OFF` (officieel), heeft een eigen soort in het
+  soortfilter ("Amateurtijd – Regionale beker"; DE Regionalpokal, EN Regional cup) en staat in `TSOORT` (per-typeregels). Het hoort niet bij de
+  KNVB-bekerkaart en niet in het filter KNVB-beker (`c==='B'`). Het duel toont de naam uit `competitie` via `$tv`: Limburgse beker (LVB) /
+  Limburgischer Pokal (LVB) / Limburg Cup (LVB). De nacompetitie 1916-1917 toont de eindstand met `stand.notitie`; de notitie gaat nu door `$tv`
+  (DE/EN voor deze ene tekst; een andere notitie blijft Nederlands tot er een vertaling is). Getest: amateur officieel op de site = `stats.json`
+  → `totalen.amateur.wedstrijden`. BUILD 2026-12-30-2.
 - Toelichting en koppeling waarschijnlijk (30-12-2026, besluit Dave, punten van C en B): de persoonspagina toont onder de levensdata, in een
   rustige kleine regel (`p.toel`), één keer per persoon (ook als speler én clubmens): bij `kop` "Levensdata waarschijnlijk: naam en leeftijd
   passen, maar geen bron noemt de speler en deze gegevens samen." ("de persoon" zonder spelersrecord; DE "Lebensdaten wahrscheinlich: …", EN

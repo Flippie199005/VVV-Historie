@@ -37,7 +37,7 @@ const BRUG_SEIZOENEN=new Set([1944]);
 const sluitAan=(tot,y)=>y===tot||(y===tot+1&&BRUG_SEIZOENEN.has(tot));
 function rng(ss){const ys=[...new Set((ss||[]).map(s=>+String(s).slice(0,4)))].sort((a,b)=>a-b);const out=[];for(const y of ys){const l=out[out.length-1];if(l&&sluitAan(l[1],y))l[1]=y+1;else out.push([y,y+1])}return out.map(([a,b])=>a+'–'+b).join(', ')}
 /* officiële wedstrijdtypes (telregels: C, B, P; de Intertoto 1961/1978 is een zomertoernooi, c V, besluit Dave 28-12-2026); amateurduels (tp A) tellen apart */
-const OFF=new Set(['C','B','P']);
+const OFF=new Set(['C','B','P','R']); /* R = regionale beker (bijv. Limburgse beker 1916): officieel, geen KNVB-beker */
 let D,M,P,ST=[],SP={},STATS=null,WEEK=null;
 /* formaatversies van data.json die deze frontend kent (3 = 2 zonder matches[].raw, 24-12-2026; 4 = zonder type E, Intertoto als oefenduel, 28-12-2026); een onbekende versie is nieuwer dan
    deze frontend: dan geen half werkende pagina maar een melding (app.js, laden) */

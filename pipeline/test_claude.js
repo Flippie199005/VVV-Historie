@@ -121,6 +121,18 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // type R (regionale beker): officieel, eigen soort, nooit KNVB-beker; sitetotaal amateur officieel = stats.json; stand.notitie bij een nacompetitie
+  {const RM=DD.matches.filter(m=>m.c==='R');ok(RM.length>0,'data heeft een regionale beker (R)');const hr=m=>'#/wedstrijd/'+(m.wid||m.d);
+   const kies=async v=>{const e=nw.document.querySelector('#mf-c');e.value=v;e.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15)};
+   const links=()=>[...nw.document.querySelectorAll('#mf-res tbody tr')].map(t=>t.getAttribute('data-href'));
+   await go(nw,'#/wedstrijden');const opts=[...nw.document.querySelectorAll('#mf-c option')];ok(opts.some(o=>o.value==='a:R'&&/Regionale beker/.test(o.textContent)),'soortfilter: Amateurtijd – Regionale beker');
+   await kies('a:R');ok(RM.every(m=>links().includes(hr(m)))&&links().length===RM.filter(m=>!m.gestaakt&&!m.geschrapt&&!m.toernooi).length,'filter a:R toont precies de R-duels');
+   for(const v of ['B','a:B'])if(opts.some(o=>o.value===v)){await kies(v);ok(!RM.some(m=>links().includes(hr(m))),'filter '+v+' (KNVB-beker) zonder R')}
+   await kies('AO');const nAO=+((nw.document.querySelector('#mf-res .summary b')||{}).textContent||'').replace(/\D/g,'');ok(nAO===ST.totalen.amateur.wedstrijden,'amateur officieel op de site ('+nAO+') = stats.json ('+ST.totalen.amateur.wedstrijden+'), met R');
+   await go(nw,'#/palmares');ok(!RM.some(m=>nw.document.querySelector('#main a[href="'+hr(m)+'"]')),'KNVB-bekerkaart zonder R');
+   for(const [l,w] of [['nl','Limburgse beker (LVB)'],['de','Limburgischer Pokal (LVB)'],['en','Limburg Cup (LVB)']]){const m=RM.find(x=>x.competitie==='Limburgse beker (LVB)');if(!m)continue;
+     const W=l==='nl'?nw:loadNew(hr(m),l).w;if(l==='nl')await go(nw,hr(m));else await sleep(1500);ok(txt(W,'#main dl.info').includes(w)&&!/telt niet/.test(txt(W,'#main dl.info')),l+': R-duel heet "'+w+'" en telt mee')}
+   for(const [sn,NC] of Object.entries(DD.nacompetitie||{}))for(const g of NC.groepen||[])if(g.stand&&g.stand.notitie){await go(nw,'#/seizoen/'+sn+'/nacompetitie');const t=txt(nw,'#main');ok(t.includes(g.stand.notitie.replace(/\s+/g,' '))&&g.stand.rows.every(r=>t.includes(r[1])),'nacompetitie '+sn+': stand met notitie')}}
   // toelichting (toel) en de vaste regel bij kop (besluit Dave 30-12-2026): zichtbaar, precies één keer, in elke taal; anderen krijgen niets
   {const alle=[...DD.players,...(DD.staff||[])].filter(x=>x.id);const per={};for(const x of alle){const o=per[x.id]=per[x.id]||{id:x.id,speler:false};if(DD.players.includes(x))o.speler=true;if(x.toel)o.toel=x.toel;if(x.kop)o.kop=x.kop}
    const M=Object.values(per).filter(o=>o.toel||o.kop);ok(M.some(o=>o.toel)&&M.some(o=>o.kop),'data heeft toel en kop');
