@@ -106,6 +106,9 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - Staat een speler alleen in de aangekondigde opstelling (voorbeschouwing) en noemt het verslag hem
   niet, dan geldt hij voorlopig als speler van die wedstrijd, tot een bron iets anders zegt. Dat staat
   dan in `spelers_notitie` (besluit Dave 16-12-2026, bij het onderzoek naar Gijs Nass).
+- Noemt een verslag een doelman, dan stond die in het doel, ook als een ander toen de vaste keeper was. Alleen een
+  verslag van hetzelfde duel dat uitdrukkelijk een andere doelman noemt, geeft twijfel (besluit Dave 30-12-2026, bij
+  VVV – Helmond 20-1-1924).
 
 ### Selecties en jubilea
 - Iedereen die in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen, ook als

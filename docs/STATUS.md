@@ -1370,6 +1370,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **VVV – Helmond 0-2 (20-1-1924) en doelmannen uit verslagen (30-12-2026, besluit Dave):**
+  - Competitieduel (2e klasse B) ingevoerd: thuis verloren, rust 0-1, scheidsrechter Van Eggelen; bronnen Limburger Koerier en
+    Nieuwe Venlosche Courant 21-1-1924, Eindhovensch Dagblad 22-1-1924. Geen opstelling gevonden (ook niet in NVC/LK). Doelman Delsing →
+    Joep Delsing Sr. De rechtsback heet Tieleman (ED) of Tilmans (LK): in genoemd. 0-2 C. Zeeuwen (89'). De 0-1 zonder maker en minuut:
+    ED zegt C. Zeeuwen tien minuten voor rust, LK de rechtshalf twee minuten voor rust (voorgelegd aan Dave). Helmond-speler v.d. Reek
+    zestien minuten voor tijd van het veld gestuurd (in de notitie). Eindstand 1923-24 (18 6 7 5, 23-20, 19 pt) is niet in strijd met
+    de 7 bekende duels (2-1-4, 6-12), maar door 11 ontbrekende duels niet volledig te controleren.
+  - Nieuwe regel in AFSPRAKEN (doelman uit een verslag geldt). Nagelopen en alsnog gekoppeld: Gudok – VVV 0-0 (9-5-1926, "Delsing in
+    't V.V.V.-doel") → Joep Delsing Sr.; VVV – Patronaat 1-2 (8-1-1911, debuut nieuwe doelman Leenen) → Leenen.
 - **Joep Delsing Sr. en Jr., doelmannen 1914-1923 en 1953-54 (30-12-2026, opdracht en besluiten Dave):**
   - Drie commits: 0c2bc18 (1953-54), cf8f981 (1914-1923), en deze (persoon en clubfuncties).
   - 1953-54: opstellingen en doelmannen van 25-5-1953 tot 19-6-1954, Joep Delsing in de duels van 9, 16 en 23 mei 1954, J.H. Delsing
@@ -2842,7 +2851,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Promotie-/degradatiecompetitie 1917: VVV speelde volgens de kranten zes duels (eindstand 6 3 2 1, 8 pt, 11-6, Zuid-Willemsvaart
     22-5-1917). Bekend: 8-4 MSV 3-1, 22-4 Helmond 3-2 (staat als `V`), 29-4 Vlissingen 0-4, 20-5 Helmond 1-1; twee duels onbekend.
     Niet als `P` ingevoerd; graag besluit.
-  - Helmond – VVV 0-2 (20-1-1924): competitieduel dat ontbreekt; doelman twijfelachtig. Niet ingevoerd.
   - Duels zonder uitslag (niet ingevoerd): 17-6-1917, 30-3-1919, 15-6-1919, 28-3-1920, 21-8-1920; twijfel: 14-4-1918 RVV,
     22-8-1920 MVV en Go Ahead; 2-5-1920 niet gespeeld.
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.

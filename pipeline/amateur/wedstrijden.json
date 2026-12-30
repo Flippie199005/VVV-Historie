@@ -2667,7 +2667,6 @@
    ],
    "genoemd": {
     "VVV": [
-     "Leenen (nieuwe keeper, eerste duel)",
      "'de heer T.' (moest geblesseerd het veld verlaten; VVV speelde verder met tien man)",
      "centre-half (maker van de 1-1)"
     ]
@@ -2699,7 +2698,11 @@
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Leenen"
+   ],
+   "spelers_notitie": "Volgens het verslag (Nieuwe Venlosche Courant 12-1-1911) debuteerde nieuwe doelman Leenen; verdere opstelling onbekend (regel Dave 30-12-2026: noemt een verslag een doelman, dan geldt die)."
   },
   {
    "seizoen": "1910-1911",
@@ -57296,6 +57299,84 @@
    "tp": "A",
    "competitie": "2e Klasse B Zuid",
    "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1924-01-20",
+   "gf": 0,
+   "ga": 2,
+   "plaats": "Venlo",
+   "ht": "0-1",
+   "rf": "Van Eggelen",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "genoemd": {
+    "VVV": [
+     "rechtsback Tieleman (Eindhovensch Dagblad) of Tilmans (Limburger Koerier)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "voor rust. Eindhovensch Dagblad: C. Zeeuwen, tien minuten voor rust; Limburger Koerier: de rechtshalf van Helmond, twee minuten voor rust; Nieuwe Venlosche Courant: een paar minuten voor rust. Maker en minuut daarom niet ingevuld."
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "m": "89",
+     "p": "C. Zeeuwen",
+     "notitie": "één minuut voor het einde (Eindhovensch Dagblad); de midvoor van Helmond, waarna de scheidsrechter direct affloot (Limburger Koerier)"
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1924-01-21",
+     "delpher": "KBDDD02:000197231:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197231:mpeg21:a0018",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1924-01-21",
+     "delpher": "MMGAVL01:000010665:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000010665:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1924-01-22",
+     "delpher": "MMRHCE01:000051370:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000051370:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "scheidsrechter"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers_notitie": "Geen opstelling gevonden. Doelman Delsing volgens het Eindhovensch Dagblad van 22-1-1924 ('Hertzberger en Delsing zijn op hun post'; het eerste doelpunt 'voor Delsing onhoudbaar'): J. Delsing. VVV had volgens de Limburger Koerier een invaller. De rechtsback heet in het Eindhovensch Dagblad Tieleman, in de Limburger Koerier Tilmans; daarom in genoemd.",
+   "note": "Aan De Kraal, competitieduel. Het spel was ruw. Na een botsing met de VVV-rechtsback werd Helmond-speler v.d. Reek in de tweede helft, zestien minuten voor tijd, door scheidsrechter Van Eggelen van het veld gestuurd (Eindhovensch Dagblad; ook Limburger Koerier en Nieuwe Venlosche Courant). Helmond speelde daarna met tien man."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
    "h": 0,
    "o": "Longa",
    "d": "1924-03-16",
@@ -58874,12 +58955,11 @@
     }
    ],
    "status": "bevestigd",
-   "genoemd": {
-    "VVV": [
-     "Delsing (doelman)"
-    ]
-   },
-   "note": "Uitgesteld duel (eerder gepland in maart 1926). VVV speelde met enkele invallers; een doelpunt uit een hoekschop werd wegens hands afgekeurd."
+   "note": "Uitgesteld duel (eerder gepland in maart 1926). VVV speelde met enkele invallers; een doelpunt uit een hoekschop werd wegens hands afgekeurd.",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens de Tilburgsche Courant van 10-5-1926 ('Delsing in 't V.V.V.-doel'): J. Delsing (regel Dave 30-12-2026: noemt een verslag een doelman, dan geldt die). VVV speelde met enkele invallers; verdere opstelling onbekend."
   },
   {
    "seizoen": "1925-1926",

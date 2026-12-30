@@ -502,7 +502,7 @@
    "ds": "Bidprentje"
   },
   "idink": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "naam": "Jan Idink",
    "bronnen": [
     {
@@ -560,7 +560,7 @@
    "notitie": "Naam zoals op de kampioensplaat 1922-23 (gedrukt 'P. Ramakers'); de NVC schrijft Ramaekers (5-11-1922) en Ramakers (7-5-1923). Roepnaam Piet uit het verslag van het VVV-jubileum (NVC 13-2-1928)."
   },
   "klarenbeek": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "W. Klarenbeek"
    ],
@@ -618,7 +618,7 @@
    "notitie": "Naam zoals op de kampioensplaat 1922-23: gedrukt 'J. Mansvelder' en zo door hemzelf gesigneerd; de kranten schrijven meestal Mansvelders."
   },
   "spreeuwenberg": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "Ben Spreeuwenberg"
    ],
@@ -660,7 +660,7 @@
    "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "delsing": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "M. Delsing"
    ],
@@ -681,7 +681,11 @@
    "gp": "Venlo"
   },
   "j-delsing": {
-    "toelichting": {"nl": "Waarschijnlijk de vader van Joep Delsing Jr.; geen bron zegt het letterlijk.", "de": "Wahrscheinlich der Vater von Joep Delsing Jr.; keine Quelle sagt es ausdrücklich.", "en": "Probably the father of Joep Delsing Jr.; no source says so explicitly."},
+   "toelichting": {
+    "nl": "Waarschijnlijk de vader van Joep Delsing Jr.; geen bron zegt het letterlijk.",
+    "de": "Wahrscheinlich der Vater von Joep Delsing Jr.; keine Quelle sagt es ausdrücklich.",
+    "en": "Probably the father of Joep Delsing Jr.; no source says so explicitly."
+   },
    "fn": "Joseph Peter Antoon Delsing",
    "b": "1896-06-13",
    "gp": "Venlo",
@@ -740,7 +744,7 @@
      "notitie": "gescande tekst (OCR) gelezen; 'J. P. A. Delsing (V. V. V.), voorzitter' (LVB)"
     }
    ],
-   "notitie": "Doelman van VVV: eerste duel in het eerste elftal 12-4-1914, vaste keeper van september 1915 tot en met 1920-21 en van januari 1922 tot en met 3-6-1923; doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Daarna secretaris (genoemd in 1923 en 1927), voorzitter van januari 1929 tot december 1936 en erelid. Dat doelman, secretaris en voorzitter dezelfde man zijn, staat in de krant: in 1943 had Jos. Delsing VVV 'vele jaren als keeper en later als voorzitter' gediend (Nieuwe Venlosche Courant 4-2-1943), en het Limburgsch Dagblad van 30-10-1959 meldt het overlijden te Venlo, op 63-jarige leeftijd, van de oud-doelverdediger en oud-voorzitter van VVV en de LVB; dat past op de overlijdensakte en het bidprentje van Joseph Peter Antoon Delsing. In de kranten J. Delsing, Joep Delsing en Jos. Delsing, in 1931 J. P. A. Delsing. Broer van de veldspeler Mathieu Delsing (Nieuwe Venlosche Courant 9-11-1920). Ook bestuurder van de Limburgsche Voetbalbond: vanaf 1920 bestuurslid namens VVV, vanaf oktober 1936 voorzitter. Waarschijnlijk de vader van Joep Delsing Jr.; geen bron zegt het letterlijk. Weergavenaam Joep Delsing Sr. (besluit Dave 30-12-2026).",
+   "notitie": "Doelman van VVV: eerste duel in het eerste elftal 12-4-1914, vaste keeper van september 1915 tot en met 1920-21 en van januari 1922 tot en met 3-6-1923, daarna nog in het doel op 20-1-1924 (VVV – Helmond) en 9-5-1926 (Gudok – VVV); doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Daarna secretaris (genoemd in 1923 en 1927), voorzitter van januari 1929 tot december 1936 en erelid. Dat doelman, secretaris en voorzitter dezelfde man zijn, staat in de krant: in 1943 had Jos. Delsing VVV 'vele jaren als keeper en later als voorzitter' gediend (Nieuwe Venlosche Courant 4-2-1943), en het Limburgsch Dagblad van 30-10-1959 meldt het overlijden te Venlo, op 63-jarige leeftijd, van de oud-doelverdediger en oud-voorzitter van VVV en de LVB; dat past op de overlijdensakte en het bidprentje van Joseph Peter Antoon Delsing. In de kranten J. Delsing, Joep Delsing en Jos. Delsing, in 1931 J. P. A. Delsing. Broer van de veldspeler Mathieu Delsing (Nieuwe Venlosche Courant 9-11-1920). Ook bestuurder van de Limburgsche Voetbalbond: vanaf 1920 bestuurslid namens VVV, vanaf oktober 1936 voorzitter. Waarschijnlijk de vader van Joep Delsing Jr.; geen bron zegt het letterlijk. Weergavenaam Joep Delsing Sr. (besluit Dave 30-12-2026).",
    "naam": "Joep Delsing Sr.",
    "schrijfwijzen": [
     "J. Delsing",
@@ -968,7 +972,7 @@
    "notitie": "Doelman. Schrijfwijzen in de kranten: \"Lamberichts\" in het verslag van VVV–Helmondia (Nieuwe Venlosche Courant 25-1-1943) en \"J. Lamberights\" in de aankondiging van VVV–Weert (Nieuwe Venlosche Courant 13-3-1943). We nemen aan dat het dezelfde man is. Weergavenaam J. Lamberichts, de gangbare Limburgse spelling. In beide opstellingen staat hij als eerste genoemd, dus als doelman."
   },
   "holthuysen": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "naam": "Thei Holthuysen",
    "fn": "Theodorus Hubertus Holthuijsen",
    "b": "1911-12-12",
@@ -1057,7 +1061,7 @@
    "ds": "Het Parool 20-5-1976"
   },
   "s-heger": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "fn": "Jan Simon Heger",
    "b": "1903-04-26",
    "gp": "Venlo",
@@ -1139,7 +1143,7 @@
    ]
   },
   "jan-heger": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "fn": "Johannes Bernardus Hubertus Heger",
    "b": "1909-10-05",
    "gp": "Venlo",
@@ -1174,7 +1178,7 @@
    "notitie": "Broer van Simon Heger (bijnaam Mondje) volgens het verslag De Valk–VVV van 20-1-1935. Het bidprentje staat op naam 'Jan Heger' met dezelfde geboortedatum als de akte; de index van het prentje vermeldt geslacht 'vrouw', dat is een fout. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen."
   },
   "sef-heger": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "fn": "Joseph Hubertus Heger",
    "b": "1919-10-18",
    "gp": "Venlo",
@@ -1531,7 +1535,7 @@
    "notitie": "In de opstellingen van 1942 'W. Tusveld' (ook NVC 4-4-1942 en 5-9-1942); de NVC van 25-10-1940 schrijft één keer 'H. Tusveld'. Voornaam nog onbekend."
   },
   "kueter": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "S. Kueter"
    ],
@@ -1640,7 +1644,7 @@
    "notitie": "In Delpher-verslagen 1948-1951 meestal 'Leon Deckers' (o.a. Dagblad voor Noord-Limburg 2-11-1948, 3-4-1950, 15-6-1950, 4-9-1950, 9-9-1950, 14-9-1950 en 8-12-1951); 'Leen Deckers' één keer (aankondiging 4-9-1948). Doopnaam onbekend."
   },
   "a-heger": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "naam": "Andreas Heger",
    "fn": "Andreas Lambertus Heger",
    "b": "1902-01-14",
@@ -1761,7 +1765,7 @@
    "notitie": "Wikipedia noemt hem Karel Backus, geboren 31-3-1924, in de selecties van 1949/50 en 1950/51. De VVV-opstellingen van 1942-1953 schrijven steeds 'K. Backus' (ook NVC 13-11-1942, Dagblad voor Noord-Limburg 1949-1953). Geboortedatum één bron. Sjeng Backus (1916) voetbalde volgens zijn bidprentje ook bij VVV, maar komt in de opstellingen van deze duels niet voor."
   },
   "rouleaux": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "C. Rouleaux"
    ],
@@ -1811,7 +1815,7 @@
    "ds": "Gemeentearchief Venlo, bidprentje"
   },
   "alberts": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "H. Alberts"
    ],
@@ -2282,7 +2286,7 @@
    "notitie": "Geboortedatum 25-4-2007 volgens Wikipedia – VVV-Venlo in het seizoen 2024/25, voetbal.com (besluit Dave 29-12-2026). Wikipedia zelf nagelezen; de andere bronnen door ons niet zelf gelezen (sites hier niet bereikbaar)."
   },
   "jo-van-elswijck": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "fn": "Joseph Francis Hubert van Elswijck",
    "b": "1908-12-25",
    "gp": "Venlo",
@@ -2303,7 +2307,7 @@
    "notitie": "Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "veroliemeulen": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "naam": "Leo Veroliemeulen",
    "fn": "Leo Antoon Joseph Jean Veroliemeulen",
    "b": "1906-11-24",
@@ -2325,7 +2329,7 @@
    "notitie": "De Nieuwe Venlosche Courant van 16-10-1926 noemt een L. Veroliemeulen bij F.C. Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'Veroliemeulen'."
   },
   "h-paes": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "H. Paes"
    ],
@@ -2349,7 +2353,7 @@
    "notitie": "Het bidprentje noemt geen plaats van overlijden; die is daarom niet ingevuld. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'H. Paes'."
   },
   "k-brull": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "K. Brüll"
    ],
@@ -2374,7 +2378,7 @@
    "notitie": "Eén archief geeft 11-9-1977 als sterfdatum; drie andere geven 9-11-1977. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'K. Brüll'."
   },
   "karel-paes": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "fn": "Karel Maria Antonius Paes",
    "b": "1902-04-11",
    "gp": "Venlo",
@@ -2388,7 +2392,7 @@
    "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "fr-paes": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "Fr. Paes"
    ],
@@ -2406,7 +2410,7 @@
    "notitie": "Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026). Weergavenaam met de voornaam uit de akte (besluit Dave 29-12-2026: voornaam zodra de volledige naam bekend is); eerder 'Fr. Paes'."
   },
   "h-pannemans": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "H. Pannemans"
    ],
@@ -2456,14 +2460,14 @@
    "ds": "Dagblad voor Noord-Limburg 17-6-1957"
   },
   "theo-spreuwenberg": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "Theo Spreeuwenberg"
    ],
    "notitie": "Andere schrijfwijze: de geboorteakte en de NVC van 16-5-1914 ('de heer Spreeuwenberg') en de Limburger Koerier van 13-6-1914 ('Th. Spreeuwenberg') schrijven Spreeuwenberg (zie club.txt). Alleen om op te zoeken."
   },
   "th-buskes": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "Th. Buskes"
    ],
@@ -2495,7 +2499,7 @@
    "notitie": "Weergavenaam met de voornaam uit het bidprentje (Theodorus Henricus Buskes); de kranten schrijven Th. Buskes. Koppeling met het bidprentje waarschijnlijk, niet letterlijk bewezen (besluit Dave 29-12-2026). Speler en clubmens zijn één persoon (besluit Dave 29-12-2026: in die tijd hadden mensen vaak twee rollen): op 22-9-1914 staat Th. Buskes in een VVV-elftal (NVC). Voorbehoud: in 1911 noemt de krant de speler Buskes zonder voorletter. Levensdata en functies staan in club.txt."
   },
   "van-de-perre": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "J. v.d. Perre"
    ],
@@ -2569,7 +2573,7 @@
    "notitie": "Doelman. Bij zijn zilveren onderwijsjubileum in 1949 schreef de krant dat schoolhoofd Holla 30 jaar lid van VVV was en jarenlang doelverdediger van het eerste elftal; het bidprentje van Wiep Johannes Gerardus Holla noemt hem oud-hoofd van de openbare lagere school. In 1953 staat \"Wiep Holla\" in het oud-elftal van VVV."
   },
   "v-dijck": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "v. Dijck",
     "K. v. Dijck"
@@ -2643,7 +2647,7 @@
    "notitie": "Het overlijdensbericht van Toon Berendsen (A.W.H.M. Berendsen, 60 jaar, schoolhoofd in Rotterdam) zegt dat hij in zijn jeugd in Venlo woonde en deel uitmaakte van VVV; Oud-VVV herdacht hem in november 1954. De opstellingen van 1914 geven A. Berendsen. De exacte sterfdag is niet gevonden: kort vóór 12-11-1954."
   },
   "dielen": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "W. Dielen"
    ],
@@ -2682,7 +2686,7 @@
    "notitie": "De opstellingen geven tussen 1909 en 1920 steeds W. Dielen; in Venlo is er één W. Dielen van passende leeftijd. De andere Dielens bij VVV (oprichter Louis Dielen, Sef Dielen) hebben een andere voorletter. Niet gekoppeld aan het bestuurslid W. Dielen van 1914. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "vallen": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "H. Vallen"
    ],
@@ -2721,7 +2725,7 @@
    "notitie": "De krant noemt H. Vallen (1923-1928); in 1953 staat \"Herman Vallen\" in het oud-elftal van VVV. Er is één Herman Vallen van passende leeftijd in Venlo. Voorbehoud: de vroegste duels (1922) kunnen van een andere H. Vallen zijn; een H. Vallen speelde al in 1920 mee, toen Herman 15 was. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "breuers": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "G. Breuers"
    ],
@@ -2755,7 +2759,7 @@
    "notitie": "De opstelling van mei 1914 geeft G. Breuers, in 1920 \"oud-eerste-elftalspeler G. Breuers\". Van de twee Venlose G. Breuers was de andere (geboren 1899) in 1913-1914 pas 14. De geboortedatum komt van het bidprentje; de geboorteakte is niet in de index gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "j-deltrap": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "J. Deltrap"
    ],
@@ -2846,7 +2850,7 @@
    "notitie": "Oud-VVV herdacht in november 1954 het plotselinge overlijden van J. Ebus, trouw lid en pionier van de vereniging; tien dagen eerder was J.H.Th. Ebus, 64 jaar, in Venlo overleden. De krant schreef bij Oud-VVV de voorletters J.A.Th.; de enige andere J. Ebus met een A leefde tot 1980. Blerick hoorde toen bij de gemeente Maasbree."
   },
   "leenen": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "H.F. Leenen"
    ],
@@ -2871,7 +2875,7 @@
    "notitie": "Doelman; in het Noordelijk elftal van maart 1911 \"H. F. Leenen (V.V.V.)\". In Venlo past dat op één man, Hendrik Ferdinand Felix. Tot 1914 ook penningmeester van VVV. Overlijden niet gevonden. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "p-schatorje": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "P. Schatorjé"
    ],
@@ -2903,7 +2907,7 @@
    "notitie": "P. Schatorjé staat op 16-10-1926 als reserve bij VVV; in Venlo en omgeving is er één P. met deze naam (akte en bidprentje: Schatorie). Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "vijgenboom": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "W. Vijgenboom"
    ],
@@ -2942,7 +2946,7 @@
    "notitie": "Opstelling van 16-1-1930: W. Vijgenboom; in 1953 staat \"Wim Vijgenboom\" in het oud-elftal van VVV. Er is één Wim Vijgenboom van passende leeftijd in Venlo. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "laumen": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "H. Laumen"
    ],
@@ -3114,7 +3118,7 @@
    "notitie": "Voorletter uit het Noordelijk elftal van maart 1911."
   },
   "f-vullinghs": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "naam": "Frans Vullinghs",
    "fn": "Francis Joannes Leonard Vullinghs",
    "b": "1890-12-07",
@@ -3150,7 +3154,7 @@
    "notitie": "Er speelden twee broers Vullinghs bij VVV: F. en A. (NVC 14-10-1913); de voorletters passen op twee broers uit Sevenum. Roepnaam Frans uit het verslag van NOAD–VVV (NVC 2-3-1920), dat hem een oud-speler van VVV noemt. Een vaste band met Venlo is niet aangetoond. Hij overleed in Amsterdam (de akte in 's-Hertogenbosch is een extract uit Amsterdam). Alleen duels waarin de krant de voorletter F. geeft, staan bij hem; de andere duels staan bij Vullinghs. Koppeling speler-akte waarschijnlijk, niet rechtstreeks bewezen: naam en leeftijd passen, maar de bron noemt VVV niet (besluit Dave 29-12-2026)."
   },
   "a-vullinghs": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "naam": "Alphons Vullinghs",
    "fn": "Alphons Hendrik Hubert Vullinghs",
    "b": "1892-11-10",
@@ -3199,7 +3203,7 @@
    "notitie": "Bij VVV speelden twee broers Vullinghs, Frans (F.) en Alphons (A.). Bij deze duels geeft de krant geen voorletter: niet vast te stellen wie van de twee het was (besluit Dave 29-12-2026)."
   },
   "jac-drost": {
-    "koppeling": "waarschijnlijk",
+   "koppeling": "waarschijnlijk",
    "schrijfwijzen": [
     "J. Drost",
     "Jacob Drost"
@@ -3265,7 +3269,11 @@
    ]
   },
   "joep-delsing": {
-    "toelichting": {"nl": "Waarschijnlijk de zoon van Joep Delsing Sr.; geen bron zegt het letterlijk. De geboortedag kan iets eerder zijn.", "de": "Wahrscheinlich der Sohn von Joep Delsing Sr.; keine Quelle sagt es ausdrücklich. Der Geburtstag kann etwas früher liegen.", "en": "Probably the son of Joep Delsing Sr.; no source says so explicitly. His date of birth may be slightly earlier."},
+   "toelichting": {
+    "nl": "Waarschijnlijk de zoon van Joep Delsing Sr.; geen bron zegt het letterlijk. De geboortedag kan iets eerder zijn.",
+    "de": "Wahrscheinlich der Sohn von Joep Delsing Sr.; keine Quelle sagt es ausdrücklich. Der Geburtstag kann etwas früher liegen.",
+    "en": "Probably the son of Joep Delsing Sr.; no source says so explicitly. His date of birth may be slightly earlier."
+   },
    "naam": "Joep Delsing Jr.",
    "b": "1931-05-22",
    "gp": "Venlo",
@@ -3282,16 +3290,16 @@
    "notitie": "Geboortedatum volgens de dagtekening van de geboorteadvertentie; de dag kan iets eerder zijn. Waarschijnlijk de zoon van Joep Delsing Sr.; geen bron zegt het letterlijk. Weergavenaam Joep Delsing Jr. (besluit Dave 30-12-2026)."
   },
   "sjraar-braem": {
-    "koppeling": "waarschijnlijk",
-    "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
+   "koppeling": "waarschijnlijk",
+   "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
   },
   "sten-van-de-walle": {
-    "koppeling": "waarschijnlijk",
-    "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
+   "koppeling": "waarschijnlijk",
+   "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
   },
   "geert-beusker": {
-    "koppeling": "waarschijnlijk",
-    "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
+   "koppeling": "waarschijnlijk",
+   "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
   }
  }
 }
