@@ -8002,7 +8002,8 @@
       1
      ],
      "m": "15",
-     "notitie": "na een kwartier. De Zuid-Willemsvaart: Breuers; Nieuwe Venlosche Courant: Breuers bracht op en gaf aan Beltjens, die scoorde. Maker daarom niet ingevuld."
+     "notitie": "na een kwartier, na een voorzet van Breuers (Nieuwe Venlosche Courant 24-5-1917); De Zuid-Willemsvaart noemt Breuers als maker (besluit Dave 30-12-2026: Beltjens)",
+     "p": "Beltjens"
     },
     {
      "v": 0,
@@ -8060,9 +8061,82 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-09-15",
+     "delpher": "MMGAVL01:000032707:mpeg21:a0054",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032707:mpeg21:a0054",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-09-18",
+     "delpher": "MMGAVL01:000032708:mpeg21:a0005",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032708:mpeg21:a0005",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "Pennarts",
+    "M. van Gasselt",
+    "Quaedvlieg",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Baas",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "rf": "Breuer",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "linksbinnen van Wilhelmina",
+     "notitie": "de linksbinnen van Wilhelmina maakte alle vier de doelpunten"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "linksbinnen van Wilhelmina"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ],
+     "p": "linksbinnen van Wilhelmina"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      0
+     ],
+     "p": "linksbinnen van Wilhelmina"
+    }
+   ],
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging (Nieuwe Venlosche Courant 15-9-1917); het verslag (18-9-1917) noemt Quaedvlieg en Schmitz en zegt niets anders. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd."
   },
   {
    "seizoen": "1917-1918",
@@ -8078,9 +8152,71 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-09-22",
+     "delpher": "MMGAVL01:000032709:mpeg21:a0089",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032709:mpeg21:a0089",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-09-27",
+     "delpher": "MMGAVL01:000032711:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032711:mpeg21:a0018",
+     "velden": [
+      "opstelling",
+      "verslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "Pennarts",
+    "M. van Gasselt",
+    "Quaedvlieg",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Baas",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "rf": "Zoetjes",
+   "ht": "2-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "26",
+     "p": "Vullinghs",
+     "notitie": "uit een voorzet van Dielen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "35",
+     "p": "Dielen",
+     "notitie": "tien minuten voor rust, na een schot van Vullinghs tegen de lat"
+    }
+   ],
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 27-9-1917): 'In dr. Quaedvlieg heeft V.V.V. een speler van meer dan gewone capaciteiten'. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd."
   },
   {
    "seizoen": "1917-1918",
@@ -8112,29 +8248,58 @@
      "delpher": "MMKB23:001195017:mpeg21:a00048",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195017:mpeg21:a00048",
      "velden": [
-      "verslag"
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-10-13",
+     "delpher": "MMGAVL01:000032716:mpeg21:a0079",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032716:mpeg21:a0079",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
    "status": "één bron",
    "spelers": [
     "J. Delsing",
-    "M. van Gasselt",
     "H. van Gasselt",
     "J. Ariaens",
     "Quaedvlieg",
     "J. Tilmans",
     "Dielen",
     "Breuers",
-    "Hellings"
+    "Baas"
    ],
    "genoemd": {
     "VVV": [
-     "Schmits (midden)",
-     "Paas (voorhoede)"
+     "Schmitz (achter)",
+     "Vullinghs (voorhoede; alleen in de aankondiging van de NVC en in het verslag)",
+     "Hellings (voorhoede; alleen in de aankondiging van de Limburger Koerier)"
     ]
    },
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Limburger Koerier 11-10-1917, Nieuwe Venlosche Courant 16-10-1917. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Twee aankondigingen: Limburger Koerier 11-10-1917 (Delsing; M. en H. v. Gasselt; Schmits, Ariaans, Quaedvlieg; Tilmans, Dielen, Breuers, Baas, Hellings) en Nieuwe Venlosche Courant 13-10-1917 (met Lamberts en Vullinghs, zonder H. van Gasselt en Hellings). Volgens het verslag (NVC 16-10-1917) ontbraken Jeu (M.) van Gasselt en Lamberts; het verslag noemt Van Gasselt, Delsing, Dielen, Vullinghs, Tilmans en Quaedvlieg ('de beste speler van het veld'). Ingevoerd wie in beide aankondigingen staat en niet afwezig was; Vullinghs en Hellings in genoemd.",
+   "ht": "1-1",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "voor rust, bij een fanatieke aanval; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "45",
+     "notitie": "een halve minuut voor rust: Van Gasselt en Delsing begrepen elkaar niet en de bal rolde in het verlaten doel"
+    }
+   ]
   },
   {
    "seizoen": "1917-1918",
@@ -8208,13 +8373,43 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-10-27",
+     "delpher": "MMGAVL01:000032723:mpeg21:a0036",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032723:mpeg21:a0036",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "Quaedvlieg",
+    "H. van Gasselt",
+    "Breuers"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 29-10-1917, Nieuwe Venlosche Courant 31-10-1917: J. Delsing."
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Volgens de aankondiging (Nieuwe Venlosche Courant 27-10-1917) was VVV volledig, 'met dr. Quaedvlieg weer op de spilplaats'; volgens de verslagen speelde VVV zonder Jeu van Gasselt. Ingevoerd zijn de doelman en de spelers die de verslagen noemen (H. van Gasselt, Schmitz, Breuers, Vullinghs) plus Quaedvlieg; opstelling verder onbekend. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "ht": "0-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Breuers",
+     "notitie": "na rust, in de rechterbovenhoek"
+    }
+   ]
   },
   {
    "seizoen": "1917-1918",
@@ -8364,9 +8559,37 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-01-22",
+     "delpher": "MMGAVL01:000007482:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007482:mpeg21:a0008",
+     "velden": [
+      "opstelling",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Baas",
+    "H. Lamberts",
+    "Quaedvlieg",
+    "J. Ariaens",
+    "Schomers",
+    "J. Tilmans",
+    "Stoot",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 22-1-1918), zonder de gebroeders Van Gasselt en Vullinghs; aanvoerder Quaedvlieg leidde de verdediging, Baas speelde voor het eerst als back. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd."
   },
   {
    "seizoen": "1917-1918",
@@ -8762,9 +8985,24 @@
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "H. van Gasselt",
+    "H. Lamberts",
+    "M. van Gasselt",
+    "Breuers",
+    "L. van Gasselt",
+    "Hovens",
+    "Dielen"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 2-11-1918: J. Delsing."
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging (Nieuwe Venlosche Courant 2-11-1918, 'zal zich waarschijnlijk als volgt opstellen'); scheidsrechter Van Rooy (Den Bosch) volgens dezelfde aankondiging. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (midden)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "rf": "Van Rooy"
   },
   {
    "seizoen": "1918-1919",
@@ -9152,7 +9390,6 @@
    "spelers": [
     "J. Delsing",
     "M. van Gasselt",
-    "Quaedvlieg",
     "J. Deltrap",
     "Van Gestel",
     "H. van Gasselt",
@@ -9163,10 +9400,11 @@
     "VVV": [
      "A. v. Gasselt (midden)",
      "Paas (voorhoede)",
-     "A. Delsing (voorhoede)"
+     "A. Delsing (voorhoede)",
+     "Quavlieg (achter)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Tilburgsche Courant 11-8-1919). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Tilburgsche Courant 11-8-1919). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd. 'Quavlieg' (achter) staat in genoemd: in augustus 1919 werd Quaedvlieg als nieuwe speler van MVV aangekondigd en geen andere bron noemt hem bij VVV na 1917-18; of het dezelfde man is, is niet vastgesteld."
   },
   {
    "seizoen": "1919-1920",

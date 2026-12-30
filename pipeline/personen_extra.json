@@ -3300,6 +3300,127 @@
   "geert-beusker": {
    "koppeling": "waarschijnlijk",
    "notitie": "Alleen de vlag; levensdata, bron en notitie staan in club.txt. Koppeling met het bidprentje waarschijnlijk, niet rechtstreeks bewezen."
+  },
+  "quaedvlieg": {
+   "naam": "Dr. Jos. Quaedvlieg",
+   "schrijfwijzen": [
+    "J. Quaedvlieg",
+    "Dr. J. Quaedvlieg",
+    "dr. Quaedvlieg"
+   ],
+   "fn": "Mathieu François Joseph Augustinus Quaedvlieg",
+   "b": "1891-11-06",
+   "gp": "Gronsveld",
+   "dd": "1921-12-25",
+   "dp": "Eckelrade",
+   "ds": "Overlijdensakte Gronsveld 1921",
+   "bronnen": [
+    {
+     "naam": "Geboorteakte Gronsveld 1891 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:800acc53-7b50-215e-8cc6-fa0ef3b17a2d"
+    },
+    {
+     "naam": "Overlijdensakte Gronsveld 1921 (Open Archieven)",
+     "url": "https://www.openarchieven.nl/rhl:65c71575-0a9b-c5ab-b251-c8863952977a"
+    },
+    {
+     "naam": "Limburger Koerier 27-12-1921",
+     "datum": "1921-12-27",
+     "delpher": "ddd:010346632:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346632:mpeg21:a0105",
+     "notitie": "gescande tekst (OCR) gelezen; Dr. Mathieu François Joseph August Quaedvlieg, arts te Maastricht, 30 jaar; lijkdienst te Eckelrade"
+    },
+    {
+     "naam": "Limburgsch Dagblad 28-12-1921",
+     "datum": "1921-12-28",
+     "delpher": "ddd:010934522:mpeg21:a0088",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010934522:mpeg21:a0088",
+     "notitie": "gescande tekst (OCR) gelezen; dr. M. F. J. A. Quaedvlieg, arts te Maastricht, overleden te Eckelrade"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 27-9-1917",
+     "datum": "1917-09-27",
+     "delpher": "MMGAVL01:000032711:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032711:mpeg21:a0018",
+     "notitie": "gescande tekst (OCR) gelezen; VVV–MSV: 'In dr. Quaedvlieg heeft V.V.V. een speler van meer dan gewone capaciteiten'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 6-10-1917",
+     "datum": "1917-10-06",
+     "delpher": "MMGAVL01:000032714:mpeg21:a0082",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032714:mpeg21:a0082",
+     "notitie": "gescande tekst (OCR) gelezen; VVV 'met Quaedvlieg als captain'"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 22-1-1918",
+     "datum": "1918-01-22",
+     "delpher": "MMGAVL01:000007482:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007482:mpeg21:a0008",
+     "notitie": "gescande tekst (OCR) gelezen; NAC–VVV: 'de verdediging met aanvoerder Quaedvlieg aan het hoofd'"
+    },
+    {
+     "naam": "Utrechtsch Provinciaal en Stedelijk Dagblad 16-3-1917",
+     "datum": "1917-03-16",
+     "delpher": "MMUTRA04:253198128:mpeg21:a00014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMUTRA04:253198128:mpeg21:a00014",
+     "notitie": "gescande tekst (OCR) gelezen; Academienieuws: bevorderd tot arts J. Quaedvlieg"
+    },
+    {
+     "naam": "Nederlandsche Staatscourant 10-4-1917",
+     "datum": "1917-04-10",
+     "delpher": "MMKB08:000181096:mpeg21:a0004",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB08:000181096:mpeg21:a0004",
+     "notitie": "gescande tekst (OCR) gelezen; KB 7-4-1917: benoemd tot reserve-officier van gezondheid der 2de klasse M. F. J. A. Quaedvlieg, arts"
+    },
+    {
+     "naam": "Het Vaderland 27-3-1917",
+     "datum": "1917-03-27",
+     "delpher": "MMKB23:001516201:mpeg21:a00091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001516201:mpeg21:a00091",
+     "notitie": "gescande tekst (OCR) gelezen; adspirant-reserve-officier van gezondheid (arts) M. F. J. A. Quaedvlieg ingedeeld bij de 2e divisie"
+    },
+    {
+     "naam": "Limburger Koerier 10-8-1918",
+     "datum": "1918-08-10",
+     "delpher": "MMKB23:002075065:mpeg21:a00072",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:002075065:mpeg21:a00072",
+     "notitie": "gescande tekst (OCR) gelezen; MVV-elftal 1918-19 met 'Dr. J. Quaedvlieg oud Herculesspeler'"
+    },
+    {
+     "naam": "Utrechtsche Courant 22-8-1919",
+     "datum": "1919-08-22",
+     "delpher": "MMUTRA04:253310046:mpeg21:a00016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMUTRA04:253310046:mpeg21:a00016",
+     "notitie": "gescande tekst (OCR) gelezen; 'de oud-Hercules-speler Quaedvlieg die verleden jaar voor V.V.V. (Venlo) uitkwam' gaat naar MVV"
+    },
+    {
+     "naam": "Limburger Koerier 21-8-1920",
+     "datum": "1920-08-21",
+     "delpher": "ddd:010346373:mpeg21:a0097",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346373:mpeg21:a0097",
+     "notitie": "gescande tekst (OCR) gelezen; 'Jos. Quaedvlieg arts'; dezelfde partner als in de overlijdensakte"
+    },
+    {
+     "naam": "Limburger Koerier 9-11-1920",
+     "datum": "1920-11-09",
+     "delpher": "ddd:010346439:mpeg21:a0034",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346439:mpeg21:a0034",
+     "notitie": "gescande tekst (OCR) gelezen; gemeenteraad Maastricht benoemt dhr. Quaedvlieg tot schoolarts"
+    },
+    {
+     "naam": "De Telegraaf 25-5-1918",
+     "datum": "1918-05-25",
+     "delpher": "ddd:110612660:mpeg21:a0060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110612660:mpeg21:a0060",
+     "notitie": "gescande tekst (OCR) gelezen; Zuidelijk elftal tegen Noord (Groningen) met Quaedvlieg (V.V.V.), midden"
+    }
+   ],
+   "toelichting": {
+    "nl": "Arts (in maart 1917 in Utrecht bevorderd tot arts), in 1917 benoemd tot reserveofficier van gezondheid 2e klasse en in 1920 tot schoolarts in Maastricht. Middenhalf en aanvoerder van VVV in 1917-18; hij kwam van Hercules (Utrecht). Werd voor 26-5-1918 als VVV'er opgesteld in het Zuidelijk elftal tegen het Noorden in Groningen (telt niet mee). In 1918 en 1919 aangekondigd als nieuwe speler van MVV.",
+    "de": "Arzt (im März 1917 in Utrecht zum Arzt promoviert), 1917 zum Reserve-Sanitätsoffizier 2. Klasse und 1920 zum Schularzt in Maastricht ernannt. Mittelläufer und Kapitän von VVV in der Saison 1917-18; er kam von Hercules (Utrecht). Für den 26.5.1918 wurde er als VVV-Spieler in die Südauswahl gegen den Norden in Groningen aufgestellt (zählt nicht). 1918 und 1919 als neuer Spieler von MVV angekündigt.",
+    "en": "Physician (qualified as a doctor in Utrecht in March 1917), appointed reserve medical officer 2nd class in 1917 and school doctor in Maastricht in 1920. Centre-half and captain of VVV in 1917-18; he came from Hercules (Utrecht). Selected as a VVV player for the South team against the North in Groningen on 26-5-1918 (does not count). Announced as a new MVV player in 1918 and 1919."
+   },
+   "notitie": "Koppeling speler–akte gesloten via een keten van bronnen: de VVV-speler heet 'dr. Quaedvlieg' (NVC 27-9-1917); 'de oud-Hercules-speler Quaedvlieg die verleden jaar voor V.V.V. uitkwam' (Utrechtsche Courant 22-8-1919) = 'Dr. J. Quaedvlieg oud Herculesspeler' (Limburger Koerier 10-8-1918); J. Quaedvlieg werd in maart 1917 in Utrecht arts; 'Jos. Quaedvlieg arts' in het ondertrouwbericht van 1920 heeft dezelfde partner als M. F. J. A. Quaedvlieg in de overlijdensakte; het familiebericht noemt Dr. Mathieu François Joseph August Quaedvlieg, arts te Maastricht, 30 jaar. Overleden volgens de akte te Gronsveld (de gemeente), volgens het overlijdensbericht te Eckelrade (kern van die gemeente). Bij VVV volgens de verslagen in 1917-18; in de seizoensopgave van september 1918 (Algemeen Handelsblad 17-9-1918: 'dr. Quaedvlieg' midden) nog genoemd, maar in 1918-19 niet als speler gevonden; in augustus 1918 al bij de MVV-selectie genoemd. Bij Hercules volgens de Utrechtse kranten 1916-1917 (niet per duel nagelopen). Niet verwarren met H. Quaedvlieg (MVV, 1914) en de Hercules-speler van 1910. Opgave Dave (30-12-2026) zonder eigen bron: Hercules 1913-1917."
   }
  }
 }

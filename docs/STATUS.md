@@ -1370,12 +1370,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Dr. Jos. Quaedvlieg (`quaedvlieg`, 30-12-2026, opgave Dave):** weergavenaam, volledige naam, geboren 6-11-1891 Gronsveld, overleden
+  25-12-1921 Eckelrade (akte: gemeente Gronsveld), bronnen per gegeven; toelichting (nl/de/en): arts, reserveofficier van gezondheid
+  2e klasse (1917), schoolarts Maastricht (1920), middenhalf en aanvoerder 1917-18, van Hercules, Zuidelijk elftal 26-5-1918, in 1918 en
+  1919 aangekondigd bij MVV. Koppeling speler–akte gesloten via een keten van kranten (geen `koppeling`-vlag). Duels 1917-18 aangevuld met
+  opstellingen, makers, rust en scheidsrechter: 16-9 en 23-9 (doelman Pennarts, nieuw; ook Baas nieuw), 14-10 (M. van Gasselt eruit: hij
+  ontbrak volgens het verslag; Hellings naar genoemd), 28-10, 20-1-1918 (aanvoerder). 3-11-1918 MVV: aangekondigde opstelling ingevoerd.
+  NOAD – VVV 10-8-1919: "Quavlieg" naar genoemd (niet vastgesteld dat hij het is).
 - **Promotie-/degradatiecompetitie 1917 (30-12-2026, besluit Dave):** vier duels als `c: "P"`: VVV – MSV 3-1 (8-4), VVV – Helmond 3-2
   (22-4, was `V`), Vlissingen – VVV 0-4 (29-4, één bron), Helmond – VVV 1-1 (20-5, scheidsrechter Bomer), met opstelling, rust en
   scoreverloop uit de verslagen; eindstand (ook Vlissingen 3-9, in De Zuid-Willemsvaart leesbaar; doelpunten kloppen op 32-32) in de
   notitie, want een tweede stand bij een seizoen bestaat niet en `nacompetitie.json` rekent uit alle uitslagen. Vullinghs en Schmitz in
-  genoemd. Afwijkingen: 20-5 de 0-1 volgens De Zuid-Willemsvaart van Breuers, volgens de NVC van Beltjens (na voorzet Breuers): maker
-  leeg; 29-4 de volgorde van de drie doelpunten na rust (2x Breuers, 1x Dielen) onbekend. De competitiestand 1916-17 (14 duels) blijft gelijk.
+  genoemd. De 0-1 op 20-5 is van Beltjens (NVC; De Zuid-Willemsvaart noemt Breuers; besluit Dave 30-12-2026). Open: 29-4 de volgorde van de drie doelpunten na rust (2x Breuers, 1x Dielen) onbekend. De competitiestand 1916-17 (14 duels) blijft gelijk.
 - **VVV – Helmond 0-2 (20-1-1924) en doelmannen uit verslagen (30-12-2026, besluit Dave):**
   - Competitieduel (2e klasse B) ingevoerd: thuis verloren, rust 0-1, scheidsrechter Van Eggelen; bronnen Limburger Koerier en
     Nieuwe Venlosche Courant 21-1-1924, Eindhovensch Dagblad 22-1-1924. Geen opstelling gevonden (ook niet in NVC/LK). Doelman Delsing →
@@ -2853,6 +2859,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Noord-Limburgs Dagblad staat niet in Delpher; verslagen daaruit (vooral voor de volgorde van doelpunten en opstellingen)
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
+- **Wacht op Dave (30-12-2026, Quaedvlieg):**
+  - Niet bevestigd en niet ingevoerd: Quaedvlieg in MVV – VVV 25-11-1917 (het verslag noemt hem niet; geen aankondiging gevonden).
+  - Zonder uitslag gevonden, niet ingevoerd: VVV – Eindhoven 7-10-1917 (aangekondigd, "Quaedvlieg als captain"), VVV – Quick
+    (Nijmegen) 12-5-1918 (aangekondigd met Quaedvlieg), VVV – NEC 15-9-1918 (aangekondigd).
+  - Opgave zonder eigen bron (alleen in de interne notitie): Hercules 1913-1917.
 - **Wacht op Dave (30-12-2026, Delsing-onderzoek):**
   - Promotie-/degradatiecompetitie 1917: twee VVV-duels ontbreken nog, VVV – Vlissingen (thuis) en MSV – VVV (uit); De Zuid-Willemsvaart
     van 24-4-1917 noemt als resterend programma "Maastricht, Vlissingen en Helmond" (uit). Uit de eindstand (VVV 6 3 2 1, 8 pt, 11-6)

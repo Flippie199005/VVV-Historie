@@ -14601,6 +14601,50 @@
      "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014318:mpeg21:a0020"
     }
    ]
+  },
+  "quaedvlieg": {
+   "b": [
+    {
+     "naam": "Geboorteakte Gronsveld 1891 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:800acc53-7b50-215e-8cc6-fa0ef3b17a2d"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "Geboorteakte Gronsveld 1891 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:800acc53-7b50-215e-8cc6-fa0ef3b17a2d"
+    }
+   ],
+   "fn": [
+    {
+     "naam": "Geboorteakte Gronsveld 1891 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:800acc53-7b50-215e-8cc6-fa0ef3b17a2d"
+    },
+    {
+     "naam": "Overlijdensakte Gronsveld 1921 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:65c71575-0a9b-c5ab-b251-c8863952977a"
+    },
+    {
+     "naam": "Limburger Koerier 27-12-1921 (familiebericht)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346632:mpeg21:a0105"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Overlijdensakte Gronsveld 1921 (Open Archieven)",
+     "link": "https://www.openarchieven.nl/rhl:65c71575-0a9b-c5ab-b251-c8863952977a"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "Limburgsch Dagblad 28-12-1921 (overlijdensbericht)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010934522:mpeg21:a0088"
+    },
+    {
+     "naam": "Limburger Koerier 27-12-1921 (familiebericht)",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346632:mpeg21:a0105"
+    }
+   ]
   }
  },
  "niet_geteld": {
