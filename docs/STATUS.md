@@ -2985,9 +2985,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   tegenstanderslijst begint op betaald voetbal en SV Blerick heeft geen betaalde officiële duels. Graag de test (of het filter) zo maken
   dat zo'n club gevonden wordt; daarna voert B de twee regels in.
 - **D – vertaling standnotitie 1914-1915 (30-12-2026):** `tables['1914-1915'].notitie` is nieuw (nl); de sitetest meldt hem al als zonder DE/EN.
-- **C – gestaakt oefenduel VVV – Roode Kruis-elftal 15-11-1914:** graag `"1914-11-15|Roode Kruis-elftal": {"c_orig": "V", "_bron": "Nieuwe
-  Venlosche Courant 17-11-1914: de tweede helft maar half uitgespeeld wegens regen, wind en sneeuw; niet overgespeeld"}` in
-  `gestaakte_duels.json` en de test in `test_stats.py` (nu vijf gestaakte duels) aanpassen. Het duel staat al op `c: "X"`.
+- ~~**C – gestaakt oefenduel VVV – Roode Kruis-elftal 15-11-1914:** in `gestaakte_duels.json` zetten en de test aanpassen.~~ (gedaan door C, 30-12-2026)
 - **A – SV Blerick – VVV 3-8 (13-8-1959):** bron Limburgsch Dagblad 14-8-1959 (MMKB23:001923039:mpeg21:a00190, "VVV VERSLOEG SV BLERICK
   MET 8—3 ... nadat de rust met 7—1 voor de Venlose ploeg was ingegaan"), gespeeld op het terrein van de Sportvereniging Blerick;
   ruststand (thuis-uit) 1-7. Alleen aanvulling: de uitslag staat al.
@@ -3105,6 +3103,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 30-12-2026 (gestaakt duel 1914, punt van B):** VVV – Roode Kruis-elftal 5-2 (15-11-1914, oefenduel, gestaakt wegens regen, wind en
+sneeuw, niet overgespeeld) staat in `gestaakte_duels.json` (`c_orig: "V"`); nu zes gestaakte duels. De test in `test_stats.py` vergelijkt
+met de regels in dat bestand in plaats van een vast aantal. Tellingen gelijk; alleen `minuten_per_wedstrijd` heeft dit duel niet meer
+(vaste regel: gestaakte duels krijgen geen minuten).
 
 **Af 30-12-2026 (clubs samengevoegd, besluit Dave 30-12-2026 "Voeg clubs samen"):** dezelfde club onder twee namen heeft nu één naam en
 één clubpagina. Nieuw blok `samengevoegd` in `pipeline/club_aliassen.json` (oude naam → `wordt`, `naam_toen`, `reden`), werkt als `overal`.

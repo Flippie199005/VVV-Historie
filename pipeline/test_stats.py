@@ -114,8 +114,10 @@ eis('oefentrainers: geen trainer uit de staf bij amateuroefenduels zonder staf-t
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]
 _w = {m.get('wid') or m['d']: m for m in dd['matches']}
-eis('gestaakt: vijf duels (HEC 1929, SC Enschede 1956, SC Amersfoort 1968, Heracles 1993, Feyenoord 2018)',
-    sorted(m['d'] for m in _g) == ['1929-03-31', '1956-11-18', '1968-01-21', '1993-05-09', '2018-11-04'], [m['d'] for m in _g])
+_gd = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gestaakte_duels.json'), encoding='utf-8'))['duels']
+eis('gestaakt: precies de duels uit gestaakte_duels.json (datum|tegenstander), met hun c_orig',
+    sorted(f"{m['d']}|{m['o']}" for m in _g) == sorted(_gd) and all(m['c_orig'] == _gd[f"{m['d']}|{m['o']}"]['c_orig'] for m in _g),
+    sorted(f"{m['d']}|{m['o']}" for m in _g))
 eis('gestaakt: c blijft X, c_orig gezet, overgespeeld wijst naar een geteld duel',
     all(m['c'] == 'X' and m.get('c_orig') for m in _g) and all(_w[m['overgespeeld']]['c'] != 'X' for m in _g if m.get('overgespeeld')))
 eis('gestaakt: geen vaste notitie meer, eigen notities blijven', not any(m.get('note') == gst.VASTE_NOTITIE for m in _g)
