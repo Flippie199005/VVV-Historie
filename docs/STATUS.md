@@ -1370,6 +1370,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1914-15 (30-12-2026, onderzoek Dave):** twaalf competitieduels (`C`, "Noodcompetitie NVB, Zuidelijke afdeling D"),
+  acht oefen- en toernooiduels (`V`: militairen 30-8 en 6-9-1914 en 14-2-1915, Helmond 8-11, Steun-elftal 13-12, Hercules (Utrecht)
+  24-5-1915, seriewedstrijden Valkenswaard 16-5-1915: Sparta (Gestel) en De Valk) en VVV – Roode Kruis-elftal 5-2 (15-11-1914,
+  voortijdig gestaakt: `c: "X"`, stand bij het staken). VVV – Vitesse 1-7 aangevuld (rust 1-3, Seewald, scoreverloop, bronnen).
+  Controle: 7-2-3, 18-8, 16 punten, en de twaalf andere duels geven samen alle vier de regels van de eindstand (gelijk aan de stand
+  van voetbalarchieven.nl). Standnotitie 1914-15 en competitienaam in de stand. Nieuwe spelers: Seewald, F. Latour, Detiger, Rooswinkel,
+  Van der Zanden, P. Janssen, J. Janssen (posities in `pos_fix`); "S. v. Oijen" = de bestaande `v-oeijen`. Tegenstanders met de naam
+  uit de krant (niet samengevoegd). Combinaties, lagere elftallen en alleen aangekondigde duels niet ingevoerd (zie Openstaand).
+- **MVV – VVV 3-3 (18-8-1918, bekerwedstrijden Heerlen):** rust 1-3, 0-1 Leo van Gasselt (strafschop), verdere stand uit het verslag;
+  volledige opstelling van de NVC (met N.N.) en de aankondiging van de Limburger Koerier in de spelersnotitie. Schmitz, Vullinghs en
+  Paes blijven in `genoemd` (niet eenduidig).
+- **Enschede = SC Enschede** (`samengevoegd`, naam van toen): Twentsch Dagblad Tubantia 12-2-1938 en 14-2-1938 ("Sportclub-V.V.V."),
+  19-4-1949 ("Sportclub Enschede"); 21-8-1949 dezelfde ploeg (doelman Gerberink, De Maasbode 22-8-1949). Tubantia als bron bij de duels.
 - **Dubbele clubnamen nagelopen (30-12-2026, besluit Dave "Controleer en voeg samen", punt van C):**
   - Samengevoegd via `samengevoegd` in `club_aliassen.json`: Blauw-Wit (Amsterdam) → Blauw Wit (19-5-1918, Philips-wedstrijden in
     Maastricht; NVC 22-5-1918: "Blauw-Wit uit Amsterdam"; met naam van toen, anders kreeg het duel in Maastricht het afgeleide
@@ -2561,6 +2574,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1914-15, vragen voor Dave (30-12-2026):**
+  - **Paes 1914-15:** de kranten geven geen voorletter; in 1913-14 staat hij als H. Paes. Zelfde koppelen? Nu in `genoemd`, dus zijn
+    doelpunten (MSV 22-11, GSC 27-12 drie keer) tellen niet mee. Hetzelfde voor Vullinghs (alleen 24-1-1915 is F. Vullinghs: "Frans").
+  - **Delsing:** keepte in 1914-15 bij V.I.O.S. (Nieuwe Venlosche Courant 19-6-1915) en werd in augustus 1915 als bondslid voor VVV
+    voorgesteld (Bredasche Courant 25-8-1915). Dat past bij Joep Delsing Sr.; zijn notitie "eerste duel in het eerste elftal 12-4-1914"
+    (Zeelandia, ook 13-4-1914 Preussen) is daardoor niet zeker: als niet-bondslid, of een andere Delsing? Niets gewijzigd.
+  - **Voorzitter:** `club.txt` heeft "Van Straeten"; de Nieuwe Venlosche Courant van 21-7-1914 schrijft "Kapitein F. van Straten"
+    (geïnstalleerd 19-7-1914). Zelfde persoon; spelling niet gewijzigd.
+  - **Bijnamen:** "Hakke" = H. van Gasselt (NVC 20-4-1915: "den robusten H. van Gasselt ... Hakke") en "Jeu" = M. van Gasselt
+    (NVC 31-12-1914, 26-5-1915). Nog niet in `bijnamen`, omdat er voor H. en M. van Gasselt nog geen persoonsrecord is.
+  - **Niet ingevoerd:** combinaties (Constantia – VVV-combinatie 2-5 op 20-9-1914, VVV-combinatie – VSC 1-3 op 4/5-4-1915, De Valk –
+    VVV-combinatie 2-0 op 30-5-1915), lagere elftallen en alleen aangekondigde duels (2-8 en 23-8-1914, GSC – VVV 10-1-1915 uitgesteld,
+    militairen 31-1-1915 afgelast, VVV – GSC 14-2-1915 niet gespeeld, VVV-combinatie – VSC 27-6-1915 zonder uitslag).
+  - **Gestaakt duel 15-11-1914:** staat op `c: "X"` met de uitleg in de notitie, maar zonder het label `gestaakt`: de regel in
+    `gestaakte_duels.json` zou de test "vijf gestaakte duels" in `test_stats.py` (rol C) laten mislukken (zie Klaar voor andere chat).
+- **Baas (1917-18) mogelijk = Paes/Paas (advies voor Dave, niet samengevoegd):** de NVC drukt in september en oktober 1917 vier keer
+  "Baas" op de tweede plaats van de voorhoede, naast Tilmans; in 1918 staat daar "Paes" (NVC) of "R. Paas" (Limburger Koerier 17-8-1918).
+  Twee kranten schrijven in 1917 wel echt "Baas"; "R. Paas" past bij geen bestaand ID (mogelijk K., Karel Paes). `pos_fix` Baas blijft A
+  (drie duels voor, één als back op 20-1-1918).
+- **SVB, SV Blerick en Blerick zijn dezelfde club, maar nog niet samengevoegd:** bewijs: Limburger Koerier 26-3-1930 (B.F.C. en O.V.S.
+  worden de "R. K. Sportvereeniging Blerick"), Nieuwe Venlosche Courant 2-10-1931 ("R. K. Sportvereniging Blerick (S.V.B.)"), Dagblad voor
+  Noord-Limburg 3-7-1950 ("Jaarvergadering S.V.B. ... R.K. Sportvereniging 'Blerick'") en 25-7-1955 (zilveren jubileum S.V. Blerick),
+  Limburgsch Dagblad 14-8-1959 ("VVV versloeg SV Blerick ... de wedstrijd SVB—VVV"); "Blerick" 1948 is de tweedeklasser uit Blerick
+  (Gazet van Limburg 7-5-1948). De regels `SVB` en `Blerick` → SV Blerick (naam van toen) liggen klaar, maar de sitetest
+  "tegenstandersfilter: SVB vindt SV Blerick" mislukt: SV Blerick heeft alleen officiële amateurduels en staat niet in de standaardweergave
+  (betaald voetbal) van de tegenstanderslijst. Wacht op D (zie Klaar voor andere chat). Combinatie Irene/Blerick blijft apart.
 - **Toeschouwers `a` invullen (B zelf):** A geeft `a` bij amateurduels nu door; het aantal staat nog alleen in de notitie bij o.a.
   De Valk–VVV 13-3-1938 (ca. 7500), VVV–De Valk 21-11-1937 (ca. 3000), GSC–VVV 10-5-1914 (ca. 1200), VVV–Alemannia 24-8-1913
   (ca. 1500), Tegelen–VVV 16-1-1927 (ca. 2000), Helmond–VVV 13-2-1927 (ca. 2500), Longa–VVV 10-4-1927 (bijna 3500),
@@ -2941,6 +2980,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – samengevoegde club met alleen amateurduels (30-12-2026):** met `SVB` → SV Blerick en `Blerick` → SV Blerick in
+  `club_aliassen.json` mislukken in `test_claude.js` "tegenstandersfilter: SVB vindt SV Blerick" en "Blerick vindt SV Blerick": de
+  tegenstanderslijst begint op betaald voetbal en SV Blerick heeft geen betaalde officiële duels. Graag de test (of het filter) zo maken
+  dat zo'n club gevonden wordt; daarna voert B de twee regels in.
+- **D – vertaling standnotitie 1914-1915 (30-12-2026):** `tables['1914-1915'].notitie` is nieuw (nl); de sitetest meldt hem al als zonder DE/EN.
+- **C – gestaakt oefenduel VVV – Roode Kruis-elftal 15-11-1914:** graag `"1914-11-15|Roode Kruis-elftal": {"c_orig": "V", "_bron": "Nieuwe
+  Venlosche Courant 17-11-1914: de tweede helft maar half uitgespeeld wegens regen, wind en sneeuw; niet overgespeeld"}` in
+  `gestaakte_duels.json` en de test in `test_stats.py` (nu vijf gestaakte duels) aanpassen. Het duel staat al op `c: "X"`.
+- **A – SV Blerick – VVV 3-8 (13-8-1959):** bron Limburgsch Dagblad 14-8-1959 (MMKB23:001923039:mpeg21:a00190, "VVV VERSLOEG SV BLERICK
+  MET 8—3 ... nadat de rust met 7—1 voor de Venlose ploeg was ingegaan"), gespeeld op het terrein van de Sportvereniging Blerick;
+  ruststand (thuis-uit) 1-7. Alleen aanvulling: de uitslag staat al.
 - **A – Roermond 11-1-2000 (30-12-2026):** oefenduel Roermond – VVV 9-1 (zonder bron in de data) staat onder dezelfde naam als de
   amateurduels van 1927; graag nagaan welke club het is (RFC Roermond of een andere).
 - **D – vertaling van twee standnotities (30-12-2026):** `tables['1915-1916'].notitie` en `tables['1921-1922'].notitie` zijn nieuw (nl).
