@@ -7208,14 +7208,149 @@
    "d": "1916-04-24",
    "gf": 0,
    "ga": 4,
-   "note": "Overgespeelde wedstrijd (het duel van 19-12-1915, 1-1, telde niet).",
+   "note": "Overgespeelde wedstrijd: VVV – Wilhelmina 1-1 van 19-12-1915 aan De Kraal was te vroeg afgefloten (de kranten spreken van vijf of tien minuten) en telde niet. Het overgespeelde duel was in de competitie een thuisduel van VVV, maar werd gespeeld op het terrein van Wilhelmina in 's-Hertogenbosch; sommige kranten noteren daarom Wilhelmina – VVV 4-0. De aftrap was pas even voor drieën, omdat twee VVV-spelers niet op tijd waren.",
    "bronnen": [
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-04-22",
+     "delpher": "MMGAVL01:000007396:mpeg21:a0091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007396:mpeg21:a0091",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche Courant",
+     "datum": "1916-04-25",
+     "delpher": "MMSADB01:000006224:mpeg21:a0002",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000006224:mpeg21:a0002",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1916-04-25",
+     "delpher": "MMKB19:003537096:mpeg21:a00018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003537096:mpeg21:a00018",
+     "velden": [
+      "uitslag",
+      "scheidsrechter",
+      "doelpunten",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "'s-Hertogenbosch",
+   "ht": "0-3",
+   "rf": "Katoen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "25",
+     "p": "Bergé",
+     "notitie": "\"na 25 minuten\" (Provinciale Noordbrabantsche en 's Hertogenbossche Courant), \"na een half uur\" (Het Vaderland)"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Dubois",
+     "notitie": "Het Vaderland noemt Van der Velden"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Hiemstra"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      4
+     ],
+     "p": "Hiemstra"
+    }
+   ]
+  },
+  {
+   "seizoen": "1915-1916",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "NEC",
+   "d": "1916-05-14",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Venlo",
+   "spelers": [
+    "H. van Gasselt",
+    "L. van Gasselt",
+    "Grosfeld",
+    "Verduin",
+    "W. Deltrap"
+   ],
+   "invallers": [
+    {
+     "naam": "J. Deltrap",
+     "voor": "L. van Gasselt",
+     "m": "46"
+    }
+   ],
+   "spelers_notitie": "Volledige opstelling niet gevonden; genoemd in het verslag (Nieuwe Venlosche Courant 18-5-1916): Verduin en W. Deltrap speelden voor M. van Gasselt en Breuers, L. van Gasselt werd na rust vervangen door J. Deltrap (\"Deltran\" en \"Daltrap\" in de krant), verder H. van Gasselt en Grosfeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Grosfeld",
+     "notitie": "na rust"
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-05-18",
+     "delpher": "MMGAVL01:000007469:mpeg21:a0005",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007469:mpeg21:a0005",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Geldersche en Nijmeegsche Courant",
+     "datum": "1916-05-27",
+     "delpher": "MMRANM02:000018582:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRANM02:000018582:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Oefenduel tegen NEC, een van de sterkere tweedeklassers uit het oosten; VVV was bijna de hele wedstrijd in de meerderheid."
   },
   {
    "seizoen": "1916-1917",
@@ -12660,9 +12795,39 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-04-19",
+     "delpher": "MMGAVL01:000006837:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006837:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1922-04-19",
+     "delpher": "MMKB23:001954109:mpeg21:a00038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001954109:mpeg21:a00038",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1922-04-19",
+     "delpher": "MMRHCE01:000049844:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000049844:mpeg21:a0016",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing",
     "Delsing",
@@ -12680,7 +12845,30 @@
      "J. Dielen (midden)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (Provinciale Noordbrabantsche en 's Hertogenbossche courant 18-4-1922). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Provinciale Noordbrabantsche en 's Hertogenbossche courant 18-4-1922). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
+   "ht": "1-0",
+   "plaats": "'s-Hertogenbosch",
+   "note": "Tweede Paasdag. VVV was volledig, Wilhelmina had twee invallers.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "15",
+     "p": "Van Osch",
+     "notitie": "\"na een kwartier\""
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Van der Velden"
+    }
+   ]
   },
   {
    "seizoen": "1921-1922",
@@ -12705,13 +12893,33 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-04-24",
+     "delpher": "MMGAVL01:000006843:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006843:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1922-04-24",
+     "delpher": "ddd:010233565:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010233565:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 24-4-1922: J. Delsing."
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 24-4-1922: J. Delsing.",
+   "plaats": "Breda",
+   "note": "NAC werd met deze zege kampioen."
   },
   {
    "seizoen": "1921-1922",
@@ -12736,13 +12944,148 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1922-05-01",
+     "delpher": "ddd:010233571:mpeg21:a0067",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010233571:mpeg21:a0067",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scheidsrechter",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-05-01",
+     "delpher": "MMGAVL01:000006850:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006850:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "J. Delsing"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Nieuwsblad van het Zuiden 1-5-1922: J. Delsing."
+   "spelers_notitie": "Doelman Delsing volgens Nieuwsblad van het Zuiden 1-5-1922: J. Delsing.",
+   "plaats": "Tilburg",
+   "ht": "1-1",
+   "rf": "Leemhorst",
+   "note": "Laatste competitieduel van VVV in 1921-22.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Gielens",
+     "notitie": "uit een hoekschop"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "na een plotselinge uitval"
+    }
+   ]
+  },
+  {
+   "seizoen": "1921-1922",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Eindhoven",
+   "d": "1922-05-20",
+   "gf": 1,
+   "ga": 5,
+   "plaats": "Eindhoven",
+   "ht": "3-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Leo Wernaarts",
+     "notitie": "uit een hoekschop"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "door de rechtsbinnen van VVV, binnen een minuut na de 1-0, uit een hoekschop van links"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "A. de Zeeuw"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Leo Wernaarts"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Leo Wernaarts"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      1
+     ],
+     "p": "Cor Huybrechts"
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1922-05-22",
+     "delpher": "MMRHCE01:000051264:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000051264:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1922-05-18",
+     "delpher": "MMRHCE01:000051255:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000051255:mpeg21:a0015",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op zaterdag; de kop van het verslag noemt uitdrukkelijk \"V.V.V. I\". De automatische tekst van Delpher leest 9-1; op de krantenpagina staat 5-1 (\"De vijf gemaakte goaltjes\").",
+   "spelers_notitie": "Opstelling van VVV niet vermeld."
   },
   {
    "seizoen": "1922-1923",
@@ -62105,6 +62448,60 @@
     "Jan Schatorjé"
    ],
    "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Doelman Delsing ook volgens het verslag (Dagblad voor Noord-Limburg 9-8-1954). W. Heger I is Willy Heger, W. Heger II Wiel Heger, A. Nijholt Boy Nijholt en Steeghs Harrie Steegh, zoals in de Zilveren Bal-duels van augustus 1954. Het VVV-doelpunt (1-0, na tien minuten, uit een pass van Schatorjé) is in de scan niet aan een speler toe te wijzen."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1916-08-06",
+   "gf": 4,
+   "ga": 1,
+   "plaats": "Sittard",
+   "soort": "toernooi",
+   "toernooi": "Seriewedstrijden Avanti (Ophoven)",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-08-07",
+     "delpher": "MMKB23:001192074:mpeg21:a00031",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001192074:mpeg21:a00031",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Seriewedstrijden van Avanti op het terrein in Ophoven bij Sittard, met VVV, Quick (Sittard), Weert en Tegelen. Volgorde thuis/uit zoals in de krant; neutraal terrein. De krant noemt het een serie \"van eerste klas clubs\", maar zegt niet uitdrukkelijk dat het eerste elftal van VVV speelde. Speelduur en opstelling niet vermeld. Eerste ronde."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Quick (Sittard)",
+   "d": "1916-08-06",
+   "gf": 1,
+   "ga": 5,
+   "plaats": "Sittard",
+   "soort": "toernooi",
+   "toernooi": "Seriewedstrijden Avanti (Ophoven)",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-08-07",
+     "delpher": "MMKB23:001192074:mpeg21:a00031",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001192074:mpeg21:a00031",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Seriewedstrijden van Avanti op het terrein in Ophoven bij Sittard, met VVV, Quick (Sittard), Weert en Tegelen. Volgorde thuis/uit zoals in de krant; neutraal terrein. De krant noemt het een serie \"van eerste klas clubs\", maar zegt niet uitdrukkelijk dat het eerste elftal van VVV speelde. Speelduur en opstelling niet vermeld. Finale. Quick kreeg de ereprijs (zilveren beker), VVV de 1e prijs (verguld zilveren medaille)."
   }
  ],
  "trainers": {
@@ -62513,7 +62910,8 @@
    "bron": {
     "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
     "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
-   }
+   },
+   "notitie": "VVV eindigde als laatste, maar kon niet degraderen: de NVB bepaalde op 12-10-1915 dat de klasse-indeling van na het seizoen 1913-14 ook voor 1916-17 bleef gelden, en toen was VVV eersteklasser (De Nieuwe Courant 14-10-1915; Bredasche Courant 15-1-1916). NAC, MSV, Helmond en RVV speelden een promotiecompetitie om één vaste plaats in de 1e klasse; NAC won (Bredasche Courant 8-5-1916). Middelburg, in augustus 1916 ontstaan uit een fusie van eersteklasser Zeelandia en MVVO, kwam in 1916-17 in de 1e klasse (Limburger Koerier 18-8-1916). Het bericht van 22-8-1916 dat VVV zich uit de 1e klasse terugtrok, werd op 28-8-1916 herroepen (De Courant 22-8 en 28-8-1916)."
   },
   "1916-1917": {
    "competitie": "1e Klasse Zuid",
@@ -63263,7 +63661,8 @@
    "bron": {
     "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
     "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
-   }
+   },
+   "notitie": "VVV en Philips eindigden met 9 punten; VVV werd op doelgemiddelde laatste en degradeerde naar de 2e klasse. Op het veld won NOAD op 21-5-1922 met 1-2 bij Philips, waardoor VVV boven Philips bleef (Nieuwe Venlosche Courant 22-5-1922); na een protest van Philips werd die uitslag 1-1 (Nieuwe Venlosche Courant 14-6-1922). Een verzoek om herziening leverde niets op: het NVB-bestuur handhaafde de beslissing (Nieuwe Venlosche Courant 8-8-1922)."
   },
   "1922-1923": {
    "competitie": "2e klasse Zuid B",

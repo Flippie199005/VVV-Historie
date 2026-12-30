@@ -1370,6 +1370,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **1916 en 1922, onderzoek Dave (30-12-2026):**
+  - Nieuwe oefenduels (`V`): VVV – NEC 1-0 (14-5-1916, Grosfeld; nieuwe spelers `verduin` en `w-deltrap`, J. Deltrap invaller), seriewedstrijden
+    van Avanti in Ophoven (Sittard) 6-8-1916: VVV – Tegelen 4-1 en Quick (Sittard) – VVV 1-5 (`wid` 1916-08-06 en 1916-08-06-2, één bron,
+    voorbehoud eerste elftal in de notitie; nieuwe clubnaam "Quick (Sittard)"), Eindhoven – VVV 5-1 (20-5-1922, "V.V.V. I"; via de
+    alias als FC Eindhoven).
+  - Aangevuld: VVV – Wilhelmina 0-4 (24-4-1916: gespeeld in 's-Hertogenbosch, overgespeeld duel, `h` blijft thuis; rust, scheidsrechter Katoen,
+    makers van Wilhelmina), Wilhelmina – VVV 2-0 (17-4-1922), NAC – VVV 5-0 (23-4-1922), NOAD – VVV 1-1 (30-4-1922, scheidsrechter Leemhorst):
+    rust, makers, plaats en bronnen. MSV – VVV 7-0 (3-9-1916): niets nieuws voor VVV (alleen de opstelling van MSV).
+  - Uitleg als `standen[s].notitie` (wordt bij de stand getoond) bij 1915-1916 (geen degradatie door de NVB-regeling van 12-10-1915,
+    promotiecompetitie NAC/MSV/Helmond/RVV, Middelburg via fusie met Zeelandia, terugtrekking 22-8 herroepen 28-8) en 1921-1922
+    (Philips – NOAD 1-2 na protest 1-1, VVV op doelgemiddelde laatste, herziening zonder resultaat). Geen personen genoemd.
 - **Clubnamen TAC, MVV, Standaard (30-12-2026, punt van C):**
   - TAC gesplitst: VVV – TAC 4-1 (29-10-1922, 2e klasse Zuid B), TAC – VVV 1-6 (15-4-1923, in Tegelen) en de finale van het
     VVV-bekertoernooi VVV – TAC 2-1 n.v. (12-8-1923; Limburger Koerier 16-8-1923: "Na de thee valt Tegelen beter aan") heten nu
@@ -2886,6 +2897,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Noord-Limburgs Dagblad staat niet in Delpher; verslagen daaruit (vooral voor de volgorde van doelpunten en opstellingen)
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
+- **Wacht op Dave (30-12-2026, 1916 en 1922):**
+  - Doelcijfers VVV in de kranten wijken af; de stand blijft zoals hij is: 1915-16 nu 12-48 (voetbalarchieven.nl; Limburger Koerier
+    10-5-1916 ook 12-48), De Courant 16-5-1916 12-47, De Telegraaf 15-5-1916 13-45 (slecht leesbaar). 1921-22 nu 17-47 (ook Eindhovensch
+    Dagblad 13-6-1922 en NVC), Nieuwe Tilburgsche Courant en Bredasche Courant 17-48.
+  - Niet ingevoerd (twijfel): NEC – VVV 1-0 (28-5-1916; volgens de NVC "5 eerste en 6 tweede elftallers"), 't Tweede – VVV-combinatie
+    (25-5-1922, alleen aangekondigd), Constantia – VVV-Zwaluwen 3-0 (19-6-1922), toernooi Constantia 25-6-1922 (VVV – VOS 1-1, VVV won op
+    strafschoppen, en VVV – 't Tweede 3-1; aangekondigd als VVV res.), VfB Bottrop zonder uitslag. Duels zonder VVV (promotiecompetitie 1916:
+    NAC, MSV, Helmond, RVV; kampioenscompetitie 2e klasse 1922) zijn niet ingevoerd en niet als nacompetitie van VVV getoond.
 - **Wacht op Dave (30-12-2026, seizoen 1916-17):**
   - Niet ingevoerd (geen uitslag, niet bewezen gespeeld): EVV – VVV 24-12-1916 (alleen aankondiging NVC 23-12) en VVV – Militair elftal
     17-6-1917 (aankondiging en advertentie NVC 16-6).
@@ -2905,6 +2924,28 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – vertaling van twee standnotities (30-12-2026):** `tables['1915-1916'].notitie` en `tables['1921-1922'].notitie` zijn nieuw (nl).
+  Graag in de vertalingen opnemen. Voorstel:
+  - 1915-1916 de: "VVV wurde Letzter, konnte aber nicht absteigen: Der NVB beschloss am 12.10.1915, dass die Klasseneinteilung nach der
+    Saison 1913-14 auch für 1916-17 galt, und damals war VVV Erstligist (De Nieuwe Courant 14.10.1915; Bredasche Courant 15.1.1916). NAC,
+    MSV, Helmond und RVV spielten eine Aufstiegsrunde um einen festen Platz in der 1. Klasse; NAC gewann (Bredasche Courant 8.5.1916).
+    Middelburg, im August 1916 aus einer Fusion des Erstligisten Zeelandia mit MVVO entstanden, kam 1916-17 in die 1. Klasse (Limburger
+    Koerier 18.8.1916). Die Meldung vom 22.8.1916, VVV ziehe sich aus der 1. Klasse zurück, wurde am 28.8.1916 widerrufen (De Courant
+    22.8. und 28.8.1916)."
+  - 1915-1916 en: "VVV finished bottom but could not be relegated: on 12-10-1915 the NVB decided that the division of the classes after the
+    1913-14 season would also apply to 1916-17, and VVV were then a first-class club (De Nieuwe Courant 14-10-1915; Bredasche Courant
+    15-1-1916). NAC, MSV, Helmond and RVV played a promotion competition for one permanent place in the first class; NAC won (Bredasche
+    Courant 8-5-1916). Middelburg, formed in August 1916 by a merger of first-class Zeelandia and MVVO, joined the first class in 1916-17
+    (Limburger Koerier 18-8-1916). The report of 22-8-1916 that VVV were withdrawing from the first class was retracted on 28-8-1916
+    (De Courant 22-8 and 28-8-1916)."
+  - 1921-1922 de: "VVV und Philips beendeten die Saison mit 9 Punkten; VVV wurde nach dem Torquotienten Letzter und stieg in die 2. Klasse
+    ab. Auf dem Platz gewann NOAD am 21.5.1922 mit 2:1 bei Philips, wodurch VVV vor Philips blieb (Nieuwe Venlosche Courant 22.5.1922);
+    nach einem Protest von Philips wurde dieses Ergebnis 1:1 (Nieuwe Venlosche Courant 14.6.1922). Ein Antrag auf Überprüfung blieb
+    erfolglos: Der Vorstand des NVB hielt an der Entscheidung fest (Nieuwe Venlosche Courant 8.8.1922)."
+  - 1921-1922 en: "VVV and Philips both finished on 9 points; VVV came bottom on goal average and were relegated to the second class. On
+    the pitch NOAD won 1-2 at Philips on 21-5-1922, which kept VVV above Philips (Nieuwe Venlosche Courant 22-5-1922); after a protest by
+    Philips that result became 1-1 (Nieuwe Venlosche Courant 14-6-1922). A request for review came to nothing: the NVB board upheld the
+    decision (Nieuwe Venlosche Courant 8-8-1922)."
 - **A – Standaard, bekerduel 16-12-1962 (30-12-2026):** VVV – Standaard 6-2 (KNVB-beker, 2e ronde) staat zonder plaats en
   bron onder dezelfde naam als de Limburgse amateurclub Standaard van 1940-41. Graag nagaan welke club het is en zo nodig een plaats
   tussen haakjes geven.
