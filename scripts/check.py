@@ -194,6 +194,44 @@ if data:
     if _zonder:
         warnings.append(f"notitie zegt 'koppeling waarschijnlijk' maar de vlag ontbreekt ({len(_zonder)}): {', '.join(sorted(set(_zonder))[:6])}"
                         " (zet koppeling: \"waarschijnlijk\" in personen_extra.json, zie DATAMODEL kop)")
+# clubnaam in een VVV-stand die niet de naam uit de wedstrijden van dat seizoen is (dan geen link naar de clubpagina; chat C 30-12-2026):
+# een stand-naam zonder duel onder die naam, terwijl een duel van dat seizoen een gelijkende naam heeft. Oplossen in
+# pipeline/club_aliassen.json (`overal` of `standen`); een terechte uitzondering in `standen_uitzonderingen` met reden.
+import collections as _col
+def _clubsleutel(n):
+    n = re.sub(r"\([^)]*\)", " ", n.lower().replace("’", "'").replace("‘", "'"))
+    return [x for x in re.split(r"[^a-z0-9äöüé]+", n) if x and x not in ("vv", "sc", "fc", "rfc", "sv", "sportclub", "rkvv", "t")]
+def standnamen_zonder_duel(data, uitz):
+    def sz(m):
+        if m.get("s"): return m["s"]
+        y, mo = int(m["d"][:4]), int(m["d"][5:7]); return f"{y}-{y+1}" if mo >= 7 else f"{y-1}-{y}"
+    per = _col.defaultdict(set)
+    for m in data.get("matches", []): per[sz(m)].add(m["o"])
+    standen = [(s, t.get("rows") or []) for s, t in data.get("tables", {}).items()]
+    standen += [(s, (g.get("stand") or {}).get("rows") or []) for s, v in data.get("nacompetitie", {}).items() for g in v.get("groepen", [])]
+    standen += [(s, x["stand"].get("rows") or []) for s, v in data.get("seizoen_delen", {}).items() for x in v if isinstance(x.get("stand"), dict)]
+    uit = []
+    for s, rows in standen:
+        namen = {r[1] for r in rows}
+        for r in rows:
+            if (len(r) > 9 and r[9]) or r[1] in per[s] or f"{s}|{r[1]}" in uitz: continue
+            k = _clubsleutel(r[1])
+            kand = []
+            for o in per[s]:
+                ko = _clubsleutel(o)
+                if o in namen or not k or not ko: continue
+                if ko[0] == k[0] or " ".join(k) in " ".join(ko) or " ".join(ko) in " ".join(k): kand.append(o)
+            if kand: uit.append(f"{s}: {r[1]} (wedstrijden: {', '.join(sorted(kand))})")
+    return sorted(set(uit))
+if data:
+    try:
+        _uz = json.load(open(os.path.join(ROOT, "pipeline", "club_aliassen.json"), encoding="utf-8")).get("standen_uitzonderingen", {})
+    except (OSError, ValueError):
+        _uz = {}
+    _sz_ = standnamen_zonder_duel(data, _uz)
+    if _sz_:
+        warnings.append(f"clubnaam in een stand anders dan in de wedstrijden van dat seizoen ({len(_sz_)}): " + "; ".join(_sz_[:4])
+                        + (" …" if len(_sz_) > 4 else "") + " (pipeline/club_aliassen.json: overal of standen)")
 # samengevoegde personen: oud ID door niemand gebruikt, nieuw ID bestaat (build_data.py stopt al; dit vangt een handmatige data.json)
 if data:
     _pids = {p.get("id") for p in data.get("players", []) + data.get("staff", [])}

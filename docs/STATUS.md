@@ -2996,6 +2996,19 @@ clubmensen Theo Spreuwenberg, Sjraar Braem, Sten van de Walle en Geert Beusker (
 `personen_extra.json` alleen de vlag). Niet bij Joep Delsing Sr./Jr., Jan Tilmans, Tax, Holla, Berendsen, Ebus en Henri van Gasselt.
 `check.py` waarschuwt als een notitie (personen_extra.json of club.txt) het zegt en de vlag ontbreekt; nu 0. Geen waarde of telling gewijzigd.
 
+**Af 30-12-2026 (clubnamen in de amateurstanden; melding Dave "Velocitas (Breda)" niet klikbaar):** `club_aliassen.json` `overal`
++11 (Velocitas (Breda) → Velocitas, GUDOK → Gudok, MSV (Maastricht) → MSV, ‘t Zesde → 't Zesde, Baronie/DNL → Baronie-DNL,
+Standaard (I) → Standaard, Dongen Vooruit → Dongen, VVH’16 → VV Heerlen '16, Sittardse Boys → Sittardsche Boys, Chevremont →
+VV Chevremont, RBC → RBC Roosendaal) en nieuw `standen` (alleen standen, per seizoen): SC Emma → Emma (Treebeek) 1945-51, Emma →
+Emma (Dordrecht) 1951-54, TAC (Tilburg) → TAC 1928-32, MVV → MVV Maastricht 1945-54, NAC → NAC Breda 1946-54, Sparta → Sparta
+Rotterdam 1951-54, LONGA → Longa 1923-26, RFC Roermond → Roermond 1945-46, VCV Zeeland → Vlissingen 1946-48, Baronie → De Baronie
+1936-37. Elk geval nagelopen met de duels van dat seizoen (tegenstander, plaats). 28 standregels anders; wedstrijden, clubs, logo's,
+stats.json en week.json gelijk. `check.py` waarschuwt voortaan voor een stand-naam zonder duel terwijl een duel van dat seizoen een
+gelijkende naam heeft; uitzondering in `standen_uitzonderingen`: 1922-23 TAC (Tegelen) (de duels staan als "TAC", die naam dekt ook
+TAC Tilburg). Niet gekoppeld (geen duel van dat seizoen gevonden): Volt's Sportvereniging 1923-24; ook Boxtel, TSV, VSC, BVV 2, PSV 2,
+Helmond (1923-25) en Willem II, Hermes DVS, FC Kerkrade (KNVB-najaar 1954) hebben geen duel, dat is ontbrekende data, geen naamfout.
+Ook: notitie bij `stand_krant` 1916-1917 verduidelijkt (alle zes VVV-duels bekend; de duels tussen de andere clubs ontbreken).
+
 **Af 30-12-2026 (Limburgse beker officieel; stand uit de krant; besluit Dave 30-12-2026, punten van B):** nieuw type `R` "Regionale
 beker" (DATAMODEL, Wedstrijdtype; nieuw waarde, fmt blijft 4). Telt als officieel (`OFFICIEEL`/`OFF` in build_stats, build_data,
 build_controle; `verwerk_wachtrij.TYPES`), maar niet bij KNVB-beker (`c == 'B'`) of competitie (`c == 'C'`). MSV – VVV 7-0 (3-9-1916) in
@@ -3451,6 +3464,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **B – TAC (30-12-2026):** de duels onder "TAC" zijn deels TAC Tegelen (1922-23, 1923-24) en deels TAC Tilburg (1928-34); graag splitsen
+  (bijv. de Tegelse duels als "TAC (Tegelen)", dat al bestaat). Daarna kan de uitzondering in `club_aliassen.json` weg. Zelfde vraag voor
+  "MVV" (Maastricht en Nijmegen in de plaatsen) en "Standaard" (1940-41 en een bekerduel in 1962).
+- **D – vertaling notitie nacompetitie 1916-17 (30-12-2026):** de tekst van `stand.notitie` is nu "Alle zes duels van VVV zijn bekend. De
+  eindstand komt uit de krant, omdat de uitslagen van de zes duels tussen de andere clubs nog niet gevonden zijn."; graag de/en bijwerken.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A

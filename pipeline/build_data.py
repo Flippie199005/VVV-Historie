@@ -2068,6 +2068,24 @@ for _o, _x in _sv.items():
     assert _n in _sv_ids, f'personen_samengevoegd.json {_o}: nieuw ID {_n} bestaat niet'
     _d.setdefault('id_samengevoegd', {})[_o] = {k: v for k, v in (('id', _n), ('reden', _x['reden']), ('datum', _x.get('datum'))) if v}
 print('samengevoegde personen (id_samengevoegd):', len(_sv))
+# ---------- clubnamen in de standen (club_aliassen.json `standen`, chat C 30-12-2026): de naam uit de wedstrijden van dat seizoen ----------
+def _standnaam(n, sz):
+    for _r in _CA.get('standen', []):
+        if n == _r['naam'] and _r.get('van', '0000') <= sz <= _r['tm']: return _r['wordt']
+    return n
+_nst = collections.Counter()
+def _standrijen(rows, sz, waar):
+    for _row in rows or []:
+        if len(_row) > 9 and _row[9]: continue   # VVV zelf
+        _n = _standnaam(_row[1], sz)
+        if _n != _row[1]: _row[1] = _n; _nst[waar] += 1
+for _s, _t in _d['tables'].items(): _standrijen(_t.get('rows'), _s, 'tables')
+for _s, _v in _d.get('nacompetitie', {}).items():
+    for _g in _v['groepen']: _standrijen((_g.get('stand') or {}).get('rows'), _s, 'nacompetitie')
+for _s, _v in _d.get('seizoen_delen', {}).items():
+    for _x in _v:
+        if isinstance(_x.get('stand'), dict): _standrijen(_x['stand'].get('rows'), _s, 'seizoen_delen')
+print('clubnamen in standen gelijkgetrokken:', dict(_nst))
 # ---------- publicatiefilter (chat C, besluit Dave 29-12-2026): interne opmerkingen niet in het gepubliceerde bestand ----------
 import publicatie as _pub
 _d = _pub.publiceer(_d, 'data.json', ids={p['id'] for p in list(_d['players']) + list(_d.get('staff', []))})
