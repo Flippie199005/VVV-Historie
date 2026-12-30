@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-30",
+ "peildatum": "2026-12-31",
  "gebouwd_met": "2026-12-30",
  "club": {
   "oprichting": "1903-02-07",
@@ -111,21 +111,13 @@
  ],
  "jarigen_nu": [
   {
-   "id": "jan-versleijen",
-   "naam": "Jan Versleijen",
-   "d": "2026-12-29",
-   "jaren": 71,
-   "rol": "trainer",
-   "dag": "gisteren"
-  },
-  {
    "id": "harrie-schreurs",
    "naam": "Harrie Schreurs",
    "d": "2026-12-31",
    "jaren": 72,
    "rol": "speler",
    "wedstrijden": 94,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "danny-holla",
@@ -134,6 +126,24 @@
    "jaren": 39,
    "rol": "speler",
    "wedstrijden": 20,
+   "dag": "vandaag"
+  },
+  {
+   "id": "rene-eijer",
+   "naam": "René Eijer",
+   "d": "2027-01-01",
+   "jaren": 64,
+   "rol": "speler",
+   "wedstrijden": 74,
+   "dag": "morgen"
+  },
+  {
+   "id": "ennio-van-der-gouw",
+   "naam": "Ennio van der Gouw",
+   "d": "2027-01-01",
+   "jaren": 26,
+   "rol": "speler",
+   "wedstrijden": 37,
    "dag": "morgen"
   }
  ],
@@ -167,7 +177,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 9,
+  "dagen": 8,
   "feiten": [
    {
     "kop": "Stand",
@@ -577,7 +587,7 @@
   },
   {
    "kop": "21-0",
-   "tekst": "De grootste zege in een oefenduel: EVV - FC VVV 0-21 (1984). In totaal staan er 1.319 oefenwedstrijden in de database.",
+   "tekst": "De grootste zege in een oefenduel: EVV - FC VVV 0-21 (1984). In totaal staan er 1.327 oefenwedstrijden in de database.",
    "w": "1984-07-18"
   },
   {

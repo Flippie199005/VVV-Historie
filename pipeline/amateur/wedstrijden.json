@@ -6676,6 +6676,961 @@
   },
   {
    "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-08-30",
+   "c": "V",
+   "h": 0,
+   "o": "Venlosche militairen",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Blerick",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-09-01",
+     "delpher": "MMGAVL01:000009121:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009121:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-09-03",
+     "delpher": "MMGAVL01:000009122:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009122:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "note": "Oefenduel te Blerick tegen een elftal van de militairen die toen in Venlo in garnizoen lagen; de eerste overwinning van het seizoen. De Nieuwe Venlosche Courant spreekt op 1-9 van \"een V.V.V. elftal\" en op 3-9 van \"V.V.V. I\". Opstelling en makers niet vermeld.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-09-06",
+   "c": "V",
+   "h": 1,
+   "o": "Militair elftal",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-09-08",
+     "delpher": "MMGAVL01:000009130:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009130:mpeg21:a0026",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-09-08",
+     "delpher": "MMKB23:001179121:mpeg21:a00051",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001179121:mpeg21:a00051",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "L. van Gasselt",
+    "v. Oeijen",
+    "J. Ariaens",
+    "H. van Gasselt",
+    "Berendsen",
+    "Leenen",
+    "Tinneveld",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Janssen (voorhoede)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 8-9-1914): Seewald; L. v. Gasselt, S. v. Oijen; J. Ariaens, H. v. Gasselt, A. Berendsen; Janssen, Leenen, Tinneveld, Paes, W. Dielen. \"S. v. Oijen\" is de v. Oeijen van 1913-14. Faessen, M. van Gasselt en Vullinghs ontbraken. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "note": "Oefenduel ten bate van het Koninklijk Nationaal Steuncomité. \"Onder tamelijke belangstelling\" (Nieuwe Venlosche Courant), \"druk bezocht\" (Limburger Koerier). Makers niet genoemd.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-10-18",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 0,
+   "o": "GSC (Roermond)",
+   "gf": 1,
+   "ga": 0,
+   "ht": "0-1",
+   "plaats": "Roermond",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-10-20",
+     "delpher": "MMGAVL01:000009272:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009272:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-10-20",
+     "delpher": "MMKB23:001177029:mpeg21:a00024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177029:mpeg21:a00024",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "v. Oeijen",
+    "M. van Gasselt",
+    "Ebus",
+    "Berendsen",
+    "J. Ariaens",
+    "P. Janssen",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Peeters (voorhoede)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 20-10-1914): Seewald; S. v. Oijen, M. v. Gasselt; J. Ebus, Berendsen, J. Ariaens; P. Janssen, Breuers, Peeters, Paes, Dielen. VVV had \"verschillende invallers\". De \"Jeu\" in het verslag is M. van Gasselt. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Cox (GSC)",
+     "f": "ed",
+     "notitie": "een paar minuten voor rust: Cox wilde na een ren van Paes terugspelen op zijn doelman"
+    }
+   ],
+   "note": "Eerste competitieduel van VVV in de noodcompetitie. In de eerste helft stopte de VVV-doelman een strafschop van Verheggen (Limburger Koerier).",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-11-01",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 1,
+   "o": "MVV",
+   "gf": 0,
+   "ga": 1,
+   "ht": "0-1",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-11-02",
+     "delpher": "MMKB23:001177054:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177054:mpeg21:a00047",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-11-03",
+     "delpher": "MMKB23:001177055:mpeg21:a00031",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177055:mpeg21:a00031",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-11-12",
+     "delpher": "MMGAVL01:000009280:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009280:mpeg21:a0015",
+     "velden": [
+      "stand"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "H. van Gasselt",
+    "Detiger"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (de tweede van \"de beide Van Gasselts\")"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt (Limburger Koerier 3-11-1914). Detiger speelde rechtsbuiten en na rust middenvoor. De Nieuwe Venlosche Courant van 31-10 tot en met 7-11-1914 zit niet in Delpher.",
+   "ev": [
+    {
+     "m": "20",
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Ulrich",
+     "notitie": "na ongeveer 20 minuten, \"met een kalm schot\""
+    }
+   ],
+   "note": "In de tweede helft werd Ulrich (MVV) uit het veld gestuurd, \"waarschijnlijk om een beleediging van den scheidsrechter\" (Limburger Koerier 3-11-1914; de regel staat in een vouw van de krant). Betrekkelijk weinig toeschouwers.",
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-11-08",
+   "c": "V",
+   "h": 1,
+   "o": "Helmond",
+   "gf": 1,
+   "ga": 0,
+   "ht": "0-0",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-11-10",
+     "delpher": "MMGAVL01:000009279:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009279:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-11-10",
+     "delpher": "MMKB23:001177069:mpeg21:a00059",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177069:mpeg21:a00059",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1914-11-11",
+     "delpher": "MMRHCE01:000038718:mpeg21:a0019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000038718:mpeg21:a0019",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "H. van Gasselt",
+    "v. Oeijen",
+    "Ebus",
+    "M. van Gasselt",
+    "J. Ariaens",
+    "Detiger",
+    "Van der Zanden",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 10-11-1914): Seewald; H. v. Gasselt, S. v. Oijen; J. Ebus, M. v. Gasselt, J. Ariaens; Detiger, v. d. Zanden, Breuers, Dielen, Paes. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "m": "60",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "ongeveer een kwartier na rust, schot van dichtbij; maker niet genoemd"
+    }
+   ],
+   "note": "Oefenduel.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-11-15",
+   "c": "X",
+   "h": 1,
+   "o": "Roode Kruis-elftal",
+   "gf": 5,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-11-17",
+     "delpher": "MMGAVL01:000009284:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009284:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "H. van Gasselt",
+    "Faessen",
+    "Ebus",
+    "M. van Gasselt",
+    "J. Janssen",
+    "Rooswinkel",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 17-11-1914): Seewald; H. v. Gasselt, Faessen; J. Ebus, M. v. Gasselt, Vullinghs; J. Janssen, Rooswinkel, Breuers, Dielen, Paes. De krant noemt M. van Gasselt ook bij het Roode Kruis-elftal. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "note": "Oefenduel ten bate van het Roode Kruis, voortijdig gestaakt wegens regen, wind en sneeuw: \"De tweede 3 kwartier werd dan ook maar half uitgespeeld.\" 5-2 is de stand bij het staken; telt niet mee. Het Roode Kruis-elftal bestond uit VVV-leden (onder wie Detiger, Vink en Latour) en speelde voor rust met tien man; na rust viel Vink in. Bijna geen toeschouwers.",
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-11-22",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 0,
+   "o": "MSV",
+   "gf": 1,
+   "ga": 2,
+   "ht": "1-0",
+   "rf": "Quaedvlieg",
+   "plaats": "Maastricht",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-11-24",
+     "delpher": "MMGAVL01:000009288:mpeg21:a0005",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009288:mpeg21:a0005",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-11-24",
+     "delpher": "MMKB23:001177094:mpeg21:a00035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177094:mpeg21:a00035",
+     "velden": [
+      "uitslag",
+      "scheidsrechter",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "F. Latour",
+    "Faessen",
+    "H. van Gasselt",
+    "J. Ariaens",
+    "M. van Gasselt",
+    "Ebus",
+    "Dielen",
+    "Detiger",
+    "Breuers",
+    "Rooswinkel"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 24-11-1914): Latour (doel); Faessen, H. van Gasselt (achter); Ariaens, M. v. Gasselt, Ebus (midden); Paes, Dielen, Detiger, Breuers, Rooswinkel. Faessen viel in de eerste helft geblesseerd uit; VVV speelde met tien man verder, met M. van Gasselt als back en Detiger als spil. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "m": "1",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "\"binnen 1 minuut\"; maker niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Paes",
+     "notitie": "na rust, langs doelman Dumoulin"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "in het laatste kwartier, door de linksbinnen van MSV (naam niet genoemd)"
+    }
+   ],
+   "note": "Om kwart over twee begonnen.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-11-29",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 1,
+   "o": "MSV",
+   "gf": 0,
+   "ga": 0,
+   "ht": "0-0",
+   "rf": "Van Ewijk",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-12-03",
+     "delpher": "MMGAVL01:000009295:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009295:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-12-01",
+     "delpher": "MMKB23:001177106:mpeg21:a00023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177106:mpeg21:a00023",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De courant",
+     "datum": "1914-12-01",
+     "delpher": "MMKB19:003544280:mpeg21:a00023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003544280:mpeg21:a00023",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "F. Latour",
+    "Faessen",
+    "H. van Gasselt",
+    "Ebus",
+    "M. van Gasselt",
+    "J. Ariaens",
+    "J. Janssen",
+    "Rooswinkel",
+    "Breuers",
+    "Detiger",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 3-12-1914), waar \"J. Jansen\" staat: J. Janssen. Paes ontbrak; VVV had een invaller voor hem (Limburger Koerier).",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-12-06",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 0,
+   "o": "MVV",
+   "gf": 1,
+   "ga": 0,
+   "ht": "0-1",
+   "plaats": "Maastricht",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-12-08",
+     "delpher": "MMGAVL01:000009298:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009298:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "verslag",
+      "stand"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-12-08",
+     "delpher": "MMKB23:001177118:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001177118:mpeg21:a00040",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "F. Latour",
+    "H. van Gasselt",
+    "v. Oeijen",
+    "J. Ariaens",
+    "M. van Gasselt",
+    "Ebus",
+    "Dielen",
+    "Breuers",
+    "Rooswinkel"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Paes (voorhoede)",
+     "Janssen (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 8-12-1914): Latour (doel), H. v. Gasselt, S. v. Oijen (achter), Ariaens, M. v. Gasselt, Ebus (midden), Paes, Dielen, Breuers, Rooswinkel, Janssen (voor). Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "m": "35",
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "ongeveer tien minuten voor rust, een bal die via doelman Henfling in het net belandde; schutter niet genoemd"
+    }
+   ],
+   "note": "Volgens de krant de eerste zege van VVV in Maastricht op MVV in lange tijd. VVV was niet compleet.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-12-13",
+   "c": "V",
+   "h": 1,
+   "o": "Steun-elftal",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-12-15",
+     "delpher": "MMGAVL01:000009301:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009301:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald"
+   ],
+   "spelers_notitie": "Alleen doelman Seewald wordt bij VVV genoemd (Nieuwe Venlosche Courant 15-12-1914). Bij het Steun-elftal speelden onder anderen Latour, Detiger, Van Gasselt (vermoedelijk M.) en Von Heijden (Quick Nijmegen).",
+   "note": "Oefenduel voor een liefdadig doel. Maker niet genoemd. Weinig publiek.",
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1914-12-27",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "gf": 4,
+   "ga": 1,
+   "ht": "2-1",
+   "rf": "Leenen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-12-29",
+     "delpher": "MMGAVL01:000009308:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009308:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-12-31",
+     "delpher": "MMGAVL01:000009309:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000009309:mpeg21:a0027",
+     "velden": [
+      "doelpunten",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "Faessen",
+    "M. van Gasselt",
+    "Ebus",
+    "H. van Gasselt",
+    "J. Ariaens",
+    "Detiger",
+    "J. Janssen",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 29-12-1914): Seewald; Faessen, M. v. Gasselt; Ebus, H. v. Gasselt, Ariaens; Detiger, J. Janssen, Breuers, Paes, Dielen. Tijdens het duel ruilden Jeu (M.) en Henri van Gasselt van plaats. Aangekondigd (24-12) was Vullinghs in plaats van J. Janssen. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Paes",
+     "notitie": "uit een voorzet van Detiger"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "\"geen 2 minuten later\", door de rechtsbuiten van GSC (naam niet genoemd)"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Paes",
+     "notitie": "kopbal, voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Detiger",
+     "notitie": "na rust; de bal ontfutseld aan doelman Piek (de krant schrijft \"Detinger\")"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Paes"
+    }
+   ],
+   "note": "Scheidsrechter Van Ewijk was niet verschenen; de heer Leenen leidde het duel. GSC-doelman Piek speelde geblesseerd. Het verslag loopt over twee nummers (29 en 31-12-1914).",
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-01-24",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 1,
+   "o": "MVV",
+   "gf": 2,
+   "ga": 0,
+   "ht": "0-0",
+   "rf": "Van Iterson",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-01-26",
+     "delpher": "MMGAVL01:000011358:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011358:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-01-29",
+     "delpher": "MMKB23:001183051:mpeg21:a00037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001183051:mpeg21:a00037",
+     "velden": [
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1915-01-25",
+     "delpher": "ddd:010651734:mpeg21:a0037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010651734:mpeg21:a0037",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "H. van Gasselt",
+    "Faessen",
+    "J. Ariaens",
+    "M. van Gasselt",
+    "Ebus",
+    "Dielen",
+    "Breuers",
+    "Detiger",
+    "F. Vullinghs",
+    "Rooswinkel"
+   ],
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 26-1-1915), dezelfde in de Limburger Koerier van 29-1-1915. Vullinghs is F. Vullinghs: de Limburger Koerier noemt de maker \"Frans\". Paes ontbrak.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "F. Vullinghs",
+     "notitie": "na rust, via de paal; uit een pass van Detiger"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Detiger",
+     "notitie": "na rust, op eigen houtje (de Nieuwe Venlosche Courant schrijft \"Detinger\", de Limburger Koerier \"Deticher\")"
+    }
+   ],
+   "note": "Volgens de Limburger Koerier werden twee doelpunten van VVV afgekeurd wegens buitenspel. Weinig publiek.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-02-14",
+   "c": "V",
+   "h": 1,
+   "o": "Militairen",
+   "gf": 8,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-02-13",
+     "delpher": "MMGAVL01:000011368:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011368:mpeg21:a0008",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-02-16",
+     "delpher": "MMGAVL01:000011371:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011371:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "note": "Oefenduel van VVV I tegen \"een sterk militair elftal\" (aankondiging 13-2-1915). Opstelling en makers niet vermeld. Het competitieduel VVV - GSC dat landelijke kranten voor deze dag noemden, werd niet gespeeld.",
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-02-21",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 0,
+   "o": "MVV",
+   "gf": 3,
+   "ga": 0,
+   "ht": "0-1",
+   "plaats": "Maastricht",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-02-23",
+     "delpher": "MMGAVL01:000011376:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011376:mpeg21:a0018",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-02-23",
+     "delpher": "MMKB23:001183097:mpeg21:a00041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001183097:mpeg21:a00041",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1915-02-22",
+     "delpher": "MMKB04:000185444:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB04:000185444:mpeg21:a0016",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers_notitie": "Geen opstelling: geen van beide verslagen noemt spelers van VVV. VVV speelde met één invaller (Limburger Koerier).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "voor rust, \"door een misverstand der gebroeders\" (de backs Jaspers van MVV)"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "notitie": "na rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "notitie": "na rust"
+    }
+   ],
+   "note": "MVV speelde na ongeveer 20 minuten met tien man na een botsing van Frans Gilissen met een VVV'er; de aanvoerder van VVV stond geen invaller toe.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-02-28",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 1,
+   "o": "MSV",
+   "gf": 1,
+   "ga": 0,
+   "ht": "0-0",
+   "rf": "Willeboordse",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-03-02",
+     "delpher": "MMGAVL01:000011381:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011381:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1915-03-01",
+     "delpher": "MMKB04:000185460:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB04:000185460:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "Faessen",
+    "H. van Gasselt",
+    "Ebus",
+    "M. van Gasselt",
+    "J. Ariaens",
+    "H. Lamberts",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (voorhoede)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 2-3-1915): Seewald; Faessen, H. v. Gasselt; Ebus, M. v. Gasselt, Ariaens; Lamberts, Vullinghs, Breuers, Paes, Dielen. Detiger was aangekondigd, maar ontbrak. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Vullinghs",
+     "notitie": "tweede helft, schot van korte afstand langs doelman Dumoulin"
+    }
+   ],
+   "note": "De eerste nederlaag van MSV; VVV kwam aan de leiding in de afdeling. Vrij veel toeschouwers.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -6688,9 +7643,512 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1914-1915",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1914-1915/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-03-16",
+     "delpher": "MMGAVL01:000011391:mpeg21:a0005",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011391:mpeg21:a0005",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Arnhemsche courant",
+     "datum": "1915-03-15",
+     "delpher": "MMKB08:000102759:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB08:000102759:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "ht": "1-3",
+   "spelers": [
+    "Seewald"
+   ],
+   "spelers_notitie": "Geen opstelling gevonden; alleen doelman Seewald wordt genoemd (Nieuwe Venlosche Courant 16-3-1915).",
+   "ev": [
+    {
+     "m": "10",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "m": "15",
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "vijf minuten later"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "voor rust, na een blunder van de VVV-doelman"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ],
+     "notitie": "na rust; volgorde en makers van de vier doelpunten na rust niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      5
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      6
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      7
+     ]
+    }
+   ],
+   "note": "Eerste ronde (groep H). Maker van het VVV-doelpunt niet genoemd. Groot aantal toeschouwers; op 11-3 waren al ruim 250 kaarten in de voorverkoop verkocht. Bij Vitesse keepte Ras, omdat Göbel geblesseerd was (voorbeschouwing 13-3-1915)."
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-03-21",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 0,
+   "o": "MSV",
+   "gf": 0,
+   "ga": 3,
+   "ht": "1-0",
+   "plaats": "Maastricht",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-03-23",
+     "delpher": "MMGAVL01:000011396:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011396:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-03-23",
+     "delpher": "MMKB23:001183152:mpeg21:a00070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001183152:mpeg21:a00070",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1915-03-22",
+     "delpher": "MMKB04:000185504:mpeg21:a0061",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB04:000185504:mpeg21:a0061",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "H. van Gasselt",
+    "Faessen",
+    "Ebus"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt (Nieuwe Venlosche Courant 23-3-1915); op een gegeven moment speelden H. van Gasselt en Faessen voorwaarts en Ebus als back. VVV had twee invallers (Limburger Koerier).",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "voor rust, door de linksbinnen van MSV (naam niet genoemd)"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "na rust, door de linksbuiten van MSV (naam niet genoemd)"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "kort daarna, opnieuw de linksbuiten"
+    }
+   ],
+   "note": "Doelman Seewald was \"enorm op dreef\", anders was de nederlaag groter geweest.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-04-18",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 0,
+   "o": "GSC (Roermond)",
+   "gf": 1,
+   "ga": 1,
+   "ht": "1-1",
+   "rf": "Willeboordse",
+   "plaats": "Roermond",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-04-20",
+     "delpher": "MMGAVL01:000011416:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011416:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-04-21",
+     "delpher": "MMKB23:001178037:mpeg21:a00055",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001178037:mpeg21:a00055",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "scheidsrechter",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "J. Janssen",
+    "H. van Gasselt",
+    "J. Deltrap",
+    "M. van Gasselt",
+    "J. Ariaens",
+    "J. Tilmans",
+    "H. Lamberts",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 20-4-1915): Seewald; J. Janssen, H. v. Gasselt; J. Deltrap, M. v. Gasselt, J. Ariaens; Tilmans, Lamberts, Breuers, Paes, Dielen. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "H. Lamberts",
+     "notitie": "uit een voorzet van Dielen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Haenen",
+     "notitie": "voor rust; hij wrong zich door vier VVV'ers heen"
+    }
+   ],
+   "note": "Paes miste een strafschop; volgens de Nieuwe Venlosche Courant vóór de gelijkmaker en tegen de lat, volgens de Limburger Koerier erna en tegen de paal. De Limburger Koerier noemt beide elftallen \"vrijwel volledig\", de Nieuwe Venlosche Courant VVV juist onvolledig.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-05-02",
+   "c": "C",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "gf": 4,
+   "ga": 0,
+   "ht": "3-0",
+   "rf": "Willeboordse",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-05-01",
+     "delpher": "MMGAVL01:000011423:mpeg21:a0095",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011423:mpeg21:a0095",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-05-06",
+     "delpher": "MMGAVL01:000011428:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011428:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "verslag",
+      "stand"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-05-05",
+     "delpher": "MMKB23:001178061:mpeg21:a00064",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001178061:mpeg21:a00064",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De courant",
+     "datum": "1915-05-03",
+     "delpher": "MMKB19:003525102:mpeg21:a00012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003525102:mpeg21:a00012",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "H. van Gasselt",
+    "v. Oeijen",
+    "Ebus",
+    "Rooswinkel",
+    "J. Ariaens",
+    "H. Lamberts",
+    "Breuers",
+    "Vink"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Janssen (voorhoede)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 6-5-1915): Seewald; H. v. Gasselt, S. v. Oijen; Ebus, Rooswinkel, Ariaens; Lamberts, Janssen, Breuers, Paes, Vink. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "note": "Drie doelpunten voor rust en een na rust uit een snelle aanval; makers niet genoemd. GSC had volgens de Nieuwe Venlosche Courant vijf invallers, volgens de Limburger Koerier zeven. De scheidsrechter staat alleen in de voorbeschouwing (1-5-1915). Laatste competitieduel van VVV.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-05-16",
+   "c": "V",
+   "h": 1,
+   "o": "Sparta (Gestel)",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Valkenswaard",
+   "soort": "toernooi",
+   "toernooi": "Seriewedstrijden Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch dagblad",
+     "datum": "1915-05-18",
+     "delpher": "MMRHCE01:000055021:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000055021:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-05-18",
+     "delpher": "MMGAVL01:000011437:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011437:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "note": "Seriewedstrijden te Valkenswaard. Sparta uit Gestel verving het teruggetrokken NAC. Volgorde thuis/uit zoals in de krant; neutraal terrein. Opstelling en maker niet vermeld. Eerste ronde.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-05-16",
+   "c": "V",
+   "h": 0,
+   "o": "De Valk",
+   "gf": 2,
+   "ga": 3,
+   "ht": "3-1",
+   "plaats": "Valkenswaard",
+   "soort": "toernooi",
+   "toernooi": "Seriewedstrijden Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch dagblad",
+     "datum": "1915-05-18",
+     "delpher": "MMRHCE01:000055021:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000055021:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-05-18",
+     "delpher": "MMGAVL01:000011437:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011437:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "De Valk maakte de drie doelpunten voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "notitie": "\"spoedig\" na rust"
+    }
+   ],
+   "note": "Finale van de seriewedstrijden te Valkenswaard. VVV ontving als tweede prijs een zilveren medaille. Opstelling en makers niet vermeld; de volgorde van de eerste vier doelpunten is niet zeker, alleen dat VVV begon met 0-1 en De Valk voor rust op 3-1 kwam.",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1914-1915",
+   "tp": "A",
+   "d": "1915-05-24",
+   "c": "V",
+   "h": 1,
+   "o": "Hercules (Utrecht)",
+   "gf": 0,
+   "ga": 2,
+   "rf": "Van Ewijk",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-05-22",
+     "delpher": "MMGAVL01:000011439:mpeg21:a0063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011439:mpeg21:a0063",
+     "velden": [
+      "aankondiging",
+      "opstelling",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-05-26",
+     "delpher": "MMGAVL01:000011442:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011442:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-05-27",
+     "delpher": "MMKB23:001178101:mpeg21:a00032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001178101:mpeg21:a00032",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Seewald",
+    "L. van Gasselt",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "J. Ariaens",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling (Nieuwe Venlosche Courant 22-5-1915): Seewald; L. v. Gasselt, H. v. Gasselt; J. Ebus, M. v. Gasselt, J. Ariaens; Lamberts, Vullinghs, Breuers, Paes, Dielen. Volgens het verslag (26-5) ontbraken Paes en Lamberts en werd Ebus vervangen door \"een onbekend speler\"; die drie staan er dus niet in, hun vervangers worden niet genoemd. Breuers en Dielen voorlopig als gespeeld uit de aankondiging (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Het verslag noemt Seewald, de backs H. en L. van Gasselt, Jeu (M. van Gasselt), Jan Ariaens en Vullinghs. Namen zonder voorletter die bij meer spelers passen (zoals Paes, Vullinghs, Janssen en Peeters), staan in genoemd.",
+   "note": "Oefenduel op Pinkstermaandag. De scheidsrechter is alleen aangekondigd. Buwalda van Hercules had afgezegd. VVV kreeg een strafschop die de scheidsrechter niet zag.",
+   "status": "bevestigd"
   },
   {
    "seizoen": "1915-1916",
@@ -62751,7 +64209,7 @@
    }
   },
   "1914-1915": {
-   "competitie": "Zuid - afdeling D",
+   "competitie": "Noodcompetitie NVB, Zuidelijke afdeling D",
    "rows": [
     [
      "1",
@@ -62805,7 +64263,8 @@
    "bron": {
     "naam": "voetbalarchieven.nl – lagere-klassen-1914-1915 1914-1915",
     "url": "https://www.voetbalarchieven.nl/competitie/lagere-klassen-1914-1915/"
-   }
+   },
+   "notitie": "Noodcompetitie van de NVB door de mobilisatie van 1914: de gewone competitie werd niet gespeeld. In de Zuidelijke afdeling D (de \"Limburgsche afdeeling\") speelden de eersteklassers MVV en VVV met de tweedeklassers MSV en GSC een dubbele competitie. MSV werd op 28-3-1915 kampioen. Er werd geen kampioenschap van Nederland gespeeld (Nieuwe Venlosche Courant 3-10-1914, 30-3-1915 en 12-5-1915; Arnhemsche Courant 15-5-1915). De noodcompetitie telde niet voor promotie of degradatie: de klasse-indeling van 1913-14 bleef gelden (De Nieuwe Courant 14-10-1915)."
   },
   "1915-1916": {
    "competitie": "1e Klasse Zuid",
