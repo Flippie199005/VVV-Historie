@@ -11489,6 +11489,10 @@
      "delpher": "MMGAVL01:000012156:mpeg21:a0008",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012156:mpeg21:a0008",
      "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
       "verslag"
      ]
     },
@@ -11498,13 +11502,14 @@
      "delpher": "MMKB23:002075075:mpeg21:a00019",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:002075075:mpeg21:a00019",
      "velden": [
-      "verslag"
+      "aankondiging",
+      "opstelling"
      ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Duel in de bekerwedstrijden te Heerlen; MVV ging door na loting.",
+   "note": "Duel in de bekerwedstrijden te Heerlen. Na 3-3 ging MVV door na loting. In de tweede helft kwam MVV terug tot 3-3. Go Ahead won de beker: de finale tegen MVV eindigde in 1-1 en de loting wees Go Ahead als winnaar aan (Nieuwe Venlosche Courant 20-8-1918).",
    "spelers": [
     "J. Delsing",
     "H. Lamberts",
@@ -11521,7 +11526,60 @@
      "Paes (voorhoede)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 17-8-1918, Nieuwe Venlosche Courant 20-8-1918). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 20-8-1918): Delsing; N.N., Schmitz; Lamberts, Vullinghs, Ariaens; Tilmans, Paes, L. v. Gasselt, Breuers, Dielen. Quaedvlieg en Jeu van Gasselt ontbraken; de tweede achterspeler wordt niet genoemd (N.N.). Aangekondigd was (Limburger Koerier 17-8-1918): Delsing; H. van Gasselt, A. Schmits; H. Lamberts, Dr. Quaedvlieg, M. van Gasselt; R. Paas, F. Vullings, L. van Gasselt, G. Breuers, W. Dielen. Namen zonder voorletter in het verslag die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd.",
+   "ht": "1-3",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "L. van Gasselt",
+     "f": "pen",
+     "notitie": "\"reeds spoedig\", een strafschop die Leo onhoudbaar inschoot"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "kort daarna"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "voor rust, door de voorhoede; maker niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "notitie": "voor rust, door de voorhoede; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "notitie": "na rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      3
+     ],
+     "notitie": "na rust"
+    }
+   ]
   },
   {
    "seizoen": "1918-1919",
