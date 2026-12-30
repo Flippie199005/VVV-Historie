@@ -32533,6 +32533,24 @@
       "uitslag",
       "verslag"
      ]
+    },
+    {
+     "naam": "Twentsch dagblad Tubantia",
+     "datum": "1938-02-12",
+     "delpher": "MMSAEN01:000053627:mpeg21:a0077",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAEN01:000053627:mpeg21:a0077",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Twentsch dagblad Tubantia",
+     "datum": "1938-02-14",
+     "delpher": "MMSAEN01:000053628:mpeg21:a0096",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAEN01:000053628:mpeg21:a0096",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
@@ -48957,10 +48975,19 @@
       "uitslag",
       "verslag"
      ]
+    },
+    {
+     "naam": "Twentsch dagblad Tubantia",
+     "datum": "1949-04-19",
+     "delpher": "MMSAEN01:000058552:mpeg21:a0062",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAEN01:000058552:mpeg21:a0062",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
+   "status": "bevestigd",
    "note": "Zilveren Steen-toernooi, halve finale op Paasmaandag. Na 0-0 won VVV na drie series strafschoppen. VVV miste Sijbers en Klaassens (Nederlands jeugdelftal). Strafschoppen in drie series van vijf (Dagblad voor Noord-Limburg 19-4-1949): eerste serie 4-4, tweede serie opnieuw gelijk, derde serie 4-3 voor VVV (Möhring miste de laatste van Enschede). In `pen` staat de beslissende derde serie.",
    "spelers": [
     "Jeu Holthuijsen"
