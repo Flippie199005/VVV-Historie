@@ -3669,6 +3669,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Standnotities vertaald (30-12-2026, punt van B): 1915-1916 en 1921-1922 in DE/EN (via `$tv` in `standBlock`). Een lange notitie (>250
+  tekens) staat als gewone alinea, niet klein en grijs; op 390 px over de volle breedte. `test_claude.js` eist de vertaling voor deze twee en
+  waarschuwt ("LET OP", geen fout) bij andere standnotities zonder DE/EN: nu 1906-07, 1909-10, 1910-11, 1922-23 en het NBVB-deel 1954-55.
+  BUILD 2026-12-30-6.
 - Samengevoegde clubs (30-12-2026, punt van C): `#/club/<oude naam>` wordt met `history.replaceState` de club uit `D.clubaliassen` (`clubVan`;
   ook `pClub` en `clink` volgen de alias). Zoeken op een oude naam of schrijfwijze vindt de club: archiefzoeken, tegenstandersfilter en "Zoek
   tegenstander of speler" (`clubHit`). Bij een duel met `ot` staat de naam van toen (komt al uit `n`); op de wedstrijdpagina linkt die naam nu

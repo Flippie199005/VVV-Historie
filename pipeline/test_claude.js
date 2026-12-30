@@ -121,6 +121,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // standnotities vertaald: 1915-16 en 1921-22 moeten DE/EN hebben; andere standnotities zonder vertaling geven een waarschuwing (geen fout)
+  {const I={de:rd('site/assets/i18n/de.js'),en:rd('site/assets/i18n/en.js')};const has=(l,t)=>I[l].includes(JSON.stringify(t)+':');
+   const N=[...Object.entries(DD.tables||{}).filter(([,t])=>t.notitie).map(([k,t])=>['stand '+k,t.notitie]),
+     ...Object.entries(DD.nacompetitie||{}).flatMap(([k,n])=>(n.groepen||[]).filter(g=>g.stand&&g.stand.notitie).map(g=>['nacompetitie '+k,g.stand.notitie])),
+     ...Object.entries(DD.seizoen_delen||{}).flatMap(([k,L])=>L.filter(x=>x.stand&&typeof x.stand==='object'&&x.stand.notitie).map(x=>['deel '+k+' '+x.deel,x.stand.notitie]))];
+   for(const k of ['1915-1916','1921-1922'])if(DD.tables[k]&&DD.tables[k].notitie)ok(has('de',DD.tables[k].notitie)&&has('en',DD.tables[k].notitie),'standnotitie '+k+' vertaald (DE/EN)');
+   const mist=N.filter(([,t])=>!has('de',t)||!has('en',t)).map(([w])=>w);if(mist.length)console.log('  LET OP: standnotitie zonder DE/EN-vertaling: '+mist.join(', '));
+   await go(nw,'#/seizoen/1915-1916');const sn=nw.document.querySelector('#main .standnoot');ok(sn&&!sn.classList.contains('small'),'lange standnotitie als gewone alinea')}
   // samengevoegde clubs: oude namen sturen door, zoeken vindt de club, duels met ot tonen de naam van toen en linken naar de huidige club
   {const AL=Object.entries(DD.clubaliassen||{}).filter(([a,t])=>ST.tegenstanders[t]&&!ST.tegenstanders[a]&&!DD.matches.some(m=>m.o===a));ok(AL.length>0,'data heeft clubaliassen naar tegenstanders');
    const OT=DD.matches.filter(m=>m.ot);ok(OT.length>0,'data heeft duels met naam van toen (ot)');
