@@ -3669,6 +3669,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Toernooien in het soortfilter (30-12-2026, wens Dave): de Herman & Wiel Teeuwen Memorial telt mee bij "Betaald voetbal – Oefenduel", en staat
+  als eigen keuze direct daarna ("Betaald voetbal – Herman & Wiel Teeuwen Memorial"). Het Zomertoernooi (Intertoto) staat ook in de groep
+  betaald voetbal, maar telt niet bij Oefenduel (`TOER_NIET_OEF`). Amateurtoernooien heten nu "Amateurtijd – toernooi …" en staan bij de
+  amateurtijd; "Toernooien – alle" blijft onderaan. De filterwaarden `t:…` zijn gelijk gebleven, dus oude links werken. In lijsten en op de
+  wedstrijdpagina is de soort "Oefenduel · Herman & Wiel Teeuwen Memorial" (DE/EN). Geen data of telregels gewijzigd. BUILD 2026-12-30-7.
 - Standnotities vertaald (30-12-2026, punt van B): 1915-1916 en 1921-1922 in DE/EN (via `$tv` in `standBlock`). Een lange notitie (>250
   tekens) staat als gewone alinea, niet klein en grijs; op 390 px over de volle breedte. `test_claude.js` eist de vertaling voor deze twee en
   waarschuwt ("LET OP", geen fout) bij andere standnotities zonder DE/EN: nu 1906-07, 1909-10, 1910-11, 1922-23 en het NBVB-deel 1954-55.

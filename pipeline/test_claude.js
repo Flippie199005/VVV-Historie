@@ -121,6 +121,19 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // toernooien in het soortfilter (wens Dave 30-12-2026): Memorial = oefenduel betaald voetbal, direct na Oefenduel; Intertoto apart; amateurtoernooien bij de amateurtijd
+  {const MEM=DD.matches.filter(m=>m.toernooi&&m.tp!=='A'&&m.c==='V'&&m.toernooi!=='Zomertoernooi (Intertoto)');const IT=DD.matches.filter(m=>m.toernooi==='Zomertoernooi (Intertoto)');ok(MEM.length>0,'data heeft een toernooi in het betaald voetbal (Memorial)');
+   await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('#mf-c');const O=[...sel.options];const iV=O.findIndex(o=>o.value==='V');const memT=[...new Set(MEM.map(m=>m.toernooi))];
+   ok(iV>=0&&memT.every((t,j)=>O.slice(iV+1,iV+1+O.length).some(o=>o.value==='t:'+t))&&O[iV+1]&&O[iV+1].value.startsWith('t:')&&/^Betaald voetbal – /.test(O[iV+1].textContent),'soortfilter: Memorial direct na Oefenduel in de groep betaald voetbal');
+   ok(memT.every(t=>O.some(o=>o.value==='t:'+t&&o.textContent.startsWith('Betaald voetbal – '+t))),'label "Betaald voetbal – <toernooi>"');
+   if(IT.length)ok(O.some(o=>o.value==='t:Zomertoernooi (Intertoto)'&&o.textContent.startsWith('Betaald voetbal – Zomertoernooi (Intertoto)')),'Intertoto in de groep betaald voetbal');
+   const am=[...new Set(DD.matches.filter(m=>m.toernooi&&m.tp==='A').map(m=>m.toernooi))];ok(am.every(t=>O.some(o=>o.value==='t:'+t&&o.textContent.startsWith('Amateurtijd – toernooi '+t))),'amateurtoernooien als "Amateurtijd – toernooi …"');
+   ok(!O.some(o=>/^Toernooi – /.test(o.textContent)),'geen losse "Toernooi – …" meer onderaan');
+   const verw=DD.matches.filter(m=>m.c==='V'&&m.tp!=='A'&&!m.gestaakt&&!m.geschrapt&&(!m.toernooi||m.toernooi!=='Zomertoernooi (Intertoto)')).length;ok(O[iV].textContent.includes('('+verw+')'),'Oefenduel telt de Memorial mee en de Intertoto niet ('+verw+')');
+   sel.value='V';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15);ok(+((nw.document.querySelector('#mf-res .summary b')||{}).textContent||'').replace(/\D/g,'')===verw,'lijst Oefenduel = aantal in de keuzelijst');
+   sel.value='t:'+memT[0];sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===Math.min(300,MEM.filter(m=>m.toernooi===memT[0]).length),'oude filterwaarde t:'+memT[0]+' werkt');sel.value='';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(10);
+   const m0=MEM[0];for(const l of ['nl','de','en']){const W=l==='nl'?nw:loadNew('#/wedstrijd/'+(m0.wid||m0.d),l).w;if(l==='nl')await go(nw,'#/wedstrijd/'+(m0.wid||m0.d));else await sleep(1500);const inf=txt(W,'#main dl.info');
+     ok(inf.includes(W.$tv('Oefenduel')+' · '+W.$tv(m0.toernooi)),l+': Memorial-duel als oefenduel met de Memorial als label')}}
   // standnotities vertaald: 1915-16 en 1921-22 moeten DE/EN hebben; andere standnotities zonder vertaling geven een waarschuwing (geen fout)
   {const I={de:rd('site/assets/i18n/de.js'),en:rd('site/assets/i18n/en.js')};const has=(l,t)=>I[l].includes(JSON.stringify(t)+':');
    const N=[...Object.entries(DD.tables||{}).filter(([,t])=>t.notitie).map(([k,t])=>['stand '+k,t.notitie]),
