@@ -121,6 +121,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // kolomkoppen van standtabellen en andere afkortingen: vertaald in DE/EN met uitleg (abbr title), NL ongewijzigd
+  {const sn=Object.keys(DD.tables||{}).find(k=>(DD.tables[k].rows||[]).length);const ncS=Object.keys(DD.nacompetitie||{}).find(k=>(DD.nacompetitie[k].groepen||[]).some(g=>g.stand));
+   const V={nl:['Gs','W','G','V','Ptn'],de:['Sp.','S','U','N','Pkt.'],en:['P','W','D','L','Pts']};
+   for(const l of ['nl','de','en']){const W=l==='nl'?nw:loadNew('#/',l).w;if(l!=='nl')await sleep(1500);
+     for(const h of ['#/seizoen/'+sn,...(ncS?['#/seizoen/'+ncS+'/nacompetitie']:[])]){await go(W,h);const T=[...W.document.querySelectorAll('#main table.stand')];ok(T.length>0,l+': standtabel op '+h);
+       for(const t of T){const ab=[...t.querySelectorAll('thead abbr')];const tx=ab.map(a=>a.textContent.trim());ok(V[l].every(v=>tx.includes(v))&&ab.every(a=>a.title&&a.title.length>2),l+': kolomkoppen '+V[l].join(' ')+' met uitleg op '+h)}}
+     await go(W,'#/personen');const ths=[...W.document.querySelectorAll('#pf-res thead abbr')];ok(ths.length>=3&&ths.every(a=>a.title),l+': afkortingen in de spelerslijst met uitleg');
+     if(l!=='nl')ok(![...W.document.querySelectorAll('#main th')].some(t=>/^(Gs|Ptn|W-G-V)$/.test(t.textContent.trim())),l+': geen Nederlandse afkorting in de kolomkoppen')}}
   // type R (regionale beker): officieel, eigen soort, nooit KNVB-beker; sitetotaal amateur officieel = stats.json; stand.notitie bij een nacompetitie
   {const RM=DD.matches.filter(m=>m.c==='R');ok(RM.length>0,'data heeft een regionale beker (R)');const hr=m=>'#/wedstrijd/'+(m.wid||m.d);
    const kies=async v=>{const e=nw.document.querySelector('#mf-c');e.value=v;e.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15)};

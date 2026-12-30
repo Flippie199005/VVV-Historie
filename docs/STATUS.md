@@ -3541,6 +3541,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Kolomkoppen en afkortingen (30-12-2026): de standtabellen (competitie, tussenstand, nacompetitie, amateur; er is geen periodetabel)
+  hadden "W G V" vast in het Nederlands, en "Gs" was in het Engels "GF". Nu staan ze als `<abbr title>` met uitleg via `AB()`: NL Gs W G V Ptn
+  (ongewijzigd), DE Sp. S U N Pkt., EN P W D L Pts. Ook uitleg bij W-G-V, In, Min., Plek, Amat., Inval en Am. goals in de andere tabellen.
+  Alle `$t()`-teksten hebben DE/EN (nagelopen). Test in drie talen. BUILD 2026-12-30-3.
 - Type `R` regionale beker en stand uit de krant (30-12-2026, punt van C): `R` hoort bij `OFF` (officieel), heeft een eigen soort in het
   soortfilter ("Amateurtijd – Regionale beker"; DE Regionalpokal, EN Regional cup) en staat in `TSOORT` (per-typeregels). Het hoort niet bij de
   KNVB-bekerkaart en niet in het filter KNVB-beker (`c==='B'`). Het duel toont de naam uit `competitie` via `$tv`: Limburgse beker (LVB) /

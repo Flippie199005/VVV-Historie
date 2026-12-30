@@ -674,3 +674,4 @@ tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 @media (min-width:900px) and (max-width:1000px){.taalkeuze select{padding:3px 2px;font-size:13px}.topbar{gap:5px}.brand span{font-size:15px}.themebtn{padding:4px 8px}}
 /* langere Duitse/Engelse labels onder de uitslag: op mobiel laten afbreken in plaats van de logo's te verdringen */
 @media (max-width:520px){.mh .mid{min-width:0;max-width:46vw}.mh .mid .rl{white-space:normal}}
+th abbr[title]{text-decoration:none;cursor:help}
