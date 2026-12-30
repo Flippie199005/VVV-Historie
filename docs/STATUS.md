@@ -1370,6 +1370,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Promotie-/degradatiecompetitie 1917 (30-12-2026, besluit Dave):** vier duels als `c: "P"`: VVV – MSV 3-1 (8-4), VVV – Helmond 3-2
+  (22-4, was `V`), Vlissingen – VVV 0-4 (29-4, één bron), Helmond – VVV 1-1 (20-5, scheidsrechter Bomer), met opstelling, rust en
+  scoreverloop uit de verslagen; eindstand (ook Vlissingen 3-9, in De Zuid-Willemsvaart leesbaar; doelpunten kloppen op 32-32) in de
+  notitie, want een tweede stand bij een seizoen bestaat niet en `nacompetitie.json` rekent uit alle uitslagen. Vullinghs en Schmitz in
+  genoemd. Afwijkingen: 20-5 de 0-1 volgens De Zuid-Willemsvaart van Breuers, volgens de NVC van Beltjens (na voorzet Breuers): maker
+  leeg; 29-4 de volgorde van de drie doelpunten na rust (2x Breuers, 1x Dielen) onbekend. De competitiestand 1916-17 (14 duels) blijft gelijk.
 - **VVV – Helmond 0-2 (20-1-1924) en doelmannen uit verslagen (30-12-2026, besluit Dave):**
   - Competitieduel (2e klasse B) ingevoerd: thuis verloren, rust 0-1, scheidsrechter Van Eggelen; bronnen Limburger Koerier en
     Nieuwe Venlosche Courant 21-1-1924, Eindhovensch Dagblad 22-1-1924. Geen opstelling gevonden (ook niet in NVC/LK). Doelman Delsing →
@@ -2848,9 +2854,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 - **Wacht op Dave (30-12-2026, Delsing-onderzoek):**
-  - Promotie-/degradatiecompetitie 1917: VVV speelde volgens de kranten zes duels (eindstand 6 3 2 1, 8 pt, 11-6, Zuid-Willemsvaart
-    22-5-1917). Bekend: 8-4 MSV 3-1, 22-4 Helmond 3-2 (staat als `V`), 29-4 Vlissingen 0-4, 20-5 Helmond 1-1; twee duels onbekend.
-    Niet als `P` ingevoerd; graag besluit.
+  - Promotie-/degradatiecompetitie 1917: twee VVV-duels ontbreken nog, VVV – Vlissingen (thuis) en MSV – VVV (uit); De Zuid-Willemsvaart
+    van 24-4-1917 noemt als resterend programma "Maastricht, Vlissingen en Helmond" (uit). Uit de eindstand (VVV 6 3 2 1, 8 pt, 11-6)
+    en de vier bekende duels (3 W, 1 G, 11-4) volgt: samen 1 gelijk en 1 verlies, doelpunten 0-2, dus het ene duel 0-0 en het andere
+    0-2 (welk welk is onbekend). Dave laat ze opzoeken; niet ingevoerd.
   - Duels zonder uitslag (niet ingevoerd): 17-6-1917, 30-3-1919, 15-6-1919, 28-3-1920, 21-8-1920; twijfel: 14-4-1918 RVV,
     22-8-1920 MVV en Go Ahead; 2-5-1920 niet gespeeld.
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.

@@ -7689,6 +7689,364 @@
    "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 26-3-1917: J. Delsing."
   },
   {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+   "h": 1,
+   "o": "MSV",
+   "d": "1917-04-08",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "ht": "2-0",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Ariaens",
+    "Schomers",
+    "J. Tilmans",
+    "Breuers",
+    "Beltjens",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "5",
+     "p": "Beltjens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Beltjens",
+     "notitie": "voor rust, door flink doorzetten"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "na rust, uit een scrimmage voor het VVV-doel"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Tilmans",
+     "notitie": "nadat de MSV-doelman een schot van Vullinghs slecht stopte; daarna nog een klein kwartier te spelen"
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-04-10",
+     "delpher": "MMKB23:001186015:mpeg21:a00040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001186015:mpeg21:a00040",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-04-11",
+     "delpher": "MMGAVL01:000032652:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032652:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 11-4-1917); VVV zonder Van Dal. Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
+   "note": "Eerste duel van VVV in de promotie-/degradatiecompetitie. In de laatste tien minuten verlieten twee MSV-spelers het veld. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "P",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1917-04-22",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1917-04-24",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1917&minr=1974873&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1917-04-24",
+     "delpher": "MMRHCE01:000040009:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000040009:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-04-24",
+     "delpher": "MMGAVL01:000032658:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032658:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Tweede duel van VVV in de promotie-/degradatiecompetitie. Helmond zonder Konings en Noten. De 2-2 werd op advies van grensrechter Zoetjens toegekend; een derde VVV-doelpunt werd afgekeurd wegens buitenspel. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV.",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 24-04-1917 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 22-04-1917.",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Breuers",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (De Zuid-Willemsvaart 24-4-1917, Nieuwe Venlosche Courant 24-4-1917). Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
+   "competitie": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+   "ht": "0-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "35",
+     "p": "Schampers",
+     "notitie": "de broer van Schampers sr."
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "50",
+     "p": "Beltjens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "kort daarop, uit een hoekschop"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "m": "65",
+     "p": "Swinkels"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "m": "80",
+     "notitie": "tien minuten voor tijd, met een hard schot via de lat"
+    }
+   ]
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+   "h": 0,
+   "o": "Vlissingen",
+   "d": "1917-04-29",
+   "gf": 4,
+   "ga": 0,
+   "ht": "0-1",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Breuers",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Breuers",
+     "notitie": "voor rust, na lang overwicht"
+    },
+    {
+     "v": 1,
+     "p": "Breuers",
+     "notitie": "na rust; de volgorde van de drie doelpunten na rust is onbekend"
+    },
+    {
+     "v": 1,
+     "p": "Breuers",
+     "notitie": "na rust"
+    },
+    {
+     "v": 1,
+     "p": "Dielen",
+     "notitie": "na rust"
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-05-01",
+     "delpher": "MMGAVL01:000032662:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032662:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 1-5-1917). Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
+   "note": "Uitduel in Vlissingen. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1917-05-20",
+   "gf": 1,
+   "ga": 1,
+   "ht": "1-1",
+   "rf": "Bomer",
+   "spelers": [
+    "J. Delsing",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Breuers",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter, voor H. van Gasselt)",
+     "Vullinghs (midden)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "15",
+     "notitie": "na een kwartier. De Zuid-Willemsvaart: Breuers; Nieuwe Venlosche Courant: Breuers bracht op en gaf aan Beltjens, die scoorde. Maker daarom niet ingevuld."
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "30",
+     "p": "Konings",
+     "f": "pen",
+     "notitie": "strafschop na een overtreding op Witzel, via de paal"
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1917-05-22",
+     "delpher": "MMRHCE01:000040023:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000040023:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "scheidsrechter",
+      "verslag",
+      "stand"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-05-24",
+     "delpher": "MMGAVL01:000032671:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032671:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "opstelling",
+      "verslag",
+      "stand"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 24-5-1917): VVV zonder H. van Gasselt, vervangen door Schmitz. Namen zonder voorletter die bij meer spelers passen (Vullinghs, Schmitz), staan in genoemd.",
+   "note": "Beslissend laatste duel in Helmond, voor ongeveer 1500 toeschouwers; drie doelpunten (twee van Helmond, één van VVV) werden afgekeurd wegens buitenspel. Promotie-/degradatiecompetitie 1917 (VVV als laatste van de 1e klasse Zuid tegen de kampioenen van de 2e klasse). Eindstand (De Zuid-Willemsvaart 22-5-1917, Nieuwe Venlosche Courant 24-5-1917): VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9. VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde. Twee VVV-duels zijn nog niet gevonden: VVV – Vlissingen en MSV – VVV."
+  },
+  {
    "seizoen": "1917-1918",
    "competitie": "1e Klasse Zuid",
    "tp": "A",
@@ -56907,68 +57265,6 @@
     ]
    },
    "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 23-9-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
-  },
-  {
-   "seizoen": "1916-1917",
-   "tp": "A",
-   "c": "V",
-   "h": 1,
-   "o": "Helmond",
-   "d": "1917-04-22",
-   "gf": 3,
-   "ga": 2,
-   "plaats": "Venlo",
-   "bronnen": [
-    {
-     "naam": "De Nieuwe Koerier",
-     "datum": "1917-04-24",
-     "rubriek": "Uitslagenlijst",
-     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1917&minr=1974873&miview=ldt",
-     "velden": [
-      "uitslag"
-     ]
-    },
-    {
-     "naam": "De Zuid-Willemsvaart",
-     "datum": "1917-04-24",
-     "delpher": "MMRHCE01:000040009:mpeg21:a0010",
-     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000040009:mpeg21:a0010",
-     "velden": [
-      "verslag"
-     ]
-    },
-    {
-     "naam": "Nieuwe Venlosche Courant",
-     "datum": "1917-04-24",
-     "delpher": "MMGAVL01:000032658:mpeg21:a0009",
-     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032658:mpeg21:a0009",
-     "velden": [
-      "verslag"
-     ]
-    }
-   ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Vermoedelijk vriendschappelijk: Helmond speelde niet in de 1e klasse Zuid en VVV won dat seizoen in de competitie geen enkel duel. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 24-04-1917 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 22-04-1917.",
-   "spelers": [
-    "J. Delsing",
-    "H. van Gasselt",
-    "M. van Gasselt",
-    "H. Lamberts",
-    "J. Ariaens",
-    "J. Tilmans",
-    "Beltjens",
-    "Breuers",
-    "Dielen",
-    "Van Dal"
-   ],
-   "genoemd": {
-    "VVV": [
-     "Vullinghs (midden)"
-    ]
-   },
-   "spelers_notitie": "Opstelling uit het verslag (De Zuid-Willemsvaart 24-4-1917, Nieuwe Venlosche Courant 24-4-1917). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd. Volgens de Nieuwe Venlosche Courant en De Zuid-Willemsvaart een duel in de promotie-/degradatiecompetitie van 1917; hier nog als oefenduel (voorgelegd aan Dave)."
   },
   {
    "seizoen": "1923-1924",
