@@ -3519,8 +3519,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **E – clublogos.json (30-12-2026):** onder een oude naam staan nog logo's: NAC, Wilhelmina'08, Reuver, Roggel, Haelen, SHH, Union Nettetal,
-  Wittenhorst. `build_beelden.py` zet ze nu bij de vaste naam (heeft die al logo's, dan gelden die); graag de sleutels hernoemen of weghalen.
+- ~~**E – clublogos.json (30-12-2026):** onder een oude naam staan nog logo's: NAC, Wilhelmina'08, Reuver, Roggel, Haelen, SHH, Union Nettetal,
+  Wittenhorst. `build_beelden.py` zet ze nu bij de vaste naam (heeft die al logo's, dan gelden die); graag de sleutels hernoemen of weghalen.~~ (gedaan door E, 30-12-2026)
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
@@ -4019,6 +4019,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo's onder oude clubnamen opgeruimd** (30-12-2026, punt van C): in `pipeline/clublogos.json` de sleutels NAC, Wilhelmina'08, Reuver,
+  Roggel, Haelen, SHH, Union Nettetal en Wittenhorst weg. Elk had hetzelfde bestand zonder periode dat al onder de hoofdnaam stond (NAC
+  Breda, Wilhelmina '08, VV Reuver, SV Roggel, RKVV Haelen, SHH Herten, SC Union Nettetal, RKSV Wittenhorst); niets samen te voegen, geen
+  bestanden verwijderd. `logo_per_seizoen` in `stats.json` en `site/clublogos.json` zijn vóór en na gelijk.
 - **Holthuysen, Van der Horst, Heger, Intertoto op beelden** (29-12-2026, besluit Dave en verzoeken B/C, afgehandeld):
   - `b0567`, `b0569`: bijschrift "Jeu Holthuijsen", notitie dat het archiefbijschrift "Jan Holthuysen" zegt; koppeling `jeu-holthuijsen`
     (van B) klopt (Jeu speelde 1939-1950).

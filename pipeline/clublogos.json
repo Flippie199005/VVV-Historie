@@ -723,11 +723,6 @@
     "bestand": "logos/rksv-wittenhorst.png"
    }
   ],
-  "Wittenhorst": [
-   {
-    "bestand": "logos/rksv-wittenhorst.png"
-   }
-  ],
   "Al Rayyan": [
    {
     "bestand": "logos/al-rayyan.png"
@@ -788,17 +783,7 @@
     "bestand": "logos/sv-roggel.png"
    }
   ],
-  "Roggel": [
-   {
-    "bestand": "logos/sv-roggel.png"
-   }
-  ],
   "VV Reuver": [
-   {
-    "bestand": "logos/vv-reuver.png"
-   }
-  ],
-  "Reuver": [
    {
     "bestand": "logos/vv-reuver.png"
    }
@@ -859,11 +844,6 @@
     "bestand": "logos/mvc-19.png"
    }
   ],
-  "SHH": [
-   {
-    "bestand": "logos/shh-herten.png"
-   }
-  ],
   "MVC": [
    {
     "bestand": "logos/mvc-19.png"
@@ -875,11 +855,6 @@
    }
   ],
   "SC Union Nettetal": [
-   {
-    "bestand": "logos/sc-union-nettetal.png"
-   }
-  ],
-  "Union Nettetal": [
    {
     "bestand": "logos/sc-union-nettetal.png"
    }
@@ -1009,11 +984,6 @@
     "bestand": "logos/wilhelmina-08.png"
    }
   ],
-  "Wilhelmina'08": [
-   {
-    "bestand": "logos/wilhelmina-08.png"
-   }
-  ],
   "RK DEV": [
    {
     "bestand": "logos/rk-dev-arcen.png"
@@ -1025,11 +995,6 @@
    }
   ],
   "RKVV Haelen": [
-   {
-    "bestand": "logos/rkvv-haelen.png"
-   }
-  ],
-  "Haelen": [
    {
     "bestand": "logos/rkvv-haelen.png"
    }
@@ -1184,11 +1149,6 @@
   "NOAD": [
    {
     "bestand": "logos/noad.png"
-   }
-  ],
-  "NAC": [
-   {
-    "bestand": "logos/nac-breda.svg"
    }
   ],
   "FC Amsterdam": [
