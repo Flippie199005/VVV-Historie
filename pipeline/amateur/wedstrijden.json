@@ -6294,9 +6294,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-04-14",
+     "delpher": "MMKB23:001176028:mpeg21:a00037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001176028:mpeg21:a00037",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Keeper Van Dijk, die de zondag ervoor een ongeval kreeg, 'werd slecht vervangen door Delsing' (Limburger Koerier 14-4-1914): Delsing stond in het doel. Verdere opstelling onbekend. Delsing zonder voorletter; dat het J. Delsing is, past bij de aankondiging voor het duel van een dag later (Nieuwe Venlosche Courant 11-4-1914)."
   },
   {
    "seizoen": "1913-1914",
@@ -6678,6 +6691,48 @@
   },
   {
    "seizoen": "1915-1916",
+   "d": "1915-09-12",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Helmond",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-09-14",
+     "delpher": "MMGAVL01:000011516:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011516:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel, eerste duel van het seizoen 1915-16.",
+   "spelers": [
+    "J. Delsing",
+    "Elias",
+    "L. van Gasselt",
+    "Tinneveld",
+    "H. van Gasselt",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Breuers",
+    "Groenen",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Janssen (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 14-9-1915). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+  },
+  {
+   "seizoen": "1915-1916",
    "competitie": "1e Klasse Zuid",
    "tp": "A",
    "c": "C",
@@ -6762,9 +6817,50 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "De courant",
+     "datum": "1915-11-01",
+     "delpher": "MMKB19:003525254:mpeg21:a00006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003525254:mpeg21:a00006",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De courant 1-11-1915: J. Delsing."
+  },
+  {
+   "seizoen": "1915-1916",
+   "d": "1915-11-01",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1915-11-03",
+     "delpher": "MMRHCE01:000038021:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000038021:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op Allerheiligen (maandag) in Helmond; volgens De Zuid-Willemsvaart dankte VVV het kleine verschil aan keeper Delsing.",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Zuid-Willemsvaart 3-11-1915: J. Delsing."
   },
   {
    "seizoen": "1915-1916",
@@ -6798,9 +6894,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "De courant",
+     "datum": "1915-11-22",
+     "delpher": "MMKB19:003525272:mpeg21:a00010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003525272:mpeg21:a00010",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De courant 22-11-1915: J. Delsing."
   },
   {
    "seizoen": "1915-1916",
@@ -6816,9 +6925,50 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "Het vaderland",
+     "datum": "1915-11-29",
+     "delpher": "MMKB23:001502161:mpeg21:a00039",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001502161:mpeg21:a00039",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1915-11-30",
+     "delpher": "MMKB23:001201118:mpeg21:a00030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001201118:mpeg21:a00030",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1915-11-25",
+     "delpher": "MMGAVL01:000011568:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011568:mpeg21:a0006",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "H. van Gasselt",
+    "Schomers",
+    "M. van Gasselt",
+    "Stoot",
+    "Dielen",
+    "Van Neerven",
+    "Breuers",
+    "Kerren",
+    "Anschutz"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Het vaderland 29-11-1915, Limburger Koerier 30-11-1915, Nieuwe Venlosche Courant 25-11-1915."
   },
   {
    "seizoen": "1915-1916",
@@ -6834,9 +6984,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1916-01-03",
+     "delpher": "ddd:010652509:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010652509:mpeg21:a0070",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Algemeen Handelsblad 3-1-1916: J. Delsing."
   },
   {
    "seizoen": "1915-1916",
@@ -6852,9 +7015,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1916-01-10",
+     "delpher": "MMSAB03:000060342:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000060342:mpeg21:a0007",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Schomers",
+    "J. Ariaens",
+    "Kerren",
+    "Stoot",
+    "H. van Gasselt",
+    "J. Tilmans",
+    "L. van Gasselt",
+    "Dielen",
+    "Van Neerven"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Smitz (achter)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Bredasche courant 10-1-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1915-1916",
@@ -6888,9 +7078,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1915-1916/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1916-01-31",
+     "delpher": "MMSAB03:000060377:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000060377:mpeg21:a0006",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-02-01",
+     "delpher": "MMKB23:001202064:mpeg21:a00038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001202064:mpeg21:a00038",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Schomers",
+    "J. Ariaens",
+    "Grosfeld",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "J. Tilmans",
+    "L. van Gasselt",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Smitz (achter)",
+     "Deltrap (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Bredasche courant 31-1-1916, Limburger Koerier 1-2-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1915-1916",
@@ -6912,6 +7138,34 @@
   },
   {
    "seizoen": "1915-1916",
+   "d": "1916-03-19",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Garnizoen Venlo",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-03-21",
+     "delpher": "MMGAVL01:000007325:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007325:mpeg21:a0015",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel tegen een elftal van militairen ('de Militairen'), net als eerder gewonnen met 4-2.",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 21-3-1916: J. Delsing."
+  },
+  {
+   "seizoen": "1915-1916",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -6924,9 +7178,22 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1915-1916",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1915-1916/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-04-10",
+     "delpher": "MMKB23:001193021:mpeg21:a00053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001193021:mpeg21:a00053",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 10-4-1916: J. Delsing."
   },
   {
    "seizoen": "1915-1916",
@@ -6961,9 +7228,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-10-12",
+     "delpher": "MMGAVL01:000012024:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012024:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De courant",
+     "datum": "1916-10-10",
+     "delpher": "MMKB19:003537238:mpeg21:a00012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003537238:mpeg21:a00012",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "Grosfeld",
+    "M. van Gasselt",
+    "Schomers",
+    "J. Tilmans",
+    "Beltjens",
+    "Van Dort",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (De courant 10-10-1916, Nieuwe Venlosche Courant 12-10-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1916-1917",
@@ -6979,9 +7282,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-10-14",
+     "delpher": "MMGAVL01:000011985:mpeg21:a0055",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011985:mpeg21:a0055",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "Grosfeld",
+    "H. Lamberts",
+    "Schomers",
+    "J. Tilmans",
+    "Beltjens",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 14-10-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1916-1917",
@@ -6997,9 +7327,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-10-21",
+     "delpher": "MMGAVL01:000012017:mpeg21:a0050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012017:mpeg21:a0050",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "Schomers",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 21-10-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1916-1917",
@@ -7033,9 +7390,54 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1916-11-07",
+     "delpher": "MMKB23:001196071:mpeg21:a00050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001196071:mpeg21:a00050",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1916-11-06",
+     "delpher": "ddd:110549125:mpeg21:a0089",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110549125:mpeg21:a0089",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-11-04",
+     "delpher": "MMGAVL01:000012031:mpeg21:a0034",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012031:mpeg21:a0034",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "J. Ariaens",
+    "H. Lamberts",
+    "Schomers",
+    "J. Tilmans",
+    "Beltjens",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullings (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens De Telegraaf 6-11-1916, Limburger Koerier 7-11-1916, Nieuwe Venlosche Courant 4-11-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1916-1917",
@@ -7051,9 +7453,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1916-11-13",
+     "delpher": "ddd:110549136:mpeg21:a0137",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110549136:mpeg21:a0137",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Telegraaf 13-11-1916: J. Delsing."
   },
   {
    "seizoen": "1916-1917",
@@ -7087,9 +7502,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-12-05",
+     "delpher": "MMGAVL01:000012062:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012062:mpeg21:a0006",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "Schomers",
+    "J. Ariaens",
+    "J. Tilmans",
+    "H. Lamberts",
+    "Beltjens",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "J. v. Gasselt (achter)",
+     "Vullinghs (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 5-12-1916). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1916-1917",
@@ -7123,9 +7565,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-01-09",
+     "delpher": "MMKB23:001180015:mpeg21:a00070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001180015:mpeg21:a00070",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 9-1-1917: J. Delsing."
   },
   {
    "seizoen": "1916-1917",
@@ -7213,9 +7668,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1916-1917",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1916-1917/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-03-26",
+     "delpher": "MMKB23:001180168:mpeg21:a00026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001180168:mpeg21:a00026",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 26-3-1917: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7267,9 +7735,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-10-16",
+     "delpher": "MMGAVL01:000032717:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032717:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-10-11",
+     "delpher": "MMKB23:001195017:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195017:mpeg21:a00048",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "J. Ariaens",
+    "Quaedvlieg",
+    "J. Tilmans",
+    "Dielen",
+    "Breuers",
+    "Hellings"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmits (midden)",
+     "Paas (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Limburger Koerier 11-10-1917, Nieuwe Venlosche Courant 16-10-1917. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1917-1918",
@@ -7285,9 +7789,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1917-10-22",
+     "delpher": "ddd:110549864:mpeg21:a0154",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110549864:mpeg21:a0154",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-10-23",
+     "delpher": "MMGAVL01:000032721:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032721:mpeg21:a0013",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Telegraaf 22-10-1917, Nieuwe Venlosche Courant 23-10-1917: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7303,9 +7829,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-10-29",
+     "delpher": "MMKB23:001195047:mpeg21:a00045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195047:mpeg21:a00045",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-10-31",
+     "delpher": "MMGAVL01:000032724:mpeg21:a0040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032724:mpeg21:a0040",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 29-10-1917, Nieuwe Venlosche Courant 31-10-1917: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7339,9 +7887,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-11-20",
+     "delpher": "MMGAVL01:000032732:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032732:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 20-11-1917: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7357,9 +7918,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-11-27",
+     "delpher": "MMGAVL01:000032735:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032735:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 27-11-1917: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7447,9 +8021,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-01-29",
+     "delpher": "MMKB23:001197044:mpeg21:a00019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197044:mpeg21:a00019",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 29-1-1918: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7465,9 +8052,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Het nieuws van den dag",
+     "datum": "1918-02-11",
+     "delpher": "MMKB15:000635070:mpeg21:a00063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000635070:mpeg21:a00063",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Het nieuws van den dag 11-2-1918: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7501,9 +8101,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Nieuwe Rotterdamsche Courant",
+     "datum": "1918-03-04",
+     "delpher": "ddd:010035978:mpeg21:a0135",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010035978:mpeg21:a0135",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Rotterdamsche Courant 4-3-1918: J. Delsing."
   },
   {
    "seizoen": "1917-1918",
@@ -7525,6 +8138,113 @@
    "status": "één bron"
   },
   {
+   "seizoen": "1917-1918",
+   "d": "1918-05-19",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Blauw-Wit (Amsterdam)",
+   "gf": 1,
+   "ga": 4,
+   "competitie": "Philips-wedstrijden (Maastricht)",
+   "soort": "toernooi",
+   "toernooi": "Philips-wedstrijden (Maastricht)",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-05-21",
+     "delpher": "MMKB23:001199077:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001199077:mpeg21:a00048",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-05-22",
+     "delpher": "MMGAVL01:000007541:mpeg21:a0045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007541:mpeg21:a0045",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Duel in de Philips-wedstrijden te Maastricht.",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "H. Lamberts",
+    "Quaedvlieg",
+    "M. van Gasselt",
+    "J. Tilmans",
+    "L. van Gasselt",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 21-5-1918, Nieuwe Venlosche Courant 22-5-1918). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+  },
+  {
+   "seizoen": "1918-1919",
+   "d": "1918-08-18",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "MVV",
+   "gf": 3,
+   "ga": 3,
+   "competitie": "Bekerwedstrijden Heerlen",
+   "soort": "toernooi",
+   "toernooi": "Bekerwedstrijden Heerlen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-08-20",
+     "delpher": "MMGAVL01:000012156:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012156:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-08-17",
+     "delpher": "MMKB23:002075075:mpeg21:a00019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:002075075:mpeg21:a00019",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Duel in de bekerwedstrijden te Heerlen; MVV ging door na loting.",
+   "spelers": [
+    "J. Delsing",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "L. van Gasselt",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (midden)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 17-8-1918, Nieuwe Venlosche Courant 20-8-1918). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+  },
+  {
    "seizoen": "1918-1919",
    "competitie": "1e Klasse Zuid",
    "tp": "A",
@@ -7538,9 +8258,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-09-24",
+     "delpher": "MMGAVL01:000012188:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012188:mpeg21:a0007",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1918-09-17",
+     "delpher": "ddd:010653339:mpeg21:a0138",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010653339:mpeg21:a0138",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Algemeen Handelsblad 17-9-1918, Nieuwe Venlosche Courant 24-9-1918: J. Delsing. De seizoensopgave in het Algemeen Handelsblad van 17-9-1918 is niet als opstelling gebruikt: volgens het verslag speelde VVV met invallers."
   },
   {
    "seizoen": "1918-1919",
@@ -7574,9 +8316,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Tilburgsche courant",
+     "datum": "1918-10-09",
+     "delpher": "ddd:010192120:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192120:mpeg21:a0046",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-10-05",
+     "delpher": "MMGAVL01:000012343:mpeg21:a0059",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012343:mpeg21:a0059",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "H. Lamberts",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "J. Tilmans",
+    "Breuers",
+    "Hovens",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 5-10-1918, Tilburgsche courant 9-10-1918. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1918-1919",
@@ -7610,9 +8388,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-11-02",
+     "delpher": "MMGAVL01:000032810:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032810:mpeg21:a0016",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 2-11-1918: J. Delsing."
   },
   {
    "seizoen": "1918-1919",
@@ -7646,9 +8437,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-11-25",
+     "delpher": "MMKB23:002076100:mpeg21:a00050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:002076100:mpeg21:a00050",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1918-11-25",
+     "delpher": "ddd:010415102:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010415102:mpeg21:a0035",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "H. Lamberts",
+    "M. van Gasselt",
+    "L. van Gasselt",
+    "Breuers",
+    "Hovens",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Smitz (achter)",
+     "Paesch (voorhoede)",
+     "Tielemans (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 25-11-1918, Limburgsch dagblad 25-11-1918). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1918-1919",
@@ -7679,6 +8506,15 @@
       "opstelling",
       "verslag"
      ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1918-12-03",
+     "delpher": "ddd:010415108:mpeg21:a0040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010415108:mpeg21:a0040",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -7691,17 +8527,13 @@
     "J. Tilmans",
     "Breuers",
     "Hovens",
-    "Dielen"
+    "Dielen",
+    "J. Delsing",
+    "H. Lamberts",
+    "Delsing",
+    "Karel Paes"
    ],
-   "genoemd": {
-    "VVV": [
-     "Delsing (doel)",
-     "Delsing (middenlinie)",
-     "Lamberts (middenlinie)",
-     "Paes (voorhoede)"
-    ]
-   },
-   "spelers_notitie": "Opstelling volgens het verslag (NVC 3-12-1918): Delsing; L. v. Gasselt, Schmitz; Lamberts, M. v. Gasselt, Delsing; Paes, Tilmann, Breuers, Hovens, Dielen. Schmitz als A. Schmitz en Tilmann als J. Tilmans (de enige van die namen in deze jaren). De twee Delsings, Lamberts en Paes staan zonder voorletter en zijn niet aan één speler toe te wijzen: onder genoemd. Volgens het verslag was Jeu van Gasselt op de spilplaats niet te vervangen.",
+   "spelers_notitie": "Opstelling volgens het verslag (NVC 3-12-1918): Delsing; L. v. Gasselt, Schmitz; Lamberts, M. v. Gasselt, Delsing; Paes, Tilmann, Breuers, Hovens, Dielen. Schmitz als A. Schmitz en Tilmann als J. Tilmans (de enige van die namen in deze jaren). De twee Delsings, Lamberts en Paes staan zonder voorletter en zijn niet aan één speler toe te wijzen: onder genoemd. Volgens het verslag was Jeu van Gasselt op de spilplaats niet te vervangen. Opstelling uit het verslag (Limburgsch dagblad 3-12-1918, Nieuwe Venlosche Courant 3-12-1918).",
    "ev": [
     {
      "v": 0,
@@ -7738,9 +8570,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1918-12-10",
+     "delpher": "ddd:010415114:mpeg21:a0045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010415114:mpeg21:a0045",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburgsch dagblad 10-12-1918: J. Delsing."
   },
   {
    "seizoen": "1918-1919",
@@ -7756,9 +8601,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1918-12-28",
+     "delpher": "ddd:010415128:mpeg21:a0133",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010415128:mpeg21:a0133",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburgsch dagblad 28-12-1918: J. Delsing."
   },
   {
    "seizoen": "1918-1919",
@@ -7774,9 +8632,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1919-01-20",
+     "delpher": "ddd:010225108:mpeg21:a0028",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010225108:mpeg21:a0028",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Tilburgsche Courant 20-1-1919: J. Delsing."
   },
   {
    "seizoen": "1918-1919",
@@ -7810,9 +8681,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1919-03-03",
+     "delpher": "MMSAB03:000061346:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061346:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 3-3-1919: J. Delsing."
   },
   {
    "seizoen": "1918-1919",
@@ -7846,9 +8730,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1918-1919",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1918-1919/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1919-04-14",
+     "delpher": "MMSAB03:000061404:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061404:mpeg21:a0007",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 14-4-1919: J. Delsing."
   },
   {
    "seizoen": "1918-1919",
@@ -7870,6 +8767,48 @@
   },
   {
    "seizoen": "1919-1920",
+   "d": "1919-08-10",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "NOAD",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1919-08-11",
+     "delpher": "ddd:010993318:mpeg21:a0050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010993318:mpeg21:a0050",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel in Tilburg.",
+   "spelers": [
+    "J. Delsing",
+    "M. van Gasselt",
+    "Quaedvlieg",
+    "J. Deltrap",
+    "Van Gestel",
+    "H. van Gasselt",
+    "Vergouw",
+    "Hovens"
+   ],
+   "genoemd": {
+    "VVV": [
+     "A. v. Gasselt (midden)",
+     "Paas (voorhoede)",
+     "A. Delsing (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Tilburgsche Courant 11-8-1919). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+  },
+  {
+   "seizoen": "1919-1920",
    "competitie": "1e Klasse Zuid",
    "tp": "A",
    "c": "C",
@@ -7882,9 +8821,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1919-09-22",
+     "delpher": "ddd:010993351:mpeg21:a0037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010993351:mpeg21:a0037",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Tilburgsche Courant 22-9-1919: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -7918,9 +8870,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1919-10-13",
+     "delpher": "MMKB04:000191448:mpeg21:a0041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB04:000191448:mpeg21:a0041",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Maasbode 13-10-1919: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -7954,9 +8919,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1919-10-27",
+     "delpher": "MMSAB03:000061551:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061551:mpeg21:a0010",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1919-10-25",
+     "delpher": "MMKB04:000191473:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB04:000191473:mpeg21:a0015",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "Delsing",
+    "H. Lamberts",
+    "Dielen",
+    "M. van Gasselt"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (midden)",
+     "Tilemans (voorhoede)",
+     "Paes (voorhoede)",
+     "D. v. Gasselt (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Bredasche courant 27-10-1919, De Maasbode 25-10-1919. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1919-1920",
@@ -7972,9 +8973,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1919-11-08",
+     "delpher": "MMGAVL01:000007402:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007402:mpeg21:a0010",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "H. Lamberts",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "Staal",
+    "J. Tilmans",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (midden)",
+     "Delsing (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 8-11-1919. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1919-1920",
@@ -7990,9 +9018,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1919-11-24",
+     "delpher": "MMKB23:001204035:mpeg21:a00057",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001204035:mpeg21:a00057",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "H. Lamberts",
+    "Delsing",
+    "M. van Gasselt",
+    "Dielen",
+    "Brassers",
+    "L. van Gasselt",
+    "J. Tilmans",
+    "Staal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 24-11-1919). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1919-1920",
@@ -8008,9 +9063,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1919-11-29",
+     "delpher": "MMGAVL01:000007421:mpeg21:a0113",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007421:mpeg21:a0113",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1919-12-02",
+     "delpher": "MMKB23:001204049:mpeg21:a00082",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001204049:mpeg21:a00082",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "H. Lamberts",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "J. Tilmans",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (midden)",
+     "Delsing (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Limburger Koerier 2-12-1919, Nieuwe Venlosche Courant 29-11-1919. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1919-1920",
@@ -8026,9 +9117,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1919-12-15",
+     "delpher": "MMKB23:001204073:mpeg21:a00053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001204073:mpeg21:a00053",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 15-12-1919: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -8044,9 +9148,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1919-12-31",
+     "delpher": "MMGAVL01:000007451:mpeg21:a0004",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007451:mpeg21:a0004",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 31-12-1919: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -8062,9 +9179,76 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1920-01-06",
+     "delpher": "ddd:010346185:mpeg21:a0058",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346185:mpeg21:a0058",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-01-03",
+     "delpher": "MMGAVL01:000007071:mpeg21:a0101",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007071:mpeg21:a0101",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "H. Lamberts",
+    "H. van Gasselt",
+    "J. Tilmans",
+    "Breuers",
+    "M. van Gasselt",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (midden)",
+     "Delsing (midden)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Limburger Koerier 6-1-1920, Nieuwe Venlosche Courant 3-1-1920. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+  },
+  {
+   "seizoen": "1919-1920",
+   "d": "1920-01-18",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Philips SV",
+   "gf": 1,
+   "ga": 1,
+   "competitie": "Philips-voetbalbeker",
+   "soort": "toernooi",
+   "toernooi": "Philips-voetbalbeker",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch dagblad",
+     "datum": "1920-01-20",
+     "delpher": "MMRHCE01:000055110:mpeg21:a0019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000055110:mpeg21:a0019",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Philips-voetbalbeker, derde ronde; Philips bereikte de halve finale (Eindhovensch Dagblad 20-1-1920).",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Eindhovensch dagblad 20-1-1920: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -8080,9 +9264,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1920-01-26",
+     "delpher": "MMKB23:001956018:mpeg21:a00041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001956018:mpeg21:a00041",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Dagblad van Noord-Brabant 26-1-1920: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -8098,9 +9295,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1920-02-02",
+     "delpher": "MMSAB03:000061857:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061857:mpeg21:a0006",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1920-02-02",
+     "delpher": "ddd:010654085:mpeg21:a0176",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010654085:mpeg21:a0176",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Algemeen Handelsblad 2-2-1920, Bredasche courant 2-2-1920: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -8116,9 +9335,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1920-02-09",
+     "delpher": "MMKB23:001956030:mpeg21:a00028",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001956030:mpeg21:a00028",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1920-02-09",
+     "delpher": "MMSAB03:000061863:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061863:mpeg21:a0009",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 9-2-1920, Dagblad van Noord-Brabant 9-2-1920: J. Delsing."
   },
   {
    "seizoen": "1919-1920",
@@ -8134,9 +9375,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1920-02-24",
+     "delpher": "MMSADB01:000002760:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000002760:mpeg21:a0046",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Berendsen",
+    "H. Lamberts",
+    "Peetjens",
+    "Ramaekers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "J. Deltrap (midden)",
+     "M. Delsing (midden)",
+     "W. Deltrap (voorhoede)",
+     "M. v. Gasselt (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Provinciale Noordbrabantsche en 's Hertogenbossche courant 24-2-1920). De plaats van de voorletters in de gescande opstelling is onzeker; daarom alleen op achternaam gekoppeld. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1919-1920",
@@ -8179,17 +9447,17 @@
     "Ramaekers",
     "Martens",
     "Peetjens",
-    "Dielen"
+    "Dielen",
+    "J. Delsing"
    ],
    "genoemd": {
     "VVV": [
-     "Delsing (doel)",
      "Delsing (middenlinie)",
      "Deltrap (middenlinie)",
      "Deltrap (voorhoede)"
     ]
    },
-   "spelers_notitie": "Opstelling volgens het verslag (NVC 2-3-1920): Delsing; De Lauwere, Schmitz; Deltrap, F. Vullinghs, Delsing; Ramakers, Deltrap, Martens, Peetjens, Dielen. VVV vertrok met tien man en invallers; oud-speler Frans Vullinghs maakte het elftal compleet. Schmitz als A. Schmitz. Twee keer Delsing en twee keer Deltrap zonder voorletter: niet aan één speler toe te wijzen, onder genoemd.",
+   "spelers_notitie": "Opstelling volgens het verslag (NVC 2-3-1920): Delsing; De Lauwere, Schmitz; Deltrap, F. Vullinghs, Delsing; Ramakers, Deltrap, Martens, Peetjens, Dielen. VVV vertrok met tien man en invallers; oud-speler Frans Vullinghs maakte het elftal compleet. Schmitz als A. Schmitz. Twee keer Delsing en twee keer Deltrap zonder voorletter: niet aan één speler toe te wijzen, onder genoemd. Opstelling uit het verslag (Nieuwe Venlosche Courant 2-3-1920). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd.",
    "ev": [
     {
      "v": 0,
@@ -8224,9 +9492,73 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1919-1920",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1919-1920/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-03-11",
+     "delpher": "MMGAVL01:000007108:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007108:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1920-03-08",
+     "delpher": "MMKB12:000138037:mpeg21:a00021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB12:000138037:mpeg21:a00021",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Volkskrant 8-3-1920, Nieuwe Venlosche Courant 11-3-1920: J. Delsing."
+  },
+  {
+   "seizoen": "1919-1920",
+   "d": "1920-04-06",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Quick (Nijmegen)",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-04-07",
+     "delpher": "MMGAVL01:000007135:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007135:mpeg21:a0035",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel in Nijmegen op derde Paasdag.",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "A. Schmitz",
+    "Delsing",
+    "H. Lamberts",
+    "J. Deltrap",
+    "Peetjens",
+    "Staal",
+    "Karel Paes",
+    "Klarenbeek"
+   ],
+   "genoemd": {
+    "VVV": [
+     "W. Deltrap (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 7-4-1920). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1919-1920",
@@ -8267,6 +9599,34 @@
   },
   {
    "seizoen": "1920-1921",
+   "d": "1920-08-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Ballspielverein Altenessen",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-08-17",
+     "delpher": "MMGAVL01:000007275:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007275:mpeg21:a0009",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel aan De Kraal tegen een club uit Altenessen.",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 17-8-1920: J. Delsing."
+  },
+  {
+   "seizoen": "1920-1921",
    "competitie": "1e Klasse Zuid",
    "tp": "A",
    "c": "C",
@@ -8279,9 +9639,41 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1920-09-13",
+     "delpher": "MMSADB01:000003796:mpeg21:a0025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000003796:mpeg21:a0025",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-09-16",
+     "delpher": "MMGAVL01:000007298:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007298:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "Stoot",
+    "H. Lamberts",
+    "Delsing",
+    "H. van Gasselt",
+    "Karel Paes",
+    "Ramaekers",
+    "Peetjens",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 16-9-1920, Provinciale Noordbrabantsche en 's Hertogenbossche courant 13-9-1920)."
   },
   {
    "seizoen": "1920-1921",
@@ -8297,9 +9689,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-09-21",
+     "delpher": "MMGAVL01:000007302:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007302:mpeg21:a0012",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 21-9-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8315,9 +9720,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1920-09-27",
+     "delpher": "ddd:010225613:mpeg21:a0036",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010225613:mpeg21:a0036",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1920-09-27",
+     "delpher": "MMKB15:000802134:mpeg21:a00014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000802134:mpeg21:a00014",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Tilburgsche Courant 27-9-1920, Nieuwsblad van het Zuiden 27-9-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8333,9 +9760,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1920-10-04",
+     "delpher": "MMSAB03:000062939:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000062939:mpeg21:a0016",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-10-02",
+     "delpher": "MMGAVL01:000007317:mpeg21:a0088",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007317:mpeg21:a0088",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "H. Lamberts",
+    "Ramaekers",
+    "Peetjens",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (midden)",
+     "Delsing (midden)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Bredasche courant 4-10-1920, Nieuwe Venlosche Courant 2-10-1920. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1920-1921",
@@ -8351,9 +9814,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1920-10-11",
+     "delpher": "MMSAB03:000062959:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000062959:mpeg21:a0010",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1920-10-11",
+     "delpher": "ddd:010346415:mpeg21:a0091",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010346415:mpeg21:a0091",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 11-10-1920, Limburger Koerier 11-10-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8369,9 +9854,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-10-19",
+     "delpher": "MMGAVL01:000007333:mpeg21:a0021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007333:mpeg21:a0021",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 19-10-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8387,9 +9885,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-10-26",
+     "delpher": "MMGAVL01:000007339:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007339:mpeg21:a0013",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-10-23",
+     "delpher": "MMGAVL01:000007335:mpeg21:a0074",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007335:mpeg21:a0074",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 23-10-1920, Nieuwe Venlosche Courant 26-10-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8405,9 +9925,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-11-03",
+     "delpher": "MMGAVL01:000007360:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007360:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 3-11-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8423,9 +9956,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-11-09",
+     "delpher": "MMGAVL01:000007367:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007367:mpeg21:a0035",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 9-11-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8459,9 +10005,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1920-11-29",
+     "delpher": "MMKB23:001956275:mpeg21:a00037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001956275:mpeg21:a00037",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Dagblad van Noord-Brabant 29-11-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8478,9 +10037,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1920-12-06",
+     "delpher": "ddd:010655013:mpeg21:a0262",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010655013:mpeg21:a0262",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-12-07",
+     "delpher": "MMGAVL01:000007427:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007427:mpeg21:a0014",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Algemeen Handelsblad 6-12-1920, Nieuwe Venlosche Courant 7-12-1920: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8496,9 +10077,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1921-01-03",
+     "delpher": "MMKB04:000195375:mpeg21:a0004",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB04:000195375:mpeg21:a0004",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1920-12-31",
+     "delpher": "MMGAVL01:000007456:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007456:mpeg21:a0044",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Maasbode 3-1-1921, Nieuwe Venlosche Courant 31-12-1920: J. Delsing. De aangekondigde opstelling (Nieuwe Venlosche Courant 31-12-1920) is niet gebruikt: volgens De Maasbode van 3-1-1921 telde VVV vier invallers."
   },
   {
    "seizoen": "1920-1921",
@@ -8514,9 +10117,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1921-01-24",
+     "delpher": "MMKB23:001955018:mpeg21:a00043",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001955018:mpeg21:a00043",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Dagblad van Noord-Brabant 24-1-1921: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8550,9 +10166,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1921-02-09",
+     "delpher": "ddd:010345914:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010345914:mpeg21:a0042",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "H. van Gasselt",
+    "H. Lamberts",
+    "J. Deltrap",
+    "Delsing",
+    "Peetjens",
+    "Ramaekers",
+    "Klarenbeek",
+    "A. Hendrikx"
+   ],
+   "genoemd": {
+    "VVV": [
+     "K. Schmitz (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 9-2-1921). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1920-1921",
@@ -8568,9 +10211,41 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Het huisgezin",
+     "datum": "1921-02-14",
+     "delpher": "MMKB19:000020036:mpeg21:a00021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:000020036:mpeg21:a00021",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-02-15",
+     "delpher": "MMGAVL01:000006732:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006732:mpeg21:a0015",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Breuers",
+    "H. Lamberts",
+    "Delsing",
+    "Stoot",
+    "J. Deltrap",
+    "M. van Gasselt",
+    "Peetjens",
+    "Ramaekers",
+    "Klarenbeek",
+    "A. Hendrikx"
+   ],
+   "spelers_notitie": "Opstelling uit het verslag (Het huisgezin 14-2-1921, Nieuwe Venlosche Courant 15-2-1921)."
   },
   {
    "seizoen": "1920-1921",
@@ -8586,9 +10261,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1921-02-21",
+     "delpher": "MMSAB03:000061723:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061723:mpeg21:a0010",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 21-2-1921: J. Delsing."
   },
   {
    "seizoen": "1920-1921",
@@ -8604,9 +10292,41 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1920-1921",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1920-1921/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1921-03-14",
+     "delpher": "MMSAB03:000061741:mpeg21:a0006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000061741:mpeg21:a0006",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-03-17",
+     "delpher": "MMGAVL01:000038350:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038350:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "A. Schmitz",
+    "J. Deltrap",
+    "H. Lamberts",
+    "Delsing",
+    "Klarenbeek",
+    "Breuers",
+    "J. Tilmans",
+    "A. Hendrikx",
+    "Peetjens"
+   ],
+   "spelers_notitie": "Opstelling uit het verslag (Bredasche courant 14-3-1921, Nieuwe Venlosche Courant 17-3-1921)."
   },
   {
    "seizoen": "1920-1921",
@@ -8661,6 +10381,100 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1920-1921",
+   "d": "1921-05-05",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Limburgsch elftal",
+   "gf": 6,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-05-04",
+     "delpher": "MMGAVL01:000038388:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038388:mpeg21:a0017",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-05-07",
+     "delpher": "MMGAVL01:000038390:mpeg21:a0056",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038390:mpeg21:a0056",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op Hemelvaartsdag tegen een Limburgs elftal (spelers van Limburgse clubs).",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "Staal",
+    "J. Tilmans",
+    "H. Lamberts",
+    "J. Deltrap",
+    "Klarenbeek",
+    "Ramaekers",
+    "Karel Paes",
+    "Delsing",
+    "Peetjens"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 4-5-1921, Nieuwe Venlosche Courant 7-5-1921."
+  },
+  {
+   "seizoen": "1920-1921",
+   "d": "1921-06-12",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Venloosch elftal",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-06-13",
+     "delpher": "MMGAVL01:000038434:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038434:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1921-06-11",
+     "delpher": "MMGAVL01:000038433:mpeg21:a0028",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000038433:mpeg21:a0028",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel tegen een Venloosch elftal.",
+   "spelers": [
+    "J. Delsing",
+    "L. van Gasselt",
+    "Staal",
+    "J. Deltrap",
+    "H. Lamberts",
+    "Stoot",
+    "H. van Gasselt",
+    "Ramaekers",
+    "Karel Paes",
+    "Peetjens",
+    "Delsing"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 11-6-1921, Nieuwe Venlosche Courant 13-6-1921."
   },
   {
    "seizoen": "1921-1922",
@@ -8850,9 +10664,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-01-16",
+     "delpher": "MMGAVL01:000006758:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006758:mpeg21:a0010",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 16-1-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -8868,9 +10695,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "De courant",
+     "datum": "1922-01-23",
+     "delpher": "MMKB19:003536018:mpeg21:a00068",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003536018:mpeg21:a00068",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De courant 23-1-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -8886,9 +10726,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-02-27",
+     "delpher": "MMGAVL01:000006794:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006794:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 27-2-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -8922,9 +10775,31 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1922-03-14",
+     "delpher": "MMKB23:001954078:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001954078:mpeg21:a00048",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1922-03-13",
+     "delpher": "MMKB15:000823060:mpeg21:a00006",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000823060:mpeg21:a00006",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Dagblad van Noord-Brabant 14-3-1922, Nieuwsblad van het Zuiden 13-3-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -8940,9 +10815,45 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1922-03-21",
+     "delpher": "MMKB23:001954086:mpeg21:a00058",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001954086:mpeg21:a00058",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1922-03-20",
+     "delpher": "MMSADB01:000002715:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000002715:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Stoot",
+    "Staal",
+    "Ramaekers",
+    "Klarenbeek",
+    "Bartels",
+    "J. de Boer",
+    "Peetjens"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Deltrap (midden)",
+     "Delsing (midden)",
+     "Paes (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Dagblad van Noord-Brabant 21-3-1922, Provinciale Noordbrabantsche en 's Hertogenbossche courant 20-3-1922). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1921-1922",
@@ -8977,9 +10888,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1922-04-03",
+     "delpher": "MMSAB03:000063129:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000063129:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 3-4-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -8995,9 +10919,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-04-10",
+     "delpher": "MMGAVL01:000006830:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006830:mpeg21:a0016",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 10-4-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -9013,9 +10950,36 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1922-04-18",
+     "delpher": "MMSADB01:000004011:mpeg21:a0045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000004011:mpeg21:a0045",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing",
+    "Delsing",
+    "Stoot",
+    "J. Deltrap",
+    "Klarenbeek",
+    "Bartels",
+    "Ramaekers",
+    "J. de Boer",
+    "Peetjens"
+   ],
+   "genoemd": {
+    "VVV": [
+     "v. Oyen (achter)",
+     "J. Dielen (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Provinciale Noordbrabantsche en 's Hertogenbossche courant 18-4-1922). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1921-1922",
@@ -9031,9 +10995,22 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1922-04-24",
+     "delpher": "MMSAB03:000063504:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000063504:mpeg21:a0008",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Bredasche courant 24-4-1922: J. Delsing."
   },
   {
    "seizoen": "1921-1922",
@@ -9049,9 +11026,64 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1921-1922",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1921-1922/"
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1922-05-01",
+     "delpher": "MMKB15:000814025:mpeg21:a00007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000814025:mpeg21:a00007",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens Nieuwsblad van het Zuiden 1-5-1922: J. Delsing."
+  },
+  {
+   "seizoen": "1922-1923",
+   "d": "1922-08-20",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Eintracht Mönchengladbach",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-08-21",
+     "delpher": "MMGAVL01:000006286:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006286:mpeg21:a0020",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel ter voorbereiding op de competitie.",
+   "spelers": [
+    "J. Delsing",
+    "J. Tilmans",
+    "Martens",
+    "Ramaekers",
+    "Vallen",
+    "Klarenbeek",
+    "Karel Paes",
+    "Delsing"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Schmitz (achter)",
+     "Deltrap (voorhoede)",
+     "Heger (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 21-8-1922). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1922-1923",
@@ -9137,7 +11169,7 @@
     "S. Heger",
     "Spreeuwenberg"
    ],
-   "spelers_notitie": "Aangekondigde opstelling (NVC 23-9-1922): Delsing; Tilmann, Schmitz; Deltrap, Ramakers, Mártens; Klarenbeek, Paes, Delsing, Heger, Spreeuwenberg. Het verslag noemt de spelers niet; zij gelden voorlopig als spelers van dit duel. Koppelingen volgens de kampioensplaat 1922-23: doelman J. Delsing, back Schmitz als A. Schmitz, half Deltrap als J. Deltrap, voorhoede M. Delsing, K. Paes en Heger als S. Heger (de enige Heger op de plaat); Mártens is een nieuw ID (Martens)."
+   "spelers_notitie": "Aangekondigde opstelling (NVC 23-9-1922): Delsing; Tilmann, Schmitz; Deltrap, Ramakers, Mártens; Klarenbeek, Paes, Delsing, Heger, Spreeuwenberg. Het verslag noemt de spelers niet; zij gelden voorlopig als spelers van dit duel. Koppelingen volgens de kampioensplaat 1922-23: doelman J. Delsing, back Schmitz als A. Schmitz, half Deltrap als J. Deltrap, voorhoede M. Delsing, K. Paes en Heger als S. Heger (de enige Heger op de plaat); Mártens is een nieuw ID (Martens). Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 23-9-1922. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1922-1923",
@@ -9277,10 +11309,32 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1922-10-24",
+     "delpher": "MMRHCE01:000050963:mpeg21:a0011",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000050963:mpeg21:a0011",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch dagblad",
+     "datum": "1922-10-24",
+     "delpher": "MMRHCE01:000051907:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000051907:mpeg21:a0012",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "note": "Alleen de uitslag en de scheidsrechter zijn bekend.",
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Zuid-Willemsvaart 24-10-1922, Eindhovensch dagblad 24-10-1922: J. Delsing."
   },
   {
    "seizoen": "1922-1923",
@@ -9409,9 +11463,10 @@
     "Vallen",
     "Klarenbeek",
     "Delsing",
-    "Ramaekers"
+    "Ramaekers",
+    "J. Delsing"
    ],
-   "spelers_notitie": "Alleen de spelers die het verslag noemt; opstelling verder onbekend.",
+   "spelers_notitie": "Alleen de spelers die het verslag noemt; opstelling verder onbekend. Doelman Delsing volgens Nieuwe Venlosche Courant 6-11-1922: J. Delsing.",
    "ev": [
     {
      "v": 1,
@@ -9917,11 +11972,33 @@
       "uitslag",
       "verslag"
      ]
+    },
+    {
+     "naam": "Eindhovensch dagblad",
+     "datum": "1923-03-06",
+     "delpher": "MMRHCE01:000052120:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000052120:mpeg21:a0013",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1923-03-03",
+     "delpher": "MMRHCE01:000043980:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000043980:mpeg21:a0012",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "ht": "0-0",
    "note": "Geen hoogstaand duel. VVV begon sterk maar trof een Helmondse doelman in topvorm; tegen het einde van de eerste helft moest de Venlose verdediging alle zeilen bijzetten. Scheidsrechter Van den Dungen leidde volgens de krant goed.",
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "J. Delsing"
+   ],
+   "spelers_notitie": "Doelman Delsing volgens De Zuid-Willemsvaart 3-3-1923, Eindhovensch dagblad 6-3-1923: J. Delsing."
   },
   {
    "seizoen": "1922-1923",
@@ -9991,7 +12068,7 @@
     "Spreeuwenberg",
     "J. Delsing"
    ],
-   "spelers_notitie": "Alleen de doelpuntenmakers; opstelling verder onbekend. Doelman Delsing is J. Delsing (besluit Dave 22-12-2026: J. Delsing was de keeper, M. Delsing de doelpuntenmaker; beiden op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)).",
+   "spelers_notitie": "Alleen de doelpuntenmakers; opstelling verder onbekend. Doelman Delsing is J. Delsing (besluit Dave 22-12-2026: J. Delsing was de keeper, M. Delsing de doelpuntenmaker; beiden op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)). Doelman Delsing volgens Nieuwe Venlosche Courant 9-4-1923: J. Delsing.",
    "ev": [
     {
      "v": 0,
@@ -10128,6 +12205,15 @@
       "verslag",
       "opstelling"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1923-05-02",
+     "delpher": "MMGAVL01:000006636:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006636:mpeg21:a0014",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "spelers": [
@@ -10174,7 +12260,7 @@
    ],
    "note": "Eerste duel van VVV in de promotiecompetitie van de drie kampioenen van de 2e klasse Zuid (Alliance, VVV en Roermondia (R.F.C., kampioen 2e klasse Zuid C)) om een plaats in de 1e klasse. Massy profiteerde van een uitlopende doelman, Lommen maakte 2-0; na rust redde Mansvelders de eer. Minuten deels geschat.",
    "status": "bevestigd",
-   "spelers_notitie": "Opstelling volgens de Limburger Koerier van 1-5-1923: Delsing (d.); Tilmans, Schmits; Deltrop, Ramakers, Heger; Paes, Klarenbeek, Mansvelder, M. Delsing, Spreuwenberg. Doelman Delsing als J. Delsing, Schmits als A. Schmitz, Deltrop als J. Deltrap, half Heger als S. Heger, Paes als Karel Paes (koppelingen volgens de kampioensplaat 1922-23)."
+   "spelers_notitie": "Opstelling volgens de Limburger Koerier van 1-5-1923: Delsing (d.); Tilmans, Schmits; Deltrop, Ramakers, Heger; Paes, Klarenbeek, Mansvelder, M. Delsing, Spreuwenberg. Doelman Delsing als J. Delsing, Schmits als A. Schmitz, Deltrop als J. Deltrap, half Heger als S. Heger, Paes als Karel Paes (koppelingen volgens de kampioensplaat 1922-23). Opstelling uit het verslag (Limburger Koerier 1-5-1923, Nieuwe Venlosche Courant 2-5-1923). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1922-1923",
@@ -10245,6 +12331,15 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1923-05-07",
      "rubriek": "V.V.V.'s jubileum – verslag V.V.V. I–M.V.V. I 3–2"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1923-05-07",
+     "delpher": "MMGAVL01:000006640:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000006640:mpeg21:a0017",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
@@ -10254,7 +12349,7 @@
     "Ramaekers",
     "J. Delsing"
    ],
-   "spelers_notitie": "Alleen de spelers die het verslag noemt. Ramakers is de Ramaekers van VVV–VOS 5-11-1922 (de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie) schrijft P. Ramakers). Doelman Delsing is J. Delsing (besluit Dave 22-12-2026: J. Delsing was de keeper, M. Delsing de doelpuntenmaker; beiden op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie))."
+   "spelers_notitie": "Alleen de spelers die het verslag noemt. Ramakers is de Ramaekers van VVV–VOS 5-11-1922 (de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie) schrijft P. Ramakers). Doelman Delsing is J. Delsing (besluit Dave 22-12-2026: J. Delsing was de keeper, M. Delsing de doelpuntenmaker; beiden op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)). Doelman Delsing volgens Nieuwe Venlosche Courant 7-5-1923: J. Delsing."
   },
   {
    "seizoen": "1922-1923",
@@ -10508,7 +12603,7 @@
     "Delsing",
     "J. Delsing"
    ],
-   "spelers_notitie": "Alleen de VVV-doelpuntenmaker wordt genoemd. Doelman Delsing is J. Delsing (besluit Dave 22-12-2026: J. Delsing was de keeper, M. Delsing de doelpuntenmaker; beiden op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)).",
+   "spelers_notitie": "Alleen de VVV-doelpuntenmaker wordt genoemd. Doelman Delsing is J. Delsing (besluit Dave 22-12-2026: J. Delsing was de keeper, M. Delsing de doelpuntenmaker; beiden op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)). Doelman Delsing volgens Limburger Koerier 5-6-1923, Nieuwe Venlosche Courant 4-6-1923: J. Delsing.",
    "ev": [
     {
      "v": 1,
@@ -54776,12 +56871,39 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1916-09-23",
+     "delpher": "MMGAVL01:000011935:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000011935:mpeg21:a0080",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
    "note": "Staat in de lijst onder Vriendschappelijk. De OCR leest \"E.V.V.\"; de tegenstander is niet nader aangeduid. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 24-09-1916."
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 24-09-1916.",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "Grosfeld",
+    "H. Lamberts",
+    "Schomers",
+    "J. Tilmans",
+    "Beltjens",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging; doelman Delsing ook volgens Nieuwe Venlosche Courant 23-9-1916. Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
   },
   {
    "seizoen": "1916-1917",
@@ -54802,12 +56924,48 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1917-04-24",
+     "delpher": "MMRHCE01:000040009:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000040009:mpeg21:a0010",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-04-24",
+     "delpher": "MMGAVL01:000032658:mpeg21:a0009",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032658:mpeg21:a0009",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
    "note": "Vermoedelijk vriendschappelijk: Helmond speelde niet in de 1e klasse Zuid en VVV won dat seizoen in de competitie geen enkel duel. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 24-04-1917 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 22-04-1917."
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 24-04-1917 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 22-04-1917.",
+   "spelers": [
+    "J. Delsing",
+    "H. van Gasselt",
+    "M. van Gasselt",
+    "H. Lamberts",
+    "J. Ariaens",
+    "J. Tilmans",
+    "Beltjens",
+    "Breuers",
+    "Dielen",
+    "Van Dal"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (midden)"
+    ]
+   },
+   "spelers_notitie": "Opstelling uit het verslag (De Zuid-Willemsvaart 24-4-1917, Nieuwe Venlosche Courant 24-4-1917). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd. Volgens de Nieuwe Venlosche Courant en De Zuid-Willemsvaart een duel in de promotie-/degradatiecompetitie van 1917; hier nog als oefenduel (voorgelegd aan Dave)."
   },
   {
    "seizoen": "1923-1924",
