@@ -2848,8 +2848,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – functie "erelid" (30-12-2026):** B wil Joep Delsing Sr. de rol `erelid|B|1937-1938,1953-1954,1954-1955` geven in `club.txt`, maar
-  `de.js`/`en.js` kennen "erelid" niet (test faalt). Graag "erelid" → "Ehrenmitglied" / "honorary member"; B zet de rol daarna.
 - ~~**C – Borussia Mönchengladbach 8-8-1954 (30-12-2026):** oefenduel in seizoen 1954-1955 vóór het KNVB-najaar; valt in geen `seizoen_delen`. Graag nalopen.~~ (gedaan door C, 30-12-2026: hoort bij KNVB-najaar)
 - **E – beeld met Buskes (29-12-2026):** in `catalogus.json` heeft B de koppeling van het elftalfoto (poststempel 31-5-1913) omgezet van
   `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
@@ -3390,12 +3388,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – toelichting (30-12-2026):** `players[].toel` / `staff[].toel` (`{nl, de, en}`) op de persoonspagina tonen in de taal van de lezer
-  (nu Joep Delsing Sr. en Jr.). En de vertaling van "erelid" (punt van B) in `de.js`/`en.js`.
-- **D – koppeling waarschijnlijk (30-12-2026, besluit Dave):** bij `kop: "waarschijnlijk"` (players en staff; nu 37 personen) op de
-  persoonspagina één keer de regel "Levensdata waarschijnlijk: naam en leeftijd passen, maar geen bron noemt de speler en deze gegevens
-  samen." tonen, in nl/de/en (bij een clubmens past "de persoon" beter dan "de speler"; aan D). Staat een persoon als speler én clubmens,
-  dan maar één keer.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A
@@ -3484,6 +3476,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Toelichting en koppeling waarschijnlijk (30-12-2026, besluit Dave, punten van C en B): de persoonspagina toont onder de levensdata, in een
+  rustige kleine regel (`p.toel`), één keer per persoon (ook als speler én clubmens): bij `kop` "Levensdata waarschijnlijk: naam en leeftijd
+  passen, maar geen bron noemt de speler en deze gegevens samen." ("de persoon" zonder spelersrecord; DE "Lebensdaten wahrscheinlich: …", EN
+  "Life dates probable: …"), en `toel` in de taal van de lezer. Vertaling erelid: Ehrenmitglied / honorary member. De test "geen waarschijnlijk"
+  bij `dj` kijkt nu alleen naar de levensdataregel. BUILD 2026-12-30-1.
 - Spelers zonder bekend duel op de spelerslijst (29-12-2026, besluit Dave): de `zonder_duel`-spelers uit data.json staan op #/personen met een
   streepje in de duel- en doelpuntkolommen en "(geen duel bekend)" bij de naam (DE/EN). De periode komt uit de seizoenen waarin ze in
   `stats.json` → `seizoenen[s].selectie` staan, het tijdperk uit dat seizoen of het `deel` (Pijnenburg: KNVB-najaar = amateur). Bij sorteren op
@@ -3836,6 +3833,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **B – functie "erelid" (30-12-2026):** "erelid" is vertaald (Ehrenmitglied / honorary member); B kan de rol in `club.txt` zetten (Joep Delsing Sr.).
 - **C – meertalige site, laag 2 (besluit Dave 23-12-2026):** de site toont vaste teksten nu in het Duits en Engels, maar wat uit
   `week.json` en `stats.json` komt blijft Nederlands: `kop` en de zinnen van de weetjes (`week.json`), de kop- en tekstvelden van
   jubilea, mijlpalen en weetjes. Voorstel: velden `kop_de`/`kop_en`, `tekst_de`/`tekst_en` (of een object `{nl,de,en}`), eerst in

@@ -117,10 +117,22 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    for(const x of dj.slice(0,3))for(const [l,woord,inw] of [['nl','Overleden',' in '],['de','Gestorben',' in '],['en','Died',' in ']]){
      const L=l==='nl'?{w:nw}:loadNew('#/speler/'+x.id,l);if(l==='nl')await go(nw,'#/speler/'+x.id);else await sleep(1500);
      const h=txt(L.w,'#main .hero'),zin=woord+' '+verw(l,x)+(x.dp?inw+x.dp:'');
-     ok(h.includes(zin),l+': '+x.id+' toont "'+zin+'"');ok(!/waarschijnlijk|wahrscheinlich|probably|datum onbekend|Datum unbekannt|date unknown/i.test(h),l+': '+x.id+' zonder waarschijnlijk of onbekend');
+     ok(h.includes(zin),l+': '+x.id+' toont "'+zin+'"');ok(!/waarschijnlijk|wahrscheinlich|probably|probable|datum onbekend|Datum unbekannt|date unknown/i.test(txt(L.w,'#main .hero p.sub')),l+': '+x.id+' zonder waarschijnlijk of onbekend');
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // toelichting (toel) en de vaste regel bij kop (besluit Dave 30-12-2026): zichtbaar, precies één keer, in elke taal; anderen krijgen niets
+  {const alle=[...DD.players,...(DD.staff||[])].filter(x=>x.id);const per={};for(const x of alle){const o=per[x.id]=per[x.id]||{id:x.id,speler:false};if(DD.players.includes(x))o.speler=true;if(x.toel)o.toel=x.toel;if(x.kop)o.kop=x.kop}
+   const M=Object.values(per).filter(o=>o.toel||o.kop);ok(M.some(o=>o.toel)&&M.some(o=>o.kop),'data heeft toel en kop');
+   const R={nl:['Levensdata waarschijnlijk','de speler','de persoon'],de:['Lebensdaten wahrscheinlich','den Spieler','die Person'],en:['Life dates probable','the player','this person']};
+   const tel=(t,w)=>t.split(w).length-1;const kies=[...M.filter(o=>o.toel),...M.filter(o=>o.kop&&!o.speler).slice(0,2),...M.filter(o=>o.kop&&o.speler&&!o.toel).slice(0,2)];
+   const zonder=Object.values(per).filter(o=>!o.toel&&!o.kop).slice(0,3);
+   for(const l of ['nl','de','en']){const W=l==='nl'?nw:loadNew('#/',l).w;if(l!=='nl')await sleep(1500);
+     for(const o of (l==='nl'?M:kies)){await go(W,'#/speler/'+o.id);const t=W.document.querySelector('#main').textContent;
+       if(o.toel)ok(tel(t,o.toel[l])===1,l+': toel van '+o.id+' precies één keer');
+       ok(tel(t,R[l][0])===(o.kop?1:0),l+': regel levensdata bij '+o.id+(o.kop?' precies één keer':' niet'));if(o.kop)ok(t.includes(R[l][0])&&W.document.querySelector('#main .toel').textContent.includes(o.speler?R[l][1]:R[l][2]),l+': '+o.id+' als '+(o.speler?'speler':'persoon'))}
+     for(const o of zonder){await go(W,'#/speler/'+o.id);ok(!W.document.querySelector('#main .toel')&&!W.document.querySelector('#main').textContent.includes(R[l][0]),l+': '+o.id+' zonder toel/kop krijgt niets')}}
+   ok(rd('site/assets/i18n/de.js').includes('"erelid":')&&rd('site/assets/i18n/en.js').includes('"erelid":'),'functie erelid vertaald')}
   // spelers zonder bekend duel op de spelerslijst (besluit Dave 29-12-2026): streepje, "geen duel bekend", onderaan bij sorteren op aantallen, filters
   {const Z=DD.players.filter(x=>x.zonder_duel&&x.id&&!ST.spelers[x.id]);ok(Z.length>0,'data heeft spelers zonder duel');
    const zsz=id=>Object.entries(ST.seizoenen).map(([sn,z])=>{const q=(z.selectie||[]).find(q=>q.id===id&&q.zonder_duel);if(!q)return null;const dl=q.deel&&(z.delen||[]).find(d=>d.deel===q.deel);return [sn,dl?dl.tijdperk:(z.betaald?'B':'A')]}).filter(Boolean);
