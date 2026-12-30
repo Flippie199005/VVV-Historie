@@ -1642,5 +1642,108 @@
    "Schiedamsch Dagblad 27-03-1944; Provinciale Zeeuwsche Courant 08-04-1944 en 11-04-1944; Twentsch Nieuwsblad 17-04-1944 en 03-05-1944; Haarlemsche Courant 24-04-1944; Dagblad voor Leiden en Omstreken 24-04-1944 en 01-05-1944; Algemeen Handelsblad 15-05-1944; Zuidhollandsch Dagblad 15-05-1944 en 22-05-1944; De Gooi- en Eemlander 19-05-1944 (Goes–Sittardsche Boys 1-2, Hemelvaartsdag 18-05); Dagblad Noord-Holland 30-05-1944 (eindstand)"
   ],
   "notitie": "Eindstand volgens Dagblad Noord-Holland (30-05-1944): Limburgia 12 (24-12), Sittardsche Boys 11 (28-16), VVV 10 (21-12), Goes 6 (10-13), TSC 1 (8-38); klopt met de 20 uitslagen. Limburgia stelde de promotie veilig met 5-0 tegen Goes op pinksterzaterdag 27-05-1944. Voor het eerste duel met De Valk meldt De Telegraaf 2-1 (rust 1-1); de overige kranten 2-4. Voetbalarchieven.nl noemt '3-1 en 4-1'."
+ },
+ "1916-1917": {
+  "naam": "Promotie-/degradatiecompetitie 1917",
+  "opzet": "Groep van vier, heen en terug: VVV als laatste van de 1e klasse Zuid en MSV tegen de kampioenen van de 2e klasse (Helmond en Vlissingen), om de plaatsen in de 1e klasse Zuid.",
+  "groepen": [
+   {
+    "naam": "Promotie-/degradatiecompetitie 1e klasse Zuid",
+    "uitslagen": [
+     [
+      "VVV",
+      "MSV",
+      3,
+      1
+     ],
+     [
+      "VVV",
+      "Helmond",
+      3,
+      2
+     ],
+     [
+      "Vlissingen",
+      "VVV",
+      0,
+      4
+     ],
+     [
+      "VVV",
+      "Vlissingen",
+      0,
+      0
+     ],
+     [
+      "MSV",
+      "VVV",
+      2,
+      0
+     ],
+     [
+      "Helmond",
+      "VVV",
+      1,
+      1
+     ]
+    ],
+    "stand_krant": {
+     "rijen": [
+      [
+       "VVV",
+       6,
+       3,
+       2,
+       1,
+       11,
+       6,
+       8
+      ],
+      [
+       "Helmond",
+       6,
+       2,
+       3,
+       1,
+       9,
+       8,
+       7
+      ],
+      [
+       "MSV",
+       6,
+       2,
+       2,
+       2,
+       9,
+       9,
+       6
+      ],
+      [
+       "Vlissingen",
+       6,
+       0,
+       3,
+       3,
+       3,
+       9,
+       3
+      ]
+     ],
+     "bronnen": [
+      "Limburger Koerier 21-5-1917",
+      "De Zuid-Willemsvaart 22-5-1917",
+      "Nieuwe Venlosche Courant 24-5-1917"
+     ],
+     "notitie": "Eindstand uit de krant. Niet alle groepsduels zijn bekend: de uitslagen zijn alleen die van VVV."
+    }
+   }
+  ],
+  "bronnen": [
+   "Limburger Koerier 21-5-1917",
+   "De Zuid-Willemsvaart 22-5-1917",
+   "Nieuwe Venlosche Courant 24-5-1917"
+  ],
+  "notitie": "VVV bleef eersteklasser, Helmond promoveerde, MSV degradeerde."
  }
 }

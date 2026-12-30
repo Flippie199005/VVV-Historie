@@ -10,7 +10,7 @@ ROOT = os.path.dirname(HIER)
 d = json.load(open(os.path.join(ROOT, 'site', 'data.json'), encoding='utf-8'))
 P, M = d['players'], d['matches']
 bron = json.load(open(os.path.join(HIER, 'controle_bronnen.json'), encoding='utf-8'))
-OFF = 'CBPE'
+OFF = 'CBPER'
 
 
 def naam(m):

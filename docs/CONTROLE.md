@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Sterfdatum ontbreekt (geldt als overleden) | 13 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 70 |
+| Scoreverloop onvolledig of tegenstrijdig | 71 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 73 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
@@ -84,10 +84,11 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (70)
+## Scoreverloop onvolledig of tegenstrijdig (71)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
+- 1916-09-03 MSV - VVV 7-0: 2 doelpunten in het scoreverloop, uitslag telt 7
 - 1916-10-29 't Gooi - VVV 8-1: 4 doelpunten in het scoreverloop, uitslag telt 9
 - 1925-04-26 Alliance - VVV 1-0: laatste stand in het scoreverloop is niet de eindstand
 - 1925-05-10 RFC Roermond - VVV 7-1: laatste stand in het scoreverloop is niet de eindstand

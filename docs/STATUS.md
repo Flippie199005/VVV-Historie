@@ -2894,7 +2894,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **C – Limburgse beker als officieel duel (besluit Dave 30-12-2026):** MSV – VVV 7-0 (3-9-1916) moet als officieel duel tellen, zichtbaar
+- ~~**C – Limburgse beker als officieel duel (besluit Dave 30-12-2026):** MSV – VVV 7-0 (3-9-1916) moet als officieel duel tellen, zichtbaar
   als "Limburgse beker (LVB)", maar niet als KNVB-beker. Dat kan nu niet: `B` betekent in DATAMODEL "KNVB Beker" (types, filter
   "Amateurtijd – KNVB Beker", bekerkaart per seizoen in app.js, bekertellingen op `c == 'B'`), `C` zou de competitiestand 1916-17 breken
   en `soort: "toernooi"` is per AFSPRAKEN niet officieel. Nodig: een manier om een officieel bekerduel buiten de KNVB-beker te tellen,
@@ -2903,7 +2903,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   schema heeft, zet B het om. Ook: `nacompetitie.json` kent 1916-1917 niet; de eindstand van de promotie-/degradatiecompetitie 1917
   (VVV 6 3 2 1 8 11-6, Helmond 6 2 3 1 7 9-8, MSV 6 2 2 2 6 9-9, Vlissingen 6 0 3 3 3 3-9; De Zuid-Willemsvaart 22-5-1917, NVC
   24-5-1917) staat alleen in de notitie, omdat de duels tussen de andere clubs ontbreken. Graag een manier om een stand uit de krant
-  over te nemen zonder alle groepsduels.
+  over te nemen zonder alle groepsduels.~~ (gedaan door C, 30-12-2026: type `R`, duel omgezet; `stand_krant` voor 1916-1917)
 - ~~**C – Borussia Mönchengladbach 8-8-1954 (30-12-2026):** oefenduel in seizoen 1954-1955 vóór het KNVB-najaar; valt in geen `seizoen_delen`. Graag nalopen.~~ (gedaan door C, 30-12-2026: hoort bij KNVB-najaar)
 - **E – beeld met Buskes (29-12-2026):** in `catalogus.json` heeft B de koppeling van het elftalfoto (poststempel 31-5-1913) omgezet van
   `buskes` naar `th-buskes` (samengevoegd op besluit van Dave). Anders koppelt het beeld aan een ID zonder persoon. Graag nalopen.
@@ -2997,6 +2997,15 @@ waarschijnlijk" in de notitie (onder wie Th. Buskes en Jac. Drost, ook clubmens:
 clubmensen Theo Spreuwenberg, Sjraar Braem, Sten van de Walle en Geert Beusker (zin in `club.txt`; de laatste drie hebben in
 `personen_extra.json` alleen de vlag). Niet bij Joep Delsing Sr./Jr., Jan Tilmans, Tax, Holla, Berendsen, Ebus en Henri van Gasselt.
 `check.py` waarschuwt als een notitie (personen_extra.json of club.txt) het zegt en de vlag ontbreekt; nu 0. Geen waarde of telling gewijzigd.
+
+**Af 30-12-2026 (Limburgse beker officieel; stand uit de krant; besluit Dave 30-12-2026, punten van B):** nieuw type `R` "Regionale
+beker" (DATAMODEL, Wedstrijdtype; nieuw waarde, fmt blijft 4). Telt als officieel (`OFFICIEEL`/`OFF` in build_stats, build_data,
+build_controle; `verwerk_wachtrij.TYPES`), maar niet bij KNVB-beker (`c == 'B'`) of competitie (`c == 'C'`). MSV – VVV 7-0 (3-9-1916) in
+`amateur/wedstrijden.json` omgezet naar `c: "R"`, `competitie: "Limburgse beker (LVB)"` (in plaats van `soort`/`toernooi`). Voor/na
+vergeleken: alleen dit duel verschilt (totalen amateur +1 wedstrijd en +1 verlies, 7 tegen; 1916-1917 en tegenstander MSV idem;
+oefenduels −1; dekking officieel +1; CONTROLE: scoreverloop onvolledig +1). Spelerstotalen gelijk (geen opstelling bekend).
+`nacompetitie.json` 1916-1917 met `stand_krant` (eindstand uit de krant, alleen de zes uitslagen van VVV): de bouw controleert dat de
+VVV-rij klopt met de eigen duels (6 3 2 1, 11-6, 8 punten: klopt) en dat de stand sluit. `tables['1916-1917']` blijft de gewone stand.
 
 **Af 29-12-2026 (oude links naar samengevoegde personen):** nieuw `pipeline/personen_samengevoegd.json` (oud ID → nieuw ID, reden,
 datum) → `data.json` `id_samengevoegd` (DATAMODEL, Top-level; fmt blijft 4). De bouw stopt als het oude ID niet in `personen_ids.tsv`
@@ -3444,6 +3453,10 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – type `R` (30-12-2026):** `R` ("Regionale beker", nu alleen MSV – VVV 7-0, 3-9-1916) bij `OFF` in `logic.js` (officieel), in de
+  filters/legenda als eigen soort; tonen met de naam uit `competitie`: nl "Limburgse beker (LVB)", de "Limburgischer Pokal (LVB)", en
+  "Limburg Cup (LVB)"; label van `types.R` "Regionale beker" / "Regionalpokal" / "Regional cup". Niet in de KNVB-bekerkaart of het
+  bekerfilter. Nacompetitie 1916-1917 heeft `stand.notitie` (eindstand uit de krant, uitslagen onvolledig): tonen bij de stand.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A

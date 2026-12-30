@@ -58504,7 +58504,7 @@
   {
    "seizoen": "1916-1917",
    "tp": "A",
-   "c": "V",
+   "c": "R",
    "h": 0,
    "o": "MSV",
    "d": "1916-09-03",
@@ -58545,8 +58545,7 @@
    ],
    "status": "bevestigd",
    "note": "Finale om de Limburgse beker (beker van de Limburgsche Voetbalbond, niet de KNVB-beker), gespeeld op het terrein van MVV in Maastricht; MSV won de beker voor een jaar. VVV speelde met \"verschillende nieuwe gezichten, meest jongere spelers\"; de opstelling van VVV staat er niet bij. Datum bevestigd: aangekondigd in de Nieuwe Venlosche Courant van zaterdag 2-9-1916 voor \"Zondag\", verslag in de Limburger Koerier van maandag 4-9-1916. De Limburger Koerier van 8-9-1916 noemt \"Zondag 10 September\", maar die krant verscheen vóór de 10e. De makers van 3-0 tot en met 7-0 worden niet genoemd.",
-   "soort": "toernooi",
-   "toernooi": "Limburgse beker (LVB)",
+   "competitie": "Limburgse beker (LVB)",
    "plaats": "Maastricht",
    "ht": "1-0",
    "rf": "Zoetjes",

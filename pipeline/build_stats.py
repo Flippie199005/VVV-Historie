@@ -24,7 +24,7 @@ import wedstrijd_ids as _wid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
-OFFICIEEL = set('CBPE')
+OFFICIEEL = set('CBPER')   # R = regionale beker (officieel amateurduel, geen KNVB-beker; besluit Dave 30-12-2026)
 NAAM_VVV = {0: 'VVV-Venlo', 1: 'VVV', 2: 'FC VVV'}
 
 

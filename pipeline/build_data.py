@@ -47,7 +47,8 @@ ZOMER_DATA = {}   # datum → jaar, gevuld bij het inlezen; toegepast vlak voor 
 def _zomer(rec, jaar):
     rec['soort'], rec['toernooi'] = 'toernooi', ZOMER
     rec['note'] = f'Intertoto {jaar}' + (', groep 10' if jaar == 1978 else '') + '. ' + ZOMER_NOTE + ((' ' + rec['note']) if rec.get('note') else '')
-TYPENAME = {'V': 'Oefenduel', 'C': 'Competitie', 'B': 'KNVB Beker', 'P': 'Play-offs/nacompetitie', 'X': 'Niet meegeteld'}
+TYPENAME = {'V': 'Oefenduel', 'C': 'Competitie', 'B': 'KNVB Beker', 'P': 'Play-offs/nacompetitie', 'X': 'Niet meegeteld',
+            'R': 'Regionale beker'}   # R: officiële beker van een regionale bond, geen KNVB-beker (Limburgse beker 1916; besluit Dave 30-12-2026)
 
 # ---------- players ----------
 def fix_link_name(t):
@@ -1519,7 +1520,7 @@ def _sz(m):
 def _selectie(ms):
     sel = {}
     for m in ms:
-        off = m['c'] in 'CBPE'
+        off = m['c'] in 'CBPER'
         for l in m.get('lu', []):
             r = sel.setdefault(l[0], {'i': l[0], 'id': _d['players'][l[0]]['id'], 'naam': _d['players'][l[0]]['n'],
                                       'pos': _d['players'][l[0]].get('pos', ''), 'officieel': 0, 'oefen': 0, 'goals': 0})
@@ -1547,7 +1548,7 @@ if os.path.exists('sportclub_venlo54.json'):
     for _r in _SV['stand']['rijen']:
         _pt = 2 * _r[3] + _r[4]
         _rows.append([str(_r[0]), clubnaam(_r[1], _sz0), _r[2], _r[3], _r[4], _r[5], _r[6], _r[7], f'{_pt}:{2 * _r[2] - _pt}', 1 if _r[1] == _SV['ploeg'] else 0])
-    _off_vvv = [m['d'] for m in _ms_vvv if m['c'] in 'CBPE']
+    _off_vvv = [m['d'] for m in _ms_vvv if m['c'] in 'CBPER']
     def _rijen(rijen, eigen):
         out = []
         for _r in rijen:
@@ -1924,6 +1925,20 @@ for _s, _nc in sorted(_NC.items()):
                 _rows.append([str(i + 1), k, r[0], r[1], r[2], r[3], r[4], r[5], str(_p), 1 if k == _vn else 0,
                               2 * r[0] - _p if _pw == 2 else None])
             _gr['stand'] = {'src': 'berekend uit de uitslagen; ' + ', '.join(_nc['bronnen']), 'rows': _rows}
+            # eindstand uit de krant als niet alle groepsduels bekend zijn (chat C, 30-12-2026): `stand_krant` {rijen [club, gs, w, g, v,
+            # voor, tegen, punten], bronnen, notitie}; de rij van VVV moet kloppen met de eigen duels, en de stand met zichzelf
+            if _g.get('stand_krant'):
+                _sk = _g['stand_krant']; _kr = []
+                for i, (k, gs, w, g, v, vo, te, p) in enumerate(_sk['rijen']):
+                    _k = _nm(k)
+                    if gs != w + g + v or p != w * _pw + g: _ncfout.append(f'{_s}: stand_krant {k}: gespeeld of punten kloppen niet')
+                    _kr.append([str(i + 1), _k, gs, w, g, v, vo, te, str(p), 1 if _k == _vn else 0, 2 * gs - p if _pw == 2 else None])
+                if sum(r[3] for r in _kr) != sum(r[5] for r in _kr) or sum(r[6] for r in _kr) != sum(r[7] for r in _kr):
+                    _ncfout.append(f'{_s}: stand_krant: winst/verlies of doelpunten voor/tegen niet gelijk')
+                _eigen = [r for r in _rows if r[9]]; _krv = [r for r in _kr if r[9]]
+                if not _eigen or not _krv or _eigen[0][2:9] != _krv[0][2:9]:
+                    _ncfout.append(f'{_s}: stand_krant VVV {_krv[0][2:9] if _krv else None} past niet bij de eigen duels {_eigen[0][2:9] if _eigen else None}')
+                _gr['stand'] = {'src': ', '.join(_sk['bronnen']), 'notitie': _sk['notitie'], 'rows': _kr}
         _groepen.append(_gr)
     _alle = sorted(i for g in _groepen for i in g['wedstrijden'])
     _los = [m['wid'] for m in _pm if m['wid'] not in _alle]
@@ -1953,7 +1968,7 @@ def _sz_van(m):
     return f'{_y}-{_y + 1}' if _mm >= 7 else f'{_y - 1}-{_y}'
 _tr_sz = collections.defaultdict(set)
 for _m in _d['matches']:
-    if _m.get('tr') and _m.get('c') in ('C', 'B', 'P'): _tr_sz[_m['tr']].add(_sz_van(_m))
+    if _m.get('tr') and _m.get('c') in ('C', 'B', 'P', 'R'): _tr_sz[_m['tr']].add(_sz_van(_m))
 _bij = {}
 for _st in _d['staff']:
     if _st.get('f') == 'T' and _st['n'] in _tr_sz:
@@ -1967,7 +1982,7 @@ beheer_laag.oefen_trainers(_d)   # chat C: trainer bij oefenduels uit de staf-se
 # in een bestaande selectielijst, dan komt hij erbij met via='opstelling' (kopie; de huidige selectie blijft ongemoeid).
 _lu_sz = collections.defaultdict(list)
 for _m in _d['matches']:
-    if _m.get('c') in ('C', 'B', 'P') and not _m.get('ploeg'):
+    if _m.get('c') in ('C', 'B', 'P', 'R') and not _m.get('ploeg'):
         for _l in _m.get('lu') or []:
             if _l[0] not in _lu_sz[_sz_van(_m)]: _lu_sz[_sz_van(_m)].append(_l[0])
 _aangevuld = {}
