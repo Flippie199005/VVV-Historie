@@ -94,7 +94,11 @@ const RESW={W:$t("winst"),G:$t("gelijk"),V:$t("verlies")};
 const RESL={W:$t("W"),G:$t("G"),V:$t("V")}; /* letter in de taal van de lezer: W-G-V / S-U-N / W-D-L */
 const resPillR=r=>r?`<span class="res ${r}" title="${RESW[r]}"><span aria-hidden="true">${RESL[r]||r}</span><span class="sr">${RESW[r]}</span></span>`:'';
 const resPill=m=>resPillR(m.res);
-const clink=n=>TEG(n)?`<a href="${U.club(n)}">${esc(n)}</a>`:esc(n);
+/* samengevoegde clubs (data.json → clubaliassen: oude naam of schrijfwijze → clubnaam): de club achter een naam, en de oude namen van een club */
+const clubVan=n=>{if(!n)return n;const a=(D.clubaliassen||{})[n];return a&&!TEG(n)&&!M.some(m=>m.o===n)?a:n};
+let ALIASVAN=null;const aliassenVan=c=>{if(!ALIASVAN){ALIASVAN={};for(const [a,t] of Object.entries(D.clubaliassen||{}))(ALIASVAN[t]=ALIASVAN[t]||[]).push(a)}return ALIASVAN[c]||[]};
+const clubHit=(c,q)=>{const qn=NRM(q);return qn.length>1&&aliassenVan(c).some(a=>NRM(a).includes(qn))};
+const clink=(n,label)=>{const c=clubVan(n);return TEG(c)?`<a href="${U.club(c)}">${esc(label??n)}</a>`:esc(label??n)};
 /* wedstrijdverwijzing uit stats.json/week.json: {w, d, naam, uitslag, c, strafschoppen?} */
 const wtxt=r=>r?`${r.naam||''}${r.uitslag?' '+r.uitslag:''}${r.strafschoppen?(penNaRef(r)?$t(" (strafschoppen na afloop ")+r.strafschoppen+$t(", zonder invloed op de uitslag)"):' (n.s. '+r.strafschoppen+')'):''}`:'';
 const penNaRef=r=>{const m=(r.w&&MID[r.w])||(r.d&&MID[r.d]);return !!(m&&penNa(m))};
@@ -251,7 +255,7 @@ function runFilter(id){const cfg=REG[id],st=FS[id];if(!cfg||!document.getElement
   const pass=(x,ex)=>Object.entries(cfg.preds).every(([k,f])=>k===ex||!st[k]||f(x,st[k]));
   for(const f of cfg.facets)facetFill(id+'-'+f.key,cfg.items,pass,f.key,f.opts(),st[f.key]||'');
   const rows=cfg.items.filter(x=>pass(x,null));cfg._rows=rows;$('#'+id+'-res').innerHTML=fixLinks(cfg.render(rows,st._lim,id));}
-const QSYN={wisselbeker:'wisselschild',zilverenbal:'zilverenbal',beker:'beker'};const qMatch=q=>{q=q.trim().toLowerCase();let qn=NRM(q);for(const [a,b] of Object.entries(QSYN))qn=qn.replace(a,b);return m=>m.o.toLowerCase().includes(q)||m.n.toLowerCase().includes(q)||(qn.length>2&&(NRM(m.toernooi).includes(qn)||NRM(m.competitie).includes(qn)||NRM(soortTxt(m)).includes(qn)||NRM(m.rd).includes(qn)))||m.d.includes(q)||fds(m.d).toLowerCase().includes(q)||(m.lu||[]).some(l=>P[l[0]].n.toLowerCase().includes(q)||(q.length>2&&zHas(P[l[0]].n,q)))||(m.ev||[]).some(e=>(e.p||'').toLowerCase().includes(q)||(q.length>2&&zHas(e.p,q)))||(q.length>2&&(zHas(m.o,q)))||(!!m.teruggetrokken&&q.length>3&&'teruggetrokken · vvv trok zich terug'.includes(q))||(!!m.geschrapt&&q.length>3&&('geschrapt '+$t('geschrapt')).toLowerCase().includes(q))};
+const QSYN={wisselbeker:'wisselschild',zilverenbal:'zilverenbal',beker:'beker'};const qMatch=q=>{q=q.trim().toLowerCase();let qn=NRM(q);for(const [a,b] of Object.entries(QSYN))qn=qn.replace(a,b);return m=>m.o.toLowerCase().includes(q)||m.n.toLowerCase().includes(q)||(q.length>1&&clubHit(m.o,q))||(qn.length>2&&(NRM(m.toernooi).includes(qn)||NRM(m.competitie).includes(qn)||NRM(soortTxt(m)).includes(qn)||NRM(m.rd).includes(qn)))||m.d.includes(q)||fds(m.d).toLowerCase().includes(q)||(m.lu||[]).some(l=>P[l[0]].n.toLowerCase().includes(q)||(q.length>2&&zHas(P[l[0]].n,q)))||(m.ev||[]).some(e=>(e.p||'').toLowerCase().includes(q)||(q.length>2&&zHas(e.p,q)))||(q.length>2&&(zHas(m.o,q)))||(!!m.teruggetrokken&&q.length>3&&'teruggetrokken · vvv trok zich terug'.includes(q))||(!!m.geschrapt&&q.length>3&&('geschrapt '+$t('geschrapt')).toLowerCase().includes(q))};
 /* bronnen per wedstrijd (data.json → bronnenlijst / broncontrole); regel: twee onafhankelijke bronnen, amateurtijd één */
 const bcU=m=>(m.broncontrole||{}).uitslag||0;const bcV=m=>(m.broncontrole||{}).verschillen||0;
 function bronnenPanel(m){const L=m.bronnenlijst||[];if(!L.length)return '';const bc=m.broncontrole||{};const am=!!m.am;
@@ -593,9 +597,9 @@ function pWedstrijd(wid){
   return `<section class="hero match${m.fr?' isfr':''}"><div class="wrap">
    <p class="crumb"><a href="${U.season(m.s)}">${esc(m.s)}</a> · ${esc(soortTxt(m))} · ${fd(m.d)}</p>
    <h1 tabindex="-1" class="sr">${esc(m.n)} ${m.gf==null?'':sc(m)}</h1>
-   <div class="mh"><div class="side">${badge(m.h?home:m.o,'xl',cs)}${penDots(m,!!m.h)}<div class="tn">${m.h?esc(home):clink(home)}</div>${scorers('home')}</div>
+   <div class="mh"><div class="side">${badge(m.h?home:m.o,'xl',cs)}${penDots(m,!!m.h)}<div class="tn">${m.h?esc(home):clink(m.o,home)}</div>${scorers('home')}</div>
     <div class="mid">${ht?`<div class="ht">${$t("rust {0}",[esc(ht)])}</div>`:''}${m.pen&&!penNa(m)?`<div class="ht pens">${$t("(strafschoppen {0})",[penSc(m)])}</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.gestaakt?`<div class="rl k" title="${$t("telt niet mee")}">${$t("gestaakt")}</div>`:m.geschrapt?`<div class="rl k" title="${$t("telt niet mee")}">${$t("geschrapt; telt niet mee")}</div>`:m.c==='X'&&m.res?`<div class="rl k">${$t("telt niet mee")}</div>`:m.res?`<div class="rl ${m.res}">${m.res==='W'?$t("VVV wint"):m.res==='V'?$t("VVV verliest"):m.pen&&!penNa(m)?(penWin(m)?$t("VVV wint na strafschoppen"):$t("VVV verliest na strafschoppen")):$t("gelijkspel")}</div>${penNa(m)?`<div class="rl k">${esc(penNaTxt(m))}</div>`:m.pen&&m.res!=='G'?`<div class="rl k">${$t("serie {0}",[penWin(m)?$t("gewonnen"):$t("verloren")])}</div>`:''}`:''}${m.fr?`<div class="rl fr">${$t("{0} · telt niet mee",[m.soort==='toernooi'?esc(m.toernooi?$tv(m.toernooi):$t("toernooi")):$t("oefenduel")])}</div>`:''}${m.am?`<div class="rl fr">${$t("amateurduel · telt apart")}</div>`:''}</div>
-    <div class="side">${badge(m.h?m.o:away,'xl',cs)}${penDots(m,!m.h)}<div class="tn">${m.h?clink(away):esc(away)}</div>${scorers('away')}</div></div>
+    <div class="side">${badge(m.h?m.o:away,'xl',cs)}${penDots(m,!m.h)}<div class="tn">${m.h?clink(m.o,away):esc(away)}</div>${scorers('away')}</div></div>
    ${track}</div></section>
   <div class="wrap"><section class="sec grid2">
    <div><h2>${$t("Scoreverloop")}</h2>${timeline}${penSerie(m,home,away)}<h2>${$t("Opstelling VVV")}</h2>${lut}</div>
@@ -833,7 +837,7 @@ function pTegenstanders(){
   const lands=[...new Set(items.map(x=>x.land).filter(Boolean))].sort((a,b)=>a==='Nederland'?-1:b==='Nederland'?1:a.localeCompare(b));
   const blkV=(x,tp)=>tp==='a'?x.A:x.B;
   return head($t("Tegenstanders"),$t("Alle clubs waartegen VVV officieel speelde, gesorteerd op aantal duels. Clubs die later fuseerden of hun naam wijzigden staan onder de naam van toen."))+`<section class="sec wrap">${filterBlock('of',{key:'of',label:$t("Tegenstanders filteren"),items,init:{tp:'b'},
-    preds:{tp:(x,v)=>!!blkV(x,v),land:(x,v)=>x.land===v,st:(x,v)=>v==='?'?!['b','o'].includes(cmeta(x.o)[1]):cmeta(x.o)[1]===v,q:(x,v)=>x.o.toLowerCase().includes(v.trim().toLowerCase())},
+    preds:{tp:(x,v)=>!!blkV(x,v),land:(x,v)=>x.land===v,st:(x,v)=>v==='?'?!['b','o'].includes(cmeta(x.o)[1]):cmeta(x.o)[1]===v,q:(x,v)=>x.o.toLowerCase().includes(v.trim().toLowerCase())||clubHit(x.o,v)},
     facets:[{key:'tp',label:$t("Tijdperk"),opts:()=>[['b',$t("Betaald voetbal"),x=>!!x.B],['a',$t("Amateurtijd"),x=>!!x.A]]},{key:'land',label:$t("Land"),opts:()=>[['',$t("Alle landen")],...lands.map(l=>[l,l,x=>x.land===l])]},{key:'st',label:$t("Bestaat de club nog?"),opts:()=>[['',$t("Alle clubs")],['b',$t("Bestaat nog"),x=>cmeta(x.o)[1]==='b'],['o',$t("Opgeheven of opgegaan"),x=>cmeta(x.o)[1]==='o'],['?',$t("Onbekend"),x=>!['b','o'].includes(cmeta(x.o)[1])]]}],
     search:{label:$t("Zoek club"),ph:$t("bijv. Fortuna")},
     render:(rows,lim,id)=>{const tp=FS[id].tp||'b';rows=[...rows].sort((a,b)=>(blkV(b,tp)||{}).wedstrijden-(blkV(a,tp)||{}).wedstrijden||a.o.localeCompare(b.o));
@@ -861,9 +865,10 @@ function clubLogos(name,stdTxt=$t("huidig logo")){const k=clubLogoKey(name);cons
   const L=[...P.map(x=>tegel(x.bestand,per(x),!x.tot&&!c.standaard)),...(c.standaard&&!P.some(x=>x.bestand===c.standaard)?[tegel(c.standaard,stdTxt,true)]:[])];
   return `<section class="sec"><h2>${$t("Logo's door de jaren heen")}</h2><div class="logohist">${L.join('')}</div><p class="small muted">${$t("Periodes in seizoenen. Bij een wedstrijd staat het logo van dat seizoen.")}</p></section>`}
 function pClub(name){
+  name=clubVan(name);
   const tg=TEG(name);const all=M.filter(m=>m.o===name);if(!all.length&&!tg)return notFound();
   const [l,s,nt]=cmeta(name);
-  return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/tegenstanders">${$t("Tegenstanders")}</a></p><h1 tabindex="-1" class="clubh">${badge(name,'lg')}<span>${$t("VVV tegen {0}",[esc(name)])}</span></h1>${l?`<p class="sub">${esc(l)} · ${s==='b'?$t("bestaat nog"):s==='o'?$t("bestaat niet meer onder deze naam"):$t("status onbekend")}${nt?' · '+esc(nt):''}</p>`:''}${tg&&tg.betaald?`<div class="kpis">${kpi(tg.betaald.wedstrijden,$t("officiële duels"))}${kpi(blk(tg.betaald),$t("W-G-V"))}${kpi(dsl(tg.betaald),$t("doelsaldo"))}</div>`:!tg?`<p class="sub">${$t("Nog geen officiële wedstrijd tegen deze club; alleen oefenduels.")}</p>`:''}</div></section>
+  return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/tegenstanders">${$t("Tegenstanders")}</a></p><h1 tabindex="-1" class="clubh">${badge(name,'lg')}<span>${$t("VVV tegen {0}",[esc(name)])}</span></h1>${(()=>{const ot=[...new Set(all.map(m=>m.ot).filter(x=>x&&x!==name))];return ot.length?`<p class="small">${$t("Eerder ook: {0}",[ot.map(esc).join(', ')])}</p>`:''})()}${l?`<p class="sub">${esc(l)} · ${s==='b'?$t("bestaat nog"):s==='o'?$t("bestaat niet meer onder deze naam"):$t("status onbekend")}${nt?' · '+esc(nt):''}</p>`:''}${tg&&tg.betaald?`<div class="kpis">${kpi(tg.betaald.wedstrijden,$t("officiële duels"))}${kpi(blk(tg.betaald),$t("W-G-V"))}${kpi(dsl(tg.betaald),$t("doelsaldo"))}</div>`:!tg?`<p class="sub">${$t("Nog geen officiële wedstrijd tegen deze club; alleen oefenduels.")}</p>`:''}</div></section>
   <div class="wrap">${clubLogos(name)}${tg?clubBlok(name,tg.betaald,false)+clubBlok(name,tg.amateur,true):''}<section class="sec"><h2>${$t("Alle duels")}</h2>${matchFilter('cf',all,{key:'c'+name,newest:1,lim:1000})}</section>${(()=>{const L=clubBeelden(name);return gallery(L,L.some(isMedia)?`${$t("Beeld en geluid van duels tegen {0}",[esc(name)])}`:`${$t("Beelden van duels tegen {0}",[esc(name)])}`)})()}</div>`;
 }
 
@@ -1088,7 +1093,7 @@ function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
   const form=`<form class="ux-search big" role="search" data-zoek><label class="sr" for="zq">${$t("Zoek in het hele archief")}</label><input id="zq" type="search" name="q" value="${esc(q)}" placeholder="${$t("Speler, tegenstander, seizoen of foto")}" autocomplete="off"><button type="submit">${$t("Zoeken")}</button></form>`;
   if(qn.length<2)return head($t("Zoeken"),$t("Zoek op speler, trainer, tegenstander, seizoen, wedstrijd of foto."))+`<section class="sec wrap">${form}</section>`;
   const pers=Object.values(PERS).filter(x=>NRM(x.n).includes(qn)||zHas(x.n,q)||(qn.length>2&&naamHit(x.id,q))).sort((a,b)=>a.n.localeCompare(b.n));
-  const clubs=Object.keys(SS().tegenstanders||{}).filter(o=>NRM(o).includes(qn)||zHas(o,q)).sort();
+  const clubs=Object.keys(SS().tegenstanders||{}).filter(o=>NRM(o).includes(qn)||zHas(o,q)||clubHit(o,q)).sort();
   const ss=allSeasons().filter(s=>s.includes(q)).reverse();
   const ms=M.filter(qMatch(q)).reverse();
   const bs=BB.beelden.filter(b=>NRM(b.bijschrift).includes(qn)||(qn.length>2&&zHas(b.bijschrift,q))).map(b=>({...b,cap:kortCap(b.bijschrift)}));
@@ -1288,6 +1293,7 @@ function route(){
   if(!raw.startsWith('#/')){const n=oldToNew(raw);if(n){location.replace(n);return}}
   const parts=raw.slice(2).split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});
   /* oude link naar een samengevoegde persoon: adres vervangen (geen extra stap in de geschiedenis, terugknop blijft werken), rest van het pad behouden */
+  if(parts[0]==='club'&&parts[1]&&clubVan(parts[1])!==parts[1]){parts[1]=clubVan(parts[1]);history.replaceState(history.state,'','#/'+parts.map(encodeURIComponent).join('/'))}
   if(parts[0]==='speler'&&parts[1]&&nieuwId(parts[1])!==parts[1]){parts[1]=nieuwId(parts[1]);history.replaceState(history.state,'','#/'+parts.map(encodeURIComponent).join('/'))}
   const [v,a,b]=parts;
   let html;

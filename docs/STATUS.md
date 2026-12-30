@@ -3519,11 +3519,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – samengevoegde clubs (30-12-2026):** `data.json` `clubaliassen` bevat nu ook de oude namen van samengevoegde clubs (bijv.
-  `"NAC": "NAC Breda"`, `"Feijenoord": "Feyenoord"`, `"De Baronie": "Baronie"`). De site gebruikt `clubaliassen` nog nergens. Graag:
-  (1) `pClub(name)`: is `name` een sleutel in `D.clubaliassen`, toon of verwijs dan naar de club `D.clubaliassen[name]`, zodat oude links
-  als `#/club/NAC` blijven werken; (2) `pZoeken`: een club ook vinden als de zoekterm in een oude naam staat (zoeken op "Feijenoord" of
-  "De Baronie" vindt nu geen club); (3) nieuw veld `matches[].ot` (naam van toen) staat al in `n`, dus de wedstrijdnaam klopt zonder wijziging.
 - **E – clublogos.json (30-12-2026):** onder een oude naam staan nog logo's: NAC, Wilhelmina'08, Reuver, Roggel, Haelen, SHH, Union Nettetal,
   Wittenhorst. `build_beelden.py` zet ze nu bij de vaste naam (heeft die al logo's, dan gelden die); graag de sleutels hernoemen of weghalen.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
@@ -3614,6 +3609,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Samengevoegde clubs (30-12-2026, punt van C): `#/club/<oude naam>` wordt met `history.replaceState` de club uit `D.clubaliassen` (`clubVan`;
+  ook `pClub` en `clink` volgen de alias). Zoeken op een oude naam of schrijfwijze vindt de club: archiefzoeken, tegenstandersfilter en "Zoek
+  tegenstander of speler" (`clubHit`). Bij een duel met `ot` staat de naam van toen (komt al uit `n`); op de wedstrijdpagina linkt die naam nu
+  naar de huidige club (`clink(m.o, naam)`, voorheen geen link). Op de clubpagina staat "Eerder ook: NAC" / "Früher auch:" / "Formerly also:",
+  alleen voor namen uit `ot`. Duits tabblad Nacompetitie heet nu "Play-offs". BUILD 2026-12-30-5.
 - Nacompetitieduels in de gewone lijst (30-12-2026, besluit Dave): op de seizoenspagina staan alle `P`-duels van de nacompetitie op datum tussen de
   andere duels (prof en amateur). Als soort staat de naam van de nacompetitie erbij (`ncNaam`, vertaald: "Promotie-/degradatiecompetitie 1917"
   / "Auf-/Abstiegsrunde 1917" / "Promotion/relegation competition 1917"), op mobiel als label bij de wedstrijd. In het soortfilter is het een

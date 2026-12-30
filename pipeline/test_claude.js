@@ -121,6 +121,20 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // samengevoegde clubs: oude namen sturen door, zoeken vindt de club, duels met ot tonen de naam van toen en linken naar de huidige club
+  {const AL=Object.entries(DD.clubaliassen||{}).filter(([a,t])=>ST.tegenstanders[t]&&!ST.tegenstanders[a]&&!DD.matches.some(m=>m.o===a));ok(AL.length>0,'data heeft clubaliassen naar tegenstanders');
+   const OT=DD.matches.filter(m=>m.ot);ok(OT.length>0,'data heeft duels met naam van toen (ot)');
+   for(const [a,t] of AL.slice(0,40)){await go(nw,'#/');const h0=nw.history.length;await go(nw,'#/club/'+encodeURIComponent(a));
+     ok(nw.location.hash==='#/club/'+encodeURIComponent(t)&&txt(nw,'#main h1').includes(t)&&nw.history.length===h0+1,'clubalias '+a+' → '+t)}
+   const otN=[...new Set(OT.map(m=>m.ot))];for(const n of otN){const c=OT.find(m=>m.ot===n).o;
+     await go(nw,'#/zoeken/'+encodeURIComponent(n));ok(!!nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(c)+'"]'),'zoeken op '+n+' vindt '+c);
+     await go(nw,'#/club/'+encodeURIComponent(c));ok(txt(nw,'#main .hero').includes('Eerder ook: ')&&txt(nw,'#main .hero').includes(n),c+': "Eerder ook: '+n+'"');
+     await go(nw,'#/tegenstanders');const q=nw.document.querySelector('#main form.filters input[type=search]');if(q){q.value=n;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(!!nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(c)+'"]'),'tegenstandersfilter: '+n+' vindt '+c);q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}}
+   const zonderOt=Object.keys(ST.tegenstanders).find(c=>!OT.some(m=>m.o===c)&&AL.some(([,t])=>t===c));if(zonderOt){await go(nw,'#/club/'+encodeURIComponent(zonderOt));ok(!/Eerder ook/.test(txt(nw,'#main .hero')),zonderOt+': geen "Eerder ook" bij alleen spellingsvarianten')}
+   for(const m of OT.filter((m,i,A)=>A.findIndex(x=>x.ot===m.ot)===i)){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const tn=[...nw.document.querySelectorAll('#main .mh .tn')].map(e=>e)
+     .find(e=>e.textContent.includes(m.ot));ok(tn&&tn.querySelector('a[href="#/club/'+encodeURIComponent(m.o)+'"]')&&tn.textContent.trim()===m.ot,'duel '+(m.wid||m.d)+': naam van toen '+m.ot+', link naar '+m.o);
+     await go(nw,'#/seizoen/'+m.s);const tr=nw.document.querySelector('#main tr[data-href="#/wedstrijd/'+(m.wid||m.d)+'"]');ok(!tr||tr.textContent.includes(m.ot),'seizoenslijst '+m.s+': '+m.ot)}
+   for(const [l,w] of [['de','Früher auch: '],['en','Formerly also: ']]){const c=OT[0].o;const L=loadNew('#/club/'+encodeURIComponent(OT[0].ot),l);await sleep(1500);ok(L.w.location.hash==='#/club/'+encodeURIComponent(c)&&txt(L.w,'#main .hero').includes(w),l+': '+w+'bij '+c)}}
   // nacompetitieduels in de gewone lijst van elk seizoen (besluit Dave 30-12-2026): alle P-duels, soort = naam van de nacompetitie, kop = stats.json
   {const kies=async v=>{const e=nw.document.querySelector('#sf-c');if(!e)return false;e.value=v;e.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15);return true};
    const nb=()=>+((nw.document.querySelector('#sf-res .summary b')||{}).textContent||'').replace(/\D/g,'');
