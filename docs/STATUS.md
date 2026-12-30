@@ -1389,8 +1389,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     bidprentje, NVC 4-2-1943 en 27-11-1931; `een_bron` weg; notitie zonder voorbehoud, LVB kort. Jr.: geboren 22-5-1931 Venlo volgens de
     dagtekening van de geboorteadvertentie (NVC 26-5-1931), `een_bron`. Beide: "waarschijnlijk vader/zoon; geen bron zegt het letterlijk".
   - Clubmens in `club.txt`: nieuwe regel "J. Delsing" (koppelt op ID aan de spelerspagina): secretaris 1922-23 en 1927-28, voorzitter
-    1928-29 t/m 1936-37 (januari 1929 tot december 1936). Erelid (genoemd 1937, 1953, 1954) alleen in de notitie: de functie "erelid"
-    heeft nog geen vertaling (zie *Klaar voor andere chat*, D).
+    1928-29 t/m 1936-37 (januari 1929 tot december 1936), erelid 1937-38, 1953-54 en 1954-55 (alleen de seizoenen waarin een bron
+    hem zo noemt: september 1937, juli 1953, juli 1954; gezet na de vertaling door D).
 - **Drost samengevoegd, Helmond 1914 ingevoerd (29-12-2026, besluiten Dave):**
   - Speler J. Drost en clubmens Jac. Drost (2e penningmeester juni 1914) zijn één persoon: `jac-drost`, weergavenaam "Jac. Drost"
     (roepnaam uit het VVV-bestuursbericht, Limburger Koerier 13-6-1914), fn Jacob Simon Maria, 1891–1935. De speler heet in `wedstrijden.json`
