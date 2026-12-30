@@ -2996,6 +2996,45 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 30-12-2026 (clubs samengevoegd, besluit Dave 30-12-2026 "Voeg clubs samen"):** dezelfde club onder twee namen heeft nu één naam en
+één clubpagina. Nieuw blok `samengevoegd` in `pipeline/club_aliassen.json` (oude naam → `wordt`, `naam_toen`, `reden`), werkt als `overal`.
+Met `naam_toen: true` krijgt het duel het nieuwe veld `ot` (naam van toen) en houdt `n` die naam, dus een duel van 1915 heet nog
+"VVV - NAC" en linkt naar de clubpagina NAC Breda (DATAMODEL, Wedstrijd `ot` en `clubaliassen`; fmt blijft 4).
+- Met naam van toen: MVV → MVV Maastricht (33 duels), NAC → NAC Breda (15), Feijenoord → Feyenoord (3).
+- Alleen schrijfwijze: LONGA → Longa (10), Wilhelmina'08 → Wilhelmina '08 (3), Wilhelmina ('s-Hertogenbosch) → Wilhelmina (1, zie B),
+  Sportclub Irene → SC Irene (2), De Baronie → Baronie (2), Reuver → VV Reuver (12), Roggel → SV Roggel (25), Heythuysen → SV Heythuysen (2),
+  Haelen → RKVV Haelen (2), Nuenen → RKSV Nuenen (2), Wittenhorst → RKSV Wittenhorst (8), Venray → SV Venray (1), Dülken → FC Dülken (1),
+  SHH → SHH Herten (1), Union Nettetal → SC Union Nettetal (1), Groene Ster → RKSV Groene Ster (1), Kaldenkirchen I → Kaldenkirchen (1).
+- De regels in `standen` voor MVV, NAC, LONGA en Baronie (1936-37) zijn weg. Sleutels in `wedstrijd_bronnen.json` met een oude naam gelden
+  ook (build_data). Een logo onder een oude naam in `clublogos.json` hoort nu bij de vaste naam (build_beelden). Bij een duel met `ot`
+  leidt `stadions.py` geen thuisstadion van de huidige club af, want de periodes in `stadions.json` hebben geen begin (anders kreeg NAC in 1916
+  het NAC-stadion Beatrixstraat). De tijdlijn vindt een wedstrijd ook onder een oude clubnaam (25 jaar VVV, 12-2-1928).
+- Vergeleken vóór/na: wedstrijd-ID's, vastgelegde ID's, alle velden behalve `o`/`n`/`ot`, weergavenamen van de duels met `ot`, programma,
+  spelerstotalen (wedstrijden, doelpunten, minuten), week.json, stadions en tijdlijn: gelijk. Wel anders: `stats.json` `tegenstanders`
+  (amateur: MVV Maastricht 12 → 36 officiële duels, NAC Breda 9 → 23, Longa 5 → 13, Baronie 0 → 2, RKSV Groene Ster 0 → 1, Wilhelmina '08 en
+  RKSV Wittenhorst onder de nieuwe naam; eerste duel, grootste zege of nederlaag van MVV Maastricht, NAC Breda en Longa schuiven naar vroeger),
+  `per_tegenstander` bij spelers, `logo_per_seizoen` en de clubnaam in een paar `naam`-teksten (bijv. "VVV - RKSV Wittenhorst"). Er is geen record
+  "vaakst tegen" of reeks per tegenstander in stats.json of week.json; die veranderen dus niet.
+- Niet samengevoegd, twijfel voor Dave (aantal duels, advies):
+  - RFC Roermond (25, 1922-52) / Roermond (7: 1927, 1943-46, 2000). Advies: Dave of B laat per duel nagaan of het RFC is. Roermond 1945-46 lijkt
+    RFC, 2000 kan een andere club zijn.
+  - Baronie-DNL (2, 1946-47) / Baronie: na de oorlog een combinatie, dus apart laten tot een bron het zegt.
+  - Emma (Treebeek) (6), Staatsmijn Emma (1, 1938) en Sportclub Emma (1, 1949): apart laten. Welke Emma 1938 en 1949 was, is onbekend.
+  - Heerlen Sport (oud) (1928) / Heerlen Sport (1938): B heeft ze bewust gescheiden. Apart laten.
+  - Helmond (60, 1911-51) / Helmond (HVV Helmond) (1, 1907): waarschijnlijk dezelfde club, advies samenvoegen na controle door B.
+    Helmond Sport (fusie 1967) blijft apart.
+  - ADO (1, 1952) / ADO Den Haag (89, 1955-): ADO Den Haag is de opvolger (fusie 1971, naam sinds 1996). Advies: apart, tenzij Dave de oude ADO
+    bij de clubpagina wil hebben (dan met naam van toen).
+  - Enschede (3, 1938-49) / SC Enschede (17, 1954-63): waarschijnlijk Sportclub Enschede. Advies samenvoegen na controle in de krant.
+  - Blerick (1, 1948) / SV Blerick (24): waarschijnlijk dezelfde club. Advies samenvoegen na controle.
+  - Blauw-Wit (Amsterdam) (1, 1918) / Blauw Wit (16, 1957-72): waarschijnlijk dezelfde Amsterdamse club. Advies samenvoegen.
+  - Dongen (2, 1932) / VV Dongen (1, 2022), GFC '33 (2) / GFC Goor (1), Veritas (4) / VV Veritas (1), Quick Boys (3) / Quick Boys (Katwijk) (1),
+    TOP (2, 1939-40) / TOP Oss (66), Barmer FK / Barmer FV (elk 1, 1910), Hochfelder FC / Hochfelder SpV (Duisburg) (elk 1): de naam wijst
+    erop, maar de bron noemt geen plaats. Advies: samenvoegen als een bron de plaats geeft.
+  - Bewust apart: fusies en opvolgers (Fortuna '54 / Fortuna Sittard, Rapid '54 / Rapid JC / Roda JC, Roda Sport, Amsterdam / FC Amsterdam,
+    Helmond / Helmond Sport), tweede elftallen, jeugd en combinaties, en clubs met dezelfde naam uit een andere plaats (HBS, Excelsior,
+    Sparta, Wilhelmina, Quick, Preussen, Rhenania, Vitesse (Maastricht)).
+
 **Af 30-12-2026 (toelichting voor de lezer; Borussia Mönchengladbach 8-8-1954):** nieuw veld `toel` `{nl, de, en}` bij spelers en
 clubmensen, uit `personen_extra.json` `toelichting` (DATAMODEL, Speler; fmt blijft 4). Bewust publiek, los van `notitie` (blijft intern,
 komt niet in data.json); alle drie de talen verplicht (bouw stopt anders, `check.py` FOUT), gaat door het publicatiefilter. Gevuld:
@@ -3480,9 +3519,13 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **B – TAC (30-12-2026):** de duels onder "TAC" zijn deels TAC Tegelen (1922-23, 1923-24) en deels TAC Tilburg (1928-34); graag splitsen
-  (bijv. de Tegelse duels als "TAC (Tegelen)", dat al bestaat). Daarna kan de uitzondering in `club_aliassen.json` weg. Zelfde vraag voor
-  "MVV" (Maastricht en Nijmegen in de plaatsen) en "Standaard" (1940-41 en een bekerduel in 1962).
+- **D – samengevoegde clubs (30-12-2026):** `data.json` `clubaliassen` bevat nu ook de oude namen van samengevoegde clubs (bijv.
+  `"NAC": "NAC Breda"`, `"Feijenoord": "Feyenoord"`, `"De Baronie": "Baronie"`). De site gebruikt `clubaliassen` nog nergens. Graag:
+  (1) `pClub(name)`: is `name` een sleutel in `D.clubaliassen`, toon of verwijs dan naar de club `D.clubaliassen[name]`, zodat oude links
+  als `#/club/NAC` blijven werken; (2) `pZoeken`: een club ook vinden als de zoekterm in een oude naam staat (zoeken op "Feijenoord" of
+  "De Baronie" vindt nu geen club); (3) nieuw veld `matches[].ot` (naam van toen) staat al in `n`, dus de wedstrijdnaam klopt zonder wijziging.
+- **E – clublogos.json (30-12-2026):** onder een oude naam staan nog logo's: NAC, Wilhelmina'08, Reuver, Roggel, Haelen, SHH, Union Nettetal,
+  Wittenhorst. `build_beelden.py` zet ze nu bij de vaste naam (heeft die al logo's, dan gelden die); graag de sleutels hernoemen of weghalen.
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
   teksten graag zonder "besluit Dave …", "(docs/…)" of bestandsnamen; wat alleen intern is tussen `[[intern: …]]`. Komt er een nieuwe
   vorm bij die het filter niet kent, dan geeft `check.py` een FOUT; meld het aan C. Waar ze nu in de brondata staan: A

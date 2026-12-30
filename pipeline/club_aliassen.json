@@ -1,5 +1,5 @@
 {
- "_uitleg": "Eén naam per club in de hele data (wedstrijden, standen, programma, clubs, logo's). De standen komen van voetbal.com en gebruiken andere schrijfwijzen dan de wedstrijden (historiesite); hier staat welke naam het wordt. 'overal' geldt altijd; 'per_seizoen' alleen t/m het genoemde seizoen (voor clubs die later een andere club werden, bijv. DOS -> FC Utrecht). Een alias mag nooit zelf een gebruikte clubnaam zijn. 'standen' (chat C, 30-12-2026) geldt alleen voor de clubnamen in de standen (tables, nacompetitie, seizoensdelen), van/tm per seizoen: voor een andere schrijfwijze in de stand dan in de wedstrijden van dat seizoen, als de naam in andere seizoenen een andere club kan zijn (Emma, TAC, MVV, NAC). 'standen_uitzonderingen': stand-naam die bewust niet gekoppeld wordt, met reden.",
+ "_uitleg": "Eén naam per club in de hele data (wedstrijden, standen, programma, clubs, logo's). De standen komen van voetbal.com en gebruiken andere schrijfwijzen dan de wedstrijden (historiesite); hier staat welke naam het wordt. 'overal' geldt altijd; 'per_seizoen' alleen t/m het genoemde seizoen (voor clubs die later een andere club werden, bijv. DOS -> FC Utrecht). Een alias mag nooit zelf een gebruikte clubnaam zijn. 'standen' (chat C, 30-12-2026) geldt alleen voor de clubnamen in de standen (tables, nacompetitie, seizoensdelen), van/tm per seizoen: voor een andere schrijfwijze in de stand dan in de wedstrijden van dat seizoen, als de naam in andere seizoenen een andere club kan zijn (Emma, TAC, MVV, NAC). 'standen_uitzonderingen': stand-naam die bewust niet gekoppeld wordt, met reden. 'samengevoegd' (besluit Dave 30-12-2026: 'Voeg clubs samen'): dezelfde club die in de wedstrijden onder twee namen stond, oude naam → {wordt, naam_toen, reden}; werkt als 'overal' (één clubpagina), en met naam_toen: true houdt het duel de naam van toen in `ot` en `n` (bijv. NAC in 1915). Fusies, voorgangers, opvolgers en tweede elftallen horen hier niet.",
  "overal": {
   "AFC Ajax": "Ajax",
   "AZ Alkmaar": "AZ",
@@ -118,28 +118,10 @@
    "tm": "1931-1932"
   },
   {
-   "naam": "MVV",
-   "wordt": "MVV Maastricht",
-   "van": "1945-1946",
-   "tm": "1953-1954"
-  },
-  {
-   "naam": "NAC",
-   "wordt": "NAC Breda",
-   "van": "1946-1947",
-   "tm": "1953-1954"
-  },
-  {
    "naam": "Sparta",
    "wordt": "Sparta Rotterdam",
    "van": "1951-1952",
    "tm": "1953-1954"
-  },
-  {
-   "naam": "LONGA",
-   "wordt": "Longa",
-   "van": "1923-1924",
-   "tm": "1925-1926"
   },
   {
    "naam": "RFC Roermond",
@@ -152,15 +134,111 @@
    "wordt": "Vlissingen",
    "van": "1946-1947",
    "tm": "1947-1948"
-  },
-  {
-   "naam": "Baronie",
-   "wordt": "De Baronie",
-   "van": "1936-1937",
-   "tm": "1936-1937"
   }
  ],
  "standen_uitzonderingen": {
   "_uitleg": "Clubs in een VVV-stand die bewust niet de naam uit de wedstrijden van dat seizoen krijgen (check.py waarschuwt anders); seizoen|naam → reden."
+ },
+ "samengevoegd": {
+  "MVV": {
+   "wordt": "MVV Maastricht",
+   "naam_toen": true,
+   "reden": "dezelfde Maastrichtse club; tot 1945 in de data als MVV (besluit Dave 30-12-2026)"
+  },
+  "NAC": {
+   "wordt": "NAC Breda",
+   "naam_toen": true,
+   "reden": "dezelfde Bredase club; tot 1944 in de data als NAC (besluit Dave 30-12-2026)"
+  },
+  "LONGA": {
+   "wordt": "Longa",
+   "naam_toen": false,
+   "reden": "dezelfde Tilburgse club, schrijfwijze in hoofdletters (besluit Dave 30-12-2026)"
+  },
+  "Feijenoord": {
+   "wordt": "Feyenoord",
+   "naam_toen": true,
+   "reden": "dezelfde Rotterdamse club; tot 1974 officieel Feijenoord (besluit Dave 30-12-2026)"
+  },
+  "Wilhelmina'08": {
+   "wordt": "Wilhelmina '08",
+   "naam_toen": false,
+   "reden": "schrijfwijze zonder spatie, dezelfde club uit Weert"
+  },
+  "Wilhelmina ('s-Hertogenbosch)": {
+   "wordt": "Wilhelmina",
+   "naam_toen": false,
+   "reden": "plaats tussen haakjes; dezelfde Bossche club als de andere duels onder Wilhelmina"
+  },
+  "Sportclub Irene": {
+   "wordt": "SC Irene",
+   "naam_toen": false,
+   "reden": "voluit geschreven, dezelfde club uit Tegelen"
+  },
+  "De Baronie": {
+   "wordt": "Baronie",
+   "naam_toen": false,
+   "reden": "met lidwoord, dezelfde club uit Breda"
+  },
+  "Reuver": {
+   "wordt": "VV Reuver",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Roggel": {
+   "wordt": "SV Roggel",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Heythuysen": {
+   "wordt": "SV Heythuysen",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Haelen": {
+   "wordt": "RKVV Haelen",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Nuenen": {
+   "wordt": "RKSV Nuenen",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Wittenhorst": {
+   "wordt": "RKSV Wittenhorst",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Venray": {
+   "wordt": "SV Venray",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Dülken": {
+   "wordt": "FC Dülken",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "SHH": {
+   "wordt": "SHH Herten",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Union Nettetal": {
+   "wordt": "SC Union Nettetal",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club"
+  },
+  "Groene Ster": {
+   "wordt": "RKSV Groene Ster",
+   "naam_toen": false,
+   "reden": "andere schrijfwijze of naam met/zonder verenigingsvoorvoegsel van dezelfde club (Heerlerheide)"
+  },
+  "Kaldenkirchen I": {
+   "wordt": "Kaldenkirchen",
+   "naam_toen": false,
+   "reden": "'I' = eerste elftal, dezelfde club"
+  }
  }
 }

@@ -737,7 +737,9 @@ def main():
     def wid_op(datum, tegen=None):
         """wedstrijd-ID op een datum (eventueel met tegenstander), of None."""
         for i, m in enumerate(M):
-            if m['d'] == datum and (tegen is None or tegen.lower() in m['o'].lower()): return wids[i]
+            # oude clubnaam (data.json clubaliassen, samengevoegde clubs 30-12-2026) en de naam van toen (`ot`) tellen ook
+            if m['d'] == datum and (tegen is None or any(t.lower() in (n or '').lower() for t in {tegen, d.get('clubaliassen', {}).get(tegen, tegen)}
+                                                        for n in (m['o'], m.get('ot')))): return wids[i]
         return None
 
     # oprichting en vroege geschiedenis (data.json → oprichting.tijdlijn, Delpher en het jubileumboek)

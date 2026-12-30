@@ -73,7 +73,9 @@ class Stadions:
         if m.get('stadion'):
             sid = self._uit_tekst(m['stadion'])
             return {'st': sid, 'naam': self.naam_op(sid, m['d'])}
-        club = VVV if m.get('h') else m['o']
+        # bij een samengevoegde club met de naam van toen (`ot`, bijv. NAC in 1916) geen afgeleid thuisstadion van de huidige club:
+        # de periodes in stadions.json beginnen pas bij het eerste bekende stadion (chat C, 30-12-2026)
+        club = VVV if m.get('h') else (m.get('ot') or m['o'])
         if m.get('ploeg'): return None            # Sportclub Venlo '54 zonder stadion: onbekend
         for r in self.thuis.get(club, []):
             if _in(m['d'], r.get('van'), r.get('tot')):

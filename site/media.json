@@ -193,9 +193,6 @@
   "RKSV Wittenhorst": {
    "logo": "logos/rksv-wittenhorst.png"
   },
-  "Wittenhorst": {
-   "logo": "logos/rksv-wittenhorst.png"
-  },
   "Al Rayyan": {
    "logo": "logos/al-rayyan.png"
   },
@@ -232,13 +229,7 @@
   "SV Roggel": {
    "logo": "logos/sv-roggel.png"
   },
-  "Roggel": {
-   "logo": "logos/sv-roggel.png"
-  },
   "VV Reuver": {
-   "logo": "logos/vv-reuver.png"
-  },
-  "Reuver": {
    "logo": "logos/vv-reuver.png"
   },
   "Sporting ST": {
@@ -262,9 +253,6 @@
   "MVC '19": {
    "logo": "logos/mvc-19.png"
   },
-  "SHH": {
-   "logo": "logos/shh-herten.png"
-  },
   "MVC": {
    "logo": "logos/mvc-19.png"
   },
@@ -272,9 +260,6 @@
    "logo": "logos/vv-chevremont.png"
   },
   "SC Union Nettetal": {
-   "logo": "logos/sc-union-nettetal.png"
-  },
-  "Union Nettetal": {
    "logo": "logos/sc-union-nettetal.png"
   },
   "Werder Bremen": {
@@ -352,9 +337,6 @@
   "Wilhelmina '08": {
    "logo": "logos/wilhelmina-08.png"
   },
-  "Wilhelmina'08": {
-   "logo": "logos/wilhelmina-08.png"
-  },
   "RK DEV": {
    "logo": "logos/rk-dev-arcen.png"
   },
@@ -362,9 +344,6 @@
    "logo": "logos/sc-irene.png"
   },
   "RKVV Haelen": {
-   "logo": "logos/rkvv-haelen.png"
-  },
-  "Haelen": {
    "logo": "logos/rkvv-haelen.png"
   },
   "SC Veendam": {
@@ -426,9 +405,6 @@
   },
   "NOAD": {
    "logo": "logos/noad.png"
-  },
-  "NAC": {
-   "logo": "logos/nac-breda.svg"
   },
   "FC Amsterdam": {
    "logo": "logos/fc-amsterdam.png"

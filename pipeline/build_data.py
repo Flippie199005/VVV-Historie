@@ -1167,6 +1167,11 @@ def _cl(x):
     return x
 # ---------- één naam per club (club_aliassen.json) ----------
 _CA = json.load(open('club_aliassen.json', encoding='utf-8'))
+# samengevoegde clubs (besluit Dave 30-12-2026): werken als `overal`; naam_toen → het duel houdt de naam van toen (ot, n)
+_CA_SV = _CA.get('samengevoegd', {})
+for _k, _v in _CA_SV.items():
+    assert _k not in _CA['overal'] and _v['wordt'] not in _CA_SV and _v.get('reden'), f'club_aliassen.json samengevoegd {_k}: dubbel, keten of zonder reden'
+    _CA['overal'][_k] = _v['wordt']
 def _seiz(dd):
     y, mo = int(dd[:4]), int(dd[5:7]); return f'{y}-{y+1}' if mo >= 7 else f'{y-1}-{y}'
 def clubnaam(n, seizoen=None):
@@ -1181,7 +1186,9 @@ for _m in _d['matches']:
     _o = clubnaam(_m['o'], _m.get('s') or _seiz(_m['d']))
     if _o != _m['o']:
         _nca['wedstrijden'] += 1
-        if _m.get('n'): _m['n'] = _m['n'].replace(_m['o'], _o)
+        if _CA_SV.get(_m['o'], {}).get('naam_toen'):
+            _m['ot'] = _m['o']; _nca['naam van toen'] += 1   # `n` houdt de naam van toen (zie onder, na de VVV-naam)
+        elif _m.get('n'): _m['n'] = _m['n'].replace(_m['o'], _o)
         _m['o'] = _o
 for _s, _t in _d['tables'].items():
     for _row in _t['rows']:
@@ -1406,7 +1413,9 @@ if os.path.exists(_AM):
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
         _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'a', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging', 'pen') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026); pen = [VVV, tegenstander] (chat C 29-12-2026)
+        if _CA_SV.get(_r['o'], {}).get('naam_toen'): _r['ot'] = _r['o']   # naam van toen bij een samengevoegde club
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
+        if _r.get('ot') == _r['o']: del _r['ot']
         _trn = _AMJ.get('trainers', {}).get(_w.get('seizoen', ''))
         if _w.get('seizoen') == '1947-1948' and _w.get('d', '') >= '1948-01-01': _trn = 'Toon van Beek'   # vermoedelijk opvolger van Davis
         if _trn: _r['tr'] = _trn
@@ -1637,6 +1646,9 @@ _VELD = {'m': 'uitslag', 'b': 'uitslag', 'd': 'datum', 'h': 'thuis/uit', 'a': 't
          'lu': 'opstelling', 'lu_k': 'kaarten in de opstelling', 'lu_g': 'doelpunten in de opstelling', 'cd': 'kaarten',
          'rf': 'scheidsrechter', 'ht': 'ruststand', 'pv': 'penalty\'s'}
 _WB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wedstrijd_bronnen.json'), encoding='utf-8'))
+for _k in [k for k in _WB if '|' in k]:   # sleutel met een oude clubnaam (club_aliassen.json): naar de naam in data.json (chat C, 30-12-2026)
+    _kd, _ko = _k.split('|', 1); _kn = f'{_kd}|{clubnaam(_ko, _seiz(_kd))}'
+    if _kn != _k: _WB.setdefault(_kn, []).extend(_WB.pop(_k)) if isinstance(_WB[_k], list) else _WB.setdefault(_kn, _WB.pop(_k))
 _wb_gebruikt = set()
 for _w in (_OK.get('toevoegen', []) + _OK.get('corrigeren', [])):   # bronnen van oefen_kranten.json horen bij de wedstrijd (nieuwe datum)
     if _w.get('bronnen'):
@@ -2068,6 +2080,13 @@ for _o, _x in _sv.items():
     assert _n in _sv_ids, f'personen_samengevoegd.json {_o}: nieuw ID {_n} bestaat niet'
     _d.setdefault('id_samengevoegd', {})[_o] = {k: v for k, v in (('id', _n), ('reden', _x['reden']), ('datum', _x.get('datum'))) if v}
 print('samengevoegde personen (id_samengevoegd):', len(_sv))
+# ---------- naam van toen bij samengevoegde clubs (besluit Dave 30-12-2026): `ot` + `n` met de oude naam; `o` = de clubpagina ----------
+_K = ['VVV-Venlo', 'VVV', 'FC VVV']   # zelfde volgorde als K in site/assets/logic.js (unpack)
+for _m in _d['matches']:
+    if not _m.get('ot'): continue
+    if _m.get('n'): _m['n'] = _m['n'].replace(_m['o'], _m['ot'])
+    else:
+        _vk = _K[_m.get('k') or 0]; _m['n'] = f"{_vk} - {_m['ot']}" if _m.get('h') else f"{_m['ot']} - {_vk}"
 # ---------- clubnamen in de standen (club_aliassen.json `standen`, chat C 30-12-2026): de naam uit de wedstrijden van dat seizoen ----------
 def _standnaam(n, sz):
     for _r in _CA.get('standen', []):

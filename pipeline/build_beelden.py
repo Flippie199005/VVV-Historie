@@ -57,6 +57,12 @@ def main():
 
     errors = []
     cl = json.load(open(CLUBLOGOS, encoding='utf-8')) if os.path.exists(CLUBLOGOS) else {'clubs': {}}
+    # logo onder een oude clubnaam (data.json clubaliassen, bijv. samengevoegde clubs, besluit Dave 30-12-2026): hoort bij de club
+    # onder de vaste naam; heeft die al logo's, dan gelden die (chat C, 30-12-2026; opruimen in clublogos.json: chat E)
+    _al = data.get('clubaliassen') or {}
+    for _oud in [c for c in cl['clubs'] if c not in clubs and _al.get(c) in clubs]:
+        _l = cl['clubs'].pop(_oud)
+        cl['clubs'].setdefault(_al[_oud], _l)
     ids = set(); files = set()
     index = {t: collections.defaultdict(list) for t in TYPES}
     hoofd = {t: {} for t in TYPES}

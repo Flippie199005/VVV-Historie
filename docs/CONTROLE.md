@@ -99,7 +99,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1940-03-31 VVV - WSC 3-1: 2 doelpunten in het scoreverloop, uitslag telt 4
 - 1940-04-14 WSC - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
 - 1940-05-05 VVV - Helmondia 5-1: 2 doelpunten in het scoreverloop, uitslag telt 6
-- 1940-09-22 Wilhelmina'08 - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1940-09-22 Wilhelmina '08 - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
 - 1941-02-16 VVV - Willem I 2-0: 1 doelpunten in het scoreverloop, uitslag telt 2
 - 1941-02-23 MVV 2 - VVV 2-6: 1 doelpunten in het scoreverloop, uitslag telt 8
 - 1941-04-27 Venlosche Boys - VVV 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
@@ -167,14 +167,14 @@ Officiële duels met compleet scoreverloop.
 - 1911-01-08 Patronaat (Maastricht) - VVV 2-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1911-02-19 GSC (Roermond) - VVV 1-3: spelers samen 0 doelpunten, VVV scoorde 3
 - 1913-10-19 Velocitas - VVV 8-1: spelers samen 0 doelpunten, VVV scoorde 1
-- 1913-11-23 MVV - VVV 3-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1913-11-23 MVV Maastricht - VVV 3-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1914-03-29 't Zesde - VVV 3-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1916-11-05 VVV - Wilhelmina 1-5: spelers samen 0 doelpunten, VVV scoorde 1
-- 1917-03-11 VVV - NAC 2-4: spelers samen 0 doelpunten, VVV scoorde 2
-- 1917-03-25 MVV - VVV 6-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1917-03-11 VVV - NAC Breda 2-4: spelers samen 0 doelpunten, VVV scoorde 2
+- 1917-03-25 MVV Maastricht - VVV 6-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1917-04-22 VVV - Helmond 3-2: spelers samen 1 doelpunten, VVV scoorde 3
 - 1917-09-23 VVV - MSV 2-0: spelers samen 1 doelpunten, VVV scoorde 2
-- 1917-10-14 VVV - MVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1917-10-14 VVV - MVV Maastricht 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1922-12-17 De Valk - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1926-11-14 DEVO - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
 - 1927-01-16 Tegelen - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
@@ -214,7 +214,7 @@ Officiële duels met compleet scoreverloop.
 - 1950-11-19 Emma (Treebeek) - VVV 3-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1951-09-02 VVV - VV Chevremont 4-0: spelers samen 3 doelpunten, VVV scoorde 4
 - 1951-09-09 Brabantia - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
-- 1951-09-16 VVV - LONGA 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-09-16 VVV - Longa 1-0: spelers samen 0 doelpunten, VVV scoorde 1
 - 1951-09-30 VVV - HBS 5-1: spelers samen 4 doelpunten, VVV scoorde 5
 - 1951-10-14 VVV - Sparta Rotterdam 3-0: spelers samen 2 doelpunten, VVV scoorde 3
 - 1951-12-16 VV Chevremont - VVV 2-4: spelers samen 2 doelpunten, VVV scoorde 4
@@ -1022,7 +1022,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Roda JC Kerkrade: Wikipedia – Tweede divisie 1970/71/Wedstrijden: scheidsrechter Gerrit Schuurman (site: Chris Lenaers)
 - Fortuna Sittard - VVV: Wikipedia – Eerste divisie 1971/72/Wedstrijden: 4.000 toeschouwers (site: 3.000); scheidsrechter Henk Pijper (site: Jef Dorpmans)
 - VVV - Roda JC Kerkrade: Wikipedia – Eerste divisie 1971/72/Wedstrijden: scheidsrechter Henk Geurens (site: Arie van Gemert)
-- VVV - Reuver: Wikipedia – FC VVV in het seizoen 1972/73: thuis/uit: VVV uit (site: VVV thuis); uitslag VV Reuver – FC VVV 0-1 (site: VVV – Reuver 4-0)
+- VVV - VV Reuver: Wikipedia – FC VVV in het seizoen 1972/73: thuis/uit: VVV uit (site: VVV thuis); uitslag VV Reuver – FC VVV 0-1 (site: VVV – Reuver 4-0)
 - RFC - VVV: Wikipedia – FC VVV in het seizoen 1972/73: uitslag RFC Roermond – FC VVV 3-6 (site: RFC – VVV 1-5)
 - RKMV - VVV: Wikipedia – FC VVV in het seizoen 1973/74: tegenstander RKMSV (site: RKMV)
 - VVV - VVV '03: Wikipedia – FC VVV in het seizoen 1974/75: datum 25-7-1974 (site: 20-7-1974)
@@ -1178,7 +1178,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-04-06: doelpunt Anton Janssen in minuut 2 (site: 1); doelpunt Michel Haan in minuut 71 (site: 72); doelpunt Marco Boogers in minuut 90 (site: 89)
 - VVV - Fortuna Sittard: Algemeen Dagblad 1992-04-06: doelpunt Anton Janssen in minuut 2 (site: 1); doelpunt Michel Haan in minuut 71 (site: 72); doelpunt Marco Boogers in minuut 90 (site: 89)
 - VVV - Fortuna Sittard: Nieuwsblad van het Noorden 1992-04-06: doelpunt Anton Janssen in minuut 2 (site: 1); doelpunt Michel Haan in minuut 71 (site: 72); doelpunt Marco Boogers in minuut 90 (site: 89)
-- Heythuysen - VVV: Wikipedia – VVV in het seizoen 1991/92: uitslag SV Heythuysen – VVV 1-9 (site: Heythuysen – VVV 1-10)
+- SV Heythuysen - VVV: Wikipedia – VVV in het seizoen 1991/92: uitslag SV Heythuysen – VVV 1-9 (site: Heythuysen – VVV 1-10)
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-07-27: noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)
 - VVV - SC Veendam: De Volkskrant 1992-11-16: doelpunt Maurice Graef in minuut 72 (site: 74); doelpunt Martin Drent in minuut 89 (site: 88)
 - VVV - SC Veendam: Algemeen Dagblad 1992-11-16: doelpunt Maurice Graef in minuut 72 (site: 74); doelpunt Martin Drent in minuut 89 (site: 88)
