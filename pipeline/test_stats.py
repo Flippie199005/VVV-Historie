@@ -110,6 +110,24 @@ eis('oefentrainers: elk oefenduel in het betaald voetbal heeft een trainer', all
 eis('oefentrainers: geen trainer uit de staf bij amateuroefenduels zonder staf-trainer (geen gissingen)',
     not any((m.get('src') or {}).get('tr') == 'staf' and m.get('tp') == 'A' for m in _vo))
 
+# tijdlijn: kampioensregel met alleen een seizoen staat na de gebeurtenissen van dat seizoen tot het laatste competitieduel
+# (of direct vóór de gebeurtenis die het kampioenschap van die klasse viert); begin-van-seizoenregels blijven vooraan (melding D 30-12-2026)
+import re as _re
+_T = st['tijdlijn']; _fout = []
+for _i, _x in enumerate(_T):
+    if _x['soort'] != 'prijs' or not _re.match(r'^\d{4}-\d{4}$', _x['d']): continue
+    _sz = _x['d']; _lc = max((m['d'] for m in dd['matches'] if m.get('c') == 'C' and (m.get('s') or b.seizoen_van(m)) == _sz), default=None)
+    if not _lc: continue
+    _comp = _re.match(r'^Kampioen van de (.+) \(', _x['tekst']).group(1).lower()
+    _fs = [y['d'] for y in _T if y['soort'] in ('club', 'overig') and len(y['d']) == 10 and _sz[:4] + '-07-01' <= y['d'] < _lc
+           and f'kampioenschap van de {_comp}' in y['tekst'].lower()]
+    _grens = min(_fs) if _fs else _lc + '~'
+    _voor = [y['d'] for y in _T[:_i] if _re.match(r'^\d{4}-\d{2}', y['d']) and y['d'] >= _grens]
+    _na = [y['d'] for y in _T[_i + 1:] if _re.match(r'^\d{4}-\d{2}', y['d']) and _sz[:4] + '-07' <= y['d'] < _grens]
+    _seiz_na = [y['d'] for y in _T[_i + 1:] if y['d'] == _sz and y['soort'] in ('promotie', 'degradatie', 'club')]
+    if _voor or _na or _seiz_na: _fout.append((_sz, _voor[:3], _na[:3], _seiz_na))
+eis('tijdlijn: kampioen met alleen een seizoen na de gebeurtenissen van dat seizoen (1906-07 na januari 1907)', not _fout, _fout)
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

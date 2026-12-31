@@ -838,7 +838,20 @@ def main():
         return mm.group(1) + (mm.group(2) or '-01') + (mm.group(3) or '-01') + ('~' if not mm.group(3) else '')
     VOLGORDE = ['oprichting', 'naam', 'club', 'begin', 'stadion', 'niveau', 'trainer', 'spelers', 'europa', 'record',
                 'jubileum', 'prijs', 'promotie', 'degradatie', 'bestuur', 'overig']
-    tl.sort(key=lambda x: (tl_sleutel(x), VOLGORDE.index(x['soort']) if x['soort'] in VOLGORDE else 99))
+    # Een kampioensregel met alleen een seizoen ('Kampioen van de … (1906-1907)') is het eindresultaat: na de gebeurtenissen van dat
+    # seizoen, direct na het laatste competitieduel van VVV (c C). Viert of noemt een losse gebeurtenis van dat seizoen (soort club/overig)
+    # het kampioenschap van die klasse eerder ('kampioenschap van de <klasse>'), dan direct daarvóór (1941-42: feest 8-4-1942, laatste duel 19-4-1942). Regels over het begin van een
+    # seizoen (promotie/degradatie 'Seizoen …: VVV speelt in de …', 'in de nieuwe eerste klasse') blijven op begin juli (melding D 30-12-2026).
+    def eind_sleutel(x):
+        sz = x['d']
+        laatste = max((m['d'] for m in M if m.get('c') == 'C' and seizoen_van(m) == sz), default=None)
+        if not laatste: return None
+        mc = re.match(r'^Kampioen van de (.+) \(\d{4}-\d{4}\)$', x['tekst']); comp = mc.group(1) if mc else None
+        feest = min((y['d'] for y in tl if y is not x and y['soort'] in ('club', 'overig') and re.match(r'^\d{4}-\d{2}-\d{2}$', y['d'])
+                     and sz[:4] + '-07-01' <= y['d'] < laatste and comp and f'kampioenschap van de {comp}'.lower() in y['tekst'].lower()), default=None)
+        return (feest, -1) if feest else (laatste + '~', 0)
+    _eind = {id(x): eind_sleutel(x) for x in tl if x['soort'] == 'prijs' and re.match(r'^\d{4}-\d{4}$', x['d'])}
+    tl.sort(key=lambda x: _eind.get(id(x)) or (tl_sleutel(x), VOLGORDE.index(x['soort']) if x['soort'] in VOLGORDE else 99))
 
     # ---------- clublogo per seizoen (bron site/clublogos.json, gebouwd door build_beelden.py, chat E) ----------
     # Regel: het logo uit `periodes` waarvan van <= seizoen <= tot (seizoenen JJJJ-JJJJ), anders `standaard`.

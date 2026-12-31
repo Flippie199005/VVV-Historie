@@ -3098,6 +3098,15 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 31-12-2026 (volgorde kampioensregels in de tijdlijn, punt van D):** een kampioensregel met alleen een seizoen staat in
+`stats.json` `tijdlijn` nu direct na het laatste competitieduel (c C) van VVV in dat seizoen. Viert een eerdere gebeurtenis (soort club
+of overig) "het kampioenschap van de <klasse>", dan staat de regel direct daarvóór (1941-42: vóór het feest van 8-4-1942; het laatste duel
+was 19-4-1942). Promotie/degradatie ("Seizoen …: VVV speelt in de …") en "in de nieuwe eerste klasse" (1913-14) gaan over het begin
+van een seizoen en blijven vooraan. De lijst is vóór en na vergeleken: dezelfde 177 regels met dezelfde `d` en teksten, en de rest staat
+in dezelfde volgorde. Verschoven zijn alleen drie regels: 1906-07 (nu na de regels van 1906-09, 1906-10, 1906-12 en 1907-01-06),
+1922-23 (nu na de degradatieregel van dat seizoen) en 1932-33 (nu na het jubileum van 11-2-1933). De overige vijf stonden al goed.
+DATAMODEL (tijdlijn, volgorde) en een test in `test_stats.py` zonder vaste aantallen.
+
 **Af 30-12-2026 (gestaakt duel 1914, punt van B):** VVV – Roode Kruis-elftal 5-2 (15-11-1914, oefenduel, gestaakt wegens regen, wind en
 sneeuw, niet overgespeeld) staat in `gestaakte_duels.json` (`c_orig: "V"`); nu zes gestaakte duels. De test in `test_stats.py` vergelijkt
 met de regels in dat bestand in plaats van een vast aantal. Tellingen gelijk; alleen `minuten_per_wedstrijd` heeft dit duel niet meer
@@ -3725,7 +3734,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
     gelijkgetrokken. Concordia in de LVB (1910-11) is een andere club en blijft staan.
   - Soortfilter: een soort staat er alleen in als er duels van dat type zijn. Type O stond er in het betaald voetbal altijd in, omdat de
     waarde `O` ook "alle officiële" is; het krijgt nu de eigen waarde `b:O` en verdwijnt zolang er geen duels van zijn. `types.O` blijft.
-  - Volgorde: de drie regels van 1906 staan goed, maar "Kampioen … (1906-1907)" staat ervóór (zie Klaar voor andere chat, C).
+  - Volgorde: de drie regels van 1906 staan goed, maar "Kampioen … (1906-1907)" staat ervóór (zie Klaar voor andere chat, C). ~~(C)~~ (gedaan door C, 31-12-2026: kampioensregel na het laatste competitieduel)
   - Mobiel 390 px in NL/DE/EN nagekeken. BUILD 2026-12-31-1.
 - Tegenstanders, standnotities en SV Blerick (31-12-2026, opdracht coördinator, punten van B):
   - Zoeken in de tegenstanderslijst: levert een (oude) clubnaam onder betaald voetbal niets op, dan toont de lijst de clubs uit de amateurtijd
