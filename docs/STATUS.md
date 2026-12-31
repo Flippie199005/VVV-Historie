@@ -1370,6 +1370,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Philips SV samengevoegd met PSV (31-12-2026, opdracht coördinator na "Voeg clubs samen"):** de vijf duels tegen "Philips SV"
+  (18-1-1920, 20-11-1921, 26-2-1922, 19-8-1923, 1-6-1924) zijn PSV. Wikipedia PSV: Philips Sport Vereniging, opgericht 31-8-1913; het
+  Philips Elftal (1910) sloot zich in 1913 aan en droeg die naam tot 1916; PSV speelde in 1921-22 voor het eerst in de hoogste klasse.
+  Kranten: "Philips I" in de Philips-voetbalbeker (Eindhovensch Dagblad 20-1-1920), V.V.V.—Philips in de 1e klasse Zuid tegen "de
+  Eindhovenaren" (NVC 27-2-1922), "een le klasser" uit Eindhoven (NVC 2-6-1924). Geen duel valt vóór 1913. In `club_aliassen.json` →
+  `samengevoegd` `Philips SV` → PSV met `naam_toen` (de duels houden de naam Philips SV). Het combinatie-elftal van 19-8-1923 staat zo
+  in de notitie. De notitie van 4-10-1925 ("Eerste competitieduel tussen VVV en PSV") is nu: eerste competitieduel tegen het eerste
+  elftal van PSV sinds 1921-22 (toen als "Philips" in de 1e klasse Zuid); in 1922-25 speelde VVV tegen PSV 2. Geen andere tekst noemt
+  een eerste duel tegen PSV. VVV-totalen, wedstrijd-ID's en spelerscijfers gelijk; alleen de sleutel "Philips SV" → "PSV" in
+  `per_tegenstander` van J. Delsing.
 - **Seizoen 1923-24 aangevuld (31-12-2026, onderzoek Dave, elke bron in de OCR nagelezen):**
   - Elf competitieduels erbij (7-10, 14-10, 28-10, 4-11, 11-11, 18-11, 25-11-1923, 3-2, 10-2, 17-2, 9-3-1924), zeven aangevuld.
     Controle klopt: 18 duels, 6-7-5, 23-20, 19 punten (gelijk aan de eindstand in Nieuwsblad van het Zuiden 24-3-1924 en Nieuwe
