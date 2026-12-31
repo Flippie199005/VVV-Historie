@@ -240,6 +240,28 @@
    ]
   },
   {
+   "datum": "1906-09",
+   "tekst": "VVV wordt ingedeeld in de competitie van de Nederlandsche Voetbalbond (4e district, 2e klasse B), met Helmond, RVV (Roermond) en MFC (Maastricht).",
+   "bronnen": [
+    "sb-1906-09-13"
+   ]
+  },
+  {
+   "datum": "1906-10",
+   "tekst": "VVV trekt zich begin oktober terug uit die NVB-competitie; de vastgestelde wedstrijden vervallen.",
+   "bronnen": [
+    "sb-1906-10-04"
+   ]
+  },
+  {
+   "datum": "1906-12",
+   "tekst": "VVV treedt toe tot de Brabantsche Voetbalbond, de eerste bond waarin de club echt speelde, en komt in de competitie 2 C met Helmond II, BFC (Boxtel) en Sparta (Eindhoven).",
+   "bronnen": [
+    "sb-1906-12-20",
+    "sb-1906-12-28"
+   ]
+  },
+  {
    "datum": "1907-01-06",
    "tekst": "Eerste competitiewedstrijd: VVV – Sparta (Eindhoven), in de afdeling 2e klasse van de Noord-Brabantsche Voetbalbond ('den eersten competitie-wedstrijd', Venloosche Courant). Latere terugblikken (1943, 1953, jubileumboek 1978) noemen 1905-06 als eerste competitie- en kampioensjaar; volgens de kranten van 1907 waren dat 1906-07 (besluit Dave 19-12-2026).",
    "bronnen": [
@@ -703,6 +725,34 @@
    "datum": "1907-03-27",
    "titel": "Ingezonden: Venlosche Voetbal-Vereeniging, kampioen 2e klasse",
    "urn": "MMGAVL01:000005503:mpeg21:a0009"
+  },
+  {
+   "id": "sb-1906-09-13",
+   "krant": "Het Sportblad",
+   "datum": "1906-09-13",
+   "titel": "NVB-competitie: 4e district, 2e klasse B met de Venlosche V.V.",
+   "urn": "dts:2318037:mpeg21:0001"
+  },
+  {
+   "id": "sb-1906-10-04",
+   "krant": "Het Sportblad",
+   "datum": "1906-10-04",
+   "titel": "V.V.V. te Venlo trekt zich terug uit de NVB-competitie",
+   "urn": "dts:2318040:mpeg21:0001"
+  },
+  {
+   "id": "sb-1906-12-20",
+   "krant": "Het Sportblad",
+   "datum": "1906-12-20",
+   "titel": "Brabantsche Voetbalbond: nieuw toegetreden vereenigingen (secretaris C. v. d. Berg, Venlo)",
+   "urn": "dts:2318051:mpeg21:0020"
+  },
+  {
+   "id": "sb-1906-12-28",
+   "krant": "Het Sportblad",
+   "datum": "1906-12-28",
+   "titel": "Brabantsche Voetbalbond: competitie 2 C met V.V.V. (Venlo)",
+   "urn": "dts:2318052:mpeg21:0019"
   }
  ],
  "personen_notitie": "Leden, bestuurders en spelers uit de beginjaren en rond de jubilea, met hun rol voor zover de kranten die noemen. Periode = het jaar of de jaren waarin de bron de rol vermeldt, niet per se de volledige ambtstermijn. Namen zoals de bron ze schrijft.",
