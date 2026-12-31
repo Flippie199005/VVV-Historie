@@ -1370,6 +1370,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Paes 1914-15 = Henri Paes (besluit Dave 31-12-2026):** in de tien duels van 1914-15 van `genoemd` naar `spelers` als H. Paes, met zijn
+  vier doelpunten (MSV – VVV 22-11-1914, VVV – GSC 27-12-1914 drie keer). Henri Paes nu 15 officiële amateurduels en 8 doelpunten (was 8 en 4).
+  Niet doorgetrokken naar 1917-18/1918 of naar Baas. F. Vullinghs alleen op 24-1-1915 (stond al zo).
+- **1905-06: zes duels van type onbekend naar oefenduel `V` (31-12-2026, onderzoek Dave):** VVV – Vitesse (Maastricht) 14-5-1905, THOR 2 – VVV
+  28-5-1905, Vitesse – VVV 11-6-1905, VVV – Wilhelmina (Roermond) 20-8-1905, Wilhelmina – VVV 24-12-1905, VVV – Hochfelder SpV 22-4-1906.
+  Notitie: competitie uitgesloten (eerste competitieduel 6-1-1907, Venloosche Courant 13-1-1907); "vriendschappelijk" staat niet bij de duels
+  zelf, wel in de terugblik op het gedenkboek (Limburger Koerier 12-5-1923). Bronnen aangevuld (Venloosch Nieuwsblad 16-5-1905 en 19-8-1905,
+  Venloosche Courant 28-5-1905, Delpher-id's bij de Limburger Koerier 19-8-1905, 21-4 en 25-4-1906). Rust en scoreverloop stonden er al en
+  kloppen met het onderzoek; 22-4-1906: 1-5 door de middenvoor zonder naam. Datumnotitie 24-12-1905 aangevuld. Er zijn nu geen duels met type
+  `O` meer. Officiële totalen ongewijzigd.
+- **Oprichting, eerste bond (31-12-2026):** drie gebeurtenissen in de tijdlijn van `oprichting.json`: september 1906 indeling in de
+  NVB-competitie (4e district, 2e klasse B), begin oktober 1906 teruggetrokken, december 1906 toegetreden tot de Brabantsche Voetbalbond
+  (competitie 2 C); Het Sportblad 13-9, 4-10, 20-12 en 28-12-1906, op de resolver nagelezen ("W.V." op 20-12 is de Venlose club van C. v. d. Berg).
 - **Seizoen 1914-15 (30-12-2026, onderzoek Dave):** twaalf competitieduels (`C`, "Noodcompetitie NVB, Zuidelijke afdeling D"),
   acht oefen- en toernooiduels (`V`: militairen 30-8 en 6-9-1914 en 14-2-1915, Helmond 8-11, Steun-elftal 13-12, Hercules (Utrecht)
   24-5-1915, seriewedstrijden Valkenswaard 16-5-1915: Sparta (Gestel) en De Valk) en VVV – Roode Kruis-elftal 5-2 (15-11-1914,
@@ -2574,9 +2587,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1905-06, niet zelf nagelezen (31-12-2026):** De Nieuwe Koerier (Roermond) van 18-5, 31-5, 19-8, 22-8, 23-12 en 27-12-1905 staat op
+  archieven.nl, dat vanuit deze omgeving niet bereikbaar is; die berichten zijn niet als bron opgenomen. De Limburger Koerier van 17-5-1905
+  (uitslag 5-0) staat al als bron, maar het artikel MMKB23:001156114:mpeg21:a00017 bevat in de OCR alleen ander Venlo-nieuws; geen link toegevoegd.
+- **MFC – Venlo 5-0 (De Courant 9-10-1906):** niet als duel ingevoerd. Na de terugtrekking van 4-10-1906 vervielen alle wedstrijden; een
+  reglementaire uitslag is niet bewezen. Dit is iets anders dan `teruggetrokken` in `niet_gespeeld.json` (een vastgesteld duel waarvoor VVV niet
+  opkwam en dat als nederlaag telt): hier trok VVV de inschrijving voor de hele competitie in.
+- **Oprichting, verschil met het onderzoek:** `oprichting.json` vraagt (open_vragen) of Concordia VVV onder een andere naam was. De Venloosche
+  Courant van 19-3-1905 schrijft: "De Voetbalclub 'Concordia' alhier heeft eene geheele reorganisatie ondergaan en is thans Voetbalclub T.H.O.R."
+  Concordia werd dus THOR, geen VVV. Niet gewijzigd; voor Dave.
 - **1914-15, vragen voor Dave (30-12-2026):**
-  - **Paes 1914-15:** de kranten geven geen voorletter; in 1913-14 staat hij als H. Paes. Zelfde koppelen? Nu in `genoemd`, dus zijn
-    doelpunten (MSV 22-11, GSC 27-12 drie keer) tellen niet mee. Hetzelfde voor Vullinghs (alleen 24-1-1915 is F. Vullinghs: "Frans").
+  - **Vullinghs 1914-15:** zonder voorletter blijft hij in `genoemd`; alleen 24-1-1915 is F. Vullinghs (Limburger Koerier 29-1-1915:
+    "die Frans niet onbenut laat"). Paes 1914-15 is afgehandeld (Henri Paes, zie Af).
   - **Delsing:** keepte in 1914-15 bij V.I.O.S. (Nieuwe Venlosche Courant 19-6-1915) en werd in augustus 1915 als bondslid voor VVV
     voorgesteld (Bredasche Courant 25-8-1915). Dat past bij Joep Delsing Sr.; zijn notitie "eerste duel in het eerste elftal 12-4-1914"
     (Zeelandia, ook 13-4-1914 Preussen) is daardoor niet zeker: als niet-bondslid, of een andere Delsing? Niets gewijzigd.
@@ -2593,13 +2615,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   "Baas" op de tweede plaats van de voorhoede, naast Tilmans; in 1918 staat daar "Paes" (NVC) of "R. Paas" (Limburger Koerier 17-8-1918).
   Twee kranten schrijven in 1917 wel echt "Baas"; "R. Paas" past bij geen bestaand ID (mogelijk K., Karel Paes). `pos_fix` Baas blijft A
   (drie duels voor, één als back op 20-1-1918).
-- **SVB, SV Blerick en Blerick zijn dezelfde club, maar nog niet samengevoegd:** bewijs: Limburger Koerier 26-3-1930 (B.F.C. en O.V.S.
-  worden de "R. K. Sportvereeniging Blerick"), Nieuwe Venlosche Courant 2-10-1931 ("R. K. Sportvereniging Blerick (S.V.B.)"), Dagblad voor
-  Noord-Limburg 3-7-1950 ("Jaarvergadering S.V.B. ... R.K. Sportvereniging 'Blerick'") en 25-7-1955 (zilveren jubileum S.V. Blerick),
-  Limburgsch Dagblad 14-8-1959 ("VVV versloeg SV Blerick ... de wedstrijd SVB—VVV"); "Blerick" 1948 is de tweedeklasser uit Blerick
-  (Gazet van Limburg 7-5-1948). De regels `SVB` en `Blerick` → SV Blerick (naam van toen) liggen klaar, maar de sitetest
-  "tegenstandersfilter: SVB vindt SV Blerick" mislukt: SV Blerick heeft alleen officiële amateurduels en staat niet in de standaardweergave
-  (betaald voetbal) van de tegenstanderslijst. Wacht op D (zie Klaar voor andere chat). Combinatie Irene/Blerick blijft apart.
+- **SVB, SV Blerick en Blerick:** door D samengevoegd tot SV Blerick (db63850), met het bewijs dat B aanleverde (Limburger Koerier
+  26-3-1930, NVC 2-10-1931, Dagblad voor Noord-Limburg 3-7-1950 en 25-7-1955, Limburgsch Dagblad 14-8-1959, Gazet van Limburg 7-5-1948). Afgehandeld.
 - **Toeschouwers `a` invullen (B zelf):** A geeft `a` bij amateurduels nu door; het aantal staat nog alleen in de notitie bij o.a.
   De Valk–VVV 13-3-1938 (ca. 7500), VVV–De Valk 21-11-1937 (ca. 3000), GSC–VVV 10-5-1914 (ca. 1200), VVV–Alemannia 24-8-1913
   (ca. 1500), Tegelen–VVV 16-1-1927 (ca. 2000), Helmond–VVV 13-2-1927 (ca. 2500), Longa–VVV 10-4-1927 (bijna 3500),
@@ -2980,6 +2997,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **C en D – type `O` niet meer gebruikt (31-12-2026):** na de omzetting van de zes duels van 1905-06 heeft geen duel meer `c: "O"`; `types.O`
+  staat nog in `data.json` (build_data zet hem standaard). Graag nagaan of de filterkeuze "type onbekend" weg kan of verborgen moet worden.
+  B verwijdert niets.
+- **D – oprichting:** drie nieuwe tijdlijnregels (1906-09, 1906-10, 1906-12) in `oprichting.json`, alleen nl; graag DE/EN.
 - ~~**C – gestaakt oefenduel VVV – Roode Kruis-elftal 15-11-1914:** in `gestaakte_duels.json` zetten en de test aanpassen.~~ (gedaan door C, 30-12-2026)
 - **A – SV Blerick – VVV 3-8 (13-8-1959):** bron Limburgsch Dagblad 14-8-1959 (MMKB23:001923039:mpeg21:a00190, "VVV VERSLOEG SV BLERICK
   MET 8—3 ... nadat de rust met 7—1 voor de Venlose ploeg was ingegaan"), gespeeld op het terrein van de Sportvereniging Blerick;
