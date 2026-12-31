@@ -121,6 +121,20 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // soortfilter: een type staat er alleen in als er duels van dat type zijn (type O "onbekend" verdwijnt vanzelf; 'O' zelf = alle officiële)
+  {await go(nw,'#/wedstrijden');const O=[...nw.document.querySelectorAll('#mf-c option')];const T=DD.types||{};
+   for(const k of Object.keys(T)){const bet=DD.matches.some(m=>m.c===k&&m.tp!=='A'&&!m.toernooi),am=DD.matches.some(m=>m.c===k&&m.tp==='A'&&!m.toernooi);
+     const ob=O.some(o=>o.textContent.startsWith('Betaald voetbal – '+T[k]+' (')||o.textContent==='Betaald voetbal – '+T[k]),oa=O.some(o=>o.textContent.startsWith('Amateurtijd – '+T[k]+' (')||o.textContent==='Amateurtijd – '+T[k]);
+     if(!bet)ok(!ob,'soortfilter: geen keuze "Betaald voetbal – '+T[k]+'" zonder duels');if(!am)ok(!oa,'soortfilter: geen keuze "Amateurtijd – '+T[k]+'" zonder duels')}
+   ok(O.some(o=>o.value==='O'),'soortfilter: "alle officiële" blijft')}
+  // tijdlijn: regels met alleen een maand (1905-1906) uit oprichting.json zijn vertaald, staan op volgorde en tonen in DE/EN de vertaling
+  {const I={de:rd('site/assets/i18n/de.js'),en:rd('site/assets/i18n/en.js')};const has=(l,t)=>I[l].includes(JSON.stringify(t)+':');
+   const OT=(DD.oprichting.tijdlijn||[]).filter(x=>/^190[56]-\d\d$/.test(x.datum));ok(OT.length>0,'oprichting heeft tijdlijnregels met een maand in 1905-1906');
+   ok(OT.every(x=>has('de',x.tekst)&&has('en',x.tekst)),'tijdlijnregels 1905-1906 (maand) vertaald (DE/EN)');
+   const D0=DD.oprichting.tijdlijn.map(x=>x.datum);ok(D0.every((d,i)=>!i||D0[i-1].slice(0,7)<=d.slice(0,7)),'oprichting: tijdlijn op datum');
+   const SI=OT.map(x=>ST.tijdlijn.findIndex(y=>y.tekst===x.tekst));ok(SI.every(i=>i>=0)&&SI.every((v,i)=>!i||SI[i-1]<v),'clubtijdlijn: regels 1905-1906 aanwezig en op volgorde');
+   for(const l of ['de','en']){const L=loadNew('#/vvv/tijdlijn',l);await sleep(1500);const tx=txt(L.w,'#tl');const tr=L.w.$tv(OT[0].tekst);ok(tr!==OT[0].tekst&&tx.includes(tr)&&!tx.includes(OT[0].tekst),l+': tijdlijnregel vertaald op de clubtijdlijn');
+     L.w.location.hash='#/vvv/oprichting';await sleep(400);ok(txt(L.w,'#main .tlijn').includes(tr),l+': tijdlijnregel vertaald op de oprichtingspagina')}}
   // toernooien in het soortfilter (wens Dave 30-12-2026): Memorial = oefenduel betaald voetbal, direct na Oefenduel; Intertoto apart; amateurtoernooien bij de amateurtijd
   {const MEM=DD.matches.filter(m=>m.toernooi&&m.tp!=='A'&&m.c==='V'&&m.toernooi!=='Zomertoernooi (Intertoto)');const IT=DD.matches.filter(m=>m.toernooi==='Zomertoernooi (Intertoto)');ok(MEM.length>0,'data heeft een toernooi in het betaald voetbal (Memorial)');
    await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('#mf-c');const O=[...sel.options];const iV=O.findIndex(o=>o.value==='V');const memT=[...new Set(MEM.map(m=>m.toernooi))];

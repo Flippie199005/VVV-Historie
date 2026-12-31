@@ -2595,7 +2595,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   opkwam en dat als nederlaag telt): hier trok VVV de inschrijving voor de hele competitie in.
 - **Oprichting, verschil met het onderzoek:** `oprichting.json` vraagt (open_vragen) of Concordia VVV onder een andere naam was. De Venloosche
   Courant van 19-3-1905 schrijft: "De Voetbalclub 'Concordia' alhier heeft eene geheele reorganisatie ondergaan en is thans Voetbalclub T.H.O.R."
-  Concordia werd dus THOR, geen VVV. Niet gewijzigd; voor Dave.
+  Concordia werd dus THOR, geen VVV. Niet gewijzigd; voor Dave. **Afgehandeld (D, 31-12-2026, besluit Dave "Zet Concordia erbij"):** tijdlijnregel
+  1905-03 met de bron van 19-3-1905, open vraag ingekort tot de naam V.V.V.; zie D.
 - **1914-15, vragen voor Dave (30-12-2026):**
   - **Vullinghs 1914-15:** zonder voorletter blijft hij in `genoemd`; alleen 24-1-1915 is F. Vullinghs (Limburger Koerier 29-1-1915:
     "die Frans niet onbenut laat"). Paes 1914-15 is afgehandeld (Henri Paes, zie Af).
@@ -2997,10 +2998,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **C en D – type `O` niet meer gebruikt (31-12-2026):** na de omzetting van de zes duels van 1905-06 heeft geen duel meer `c: "O"`; `types.O`
+- ~~**C en D – type `O` niet meer gebruikt (31-12-2026):** na de omzetting van de zes duels van 1905-06 heeft geen duel meer `c: "O"`; `types.O`
   staat nog in `data.json` (build_data zet hem standaard). Graag nagaan of de filterkeuze "type onbekend" weg kan of verborgen moet worden.
-  B verwijdert niets.
-- **D – oprichting:** drie nieuwe tijdlijnregels (1906-09, 1906-10, 1906-12) in `oprichting.json`, alleen nl; graag DE/EN.
+  B verwijdert niets.~~ (D-deel gedaan door D, 31-12-2026: een soort staat in het filter alleen als er duels van zijn; type O in het betaald voetbal heeft de eigen waarde `b:O`)
 - ~~**C – gestaakt oefenduel VVV – Roode Kruis-elftal 15-11-1914:** in `gestaakte_duels.json` zetten en de test aanpassen.~~ (gedaan door C, 30-12-2026)
 - **A – SV Blerick – VVV 3-8 (13-8-1959):** bron Limburgsch Dagblad 14-8-1959 (MMKB23:001923039:mpeg21:a00190, "VVV VERSLOEG SV BLERICK
   MET 8—3 ... nadat de rust met 7—1 voor de Venlose ploeg was ingegaan"), gespeeld op het terrein van de Sportvereniging Blerick;
@@ -3716,6 +3716,17 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Tijdlijn 1905-1906, Concordia en soortfilter (31-12-2026, opdracht coördinator, punten van B):
+  - Tijdlijnteksten (clubtijdlijn en oprichtingspagina) gaan nu door `$tv`; DE/EN voor de drie regels 1906-09, 1906-10 en 1906-12. Zoeken
+    in de tijdlijn kijkt ook naar de vertaling. De notities van de duels van 1905-06 lopen niet via een vertaling (geen enkele duelnotitie).
+  - Concordia (besluit Dave "Zet Concordia erbij", deze keer door D in `pipeline/oprichting.json`): tijdlijnregel 1905-03 "Concordia
+    reorganiseert en heet voortaan T.H.O.R." (nl/de/en), bron Venloosche Courant 19-3-1905 (MMGAVL01:000032069:mpeg21:a0004), de vraag over
+    Concordia uit `open_vragen` (wat open blijft: de naam V.V.V. pas vanaf mei 1905, DvNL 10-5-1958), titel bij de bron van 21-12-1904
+    gelijkgetrokken. Concordia in de LVB (1910-11) is een andere club en blijft staan.
+  - Soortfilter: een soort staat er alleen in als er duels van dat type zijn. Type O stond er in het betaald voetbal altijd in, omdat de
+    waarde `O` ook "alle officiële" is; het krijgt nu de eigen waarde `b:O` en verdwijnt zolang er geen duels van zijn. `types.O` blijft.
+  - Volgorde: de drie regels van 1906 staan goed, maar "Kampioen … (1906-1907)" staat ervóór (zie Klaar voor andere chat, C).
+  - Mobiel 390 px in NL/DE/EN nagekeken. BUILD 2026-12-31-1.
 - Tegenstanders, standnotities en SV Blerick (31-12-2026, opdracht coördinator, punten van B):
   - Zoeken in de tegenstanderslijst: levert een (oude) clubnaam onder betaald voetbal niets op, dan toont de lijst de clubs uit de amateurtijd
     die erop passen, met de cijfers van de amateurduels en een melding daarboven (`#of-amalt`). Het standaardfilter blijft betaald voetbal.
@@ -4117,6 +4128,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **C – volgorde tijdlijn (31-12-2026):** in `stats.json` → `tijdlijn` staan regels met een seizoen als datum (bijv. "Kampioen van de
+  afdeling 2e klasse … (1906-1907)", soort `prijs`) vóór de regels uit dat seizoen met een maand of datum (1906-09, 1906-10, 1906-12,
+  1907-01-06). Een kampioenschap hoort na de beslissende duels. De site toont de volgorde van `stats.json`; graag in `build_stats.py` oplossen.
 - **B – functie "erelid" (30-12-2026):** "erelid" is vertaald (Ehrenmitglied / honorary member); B kan de rol in `club.txt` zetten (Joep Delsing Sr.).
 - **C – meertalige site, laag 2 (besluit Dave 23-12-2026):** de site toont vaste teksten nu in het Duits en Engels, maar wat uit
   `week.json` en `stats.json` komt blijft Nederlands: `kop` en de zinnen van de weetjes (`week.json`), de kop- en tekstvelden van
