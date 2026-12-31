@@ -1370,6 +1370,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Zilveren Bal 1924 apart gekenmerkt (31-12-2026, besluit Dave: "Dan niet op erelijst, en wel kenmerk apart regionaal toernooi
+  was"):** 6-4-1924 (Eicken) en 22-6-1924 (NOAD) hebben nu `toernooi`/`competitie` "Zilveren Bal (regionaal)", geen `prijs` (niet op de
+  erelijst, niet als prijs in de tijdlijn). Notitie bij beide: apart regionaal toernooi met vier clubs, niet de Zilveren Bal in
+  Rotterdam. Finale: de aanvoerder van VVV kreeg na afloop de Zilveren Bal overhandigd (Limburger Koerier 24-6-1924); na het ingetrokken
+  protest van NOAD reikte het comité de prijzen uit: VVV de zilveren bal, NOAD de zilveren eikentak (NVC 28-6-1924).
 - **Philips SV samengevoegd met PSV (31-12-2026, opdracht coördinator na "Voeg clubs samen"):** de vijf duels tegen "Philips SV"
   (18-1-1920, 20-11-1921, 26-2-1922, 19-8-1923, 1-6-1924) zijn PSV. Wikipedia PSV: Philips Sport Vereniging, opgericht 31-8-1913; het
   Philips Elftal (1910) sloot zich in 1913 aan en droeg die naam tot 1916; PSV speelde in 1921-22 voor het eerst in de hoogste klasse.
@@ -2690,8 +2695,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     30-9-1923; elders "Schmits"), maar niet bewezen. Nu onder genoemd.
   - **Holthuyzen/Holthuijzen (spil 27-4, 11-5, 1-6-1924, maker 27-4):** in 1922-23 en op 9-3-1924 speelde een Holthuysen bij VOS. Niet
     gekoppeld aan de VVV-doelman Holthuysen van 1936-1943. Nieuwe persoon maken?
-  - **Zilveren Bal 1924 als prijs?** VVV won de finale (prijzen uitgereikt, NVC 28-6-1924). Niet als `prijs` ingevoerd, omdat de erelijst
-    dan "Zilveren Bal" toont naast de heel andere Zilveren Bal van Rotterdam (1954). Graag beslissen (eventueel als "Zilveren Bal (Venlo)").
+  - ~~**Zilveren Bal 1924 als prijs?** VVV won de finale (prijzen uitgereikt, NVC 28-6-1924). Niet als `prijs` ingevoerd, omdat de erelijst
+    dan "Zilveren Bal" toont naast de heel andere Zilveren Bal van Rotterdam (1954). Graag beslissen (eventueel als "Zilveren Bal (Venlo)").~~ (besluit Dave 31-12-2026: "Dan niet op erelijst, en wel kenmerk apart regionaal toernooi was": toernooi nu "Zilveren Bal (regionaal)", geen `prijs`)
   - **Niet ingevoerd:** VVV – Borussia Mönchengladbach (26-12-1923, liefdadigheidsduel op Tweede Kerstdag, eerst zou het Düren worden;
     geen uitslag gevonden); het afgelaste VVV – VOS van 23-12-1923 (de volledige aangekondigde opstelling is niet gebruikt). NOAD diende
     na de finale van de Zilveren Bal protest in wegens spelers die niet speelgerechtigd zouden zijn, en trok het daarna in.
@@ -3140,6 +3145,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – toernooinaam "Zilveren Bal (regionaal)" vertalen (31-12-2026):** "Zilveren Bal" blijft; voorstel DE "Zilveren Bal (regional)",
+  EN "Zilveren Bal (regional)". Zoeken op "Zilveren Bal" moet deze twee duels (6-4 en 22-6-1924) blijven vinden.
+- **D – test zoeken "zilveren bal" (31-12-2026):** `pipeline/test_claude.js` (regel 327) verwacht precies de duels met
+  `toernooi === 'Zilveren Bal'` (13); de zoekfunctie vindt nu 15, ook de twee van "Zilveren Bal (regionaal)", zoals Dave wil. Daardoor
+  is nu 1 van de 1214 controles rood. Voorstel: tel `m.toernooi && m.toernooi.startsWith('Zilveren Bal')`. B wijzigt de test niet.
 - ~~**D – standnotitie 1923-24 (31-12-2026), alleen als D dat wil:** de eindstand staat ook in het Nieuwsblad van het Zuiden van 24-3-1924
   en de Nieuwe Tilburgsche Courant van 1-4-1924 (ddd:010234149:mpeg21:a0103), met VVV 18 6 7 5 23-20 19. Een tekst met DE/EN is niet
   nodig; zie ook het punt voor C over een tweede bron bij een stand.~~ (D: niet ingevoerd; geen tekst nodig volgens B, de tweede bron is een punt voor C)
