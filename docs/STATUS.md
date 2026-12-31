@@ -3725,6 +3725,16 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Hele tijdlijn in DE/EN (31-12-2026, opdracht coördinator): alle 177 regels van de clubtijdlijn en de regels van de oprichtingspagina
+  verschijnen nu vertaald. Vaste zinnen uit `build_stats.py` (trainer, seizoen/niveau, promotie/degradatie, kampioen, periodetitel, "VVV wint …",
+  naam, stadion, records, eerste duels, spelers, jubileum) via patronen (`TLPAT`/`tlVert` in `app.js`); losse teksten (`tijdlijn.json`,
+  `oprichting.json`, jubilea), de vier notities en de bron "kranten 1907 …" via `de.js`/`en.js`. Namen, wedstrijden, kranten en citaten blijven
+  zoals ze zijn; klassennamen van de oude bonden worden "2. Klasse"/"2nd class", "Süd"/"South", "Abteilung"/"division"; de bondsnamen zelf
+  (Noord-Brabantsche Voetbalbond, Limburgsche Voetbalbond, NVB, NBVB) blijven Nederlands. Nieuw in het woordenboek: "Eerste Divisie" (2. Liga /
+  second tier, net als Tweede Divisie), "Hoofdklasse A", "KNVB-beker" (KNVB-Pokal / KNVB Cup) en "of" (datum "1908 of 1909"); die gelden ook
+  elders op de site. Test: een handgeschreven regel (tijdlijn.json, oprichting.json, jubileum, notitie) zonder vertaling is een fout; een
+  regel die `build_stats.py` zelf maakt (ook na de automatische wedstrijdinvoer, die via `pages.yml` de tests draait) alleen een waarschuwing.
+  Mobiel 390 px in NL/DE/EN nagekeken. BUILD 2026-12-31-2.
 - Tijdlijn 1905-1906, Concordia en soortfilter (31-12-2026, opdracht coördinator, punten van B):
   - Tijdlijnteksten (clubtijdlijn en oprichtingspagina) gaan nu door `$tv`; DE/EN voor de drie regels 1906-09, 1906-10 en 1906-12. Zoeken
     in de tijdlijn kijkt ook naar de vertaling. De notities van de duels van 1905-06 lopen niet via een vertaling (geen enkele duelnotitie).

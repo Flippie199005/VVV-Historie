@@ -127,6 +127,19 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      const ob=O.some(o=>o.textContent.startsWith('Betaald voetbal – '+T[k]+' (')||o.textContent==='Betaald voetbal – '+T[k]),oa=O.some(o=>o.textContent.startsWith('Amateurtijd – '+T[k]+' (')||o.textContent==='Amateurtijd – '+T[k]);
      if(!bet)ok(!ob,'soortfilter: geen keuze "Betaald voetbal – '+T[k]+'" zonder duels');if(!am)ok(!oa,'soortfilter: geen keuze "Amateurtijd – '+T[k]+'" zonder duels')}
    ok(O.some(o=>o.value==='O'),'soortfilter: "alle officiële" blijft')}
+  // tijdlijn in DE/EN: elke regel (tekst en notitie) van de clubtijdlijn en de oprichtingspagina heeft een vertaling (vaste zin via patroon of
+  // losse vertaling). Handgeschreven regels (tijdlijn.json, oprichting.json, jubilea, notities) zonder vertaling: fout. Regels die build_stats.py
+  // zelf maakt (ook na de automatische wedstrijdinvoer): alleen een waarschuwing, zodat die invoer er niet op stukloopt.
+  {const HJ=JSON.parse(rd('pipeline/tijdlijn.json'));const hand=new Set([...(Array.isArray(HJ)?HJ:(HJ.gebeurtenissen||Object.values(HJ).find(Array.isArray)||[])).map(x=>x&&x.tekst),
+     ...(DD.oprichting.tijdlijn||[]).map(x=>x.tekst)]);
+   const R=[...ST.tijdlijn.map(x=>({t:x.tekst,h:hand.has(x.tekst)||x.soort==='jubileum'})),...ST.tijdlijn.filter(x=>x.notitie).map(x=>({t:x.notitie,h:true,n:1})),...(DD.oprichting.tijdlijn||[]).map(x=>({t:x.tekst,h:true}))];
+   ok(R.length>0&&R.some(r=>r.h)&&R.some(r=>!r.h),'tijdlijn heeft handgeschreven en afgeleide regels');
+   for(const l of ['de','en']){const L=loadNew('#/vvv/tijdlijn',l);await sleep(1500);const W=L.w;
+     const vert=r=>W.tlVert(r.t)!=null;const fout=R.filter(r=>r.h&&!vert(r)),waarsch=R.filter(r=>!r.h&&!vert(r));
+     ok(!fout.length,l+': elke handgeschreven tijdlijnregel vertaald'+(fout.length?': ontbreekt bij '+fout.slice(0,5).map(r=>r.t.slice(0,60)).join(' | '):''));
+     if(waarsch.length)console.log('  LET OP ('+l+'): afgeleide tijdlijnregel zonder vertaling (patroon in app.js, TLPAT): '+waarsch.slice(0,5).map(r=>r.t.slice(0,60)).join(' | '));
+     const tx=txt(W,'#tl');const nl=ST.tijdlijn.filter(x=>W.tlVert(x.tekst)&&W.tlVert(x.tekst)!==x.tekst&&!tx.includes(W.tlVert(x.tekst)));ok(!nl.length,l+': clubtijdlijn toont de vertaalde regels'+(nl.length?' (niet: '+nl[0].tekst.slice(0,50)+')':''));
+     ok(!/\{\d\}/.test(tx),l+': geen lege plekhouders in de tijdlijn')}}
   // tijdlijn: regels met alleen een maand (1905-1906) uit oprichting.json zijn vertaald, staan op volgorde en tonen in DE/EN de vertaling
   {const I={de:rd('site/assets/i18n/de.js'),en:rd('site/assets/i18n/en.js')};const has=(l,t)=>I[l].includes(JSON.stringify(t)+':');
    const OT=(DD.oprichting.tijdlijn||[]).filter(x=>/^190[56]-\d\d$/.test(x.datum));ok(OT.length>0,'oprichting heeft tijdlijnregels met een maand in 1905-1906');

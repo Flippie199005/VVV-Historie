@@ -981,7 +981,7 @@ function openViewer(id,blader){const b=BMAP[id];if(!b)return;const dlg=$('#viewe
   if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}}
 
 /* ---------- OVER VVV: oprichting (data.json → oprichting, Delpher) en clubfeiten ---------- */
-const datumVrij=d=>{if(!d)return '';const m=String(d).match(/^(\d{4})-(\d{2})-(\d{2})(?:\/(\d{2}))?$/);if(m)return m[4]?`${+m[3]}–${+m[4]} ${MON[+m[2]-1]} ${m[1]}`:fd(m[1]+'-'+m[2]+'-'+m[3]);if(/^\d{4}-\d{2}$/.test(d))return datumTxt(d);return esc(d)}; /* ook een los jaartal ('1985') blijft staan */
+const datumVrij=d=>{if(!d)return '';const m=String(d).match(/^(\d{4})-(\d{2})-(\d{2})(?:\/(\d{2}))?$/);if(m)return m[4]?`${+m[3]}–${+m[4]} ${MON[+m[2]-1]} ${m[1]}`:fd(m[1]+'-'+m[2]+'-'+m[3]);if(/^\d{4}-\d{2}$/.test(d))return datumTxt(d);return esc(String(d).replace(/^(\d{4}) of (\d{4})$/,(_,a,b)=>a+' '+$t("of")+' '+b))}; /* ook een los jaartal ('1985') blijft staan */
 function bronRefs(ids){const B=(D.oprichting&&D.oprichting.bronnen)||[],BK=(D.oprichting&&D.oprichting.boeken)||[];const L=(ids||[]).map(id=>B.find(b=>b.id===id)||BK.find(b=>b.id===id)).filter(Boolean);
   return L.length?`<span class="refs">${L.map(b=>b.titel&&b.jaar&&!b.krant?`<span title="${esc(b.notitie||'')}">${esc(b.titel)} (${b.jaar})</span>`:b.url?`<a href="${esc(b.url)}" rel="noopener" target="_blank" title="${$t("{0} (Delpher)",[esc(b.titel||'')])}">${esc(b.krant)} ${fds(b.datum)}</a>`:`${esc(b.krant)} ${fds(b.datum)}`).join(' · ')}</span>`:''}
 const wedOp=(d,o)=>M.find(m=>m.d===d&&(!o||m.o===o||m.opp===o||m.n.includes(o)));
@@ -992,7 +992,7 @@ function oprichtingBody(){const o=D.oprichting;if(!o)return `<p class="empty">${
    ${(o.eerste_bestuur||[]).length?`<dt>${$t("Eerste bestuur")}</dt><dd>${o.eerste_bestuur.map(b=>`${esc(b.naam)} <span class="muted">(${esc($tv(b.functie))})</span>`).join('<br>')} ${bronRefs(o.eerste_bestuur_bronnen)}</dd>`:''}</dl></div></section>
   ${(o.verhaal||[]).length?`<section class="sec"><h2>${$t("Het verhaal")}</h2><div class="verhaal">${o.verhaal.map(v=>`<article><h3>${esc(v.kop)}</h3><p>${esc(v.tekst)}</p>${bronRefs(v.bronnen)}</article>`).join('')}</div></section>`:''}
   ${opr.length?`<section class="sec"><h2>${$t("De oprichters")} <small class="muted">(${opr.length})</small></h2><div class="scroll"><table><thead><tr><th scope="col">${$t("Naam")}</th><th scope="col" class="hide-s">${$t("Naam in 1953")}</th><th scope="col">${$t("Woonplaats 1953")}</th><th scope="col">${$t("In leven in 1953")}</th><th scope="col" class="hide-s">${$t("Toelichting")}</th></tr></thead><tbody>${opr.map(x=>{const id=!x.koppeling_onzeker&&persoonOpNaam(x.naam);return `<tr><td>${id?`<a href="${U.person(id)}">${esc(x.naam)}</a>`:esc(x.naam)}</td><td class="hide-s small">${esc(x.naam_1953||'')}</td><td class="small">${esc(x.woonplaats_1953||'')}</td><td class="small">${x.in_leven_1953===true?$t("ja"):x.in_leven_1953===false?$t("nee"):`<span class="muted">${$t("onbekend")}</span>`}</td><td class="hide-s small">${esc(x.notitie||'')}</td></tr>`}).join('')}</tbody></table></div>${o.oprichters_notitie?`<p class="small muted">${esc(o.oprichters_notitie)} ${bronRefs(o.oprichters_bronnen)}</p>`:''}</section>`:''}
-  ${(o.tijdlijn||[]).length?`<section class="sec"><h2>${$t("Tijdlijn van de beginjaren")}</h2><ol class="tlijn">${o.tijdlijn.map(x=>`<li><span class="td">${datumVrij(x.datum)}</span><span>${esc($tv(x.tekst))} ${bronRefs(x.bronnen)}</span></li>`).join('')}</ol></section>`:''}
+  ${(o.tijdlijn||[]).length?`<section class="sec"><h2>${$t("Tijdlijn van de beginjaren")}</h2><ol class="tlijn">${o.tijdlijn.map(x=>`<li><span class="td">${datumVrij(x.datum)}</span><span>${esc(tlTxt(x.tekst))} ${bronRefs(x.bronnen)}</span></li>`).join('')}</ol></section>`:''}
   ${(o.jubilea||[]).length?`<section class="sec"><h2>${$t("Jubilea")}</h2><div class="jub">${o.jubilea.map(j=>{const w=j.wedstrijd&&wedOp(j.wedstrijd.d,j.wedstrijd.o);return `<article class="panel"><p class="kicker">${$t("{0} · {1} jaar VVV · {2}",[j.jaar,j.bestaan,datumVrij(j.datum)])}</p><p>${esc(j.tekst)}</p>${j.wedstrijd?`<p class="small">${$t("Jubileumwedstrijd: {0}",[w?mlink(w,w.n+(w.gf!=null?' '+sc(w):'')):esc(j.wedstrijd.o+' '+(j.wedstrijd.uitslag||''))])}</p>`:''}${bronRefs(j.bronnen)}</article>`}).join('')}</div></section>`:''}
   ${o.eerste_nvb_elftal?`<section class="sec"><h2>${$t("Het eerste elftal in de NVB-competitie")} <small class="muted">(${esc(o.eerste_nvb_elftal.seizoen||'')})</small></h2><div class="panel"><p class="opstel">${(o.eerste_nvb_elftal.spelers||[]).map(esc).join(', ')}</p>${o.eerste_nvb_elftal.notitie?`<p class="small muted">${esc(o.eerste_nvb_elftal.notitie)}</p>`:''}${bronRefs(o.eerste_nvb_elftal.bronnen)}</div></section>`:''}
   ${(o.open_vragen||[]).length?`<section class="sec"><h2>${$t("Open vragen")}</h2><p class="small muted">${$t("Wat nog niet zeker is. Weet u meer? Dan horen we het graag.")}</p><ul class="open">${o.open_vragen.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></section>`:''}
@@ -1028,15 +1028,49 @@ function kleurenBlok(){const K0=D.clubkleuren||[];if(!K0.length)return '';const 
   const staal=t=>{const c=String(t||'').toLowerCase().split(/[-\s/]+/).map(w=>KLEUR[w]).filter(Boolean);return c.length?`<span class="kstaal" aria-hidden="true">${c.map(x=>`<span style="background:${x}"></span>`).join('')}</span>`:''};
   const per=x=>x.van&&x.tot&&x.van===x.tot?esc(x.van):x.van&&x.tot?`${esc(x.van)} t/m ${esc(x.tot)}`:x.van?`vanaf ${esc(x.van)}`:x.tot?`${$t("tot en met {0}",[esc(x.tot)])}`:'';
   return `<section class="sec"><h2>${$t("Clubkleuren door de jaren heen")}</h2><div class="kleurhist">${K.map(x=>`<div class="kleurtegel">${staal(x.tekst)}<b>${esc(x.tekst)}</b><span class="small">${per(x)}${x.deel?` · ${esc(deelPloeg(x.van,x.deel)||x.deel)} (${esc(x.deel)})`:''}</span>${x.notitie?`<span class="small muted">${esc(x.notitie)}</span>`:''}${(x.bronnen||[]).length?`<span class="small muted">${$t("Bron: {0}",[x.bronnen.map(esc).join('; ')])}</span>`:''}</div>`).join('')}</div>${kleurOpen().length?`<p class="small muted">${$t("Andere periodes nog niet vastgelegd.")}</p>`:''}</section>`}
+/* tijdlijnteksten in DE/EN (opdracht 31-12-2026): vaste zinnen uit build_stats.py via patronen, losse teksten (tijdlijn.json, oprichting.json,
+   jubilea) via een vertaling in i18n/de.js en en.js. Namen, wedstrijden, kranten en citaten blijven zoals ze zijn; klassennamen van de oude
+   bonden krijgen alleen "2. Klasse"/"2nd class", "Süd"/"South" en "Abteilung"/"division"; de bondsnaam zelf blijft Nederlands.
+   tlVert(t) geeft de vertaling, of null als (een deel van) de tekst geen vertaling heeft; tlTxt(t) valt dan terug op het Nederlands. */
+const tvHas=s=>{const D=tDict();return !!D&&D[s]!=null};
+const ORD=n=>n+(n==='1'?'st':n==='2'?'nd':n==='3'?'rd':'th');
+function tlNiv(n){if(TAAL==='nl'||!n)return n;if(tvHas(n))return $tv(n);const de=TAAL==='de';
+  return n.replace(/(\d)e [Kk]lasse/g,(_,d)=>de?d+'. Klasse':ORD(d)+' class').replace(/\bZuid\b/g,de?'Süd':'South').replace(/\b([Aa])fdeling\b/g,(_,a)=>de?'Abteilung':(a==='A'?'Division':'division'))}
+const TLPAT=[
+  [/^(.+) trainer van VVV \(eerste duel: (.+)\)$/,m=>$t("{0} trainer van VVV (eerste duel: {1})",[m[1],m[2]])],
+  [/^Seizoen (\d{4}-\d{4}): VVV speelt in de (.+?), na promotie uit de (.+) \((\d{4}-\d{4})\)$/,m=>$t("Seizoen {0}: VVV speelt in de {1}, na promotie uit de {2} ({3})",[m[1],tlNiv(m[2]),tlNiv(m[3]),m[4]])],
+  [/^Seizoen (\d{4}-\d{4}): VVV speelt in de (.+?), na degradatie uit de (.+) \((\d{4}-\d{4})\)$/,m=>$t("Seizoen {0}: VVV speelt in de {1}, na degradatie uit de {2} ({3})",[m[1],tlNiv(m[2]),tlNiv(m[3]),m[4]])],
+  [/^Seizoen (\d{4}-\d{4}): VVV speelt in de (.+)$/,m=>$t("Seizoen {0}: VVV speelt in de {1}",[m[1],tlNiv(m[2])])],
+  [/^Promotie aan het eind van seizoen (\S+)$/,m=>$t("Promotie aan het eind van seizoen {0}",[m[1]])],
+  [/^Degradatie aan het eind van seizoen (\S+)$/,m=>$t("Degradatie aan het eind van seizoen {0}",[m[1]])],
+  [/^Periodetitel in seizoen (\S+)$/,m=>$t("Periodetitel in seizoen {0}",[m[1]])],
+  [/^Kampioen van de (.+) \((\d{4}-\d{4})\)$/,m=>$t("Kampioen van de {0} ({1})",[tlNiv(m[1]),m[2]])],
+  [/^VVV wint (?:het|de) (.+?): (.+)$/,m=>$t("VVV wint {0}: {1}",[$tv(m[1]),m[2]])],
+  [/^Naam wordt weer (.+)$/,m=>$t("Naam wordt weer {0}",[m[1]])],
+  [/^Naam wordt (.+)$/,m=>$t("Naam wordt {0}",[m[1]])],
+  [/^Oprichting als (.+)$/,m=>$t("Oprichting als {0}",[m[1]])],
+  [/^Eerste wedstrijd in (.+)$/,m=>$t("Eerste wedstrijd in {0}",[m[1]])],
+  [/^Laatste wedstrijd in (.+)$/,m=>$t("Laatste wedstrijd in {0}",[m[1]])],
+  [/^(.+) heet voortaan (.+)$/,m=>$t("{0} heet voortaan {1}",[m[1],m[2]])],
+  [/^Grootste overwinning: (.+)$/,m=>$t("Grootste overwinning: {0}",[m[1]])],
+  [/^Grootste nederlaag: (.+)$/,m=>$t("Grootste nederlaag: {0}",[m[1]])],
+  [/^Meeste publiek \(([\d.]+) toeschouwers\): (.+)$/,m=>$t("Meeste publiek ({0} toeschouwers): {1}",[nf(+m[1].replace(/\./g,'')),m[2]])],
+  [/^Eerste officiële duel in het betaald voetbal: (.+)$/,m=>$t("Eerste officiële duel in het betaald voetbal: {0}",[m[1]])],
+  [/^Eerste profwedstrijd in Nederland: (.+) \(oefenduel onder de NBVB, aanvang (.+)\)$/,m=>$t("Eerste profwedstrijd in Nederland: {0} (oefenduel onder de NBVB, aanvang {1})",[m[1],m[2]])],
+  [/^Eerste profwedstrijd in Nederland: (.+) \(oefenduel onder de NBVB\)$/,m=>$t("Eerste profwedstrijd in Nederland: {0} (oefenduel onder de NBVB)",[m[1]])],
+  [/^(\d+) spelers uit de amateurtijd spelen ook in het betaald voetbal voor VVV$/,m=>$t("{0} spelers uit de amateurtijd spelen ook in het betaald voetbal voor VVV",[m[1]])],
+  [/^VVV (\d+) jaar: ([\s\S]+)$/,m=>tvHas(m[2])?$t("VVV {0} jaar: {1}",[m[1],$tv(m[2])]):null]];
+function tlVert(t){if(TAAL==='nl'||t==null)return t;if(tvHas(t))return $tv(t);for(const [re,f] of TLPAT){const m=String(t).match(re);if(m)return f(m)}return null}
+const tlTxt=t=>{const v=tlVert(t);return v==null?t:v};
 /* tijdlijn (stats.json → tijdlijn, beide tijdperken): filter op tijdperk en soort, bronnen zichtbaar */
-const TLS={oprichting:$t("Oprichting"),naam:$t("Naam"),club:$t("Club"),begin:$t("Begin"),stadion:$t("Stadion"),niveau:$t("Niveau"),promotie:'Promotie',degradatie:'Degradatie',prijs:$t("Prijs"),record:$t("Record"),trainer:$t("Trainer"),jubileum:$t("Jubileum"),spelers:$t("Spelers"),bestuur:$t("Bestuur"),overig:$t("Overig")};
+const TLS={oprichting:$t("Oprichting"),naam:$t("Naam"),club:$t("Club"),begin:$t("Begin"),stadion:$t("Stadion"),niveau:$t("Niveau"),promotie:$t("Promotie"),degradatie:$t("Degradatie"),prijs:$t("Prijs"),record:$t("Record"),trainer:$t("Trainer"),jubileum:$t("Jubileum"),spelers:$t("Spelers"),bestuur:$t("Bestuur"),overig:$t("Overig")};
 function tlItem(x){const w=x.w&&MID[x.w];const st=x.stadion&&(SS().stadions||{})[x.stadion];
   const extra=[x.id?idlink(x.id):'',(x.ids||[]).length?x.ids.map(i=>idlink(i)).join(', '):'',st?`<a href="${U.stadion(x.stadion)}">${esc($tv(st.naam))}</a>`:''].filter(Boolean).join(' · ');
-  return `<li data-soort="${esc(x.soort)}" data-tp="${esc(x.tijdperk||'')}"${x.tijdperk==='A'?' class="am"':''}><span class="td">${datumVrij(x.d)}</span><span><span class="tag k">${esc(TLS[x.soort]||x.soort)}</span>${x.tijdperk==='A'?` <span class="tag k">${$t("amateurtijd")}</span>`:''} ${w?`<a href="${U.match(w)}">${esc($tv(x.tekst))}</a>`:esc($tv(x.tekst))}${x.zeker===false?` <span class="small muted">${$t("(niet zeker)")}</span>`:''}${extra?`<br><span class="small">${extra}</span>`:''}${x.notitie?`<br><span class="small muted">${esc(x.notitie)}</span>`:''}${(x.bronnen||[]).length?`<br><span class="small muted">${$t("Bron: {0}",[x.bronnen.map(esc).join('; ')])}</span>`:''}</span></li>`}
+  return `<li data-soort="${esc(x.soort)}" data-tp="${esc(x.tijdperk||'')}"${x.tijdperk==='A'?' class="am"':''}><span class="td">${datumVrij(x.d)}</span><span><span class="tag k">${esc(TLS[x.soort]||x.soort)}</span>${x.tijdperk==='A'?` <span class="tag k">${$t("amateurtijd")}</span>`:''} ${w?`<a href="${U.match(w)}">${esc(tlTxt(x.tekst))}</a>`:esc(tlTxt(x.tekst))}${x.zeker===false?` <span class="small muted">${$t("(niet zeker)")}</span>`:''}${extra?`<br><span class="small">${extra}</span>`:''}${x.notitie?`<br><span class="small muted">${esc($tv(x.notitie))}</span>`:''}${(x.bronnen||[]).length?`<br><span class="small muted">${$t("Bron: {0}",[x.bronnen.map(b=>esc($tv(b))).join('; ')])}</span>`:''}</span></li>`}
 function tijdlijnBody(){const TL=SS().tijdlijn||[];if(!TL.length)return `<p class="empty">${$t("Geen tijdlijn beschikbaar.")}</p>`;
   const soorten=[...new Set(TL.map(x=>x.soort))];
   return `<section class="sec"><h2>${$t("Tijdlijn van de club")}</h2><p class="small muted">${$t("Van de oprichting in 1903 tot nu, in beide tijdperken: de amateurtijd (tot 1954) en het betaald voetbal.")}</p>${filterBlock('tlf',{key:'tlf',label:$t("Tijdlijn filteren"),items:TL,lim:1e9,
-    preds:{tp:(x,v)=>x.tijdperk===v,soort:(x,v)=>x.soort===v,q:(x,v)=>(x.tekst+' '+$tv(x.tekst)+' '+(x.bronnen||[]).join(' ')).toLowerCase().includes(v.trim().toLowerCase())},
+    preds:{tp:(x,v)=>x.tijdperk===v,soort:(x,v)=>x.soort===v,q:(x,v)=>(x.tekst+' '+tlTxt(x.tekst)+' '+(x.bronnen||[]).join(' ')).toLowerCase().includes(v.trim().toLowerCase())},
     facets:[{key:'tp',label:$t("Tijdperk"),opts:()=>[['',$t("Beide tijdperken")],['A',$t("Amateurtijd"),x=>x.tijdperk==='A'],['B',$t("Betaald voetbal"),x=>x.tijdperk==='B']]},{key:'soort',label:$t("Soort"),opts:()=>[['',$t("Alle soorten")],...soorten.map(s=>[s,TLS[s]||s,x=>x.soort===s])]}],
     search:{label:$t("Zoek in de tijdlijn"),ph:$t("bijv. De Koel of beker")},
     render:rows=>rows.length?`${rijen(rows.length,$t("moment"),$t("momenten"))}<ol class="tlijn" id="tl">${rows.map(tlItem).join('')}</ol>`:`<p class="empty">${$t("Niets gevonden met deze keuze.")}</p>`})}</section>`}
