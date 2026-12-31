@@ -1370,6 +1370,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1917-18 aangevuld (31-12-2026, onderzoek Dave, elke bron in de OCR nagelezen):**
+  - Zestien competitieduels: ruststand nu bij 15 van de 16 (10-2-1918 leeg: 1-1 volgens NVC en Dagblad van Noord-Brabant, 2-1 volgens
+    NRC en Het Nieuws van den Dag), scheidsrechter bij 15 (aangewezen namen met "De scheidsrechter is alleen aangekondigd."; 20-1-1918 niet
+    gevonden), makers van VVV met naam 3 → 11 (van 19 doelpunten; 4 daarvan "Vullinghs" zonder voorletter), tegenstander-makers erbij.
+    Uitslagen en eindstand (3-4-9, 19-35) ongewijzigd. Volledig gekoppelde elf: 1 (NAC – VVV 20-1-1918); elf namen, waarvan één zonder
+    voorletter, bij 16-9, 23-9 en 10-2-1918.
+  - **A. Schmitz** gekoppeld in alle duels van 1917-18 en op 18-8-1918: de lijst van eerste elftallen voor oktober 1917 (Dagblad van
+    Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 noemen "A. Schmits". 1916-17 (8-10-1916, 20-5-1917) niet aangeraakt.
+  - 10-2-1918: F. en A. Vullinghs gekoppeld; Deltrap blijft in genoemd. 14-10-1917: M. van Gasselt en Lamberts stonden er al niet in.
+  - **Jeu = M. van Gasselt:** bewezen door NVC en De Courant van 16-10-1917 (zelfde duel, zelfde twee afwezigen). Bijnaam "Jeu" in
+    `personen_extra.json` (nieuw record `m-van-gasselt`, alleen bijnaam en notitie); M. van Gasselt daardoor ook op 18-11-1917.
+  - **Baas:** `fn` "J.R.A. Baas" (Dagblad van Noord-Brabant 13-10-1917, ook in `persoonsbronnen.json`); niet samengevoegd met Paes/Paas.
+  - Zes duels erbij: EVV – VVV 2-3 (9-9-1917, datum afgeleid), VVV – EVV 0-0 bij rust gestaakt (7-10-1917, `c: "X"` en een regel in
+    `gestaakte_duels.json`; de test van C is inmiddels datagestuurd en slaagt), Heerlen – VVV 3-0 (3-2-1918, halve finale Limburgse beker,
+    type R zoals 3-9-1916), VVV – RVV 3-0 (1-4-1918, datum_notitie: ook 14-4 mogelijk), VVV – Quick (Nijmegen) 1-4 (12-5-1918, verslag
+    1-4, lijst 1-3) en VVV – Officieren (Venlo) 12-0 (11-8-1918, seizoen 1918-19 zoals 18-8-1918). Nieuwe spelers Eggen (K) en Haanen (V).
+  - Blauw-Wit 19-5-1918: ruststand, scheidsrechter Boas en vijf doelpunten met minuten. Kinheim – VVV 14-4-1918 ongewijzigd (zie Openstaand).
 - **Paes 1914-15 = Henri Paes (besluit Dave 31-12-2026):** in de tien duels van 1914-15 van `genoemd` naar `spelers` als H. Paes, met zijn
   vier doelpunten (MSV – VVV 22-11-1914, VVV – GSC 27-12-1914 drie keer). Henri Paes nu 15 officiële amateurduels en 8 doelpunten (was 8 en 4).
   Niet doorgetrokken naar 1917-18/1918 of naar Baas. F. Vullinghs alleen op 24-1-1915 (stond al zo).
@@ -2587,6 +2604,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1917-18, vragen voor Dave (31-12-2026):**
+  - **Kinheim – VVV 0-5 (14-4-1918, KNVB-beker):** de 5-0 en "VVV trekt zich terug. Reglementaire uitslag." komen alleen van
+    voetbalarchieven.nl (KNVB-beker 1917-1918). De Nieuwe Courant 15-4-1918 drukt "Kinheim—V.V.V. — —" zonder sterretje voor "gewonnen
+    gegeven"; de reden dat VVV wegbleef staat in geen gevonden krant. Niets gewijzigd.
+  - **VVV – RVV 3-0:** ingevoerd op 1-4-1918 (aangekondigd voor Tweede Paasdag); het verslag (Limburger Koerier 18-4-1918) noemt geen datum
+    en staat naast MVV – EDO van 14-4. Graag beslissen of 1-4 blijft.
+  - **VVV – Officieren 0-3 (24-3-1918?):** niet ingevoerd. Alleen afgeleid: de aankondiging van de return (NVC 15-6-1918) spreekt van "de
+    toen geleden 3—0 nederlaag"; de krant van 23-3-1918 kondigt een duel tegen officieren aan zonder datum en zonder uitslag.
+  - **Alleen aangekondigd of combinatie, niet ingevoerd:** TVV – VVV (Limburgse beker, 2e ronde, ingeloot voor 9-9-1917; VVV 1 speelde die
+    dag in Eindhoven), VVV 1 – VVV 2 (28-4-1918), VVV – NOAD (5-5-1918), VVV – Officieren (16-6-1918), VVV-combinatie – VIOS (21-4-1918),
+    VVV-combinatie – TAC (21-7-1918) en VVV – Eindhoven (25-8-1918): geen uitslag gevonden.
+  - **"Jan van Gasselt"** (Nieuwe Tilburgsche Courant 29-10-1917, NVC 17-11-1917) lijkt dezelfde als Jeu (M.): bij VVV – Wilhelmina mist de
+    NVC "Jeu" en de NTC "Jan". Niet gekoppeld; "J. v. Gasselt" in de aankondiging van 12-5-1918 staat in genoemd.
+  - **Eggen** (doelman in de aankondiging van VVV – Quick 12-5-1918, nieuw ID `eggen`): MSV had in december 1917 ook een doelman Eggen
+    (Limburger Koerier 17-12-1917). Of dat dezelfde is (als gast), is niet bekend.
+  - **Scheidsrechter 16-9-1917:** aangewezen was P. Breuer (rf blijft "Breuer"); het Bossche verslag noemt "den heer Beumer" (OCR).
+  - **Clubnamen:** E.V.V. staat als `EVV` (zoals 24-9-1916), los van `Eindhoven`; Heerlen 1918 als `Heerlen` (V.V. Heerlen, LVB-eersteklasser,
+    "jeugdig"), niet gekoppeld aan VV Heerlen '16 of Heerlen Sport. Samenvoegen alleen als Dave dat wil.
 - **1905-06, niet zelf nagelezen (31-12-2026):** De Nieuwe Koerier (Roermond) van 18-5, 31-5, 19-8, 22-8, 23-12 en 27-12-1905 staat op
   archieven.nl, dat vanuit deze omgeving niet bereikbaar is; die berichten zijn niet als bron opgenomen. De Limburger Koerier van 17-5-1905
   (uitslag 5-0) staat al als bron, maar het artikel MMKB23:001156114:mpeg21:a00017 bevat in de OCR alleen ander Venlo-nieuws; geen link toegevoegd.
@@ -2998,6 +3033,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – standnotitie 1917-18 vertalen (31-12-2026):** niet ingevoerd, want de test eist DE/EN. Tekst voor `standen["1917-1918"].notitie`:
+  "MSV werd laatste en degradeerde; NOAD, kampioen van de tweede klasse, kwam in de eerste klasse. Middelburg, VVV en Helmond eindigden met
+  evenveel punten; een beslissingsduel is niet gevonden en alle drie bleven eersteklasser (Nieuwe Tilburgsche Courant 26-6-1918 en
+  8-8-1918)." B zet hem erin zodra de vertaling klaarstaat (of D zet de vertaling en meldt het).
 - ~~**C en D – type `O` niet meer gebruikt (31-12-2026):** na de omzetting van de zes duels van 1905-06 heeft geen duel meer `c: "O"`; `types.O`
   staat nog in `data.json` (build_data zet hem standaard). Graag nagaan of de filterkeuze "type onbekend" weg kan of verborgen moet worden.
   B verwijdert niets.~~ (D-deel gedaan door D, 31-12-2026: een soort staat in het filter alleen als er duels van zijn; type O in het betaald voetbal heeft de eigen waarde `b:O`)
