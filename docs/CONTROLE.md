@@ -1061,7 +1061,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Comb. Arnhem: Wikipedia – FC VVV in het seizoen 1983/84: thuis/uit: VVV uit (site: VVV thuis); uitslag Groesbeeks Elftal – FC VVV 0-8 (site: VVV – Comb. Arnhem 7-3)
 - Streekelftal - VVV: Wikipedia – FC VVV in het seizoen 1983/84: tegenstander Weerter Selectie (site: Streekelftal)
 - VVV - Tiglieja: Wikipedia – FC VVV in het seizoen 1983/84: thuis/uit: VVV uit (site: VVV thuis)
-- EVV - VVV: Wikipedia – FC VVV in het seizoen 1984/85: datum 16-7-1984 (site: 18-7-1984)
+- EVV (Echt) - VVV: Wikipedia – FC VVV in het seizoen 1984/85: datum 16-7-1984 (site: 18-7-1984)
 - SC Veendam - VVV: Limburgsch Dagblad 1985-03-18: doelpunt Frank Verbeek in minuut 23 (site: 2); doelpunt Frank Verbeek in minuut 53 (site: 54); doelpunt Mario Verlijsdonk in minuut 78 (site: 76); doelpunt Frank Verbeek in minuut 82 (site: 79)
 - Ajax - VVV: De Volkskrant 1985-09-09: doelpunt John van 't Schip in minuut 31 (site: 30); doelpunt Peter Corbijn in minuut 88 (site: 87); doelpunt Marco van Basten in minuut 89 (site: 90)
 - Ajax - VVV: Nieuwsblad van het Noorden 1985-09-09: doelpunt John van 't Schip in minuut 31 (site: 30); doelpunt Peter Corbijn in minuut 88 (site: 87); doelpunt Marco van Basten in minuut 89 (site: 90)

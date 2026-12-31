@@ -1370,6 +1370,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **EVV gesplitst (31-12-2026, opdracht coördinator na "Voeg clubs samen"):** onder "EVV" stonden twee clubs.
+  - De drie duels van 1916-17 (24-9-1916, 9-9-1917, 7-10-1917) zijn E.V.V. uit Eindhoven, de latere FC Eindhoven: Eindhovensch Dagblad
+    11-9-1917 ("E. V. V.—V. V. V. I. Venlo") en 8-10-1917 ("Eindhoven E. V. V. II"); Wikipedia FC Eindhoven: opgericht 16-11-1909 als
+    E.V.V., "1909 – 1921: EVV", in 1916 en 1917 in de 2e klasse. In de brondata nu `o: "E.V.V."`, in `club_aliassen.json` → `samengevoegd`
+    `E.V.V.` → FC Eindhoven met `naam_toen` (zoals MVV en NAC). Sleutel in `gestaakte_duels.json` wordt `1917-10-07|FC Eindhoven`.
+  - De elf duels vanaf 1983 zijn EVV uit Echt: de Wikipedia-seizoenspagina's linken alle elf naar [[EVV (Echt)]] (1983/84 en 1984/85,
+    en de lokale kopieën 2006/07 t/m 2020/21 met sportpark In de Bandert in Echt bij de uitduels). `overal` "EVV" → "EVV (Echt)", dus oude
+    links en zoeken op "EVV" gaan naar Echt; de bronbestanden van A (`fr_site.txt`, `wedstrijd_bronnen.json`) zijn niet gewijzigd.
+  - Logo: evv-echt.png (vanaf 1926-27) staat nu bij EVV (Echt); de duels van 1916-17 krijgen het logo van FC Eindhoven (geen apart
+    oud logo). VVV-totalen, wedstrijd-ID's en spelerscijfers gelijk; alleen de duelnaam "VVV-Venlo - E.V.V." bij Beltjens en Van Dal.
+  - Heerlen 1918 (halve finale LVB-beker 3-2-1918) niet gekoppeld: geen bewijs dat V.V. Heerlen dezelfde is als VV Heerlen '16 of Heerlen Sport.
 - **Seizoen 1917-18 aangevuld (31-12-2026, onderzoek Dave, elke bron in de OCR nagelezen):**
   - Zestien competitieduels: ruststand nu bij 15 van de 16 (10-2-1918 leeg: 1-1 volgens NVC en Dagblad van Noord-Brabant, 2-1 volgens
     NRC en Het Nieuws van den Dag), scheidsrechter bij 15 (aangewezen namen met "De scheidsrechter is alleen aangekondigd."; 20-1-1918 niet
@@ -2620,8 +2631,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Eggen** (doelman in de aankondiging van VVV – Quick 12-5-1918, nieuw ID `eggen`): MSV had in december 1917 ook een doelman Eggen
     (Limburger Koerier 17-12-1917). Of dat dezelfde is (als gast), is niet bekend.
   - **Scheidsrechter 16-9-1917:** aangewezen was P. Breuer (rf blijft "Breuer"); het Bossche verslag noemt "den heer Beumer" (OCR).
-  - **Clubnamen:** E.V.V. staat als `EVV` (zoals 24-9-1916), los van `Eindhoven`; Heerlen 1918 als `Heerlen` (V.V. Heerlen, LVB-eersteklasser,
-    "jeugdig"), niet gekoppeld aan VV Heerlen '16 of Heerlen Sport. Samenvoegen alleen als Dave dat wil.
+  - **Clubnamen:** Heerlen 1918 staat als `Heerlen` (V.V. Heerlen, LVB-eersteklasser, "jeugdig"), niet gekoppeld aan VV Heerlen '16 of
+    Heerlen Sport: geen bewijs gevonden. (E.V.V. 1916-17 is inmiddels FC Eindhoven, zie Af.)
 - **1905-06, niet zelf nagelezen (31-12-2026):** De Nieuwe Koerier (Roermond) van 18-5, 31-5, 19-8, 22-8, 23-12 en 27-12-1905 staat op
   archieven.nl, dat vanuit deze omgeving niet bereikbaar is; die berichten zijn niet als bron opgenomen. De Limburger Koerier van 17-5-1905
   (uitslag 5-0) staat al als bron, maar het artikel MMKB23:001156114:mpeg21:a00017 bevat in de OCR alleen ander Venlo-nieuws; geen link toegevoegd.

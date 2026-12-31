@@ -63,7 +63,8 @@
   "VVH’16": "VV Heerlen '16",
   "Sittardse Boys": "Sittardsche Boys",
   "Chevremont": "VV Chevremont",
-  "RBC": "RBC Roosendaal"
+  "RBC": "RBC Roosendaal",
+  "EVV": "EVV (Echt)"
  },
  "per_seizoen": [
   {
@@ -258,6 +259,11 @@
    "wordt": "SV Blerick",
    "naam_toen": true,
    "reden": "dezelfde club: de tweedeklasser uit Blerick in 1948 (Gazet van Limburg 7-5-1948) is SV Blerick; besluit Dave 30-12-2026"
+  },
+  "E.V.V.": {
+   "wordt": "FC Eindhoven",
+   "naam_toen": true,
+   "reden": "dezelfde Eindhovense club (E.V.V., opgericht 16-11-1909, vanaf 1921 EVV Eindhoven, nu FC Eindhoven; Wikipedia FC Eindhoven, Eindhovensch Dagblad 11-9-1917); de duels van 1916-17 staan in de data als E.V.V. De naam EVV zonder punten is EVV uit Echt (besluit Dave 30-12-2026: 'Voeg clubs samen')"
   }
  }
 }
