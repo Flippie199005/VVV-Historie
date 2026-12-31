@@ -921,7 +921,7 @@ function palmares(){
   const rec=s=>{const z=SZN(s)||{};const c=(z.betaald||z.amateur||{}).competitie;return c?`${$t("{0} competitieduels · {1} · doelsaldo {2}",[c.wedstrijden,blk(c),dsl(c)])}`:''};
   const plek=s=>{const p=plekS(s);return p?`${$t("Plek {0} van {1}",[esc(p.plaats),p.van])}<br>`:''};
   const cupCard=e=>{const s=e.seizoen;const ms=M.filter(m=>m.s===s&&m.c==='B');const t=trs(s);
-    return card(s,e.prijs,`${e.wedstrijd?`${$t("Finale {0}: {1}",[fds(e.wedstrijd.d),wref(e.wedstrijd)])}`:''}${t.length?`<br>${$t("Trainer: {0}",[t.map(tk).join(', ')])}`:''}${ms.length?`<details style="margin-top:6px"><summary>${$t("Weg naar de beker")}</summary><ul style="margin:6px 0 0;padding-left:18px">${ms.map(m=>`<li>${esc(m.rd||'')}: ${mlink(m,m.n+' '+sc(m))}</li>`).join('')}</ul></details>`:''}`)};
+    return card(s,e.prijs,`${e.wedstrijd?`${$t("Finale {0}: {1}",[fds(e.wedstrijd.d),wref(e.wedstrijd)])}`:''}${t.length?`<br>${$t("Trainer: {0}",[t.map(tk).join(', ')])}`:''}${ms.length?`<details style="margin-top:6px"><summary>${$t("Weg naar de beker")}</summary><ul style="margin:6px 0 0;padding-left:18px">${ms.map(m=>`<li>${esc($tv(m.rd||''))}: ${mlink(m,m.n+' '+sc(m))}</li>`).join('')}</ul></details>`:''}`)};
   const kampCard=e=>{const s=e.seizoen,t=trs(s);return card(s,e.prijs,`${plek(s)}${rec(s)}${t.length?`<br>${$t("Trainer: {0}",[t.map(tk).join(', ')])}`:''}`)};
   const toerCard=e=>card(e.seizoen,e.prijs,`${e.wedstrijd?`${$t("Finale {0}: {1}",[fds(e.wedstrijd.d),wref(e.wedstrijd)])}`:''}`);
   const row=(s,extra)=>`<tr class="click" data-href="${U.season(s)}"><td>${sl(s)}</td><td class="small">${esc(lvS(s))}</td><td class="n">${(()=>{const p=plekS(s);return plekTxt(p)})()}</td><td class="small">${extra(s)}</td></tr>`;
@@ -1136,7 +1136,8 @@ function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
   const form=`<form class="ux-search big" role="search" data-zoek><label class="sr" for="zq">${$t("Zoek in het hele archief")}</label><input id="zq" type="search" name="q" value="${esc(q)}" placeholder="${$t("Speler, tegenstander, seizoen of foto")}" autocomplete="off"><button type="submit">${$t("Zoeken")}</button></form>`;
   if(qn.length<2)return head($t("Zoeken"),$t("Zoek op speler, trainer, tegenstander, seizoen, wedstrijd of foto."))+`<section class="sec wrap">${form}</section>`;
   const pers=Object.values(PERS).filter(x=>NRM(x.n).includes(qn)||zHas(x.n,q)||(qn.length>2&&naamHit(x.id,q))).sort((a,b)=>a.n.localeCompare(b.n));
-  const clubs=Object.keys(SS().tegenstanders||{}).filter(o=>NRM(o).includes(qn)||zHas(o,q)||clubHit(o,q)).sort();
+  /* clubs: alle tegenstanders, ook clubs met alleen oefenduels (bijv. TSV 1957 naast TSV (Tegelen)) */
+  const clubs=[...new Set([...Object.keys(SS().tegenstanders||{}),...M.map(m=>m.o)])].filter(o=>NRM(o).includes(qn)||zHas(o,q)||clubHit(o,q)).sort();
   const ss=allSeasons().filter(s=>s.includes(q)).reverse();
   const ms=M.filter(qMatch(q)).reverse();
   const bs=BB.beelden.filter(b=>NRM(b.bijschrift).includes(qn)||(qn.length>2&&zHas(b.bijschrift,q))).map(b=>({...b,cap:kortCap(b.bijschrift)}));
@@ -1144,7 +1145,7 @@ function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
   const niets=!pers.length&&!clubs.length&&!ss.length&&!ms.length&&!bs.length;
   return head(`${$t("Zoeken: {0}",[esc(q)])}`)+`<div class="wrap"><section class="sec">${form}</section>${niets?`<p class="empty">${$t("Niets gevonden. Probeer een andere schrijfwijze of een deel van de naam.")}</p>`:''}
    ${sec($t("Personen"),pers.length,`<ul class="ux-chips">${pers.slice(0,60).map(x=>`<li>${idlink(x.id)}${qn.length>2&&bijnHit(x.id,qn)?bijnTag(x.id):''}</li>`).join('')}</ul>${pers.length>60?rijen(pers.length,$t("persoon"),$t("personen")):''}`)}
-   ${sec($t("Tegenstanders"),clubs.length,`<ul class="ux-chips">${clubs.map(o=>`<li><span class="clubcell">${badge(o)}${clink(o)}</span></li>`).join('')}</ul>`)}
+   ${sec($t("Tegenstanders"),clubs.length,`<ul class="ux-chips">${clubs.map(o=>`<li><span class="clubcell">${badge(o)}<a href="${U.club(clubVan(o))}">${esc(o)}</a></span></li>`).join('')}</ul>`)}
    ${sec($t("Seizoenen"),ss.length,`<ul class="ux-chips">${ss.map(s=>`<li><a href="${U.season(s)}">${esc(s)}</a></li>`).join('')}</ul>`)}
    ${sec($t("Wedstrijden"),ms.length,matchTable(ms,{lim:30})+rijen(ms.length,$t("wedstrijd gevonden"),$t("wedstrijden gevonden"))+(ms.length>30?`<p class="small"><a href="#/wedstrijden">${$t("Verder zoeken bij Wedstrijden")}</a> ${$t("(zoekveld).")}</p>`:''))}
    ${sec($t("Beelden"),bs.length,`<div class="gal">${bs.slice(0,12).map(b=>fig(b)).join('')}</div>${rijen(bs.length,$t("beeld gevonden"),$t("beelden gevonden"))}${bs.length>12?`<p class="small"><a href="#/beeldbank">${$t("Verder zoeken in de beeldbank")}</a>.</p>`:''}`)}</div>`}

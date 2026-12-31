@@ -3130,13 +3130,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – standnotitie 1923-24 (31-12-2026), alleen als D dat wil:** de eindstand staat ook in het Nieuwsblad van het Zuiden van 24-3-1924
+- ~~**D – standnotitie 1923-24 (31-12-2026), alleen als D dat wil:** de eindstand staat ook in het Nieuwsblad van het Zuiden van 24-3-1924
   en de Nieuwe Tilburgsche Courant van 1-4-1924 (ddd:010234149:mpeg21:a0103), met VVV 18 6 7 5 23-20 19. Een tekst met DE/EN is niet
-  nodig; zie ook het punt voor C over een tweede bron bij een stand.
-- **D – standnotitie 1924-25 vertalen (31-12-2026):** niet ingevoerd (test eist DE/EN). Tekst voor `standen["1924-1925"].notitie`:
+  nodig; zie ook het punt voor C over een tweede bron bij een stand.~~ (D: niet ingevoerd; geen tekst nodig volgens B, de tweede bron is een punt voor C)
+- ~~**D – standnotitie 1924-25 vertalen (31-12-2026):** niet ingevoerd (test eist DE/EN). Tekst voor `standen["1924-1925"].notitie`:
   "VVV werd op 15 februari 1925 kampioen, met nog twee duels te gaan, door thuis met 2-0 van VSC te winnen; na afloop volgden een
   huldiging en een optocht door de stad (Nieuwe Venlosche Courant 16-2-1925, Limburger Koerier 17-2-1925). De eindstand staat ook in de
-  Limburger Koerier van 13-6-1925." Na de vertaling zet D hem erin (of meldt het, dan zet B hem erin).
+  Limburger Koerier van 13-6-1925." Na de vertaling zet D hem erin (of meldt het, dan zet B hem erin).~~ (gedaan door D, 31-12-2026: ingevoerd in `standen["1924-1925"].notitie`, met DE/EN)
 - **C – tweede bron bij een amateurstand (31-12-2026):** een stand in `wedstrijden.json` heeft één `bron`. De Limburger Koerier van
   13-6-1925 (ddd:010347528:mpeg21:a0065) geeft de eindstand 1924-25 gelijk aan voetbalarchieven.nl; graag een plek voor een tweede bron.
   Ook mogelijk: een promotiecompetitie 1925 in `nacompetitie.json` (eindstand NVC 8-6-1925: Roermond 6-10 21-6, Alliance 6-6 8-11,
@@ -3874,6 +3874,14 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- 1923-25 (31-12-2026, punten van B, opdracht coördinator):
+  - Standnotitie 1924-1925 (kampioen 15-2-1925): tekst van B door D ingevoerd in `standen["1924-1925"].notitie`, met DE/EN.
+  - Zoeken: de clubs in de zoekresultaten komen nu uit alle tegenstanders, ook clubs met alleen oefenduels, en linken altijd naar hun
+    clubpagina. "TSV" toont nu TSV (oefenduel 1957), TSV (Tegelen), TSV Altenfurth en TSV Giesen. `#/club/TSV` blijft de club van 1957
+    (geen omleiding).
+  - Vertaald: "VVV-bekertoernooi", "Bekerwedstrijden Roermondia", "2e Klasse B Zuid", "2e klasse B", "2e klasse Zuid B",
+    "Promotiecompetitie 1e klasse Zuid", "finale", "halve finale" (ronde in de prijzenlijst nu via `$tv`). Zilveren Bal en Graaf Florisbeker
+    zijn eigennamen en blijven Nederlands. Mobiel 390 px in NL/DE/EN nagekeken. BUILD 2026-12-31-4.
 - Standnotitie 1917-1918 (31-12-2026, punt van B, opdracht coördinator): de Nederlandse tekst van B door D ingevoerd in
   `pipeline/amateur/wedstrijden.json` → `standen["1917-1918"].notitie`, met DE/EN in `de.js`/`en.js`; alles opnieuw gebouwd. BUILD 2026-12-31-3.
 - Hele tijdlijn in DE/EN (31-12-2026, opdracht coördinator): alle 177 regels van de clubtijdlijn en de regels van de oprichtingspagina

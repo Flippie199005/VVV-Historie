@@ -189,6 +189,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(nw.document.getElementById('of-tp').value==='b','tegenstanders: het standaardfilter blijft betaald voetbal');
      q.value='zzqqxx';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(!nw.document.getElementById('of-amalt')&&!!nw.document.querySelector('#main .empty'),'tegenstanders: onbekende naam geeft geen melding amateurduels');
      q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}}
+   // zoeken op een kale clubnaam (bijv. TSV) toont zowel de amateurclub "TSV (Tegelen)" als de club met alleen een oefenduel; de kale clublink blijft bij die club
+   {const opp=[...new Set(DD.matches.map(m=>m.o))];const pr=opp.map(n=>[n,Object.keys(ST.tegenstanders).find(k=>k.startsWith(n+' (')&&k!==n)]).find(([n,k])=>k&&!ST.tegenstanders[n]);
+    ok(!!pr,'data heeft een clubnaam met alleen oefenduels naast een tegenstander "naam (plaats)"');
+    if(pr){await go(nw,'#/zoeken/'+encodeURIComponent(pr[0]));ok(!!nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(pr[0])+'"]')&&!!nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(pr[1])+'"]'),'zoeken op '+pr[0]+' toont '+pr[0]+' en '+pr[1]);
+     await go(nw,'#/club/'+encodeURIComponent(pr[0]));ok(nw.location.hash==='#/club/'+encodeURIComponent(pr[0])&&txt(nw,'#main h1').includes(pr[0])&&!txt(nw,'#main h1').includes(pr[1]),'clublink '+pr[0]+' blijft bij '+pr[0])}}
    const zonderOt=Object.keys(ST.tegenstanders).find(c=>!OT.some(m=>m.o===c)&&AL.some(([,t])=>t===c));if(zonderOt){await go(nw,'#/club/'+encodeURIComponent(zonderOt));ok(!/Eerder ook/.test(txt(nw,'#main .hero')),zonderOt+': geen "Eerder ook" bij alleen spellingsvarianten')}
    for(const m of OT.filter((m,i,A)=>A.findIndex(x=>x.ot===m.ot)===i)){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const tn=[...nw.document.querySelectorAll('#main .mh .tn')].map(e=>e)
      .find(e=>e.textContent.includes(m.ot));ok(tn&&tn.querySelector('a[href="#/club/'+encodeURIComponent(m.o)+'"]')&&tn.textContent.trim()===m.ot,'duel '+(m.wid||m.d)+': naam van toen '+m.ot+', link naar '+m.o);
