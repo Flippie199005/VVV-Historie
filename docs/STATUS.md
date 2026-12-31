@@ -1370,6 +1370,29 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1923-24 aangevuld (31-12-2026, onderzoek Dave, elke bron in de OCR nagelezen):**
+  - Elf competitieduels erbij (7-10, 14-10, 28-10, 4-11, 11-11, 18-11, 25-11-1923, 3-2, 10-2, 17-2, 9-3-1924), zeven aangevuld.
+    Controle klopt: 18 duels, 6-7-5, 23-20, 19 punten (gelijk aan de eindstand in Nieuwsblad van het Zuiden 24-3-1924 en Nieuwe
+    Tilburgsche Courant 1-4-1924, en aan voetbalarchieven.nl).
+  - Gestaakt: VVV – VOS 27-1-1924 bij rust (1-0, slecht terrein), `c: "X"`, regel in `gestaakte_duels.json` (`c_orig` C, `overgespeeld`
+    1924-03-09); het overgespeelde duel van 9-3-1924 (2-0) telt.
+  - Oefen- en toernooiduels erbij (V): Sittard – VVV 2-4 (5-8-1923); bekertoernooi van Roermondia in Roermond op 19-8-1923: halve
+    finale VVV – Philips SV (combinatie-elftal) 2-0 en finale Roermondia – VVV 4-2 na verlenging (`rd`, `verlenging`); MVV – VVV 3-1
+    (26-8, Graaf Florisbeker, combinatie-elftal van MVV); Dülken – VVV 0-4 (18-5-1924); VVV – Philips SV 1-0 (1-6); VVV – HVC 1-3 (9-6).
+    Aangevuld: 13-4, 27-4, 11-5 (datums nu bevestigd door de krant), 6-4 (plaats Blerick, `rd` halve finale) en 22-6 (`rd` finale).
+    12-8-1923 had niets nieuws. Zilveren Bal 1924: vier clubs, halve finales VVV – Eicken en NOAD – Lobberich (2-1, 21-4), finale
+    VVV – NOAD; uitgeloofd door "enkele sportliefhebbers", georganiseerd door een eigen commissie.
+  - De zinnen "De krant noemt dit Tweede klasse C" (9-12-1923, 16-3 en 23-3-1924) zijn weg: VVV speelde in de 2e klasse B; het kopje
+    "Tweede klasse C" in De Nieuwe Koerier staat direct na de VVV-uitslag als begin van het volgende blok.
+  - Doelman: Van Deutekom op 23-9 en 30-9-1923 (verslag en aankondiging; de OCR las "Van Deuteborn"), vanaf 7-10 A. Heger (NVC 6-10:
+    "De keeper is op de eerste plaats vervangen"). 20-1-1924 niet gewijzigd (zie Openstaand).
+  - Namen: nieuw Van Deutekom en L. Derkx (aankondiging 6-10-1923 "L. Derkx"; daarna Derks/Derkx als speler en maker op 25-11, 9-12,
+    17-2 en 9-3: één persoon, dezelfde naam in één seizoen). Van Keeken (7-10 linkshalf, 3-2 en 10-2) en Martens (7-10 spil) bestaan al.
+    Delsing is dit seizoen steeds de back M. Delsing (`delsing`). Paes als Karel Paes, Tilmans als J. Tilmans, Deltrap als J. Deltrap.
+    Niet gekoppeld, onder `genoemd`: Schmidt (4-11) en Schmidtz (17-2), Holthuyzen/Holthuijzen (27-4, 11-5, 1-6), en Heger zonder
+    voorletter als veldspeler (21-10, 13-4). Wel gekoppeld: de "midvoor Heger" van 7-10 (aankondiging S. Heger midvoor) als S. Heger.
+  - 7-10 (TAC uit) en 3-2/10-2 (Volt, TSV): volledig elftal uit de aankondiging; 10-2 "De samenstelling is 't zelfde als tegen Volt" en
+    beide ploegen compleet. 14-10 niet overgenomen van 7-10: VVV had een invaller.
 - **Seizoen 1924-25 aangevuld (31-12-2026, onderzoek Dave, elke bron in de OCR nagelezen):**
   - Twaalf competitieduels erbij (5-10, 12-10, 2-11, 9-11, 16-11, 30-11, 7-12, 21-12-1924, 25-1, 1-2, 15-2, 1-3-1925), zes aangevuld.
     Controle klopt: 18 duels, 14-2-2, 34-9; na 22-2-1925 17 duels en 31-9. Kampioenschap (15-2-1925, 2-0 op VSC, huldiging en optocht)
@@ -2646,6 +2669,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1923-24, vragen voor Dave (31-12-2026):**
+  - **Doelman 20-1-1924 (VVV – Helmond 0-2):** alleen het Eindhovensch Dagblad noemt een doelman: "Hertzberger en Delsing zijn op hun
+    post" en "voor Delsing onhoudbaar". De NVC en de Limburger Koerier van 21-1 noemen geen doelman en geen Heger, en ook geen Delsing als
+    back; wel noemt de Limburger Koerier een VVV-invaller. In de data staat J. Delsing (Joep Delsing Sr.), terwijl dit seizoen verder
+    alleen M. Delsing (back) speelt. Advies: laten staan. J. Delsing was de VVV-doelman in 1922-23 en stond ook op 9-5-1926 in doel;
+    een oud-doelman als invaller voor de doelman past bij de invaller van de Limburger Koerier, en onze regel is dat de doelman uit het
+    verslag geldt (besluit Dave 30-12-2026). Niets gewijzigd; graag beslissen.
+  - **Schmidt (4-11-1923, verving back Delsing) en Schmidtz (17-2-1924, invaller):** waarschijnlijk A. Schmitz (back, aangekondigd op
+    30-9-1923; elders "Schmits"), maar niet bewezen. Nu onder genoemd.
+  - **Holthuyzen/Holthuijzen (spil 27-4, 11-5, 1-6-1924, maker 27-4):** in 1922-23 en op 9-3-1924 speelde een Holthuysen bij VOS. Niet
+    gekoppeld aan de VVV-doelman Holthuysen van 1936-1943. Nieuwe persoon maken?
+  - **Zilveren Bal 1924 als prijs?** VVV won de finale (prijzen uitgereikt, NVC 28-6-1924). Niet als `prijs` ingevoerd, omdat de erelijst
+    dan "Zilveren Bal" toont naast de heel andere Zilveren Bal van Rotterdam (1954). Graag beslissen (eventueel als "Zilveren Bal (Venlo)").
+  - **Niet ingevoerd:** VVV – Borussia Mönchengladbach (26-12-1923, liefdadigheidsduel op Tweede Kerstdag, eerst zou het Düren worden;
+    geen uitslag gevonden); het afgelaste VVV – VOS van 23-12-1923 (de volledige aangekondigde opstelling is niet gebruikt). NOAD diende
+    na de finale van de Zilveren Bal protest in wegens spelers die niet speelgerechtigd zouden zijn, en trok het daarna in.
+  - Niet gevonden: scheidsrechter van 23-9-1923, 27-4 en 11-5-1924 en van de finale; makers bij Boxtel – VVV (23-9) en de 2-1 tegen TAC
+    (12-8-1923); volledige opstellingen van de meeste duels; NVB-beker en Limburgse beker.
 - **1924-25, vragen voor Dave (31-12-2026):**
   - **13-4-1925 tegenstander:** de kop van het NVC-verslag is slecht leesbaar ("DISSELDORF 01"); ingevoerd als "Düsseldorf 04". Welke
     Düsseldorfse club het was, is niet zeker.
@@ -3089,6 +3130,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – standnotitie 1923-24 (31-12-2026), alleen als D dat wil:** de eindstand staat ook in het Nieuwsblad van het Zuiden van 24-3-1924
+  en de Nieuwe Tilburgsche Courant van 1-4-1924 (ddd:010234149:mpeg21:a0103), met VVV 18 6 7 5 23-20 19. Een tekst met DE/EN is niet
+  nodig; zie ook het punt voor C over een tweede bron bij een stand.
 - **D – standnotitie 1924-25 vertalen (31-12-2026):** niet ingevoerd (test eist DE/EN). Tekst voor `standen["1924-1925"].notitie`:
   "VVV werd op 15 februari 1925 kampioen, met nog twee duels te gaan, door thuis met 2-0 van VSC te winnen; na afloop volgden een
   huldiging en een optocht door de stad (Nieuwe Venlosche Courant 16-2-1925, Limburger Koerier 17-2-1925). De eindstand staat ook in de
