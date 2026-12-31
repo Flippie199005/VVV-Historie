@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-31",
+ "peildatum": "2027-01-01",
  "gebouwd_met": "2026-12-31",
  "club": {
   "oprichting": "1903-02-07",
@@ -117,7 +117,7 @@
    "jaren": 72,
    "rol": "speler",
    "wedstrijden": 94,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "danny-holla",
@@ -126,7 +126,7 @@
    "jaren": 39,
    "rol": "speler",
    "wedstrijden": 20,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "rene-eijer",
@@ -135,7 +135,7 @@
    "jaren": 64,
    "rol": "speler",
    "wedstrijden": 74,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "ennio-van-der-gouw",
@@ -144,6 +144,15 @@
    "jaren": 26,
    "rol": "speler",
    "wedstrijden": 37,
+   "dag": "vandaag"
+  },
+  {
+   "id": "lasse-wehmeyer",
+   "naam": "Lasse Wehmeyer",
+   "d": "2027-01-02",
+   "jaren": 25,
+   "rol": "speler",
+   "wedstrijden": 62,
    "dag": "morgen"
   }
  ],
@@ -177,7 +186,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 8,
+  "dagen": 7,
   "feiten": [
    {
     "kop": "Stand",
@@ -587,7 +596,7 @@
   },
   {
    "kop": "21-0",
-   "tekst": "De grootste zege in een oefenduel: EVV (Echt) - FC VVV 0-21 (1984). In totaal staan er 1.342 oefenwedstrijden in de database.",
+   "tekst": "De grootste zege in een oefenduel: EVV (Echt) - FC VVV 0-21 (1984). In totaal staan er 1.349 oefenwedstrijden in de database.",
    "w": "1984-07-18"
   },
   {
