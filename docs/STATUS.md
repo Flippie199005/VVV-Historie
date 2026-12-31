@@ -1370,6 +1370,37 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1924-25 aangevuld (31-12-2026, onderzoek Dave, elke bron in de OCR nagelezen):**
+  - Twaalf competitieduels erbij (5-10, 12-10, 2-11, 9-11, 16-11, 30-11, 7-12, 21-12-1924, 25-1, 1-2, 15-2, 1-3-1925), zes aangevuld.
+    Controle klopt: 18 duels, 14-2-2, 34-9; na 22-2-1925 17 duels en 31-9. Kampioenschap (15-2-1925, 2-0 op VSC, huldiging en optocht)
+    staat in de notitie van dat duel.
+  - Datum: Eindhoven – VVV 2-4 is van vrijdag 15-8-1924 (NVC 16-8 "Gisteren"; Eindhovensch Dagblad 13-8: "Op 15 Augustus"), niet 17-8.
+    Op 17-8 speelde VVV thuis 6-1 tegen SV Mönchengladbach. Beide dagen hebben één duel, dus het ID is de datum; een oude link
+    `1924-08-17` wijst nu naar het Gladbach-duel (geen verwijzingen in andere bestanden gevonden).
+  - Oefenduels erbij (V): 3-8-1924 SV Mönchengladbach – VVV 4-5, 17-8 VVV – SV Mönchengladbach 6-1 (bestaande clubnaam van 1926), 8-2-1925
+    Bredania 2-2, 22-3 De Valk 3-1, 13-4 "Düsseldorf 04" 0-1. VVV – Stralen (Pinksteren 1925) niet ingevoerd.
+  - Gestaakt: VVV – Middelburg 8-3-1925 bij 0-0 (sneeuwjacht), `c: "X"`, regel in `gestaakte_duels.json` met `c_orig` P en
+    `overgespeeld` 1925-05-03. Er is geen promotiestand 1924-25 in de data, dus er verandert niets aan een stand.
+  - VVV – Alliance 7-6-1925: 1-0 nu op naam van Delsing. De NVC (8-6) en het verslag "(M.m.)" in de Tilburgsche Courant (8-6) zijn twee
+    eigen teksten (de TC heeft gegevens die de NVC mist: ontbrekende Alliance-spelers, afgekeurde goal van Klarenbeek, doelman Vermeeren);
+    de Limburger Koerier (Spreuwenberg) staat in de notitie. Het eerdere "open laten" (besluit Dave 29-12-2026) is daarmee vervangen.
+  - Opstellingen volgens onze regel (verslag voor aankondiging; aangekondigd telt tot een bron iets anders zegt): volledig elftal nu bij
+    28-9, 12-10, 23-11-1924, 3-5 en 10-5-1925 (Breuers voor Paes). 30-11-1924 bewust niet overgenomen van 23-11: het verslag zegt
+    "dezelfde opstelling", maar ook dat VVV een invaller had; alleen de vier genoemde spelers. 12-10: Schluter speelde, Van Gasselt niet;
+    Delsing alleen uit de aankondiging. "D. Heger" (12-10) is als S. Heger gelezen (halfplaats, weggestuurd), geen nieuwe speler.
+  - Makers: waar de kranten een andere VVV-maker noemen, staat de goal zonder naam met beide versies in de notitie (28-9 3-0, 12-10 1-0,
+    26-10 1-0, 23-11 1-0 en 4-0, 7-12 1-0, 10-5 1-1). Roermond-makers 10-5 ingevuld (4-1 tegenstrijdig, zonder naam).
+  - "Karel" op 15-3-1925 niet als Karel Paes ingevoerd: het verslag noemt hem in de middenlinie, niet als rechtshalf, en K. Brüll
+    (Karel Brüll) speelde ook in dat voorjaar; onder `genoemd`.
+  - Nieuwe speler: Van Keeken (`van-keeken`; NVC 11-8-1924 en LK 4-5-1925 "van Keeken", OCR 8-6-1925 "Van Kecken"). Heger zonder
+    voorletter als veldspeler (9-11-1924 maker, 14-9 eigen doelpunt) onder `genoemd`; Van Gasselt zonder voorletter idem.
+  - TSV is TSV uit Tegelen: 1922-12-10 in Tegelen, uitslagenlijsten "Tegelen: T.S.V.—V.V.V." (6-10-1924), "de Tegelsche club" (NVC
+    4-11-1924), TSV II in de 3e klasse D in Tegelen. De twee duels van 1922 en de vier nieuwe heten nu "TSV (Tegelen)", ook in de standen
+    1922-23 t/m 1925-26 (1923-24 en 1925-26 niet apart bewezen, maar dezelfde 2e klasse B; met "TSV" zou de stand naar de TSV van het
+    oefenduel van 11-8-1957 linken). Zoeken op "TSV" vindt beide.
+  - Stand thuis-uit hersteld (scan over de hele brondata): 15-8-1924 (ht en ev stonden VVV-eerst), 19-4-1925 (gelijkmaker van Roermond
+    stond als VVV-goal), 26-4-1925 (ht en ev), 10-5-1925 (ht en ev), 1922-10-29 TAC (0-1 was een goal van TAC) en DOS – VVV 9-7-1949.
+  - 3-5-1925: scheidsrechter Hakker (verslag NVC 4-5), aangekondigd was J. v.d. Dungen.
 - **EVV gesplitst (31-12-2026, opdracht coördinator na "Voeg clubs samen"):** onder "EVV" stonden twee clubs.
   - De drie duels van 1916-17 (24-9-1916, 9-9-1917, 7-10-1917) zijn E.V.V. uit Eindhoven, de latere FC Eindhoven: Eindhovensch Dagblad
     11-9-1917 ("E. V. V.—V. V. V. I. Venlo") en 8-10-1917 ("Eindhoven E. V. V. II"); Wikipedia FC Eindhoven: opgericht 16-11-1909 als
@@ -2615,6 +2646,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1924-25, vragen voor Dave (31-12-2026):**
+  - **13-4-1925 tegenstander:** de kop van het NVC-verslag is slecht leesbaar ("DISSELDORF 01"); ingevoerd als "Düsseldorf 04". Welke
+    Düsseldorfse club het was, is niet zeker.
+  - **"Karel" 15-3-1925:** Karel Paes of Karel Brüll? Nu onder genoemd.
+  - **Heger zonder voorletter als veldspeler** (9-11-1924 maker van de 1-0, 14-9 eigen doelpunt, 22-2-1925): S. Heger of nog een Heger
+    ("D. Heger" in het Eindhovensch Dagblad 11-10-1924)? Nu onder genoemd.
+  - **"Leo", de rechtsback van 10-8-1924**, en Van Gasselt zonder voorletter (3-8, 10-8, 7-6-1925 maker 2-0): waarschijnlijk L. van
+    Gasselt, maar niet bewezen; onder genoemd.
+  - **Niet ingevoerd:** VVV – Stralen 5-0 (Pinksteren 1925, alleen een uitslagenlijst, niet zeker het eerste elftal); alleen aangekondigd
+    VVV – Roosendaal (24-8-1924, niets gevonden); niet gespeeld BVV 2 – VVV 18-1-1925 (terrein afgekeurd; gespeeld 1-3), VVV – Alliance
+    21-5-1925, NAC – VVV 7-6-1925 (Monopole-Heidsieckbeker; geen toestemming van de NVB, NOAD viel in), VVV – Wilhelmina 14-6-1925.
+  - Niet gevonden: verslagen van 5-10 en 16-11-1924 en 1-3-1925 (alleen uitslagen); VVV-namen en de laatste twee goals van VSC – VVV
+    2-11-1924; volledige opstelling van veertien duels.
+- ~~**VVV – RVV 3-0 (1-4-1918):** datum 1-4 laten staan (besluit Dave 31-12-2026: "laat op 1 april staan").~~
 - **1917-18, vragen voor Dave (31-12-2026):**
   - **Kinheim – VVV 0-5 (14-4-1918, KNVB-beker):** de 5-0 en "VVV trekt zich terug. Reglementaire uitslag." komen alleen van
     voetbalarchieven.nl (KNVB-beker 1917-1918). De Nieuwe Courant 15-4-1918 drukt "Kinheim—V.V.V. — —" zonder sterretje voor "gewonnen
@@ -3044,6 +3089,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – standnotitie 1924-25 vertalen (31-12-2026):** niet ingevoerd (test eist DE/EN). Tekst voor `standen["1924-1925"].notitie`:
+  "VVV werd op 15 februari 1925 kampioen, met nog twee duels te gaan, door thuis met 2-0 van VSC te winnen; na afloop volgden een
+  huldiging en een optocht door de stad (Nieuwe Venlosche Courant 16-2-1925, Limburger Koerier 17-2-1925). De eindstand staat ook in de
+  Limburger Koerier van 13-6-1925." Na de vertaling zet D hem erin (of meldt het, dan zet B hem erin).
+- **C – tweede bron bij een amateurstand (31-12-2026):** een stand in `wedstrijden.json` heeft één `bron`. De Limburger Koerier van
+  13-6-1925 (ddd:010347528:mpeg21:a0065) geeft de eindstand 1924-25 gelijk aan voetbalarchieven.nl; graag een plek voor een tweede bron.
+  Ook mogelijk: een promotiecompetitie 1925 in `nacompetitie.json` (eindstand NVC 8-6-1925: Roermond 6-10 21-6, Alliance 6-6 8-11,
+  VVV 6-5 7-11, Middelburg 6-3 6-14).
+- **C – verplaatste datum en oude wedstrijdlink (31-12-2026):** Eindhoven – VVV ging van 17-8 naar 15-8-1924; er is geen mechanisme voor
+  een oude `wid`, dus `#…1924-08-17` toont nu VVV – SV Mönchengladbach. Als zo'n verwijzing nodig is: graag een regeling.
 - ~~**D – standnotitie 1917-18 vertalen (31-12-2026):** niet ingevoerd, want de test eist DE/EN. Tekst voor `standen["1917-1918"].notitie`:
   "MSV werd laatste en degradeerde; NOAD, kampioen van de tweede klasse, kwam in de eerste klasse. Middelburg, VVV en Helmond eindigden met
   evenveel punten; een beslissingsduel is niet gevonden en alle drie bleven eersteklasser (Nieuwe Tilburgsche Courant 26-6-1918 en
