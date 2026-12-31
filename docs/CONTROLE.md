@@ -116,7 +116,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1942-06-07 Bleijerheide - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1942-10-04 VVV - Nevelo 8-0: 2 doelpunten in het scoreverloop, uitslag telt 8
 - 1942-11-29 Kolping SDW - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
-- 1942-12-13 VVV - SVB 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1942-12-13 VVV - SV Blerick 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1943-01-24 VVV - Helmondia 4-1: 1 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-01-31 Brabantia - VVV 0-6: 2 doelpunten in het scoreverloop, uitslag telt 6
 - 1943-02-14 VVV - Tivoli 6-0: 2 doelpunten in het scoreverloop, uitslag telt 6
@@ -128,11 +128,11 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1943-09-19 VVV - VIOST 3-1: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1943-09-26 Nevelo - VVV 1-4: 1 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-10-17 VVV - Tivoli 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
-- 1943-10-24 SVB - VVV 2-6: 1 doelpunten in het scoreverloop, uitslag telt 8
+- 1943-10-24 SV Blerick - VVV 2-6: 1 doelpunten in het scoreverloop, uitslag telt 8
 - 1943-10-31 Kolping SDW - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-11-28 VVV - Helmondia 5-3: 2 doelpunten in het scoreverloop, uitslag telt 8
 - 1943-12-05 Helmond - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
-- 1943-12-12 VVV - SVB 5-2: 2 doelpunten in het scoreverloop, uitslag telt 7
+- 1943-12-12 VVV - SV Blerick 5-2: 2 doelpunten in het scoreverloop, uitslag telt 7
 - 1944-01-09 VVV - Nevelo 10-0: 1 doelpunten in het scoreverloop, uitslag telt 10
 - 1944-02-06 VVV - Brabantia 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1944-03-12 De Valk - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6

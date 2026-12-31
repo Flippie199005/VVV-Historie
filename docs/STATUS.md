@@ -2980,39 +2980,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – samengevoegde club met alleen amateurduels (30-12-2026):** met `SVB` → SV Blerick en `Blerick` → SV Blerick in
-  `club_aliassen.json` mislukken in `test_claude.js` "tegenstandersfilter: SVB vindt SV Blerick" en "Blerick vindt SV Blerick": de
-  tegenstanderslijst begint op betaald voetbal en SV Blerick heeft geen betaalde officiële duels. Graag de test (of het filter) zo maken
-  dat zo'n club gevonden wordt; daarna voert B de twee regels in.
-- **D – vertaling standnotitie 1914-1915 (30-12-2026):** `tables['1914-1915'].notitie` is nieuw (nl); de sitetest meldt hem al als zonder DE/EN.
 - ~~**C – gestaakt oefenduel VVV – Roode Kruis-elftal 15-11-1914:** in `gestaakte_duels.json` zetten en de test aanpassen.~~ (gedaan door C, 30-12-2026)
 - **A – SV Blerick – VVV 3-8 (13-8-1959):** bron Limburgsch Dagblad 14-8-1959 (MMKB23:001923039:mpeg21:a00190, "VVV VERSLOEG SV BLERICK
   MET 8—3 ... nadat de rust met 7—1 voor de Venlose ploeg was ingegaan"), gespeeld op het terrein van de Sportvereniging Blerick;
   ruststand (thuis-uit) 1-7. Alleen aanvulling: de uitslag staat al.
 - **A – Roermond 11-1-2000 (30-12-2026):** oefenduel Roermond – VVV 9-1 (zonder bron in de data) staat onder dezelfde naam als de
   amateurduels van 1927; graag nagaan welke club het is (RFC Roermond of een andere).
-- **D – vertaling van twee standnotities (30-12-2026):** `tables['1915-1916'].notitie` en `tables['1921-1922'].notitie` zijn nieuw (nl).
-  Graag in de vertalingen opnemen. Voorstel:
-  - 1915-1916 de: "VVV wurde Letzter, konnte aber nicht absteigen: Der NVB beschloss am 12.10.1915, dass die Klasseneinteilung nach der
-    Saison 1913-14 auch für 1916-17 galt, und damals war VVV Erstligist (De Nieuwe Courant 14.10.1915; Bredasche Courant 15.1.1916). NAC,
-    MSV, Helmond und RVV spielten eine Aufstiegsrunde um einen festen Platz in der 1. Klasse; NAC gewann (Bredasche Courant 8.5.1916).
-    Middelburg, im August 1916 aus einer Fusion des Erstligisten Zeelandia mit MVVO entstanden, kam 1916-17 in die 1. Klasse (Limburger
-    Koerier 18.8.1916). Die Meldung vom 22.8.1916, VVV ziehe sich aus der 1. Klasse zurück, wurde am 28.8.1916 widerrufen (De Courant
-    22.8. und 28.8.1916)."
-  - 1915-1916 en: "VVV finished bottom but could not be relegated: on 12-10-1915 the NVB decided that the division of the classes after the
-    1913-14 season would also apply to 1916-17, and VVV were then a first-class club (De Nieuwe Courant 14-10-1915; Bredasche Courant
-    15-1-1916). NAC, MSV, Helmond and RVV played a promotion competition for one permanent place in the first class; NAC won (Bredasche
-    Courant 8-5-1916). Middelburg, formed in August 1916 by a merger of first-class Zeelandia and MVVO, joined the first class in 1916-17
-    (Limburger Koerier 18-8-1916). The report of 22-8-1916 that VVV were withdrawing from the first class was retracted on 28-8-1916
-    (De Courant 22-8 and 28-8-1916)."
-  - 1921-1922 de: "VVV und Philips beendeten die Saison mit 9 Punkten; VVV wurde nach dem Torquotienten Letzter und stieg in die 2. Klasse
-    ab. Auf dem Platz gewann NOAD am 21.5.1922 mit 2:1 bei Philips, wodurch VVV vor Philips blieb (Nieuwe Venlosche Courant 22.5.1922);
-    nach einem Protest von Philips wurde dieses Ergebnis 1:1 (Nieuwe Venlosche Courant 14.6.1922). Ein Antrag auf Überprüfung blieb
-    erfolglos: Der Vorstand des NVB hielt an der Entscheidung fest (Nieuwe Venlosche Courant 8.8.1922)."
-  - 1921-1922 en: "VVV and Philips both finished on 9 points; VVV came bottom on goal average and were relegated to the second class. On
-    the pitch NOAD won 1-2 at Philips on 21-5-1922, which kept VVV above Philips (Nieuwe Venlosche Courant 22-5-1922); after a protest by
-    Philips that result became 1-1 (Nieuwe Venlosche Courant 14-6-1922). A request for review came to nothing: the NVB board upheld the
-    decision (Nieuwe Venlosche Courant 8-8-1922)."
 - **A – Standaard, bekerduel 16-12-1962 (30-12-2026):** VVV – Standaard 6-2 (KNVB-beker, 2e ronde) staat zonder plaats en
   bron onder dezelfde naam als de Limburgse amateurclub Standaard van 1940-41. Graag nagaan welke club het is en zo nodig een plaats
   tussen haakjes geven.
@@ -3722,6 +3695,18 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Tegenstanders, standnotities en SV Blerick (31-12-2026, opdracht coördinator, punten van B):
+  - Zoeken in de tegenstanderslijst: levert een (oude) clubnaam onder betaald voetbal niets op, dan toont de lijst de clubs uit de amateurtijd
+    die erop passen, met de cijfers van de amateurduels en een melding daarboven (`#of-amalt`). Het standaardfilter blijft betaald voetbal.
+    Het aantal onder de lijst heet nu ook in DE/EN "Verein(e)"/"club(s)".
+  - `pipeline/club_aliassen.json` → `samengevoegd`: `SVB` en `Blerick` → SV Blerick (`naam_toen: true`, bewijs van B; besluit Dave "Zoek uit en
+    voeg samen"). Alles opnieuw gebouwd: wedstrijd-ID's, VVV-totalen, seizoenen, records en spelerscijfers gelijk; alleen 10 duels krijgen `o`
+    SV Blerick (met `ot`/`n` van toen), de tegenstander SV Blerick (10 amateurduels) vervangt SVB (9) en Blerick (1), en `per_tegenstander`
+    bij spelers en de logo's per seizoen volgen de nieuwe naam.
+  - DE/EN voor alle standnotities zonder vertaling: 1914-1915, 1906-1907, 1909-1910, 1910-1911, 1922-1923 en het NBVB-deel van 1954-1955; de
+    test geeft nu een fout bij elke standnotitie (stand, nacompetitie, seizoensdeel) zonder vertaling. Competitienaam "Noodcompetitie NVB,
+    Zuidelijke afdeling D" vertaald; het niveau van een seizoen (`lvS`) en de kop van de stand gaan daarvoor nu door `$tv`.
+  - Mobiel 390 px in NL/DE/EN nagekeken: geen overloop, geen fouten. BUILD 2026-12-30-8.
 - Toernooien in het soortfilter (30-12-2026, wens Dave): de Herman & Wiel Teeuwen Memorial telt mee bij "Betaald voetbal – Oefenduel", en staat
   als eigen keuze direct daarna ("Betaald voetbal – Herman & Wiel Teeuwen Memorial"). Het Zomertoernooi (Intertoto) staat ook in de groep
   betaald voetbal, maar telt niet bij Oefenduel (`TOER_NIET_OEF`). Amateurtoernooien heten nu "Amateurtijd – toernooi …" en staan bij de

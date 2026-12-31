@@ -139,8 +139,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const N=[...Object.entries(DD.tables||{}).filter(([,t])=>t.notitie).map(([k,t])=>['stand '+k,t.notitie]),
      ...Object.entries(DD.nacompetitie||{}).flatMap(([k,n])=>(n.groepen||[]).filter(g=>g.stand&&g.stand.notitie).map(g=>['nacompetitie '+k,g.stand.notitie])),
      ...Object.entries(DD.seizoen_delen||{}).flatMap(([k,L])=>L.filter(x=>x.stand&&typeof x.stand==='object'&&x.stand.notitie).map(x=>['deel '+k+' '+x.deel,x.stand.notitie]))];
-   for(const k of ['1915-1916','1921-1922'])if(DD.tables[k]&&DD.tables[k].notitie)ok(has('de',DD.tables[k].notitie)&&has('en',DD.tables[k].notitie),'standnotitie '+k+' vertaald (DE/EN)');
-   const mist=N.filter(([,t])=>!has('de',t)||!has('en',t)).map(([w])=>w);if(mist.length)console.log('  LET OP: standnotitie zonder DE/EN-vertaling: '+mist.join(', '));
+   ok(N.length>0,'data heeft standnotities');const mist=N.filter(([,t])=>!has('de',t)||!has('en',t)).map(([w])=>w);
+   ok(!mist.length,'elke standnotitie vertaald (DE/EN)'+(mist.length?': ontbreekt bij '+mist.join(', '):''));
+   // competitienamen van amateurduels met een vertaling: in DE/EN in de soort van het duel en als niveau van het seizoen
+   {const cm=DD.matches.find(m=>m.tp==='A'&&m.competitie==='Noodcompetitie NVB, Zuidelijke afdeling D');ok(!!cm&&has('de',cm.competitie)&&has('en',cm.competitie),'competitienaam noodcompetitie 1914 vertaald (DE/EN)');
+    if(cm){for(const l of ['de','en']){const L=loadNew('#/seizoen/'+cm.s,l);await sleep(1500);const w=L.w;const tr=w.$tv(cm.competitie);ok(tr!==cm.competitie&&txt(w,'#main').includes(tr)&&!txt(w,'#main').includes(cm.competitie),'seizoen '+cm.s+' ('+l+'): competitienaam vertaald')}}}
    await go(nw,'#/seizoen/1915-1916');const sn=nw.document.querySelector('#main .standnoot');ok(sn&&!sn.classList.contains('small'),'lange standnotitie als gewone alinea')}
   // samengevoegde clubs: oude namen sturen door, zoeken vindt de club, duels met ot tonen de naam van toen en linken naar de huidige club
   {const AL=Object.entries(DD.clubaliassen||{}).filter(([a,t])=>ST.tegenstanders[t]&&!ST.tegenstanders[a]&&!DD.matches.some(m=>m.o===a));ok(AL.length>0,'data heeft clubaliassen naar tegenstanders');
@@ -151,6 +154,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      await go(nw,'#/zoeken/'+encodeURIComponent(n));ok(!!nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(c)+'"]'),'zoeken op '+n+' vindt '+c);
      await go(nw,'#/club/'+encodeURIComponent(c));ok(txt(nw,'#main .hero').includes('Eerder ook: ')&&txt(nw,'#main .hero').includes(n),c+': "Eerder ook: '+n+'"');
      await go(nw,'#/tegenstanders');const q=nw.document.querySelector('#main form.filters input[type=search]');if(q){q.value=n;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(!!nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(c)+'"]'),'tegenstandersfilter: '+n+' vindt '+c);q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}}
+   // een (oude) clubnaam van een club met alleen amateurduels: de tegenstanderslijst (standaard betaald voetbal) toont de club toch, met uitleg
+   {const am=[...AL,...otN.map(n=>[n,OT.find(m=>m.ot===n).o])].find(([,t])=>ST.tegenstanders[t]&&!ST.tegenstanders[t].betaald&&ST.tegenstanders[t].amateur);ok(!!am,'data heeft een oude clubnaam van een club met alleen amateurduels');
+    if(am){await go(nw,'#/tegenstanders');const q=nw.document.querySelector('#main form.filters input[type=search]');q.value=am[0];q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);
+     const r=nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(am[1])+'"]');ok(!!r&&!!nw.document.getElementById('of-amalt'),'tegenstanders: '+am[0]+' toont '+am[1]+' met de melding amateurduels');
+     const tr=r&&r.closest('tr');ok(!!tr&&tr.querySelector('td.n').textContent.trim()===String(ST.tegenstanders[am[1]].amateur.wedstrijden),'tegenstanders: '+am[1]+' toont het aantal amateurduels uit stats.json');
+     ok(nw.document.getElementById('of-tp').value==='b','tegenstanders: het standaardfilter blijft betaald voetbal');
+     q.value='zzqqxx';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(!nw.document.getElementById('of-amalt')&&!!nw.document.querySelector('#main .empty'),'tegenstanders: onbekende naam geeft geen melding amateurduels');
+     q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}}
    const zonderOt=Object.keys(ST.tegenstanders).find(c=>!OT.some(m=>m.o===c)&&AL.some(([,t])=>t===c));if(zonderOt){await go(nw,'#/club/'+encodeURIComponent(zonderOt));ok(!/Eerder ook/.test(txt(nw,'#main .hero')),zonderOt+': geen "Eerder ook" bij alleen spellingsvarianten')}
    for(const m of OT.filter((m,i,A)=>A.findIndex(x=>x.ot===m.ot)===i)){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const tn=[...nw.document.querySelectorAll('#main .mh .tn')].map(e=>e)
      .find(e=>e.textContent.includes(m.ot));ok(tn&&tn.querySelector('a[href="#/club/'+encodeURIComponent(m.o)+'"]')&&tn.textContent.trim()===m.ot,'duel '+(m.wid||m.d)+': naam van toen '+m.ot+', link naar '+m.o);

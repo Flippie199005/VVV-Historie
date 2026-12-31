@@ -677,3 +677,4 @@ tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 th abbr[title]{text-decoration:none;cursor:help}
 .show-s{display:none}
 @media (max-width:640px){.show-s{display:inline-block}}
+#of-amalt{padding:.5rem .8rem;margin:.8rem 0}
