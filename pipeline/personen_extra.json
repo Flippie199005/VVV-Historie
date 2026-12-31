@@ -3421,6 +3421,44 @@
     "en": "Physician (qualified as a doctor in Utrecht in March 1917), appointed reserve medical officer 2nd class in 1917 and school doctor in Maastricht in 1920. Centre-half and captain of VVV in 1917-18; he came from Hercules (Utrecht). Selected as a VVV player for the South team against the North in Groningen on 26-5-1918 (does not count). Announced as a new MVV player in 1918 and 1919."
    },
    "notitie": "Koppeling speler–akte gesloten via een keten van bronnen: de VVV-speler heet 'dr. Quaedvlieg' (NVC 27-9-1917); 'de oud-Hercules-speler Quaedvlieg die verleden jaar voor V.V.V. uitkwam' (Utrechtsche Courant 22-8-1919) = 'Dr. J. Quaedvlieg oud Herculesspeler' (Limburger Koerier 10-8-1918); J. Quaedvlieg werd in maart 1917 in Utrecht arts; 'Jos. Quaedvlieg arts' in het ondertrouwbericht van 1920 heeft dezelfde partner als M. F. J. A. Quaedvlieg in de overlijdensakte; het familiebericht noemt Dr. Mathieu François Joseph August Quaedvlieg, arts te Maastricht, 30 jaar. Overleden volgens de akte te Gronsveld (de gemeente), volgens het overlijdensbericht te Eckelrade (kern van die gemeente). Bij VVV volgens de verslagen in 1917-18; in de seizoensopgave van september 1918 (Algemeen Handelsblad 17-9-1918: 'dr. Quaedvlieg' midden) nog genoemd, maar in 1918-19 niet als speler gevonden; in augustus 1918 al bij de MVV-selectie genoemd. Bij Hercules volgens de Utrechtse kranten 1916-1917 (niet per duel nagelopen). Niet verwarren met H. Quaedvlieg (MVV, 1914) en de Hercules-speler van 1910. Opgave Dave (30-12-2026) zonder eigen bron: Hercules 1913-1917."
+  },
+  "baas": {
+   "fn": "J.R.A. Baas",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Dagblad van Noord-Brabant 13-10-1917",
+     "datum": "1917-10-13",
+     "delpher": "MMKB23:001984233:mpeg21:a00050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001984233:mpeg21:a00050",
+     "notitie": "gescande tekst (OCR) gelezen; eerste elftal van VVV voor oktober 1917 met 'J. R. A. Baas'"
+    }
+   ],
+   "notitie": "Voorletters J.R.A. uit de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917); de doopnamen zijn niet bekend. In de opstellingen van september 1917 tot februari 1918 alleen \"Baas\"; voor het eerst back op 20-1-1918. Niet dezelfde als R. Paas of Paes (augustus 1918): de voorletters verschillen."
+  },
+  "m-van-gasselt": {
+   "bijnamen": [
+    {
+     "naam": "Jeu",
+     "bronnen": [
+      {
+       "naam": "Nieuwe Venlosche Courant 16-10-1917",
+       "datum": "1917-10-16",
+       "delpher": "MMGAVL01:000032717:mpeg21:a0008",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032717:mpeg21:a0008",
+       "notitie": "gescande tekst (OCR) gelezen; 'Jeu van Gasselt en Lamberts' ontbraken bij VVV–MVV"
+      },
+      {
+       "naam": "De Courant 16-10-1917",
+       "datum": "1917-10-16",
+       "delpher": "MMKB19:003540239:mpeg21:a00069",
+       "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003540239:mpeg21:a00069",
+       "notitie": "gescande tekst (OCR) gelezen; 'V. V. V. mist Lamberts en M. van Gasselt' bij hetzelfde duel"
+      }
+     ]
+    }
+   ],
+   "notitie": "Bijnaam Jeu: over VVV–MVV van 14-10-1917 schrijft de Nieuwe Venlosche Courant dat \"Jeu van Gasselt\" ontbrak en De Courant dat \"M. van Gasselt\" ontbrak. Voornaam en doopnamen niet bekend."
   }
  }
 }

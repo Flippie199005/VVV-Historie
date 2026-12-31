@@ -10928,11 +10928,50 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche Courant",
+     "datum": "1917-09-17",
+     "delpher": "MMSADB01:000019538:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000019538:mpeg21:a0003",
+     "velden": [
+      "verslag",
+      "ruststand",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-09-18",
+     "delpher": "MMKB23:001194140:mpeg21:a00034",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001194140:mpeg21:a00034",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-09-14",
+     "delpher": "MMKB23:001194134:mpeg21:a00046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001194134:mpeg21:a00046",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1917-09-22",
+     "delpher": "MMGAVL01:000032709:mpeg21:a0089",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032709:mpeg21:a0089",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
     "Pennarts",
+    "A. Schmitz",
     "M. van Gasselt",
     "Quaedvlieg",
     "H. Lamberts",
@@ -10944,7 +10983,6 @@
    ],
    "genoemd": {
     "VVV": [
-     "Schmitz (achter)",
      "Vullinghs (voorhoede)"
     ]
    },
@@ -10956,8 +10994,8 @@
       1,
       0
      ],
-     "p": "linksbinnen van Wilhelmina",
-     "notitie": "de linksbinnen van Wilhelmina maakte alle vier de doelpunten"
+     "p": "Lambermont",
+     "notitie": "voor rust, na een vrije schop voor hands even buiten het strafschopgebied (Provinciale Noordbrabantsche en 's Hertogenbossche Courant); de Limburger Koerier spreekt van een strafschop"
     },
     {
      "v": 0,
@@ -10965,7 +11003,8 @@
       2,
       0
      ],
-     "p": "linksbinnen van Wilhelmina"
+     "p": "Lambermont",
+     "notitie": "na rust, na een één-twee met Van Gooi"
     },
     {
      "v": 0,
@@ -10973,7 +11012,8 @@
       3,
       0
      ],
-     "p": "linksbinnen van Wilhelmina"
+     "p": "Lambermont",
+     "notitie": "in tweede instantie"
     },
     {
      "v": 0,
@@ -10981,10 +11021,13 @@
       4,
       0
      ],
-     "p": "linksbinnen van Wilhelmina"
+     "p": "Lambermont",
+     "notitie": "op aangeven van Van Haaren"
     }
    ],
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Opstelling uit de aankondiging (Nieuwe Venlosche Courant 15-9-1917); het verslag (18-9-1917) noemt Quaedvlieg en Schmitz en zegt niets anders. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd."
+   "spelers_notitie": "Opstelling uit de aankondiging (Nieuwe Venlosche Courant 15-9-1917): Pennarts; Schmitz, M. v. Gasselt; Quaedvlieg, Lamberts, Ariaens; Tilmans, Baas, Vullinghs, Breuers, Dielen. De NVC van 22-9-1917 bevestigt dat \"hetzelfde elftal, dat in Den Bosch Venlo vertegenwoordigde\" speelde. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Vullinghs zonder voorletter past bij meer spelers en staat in genoemd.",
+   "ht": "1-0",
+   "note": "Aangewezen scheidsrechter was P. Breuer (Limburger Koerier 14-9-1917); het Bossche verslag noemt \"den heer Beumer\" (gescande tekst)."
   },
   {
    "seizoen": "1917-1918",
@@ -11020,11 +11063,21 @@
       "verslag",
       "scheidsrechter"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-09-25",
+     "delpher": "MMKB23:001194152:mpeg21:a00023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001194152:mpeg21:a00023",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
     "Pennarts",
+    "A. Schmitz",
     "M. van Gasselt",
     "Quaedvlieg",
     "H. Lamberts",
@@ -11036,7 +11089,6 @@
    ],
    "genoemd": {
     "VVV": [
-     "Schmitz (achter)",
      "Vullinghs (voorhoede)"
     ]
    },
@@ -11064,7 +11116,7 @@
      "notitie": "tien minuten voor rust, na een schot van Vullinghs tegen de lat"
     }
    ],
-   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 27-9-1917): 'In dr. Quaedvlieg heeft V.V.V. een speler van meer dan gewone capaciteiten'. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 27-9-1917): Pennarts; Schmitz, M. v. Gasselt; Quaedvlieg, Lamberts, Ariaens; Tilmans, Baas, Vullings, Breuers, Dielen. \"In dr. Quaedvlieg heeft V.V.V. een speler van meer dan gewone capaciteiten\". Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Vullinghs zonder voorletter past bij meer spelers en staat in genoemd."
   },
   {
    "seizoen": "1917-1918",
@@ -11107,12 +11159,40 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1917-10-16",
+     "delpher": "MMKB19:003540239:mpeg21:a00069",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003540239:mpeg21:a00069",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-10-13",
+     "delpher": "MMKB23:001195021:mpeg21:a00023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195021:mpeg21:a00023",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1917-10-13",
+     "delpher": "MMKB23:001984233:mpeg21:a00050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001984233:mpeg21:a00050",
+     "velden": [
+      "elftal"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
     "J. Delsing",
     "H. van Gasselt",
+    "A. Schmitz",
     "J. Ariaens",
     "Quaedvlieg",
     "J. Tilmans",
@@ -11122,12 +11202,11 @@
    ],
    "genoemd": {
     "VVV": [
-     "Schmitz (achter)",
-     "Vullinghs (voorhoede; alleen in de aankondiging van de NVC en in het verslag)",
+     "Vullinghs (voorhoede; in de aankondiging van de NVC en in het verslag)",
      "Hellings (voorhoede; alleen in de aankondiging van de Limburger Koerier)"
     ]
    },
-   "spelers_notitie": "Twee aankondigingen: Limburger Koerier 11-10-1917 (Delsing; M. en H. v. Gasselt; Schmits, Ariaans, Quaedvlieg; Tilmans, Dielen, Breuers, Baas, Hellings) en Nieuwe Venlosche Courant 13-10-1917 (met Lamberts en Vullinghs, zonder H. van Gasselt en Hellings). Volgens het verslag (NVC 16-10-1917) ontbraken Jeu (M.) van Gasselt en Lamberts; het verslag noemt Van Gasselt, Delsing, Dielen, Vullinghs, Tilmans en Quaedvlieg ('de beste speler van het veld'). Ingevoerd wie in beide aankondigingen staat en niet afwezig was; Vullinghs en Hellings in genoemd.",
+   "spelers_notitie": "Twee aankondigingen: Limburger Koerier 11-10-1917 (Delsing; M. en H. v. Gasselt; Schmits, Ariaans, Quaedvlieg; Tilmans, Dielen, Breuers, Baas, Hellings) en Nieuwe Venlosche Courant 13-10-1917 (Delsing; Schmitz, M. v. Gasselt; Quaedvlieg, Lamberts, Ariaens; Tilmans, Baas, Vullinghs, Breuers, Dielen). Volgens het verslag (NVC 16-10-1917) ontbraken Jeu (M.) van Gasselt en Lamberts; De Courant (16-10-1917) noemt Lamberts en M. van Gasselt. Het verslag noemt Delsing, Van Gasselt, Quaedvlieg (\"de beste speler van het veld\"), Tilmans, Vullinghs en Dielen; de invallers worden niet genoemd. H. van Gasselt staat alleen in de aankondiging van de Limburger Koerier; omdat M. van Gasselt ontbrak, is de Van Gasselt uit het verslag vermoedelijk hij. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Vullinghs en Hellings in genoemd.",
    "ht": "1-1",
    "ev": [
     {
@@ -11147,7 +11226,9 @@
      "m": "45",
      "notitie": "een halve minuut voor rust: Van Gasselt en Delsing begrepen elkaar niet en de bal rolde in het verlaten doel"
     }
-   ]
+   ],
+   "rf": "Roosenboom",
+   "note": "De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11181,13 +11262,107 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche Courant",
+     "datum": "1917-10-22",
+     "delpher": "MMSADB01:000006947:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000006947:mpeg21:a0013",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-10-24",
+     "delpher": "MMKB23:001195039:mpeg21:a00025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195039:mpeg21:a00025",
+     "velden": [
+      "verslag",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1917-10-22",
+     "delpher": "MMKB23:001984240:mpeg21:a00061",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001984240:mpeg21:a00061",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "Dielen"
    ],
-   "spelers_notitie": "Doelman Delsing volgens De Telegraaf 22-10-1917, Nieuwe Venlosche Courant 23-10-1917: J. Delsing."
+   "spelers_notitie": "Geen opstelling gevonden. VVV speelde zonder dr. Quaedvlieg. De verslagen noemen doelman Delsing (De Telegraaf 22-10-1917: \"die schitterend heeft gespeeld\"), Van Gasselt, Vullinghs en Dielen. Van Gasselt en Vullinghs zonder voorletter passen bij meer spelers en staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (achter)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "ht": "2-1",
+   "rf": "v. Velthoven",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Van Beurden",
+     "notitie": "na vijf minuten (De Telegraaf), na een kwartier (Dagblad van Noord-Brabant)"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "De Telegraaf: Van Beurden; Dagblad van Noord-Brabant: A. van Son"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Vullinghs",
+     "notitie": "voor rust, na een misverstand in de Tilburgse achterhoede"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Dielen",
+     "notitie": "kort na rust; alleen de Nieuwe Venlosche Courant noemt de maker"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Van Son",
+     "f": "pen",
+     "notitie": "strafschop wegens hands"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Van Asten"
+    }
+   ],
+   "note": "Gespeeld voor \"een zeer talrijk publiek\" (De Telegraaf). Een doelpunt van VVV werd afgekeurd wegens buitenspel. De kop van het verslag in de Nieuwe Venlosche Courant leest in de gescande tekst \"1—3\"; de tekst zelf eindigt op 4-2."
   },
   {
    "seizoen": "1917-1918",
@@ -11230,19 +11405,37 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1917-10-29",
+     "delpher": "ddd:010224523:mpeg21:a0038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010224523:mpeg21:a0038",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-10-27",
+     "delpher": "MMKB23:001195043:mpeg21:a00065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195043:mpeg21:a00065",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
     "J. Delsing",
-    "Quaedvlieg",
     "H. van Gasselt",
+    "A. Schmitz",
+    "Quaedvlieg",
     "Breuers"
    ],
-   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Volgens de aankondiging (Nieuwe Venlosche Courant 27-10-1917) was VVV volledig, 'met dr. Quaedvlieg weer op de spilplaats'; volgens de verslagen speelde VVV zonder Jeu van Gasselt. Ingevoerd zijn de doelman en de spelers die de verslagen noemen (H. van Gasselt, Schmitz, Breuers, Vullinghs) plus Quaedvlieg; opstelling verder onbekend. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd.",
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Volgens de aankondiging (Nieuwe Venlosche Courant 27-10-1917) was VVV volledig, \"met dr. Quaedvlieg weer op de spilplaats\"; volgens de verslagen speelde VVV alleen zonder Jeu (M.) van Gasselt (de Nieuwe Tilburgsche Courant schrijft \"Jan van Gasselt\"). Ingevoerd zijn de spelers die de verslagen noemen (Delsing, H. van Gasselt, Schmitz, Breuers, Vullinghs) plus Quaedvlieg; opstelling verder onbekend. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Vullinghs zonder voorletter staat in genoemd.",
    "genoemd": {
     "VVV": [
-     "Schmitz (achter)",
      "Vullinghs (voorhoede)"
     ]
    },
@@ -11257,7 +11450,9 @@
      "p": "Breuers",
      "notitie": "na rust, in de rechterbovenhoek"
     }
-   ]
+   ],
+   "rf": "J. v. Hoek",
+   "note": "Gespeeld voor \"voor Venlo veel publiek\" (Limburger Koerier). Breuers en Vullinghs speelden na een blessure op halve kracht. De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11273,9 +11468,78 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Middelburgsche Courant",
+     "datum": "1917-11-13",
+     "delpher": "ddd:010682142:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010682142:mpeg21:a0024",
+     "velden": [
+      "verslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1917-11-12",
+     "delpher": "ddd:010224534:mpeg21:a0029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010224534:mpeg21:a0029",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-11-13",
+     "delpher": "MMKB23:001195069:mpeg21:a00021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195069:mpeg21:a00021",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Middelburgsche Courant",
+     "datum": "1917-11-08",
+     "delpher": "ddd:010682138:mpeg21:a0043",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010682138:mpeg21:a0043",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "ht": "0-1",
+   "rf": "J. P. v. Bel",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "kort na het begin, door de middenvoor van VVV (naam niet genoemd)"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "middenvoor van Middelburg",
+     "notitie": "na rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "middenvoor van Middelburg",
+     "notitie": "\"Het is de midvoor, die tweemaal voor zijn vereeniging\" scoorde (Nieuwe Tilburgsche Courant)"
+    }
+   ],
+   "note": "VVV \"trok volledig naar Middelburg\" (Limburger Koerier); de opstelling wordt niet genoemd. Middelburg speelde met drie invallers en won zijn eerste duel van het seizoen. Een latere vooruitblik in de Nieuwe Venlosche Courant (4-12-1917) spreekt ten onrechte van 4-0; de verslagen geven 2-1. De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11300,13 +11564,74 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-11-19",
+     "delpher": "MMKB23:001195079:mpeg21:a00044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195079:mpeg21:a00044",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1917-11-19",
+     "delpher": "ddd:010224541:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010224541:mpeg21:a0027",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1917-11-16",
+     "delpher": "MMKB23:001984260:mpeg21:a00063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001984260:mpeg21:a00063",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "H. van Gasselt",
+    "A. Schmitz",
+    "H. Lamberts",
+    "M. van Gasselt",
+    "Dielen"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 20-11-1917: J. Delsing."
+   "spelers_notitie": "Geen volledige opstelling. VVV speelde zonder dr. Quaedvlieg, Breuers en Tilmans. Het verslag (Nieuwe Venlosche Courant 20-11-1917) noemt Delsing, Lamberts, H. v. Gasselt en Schmitz, Jeu in de voorhoede (\"Jeu is daar niet op z'n plaats\"), Dielen, Vullinghs en Deltrap. \"Jeu van Gasselt\" is M. van Gasselt: over VVV–MVV van 14-10-1917 schrijft de Nieuwe Venlosche Courant dat \"Jeu van Gasselt\" ontbrak en De Courant dat \"M. van Gasselt\" ontbrak. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Vullinghs en Deltrap zonder voorletter passen bij meer spelers en staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Vullinghs (voorhoede)",
+     "Deltrap (voorhoede)"
+    ]
+   },
+   "ht": "1-1",
+   "rf": "W. Verstappen",
+   "ev": [
+    {
+     "m": "2",
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "\"na anderhalve minuut spelen\" (Nieuwe Venlosche Courant); maker niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Vullinghs",
+     "notitie": "kopbal uit een voorzet van Dielen; \"een kwartier later\" (Limburger Koerier)"
+    }
+   ],
+   "note": "De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11331,13 +11656,92 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-11-26",
+     "delpher": "MMKB23:001195090:mpeg21:a00049",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195090:mpeg21:a00049",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1917-11-26",
+     "delpher": "ddd:010656225:mpeg21:a0191",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010656225:mpeg21:a0191",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1917-11-26",
+     "delpher": "ddd:110549924:mpeg21:a0117",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110549924:mpeg21:a0117",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-11-22",
+     "delpher": "MMKB23:001195083:mpeg21:a00028",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195083:mpeg21:a00028",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "A. Schmitz",
+    "Quaedvlieg",
+    "Dielen"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Nieuwe Venlosche Courant 27-11-1917: J. Delsing."
+   "spelers_notitie": "Geen volledige opstelling. Op het laatste moment waren H. van Gasselt en Breuers verhinderd (Nieuwe Venlosche Courant 27-11-1917). De verslagen noemen Delsing, Schmitz, Quaedvlieg, Van Gasselt (\"Vooral Quaedvlieg en Van Gasselt speelden uitmuntend\", Algemeen Handelsblad), Vullinghs en Dielen. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Van Gasselt en Vullinghs zonder voorletter passen bij meer spelers en staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (achter; niet H. van Gasselt, die ontbrak)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "ht": "0-1",
+   "rf": "Verstappen",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Vullinghs",
+     "notitie": "uit een hoekschop van Dielen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Ronda",
+     "notitie": "op aangeven van Ulrich, na een fout van Schmitz (Nieuwe Venlosche Courant); 7 (NVC), 10 (Limburger Koerier) of 5 (De Telegraaf) minuten voor tijd"
+    },
+    {
+     "m": "86",
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Dolf Gilissen",
+     "notitie": "afstandsschot \"vier minuten voor tijd\" (Limburger Koerier); volgens de NVC ging de bal over Delsing heen"
+    }
+   ],
+   "note": "De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11353,9 +11757,116 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1917-12-13",
+     "delpher": "MMRHCE01:000040179:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000040179:mpeg21:a0007",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Rotterdamsche Courant",
+     "datum": "1917-12-10",
+     "delpher": "ddd:010035839:mpeg21:a0135",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010035839:mpeg21:a0135",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1917-12-10",
+     "delpher": "ddd:110549948:mpeg21:a0137",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110549948:mpeg21:a0137",
+     "velden": [
+      "verslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-12-11",
+     "delpher": "MMKB23:001195113:mpeg21:a00027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195113:mpeg21:a00027",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-12-08",
+     "delpher": "MMKB23:001195108:mpeg21:a00082",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195108:mpeg21:a00082",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "ht": "1-1",
+   "rf": "W. Verstappen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "linksbuiten van Helmond"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "tien minuten later, kopbal van de linksbinnen van VVV (naam niet genoemd) uit een voorzet van de linksbuiten"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "kort na rust, na een hoekschop; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "p": "linksbinnen van Helmond"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "p": "linksbuiten van Helmond"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      4
+     ],
+     "notitie": "\"Linksbinnen en rechtshalf zorgen nog voor de 4e en 5e goal\" (De Zuid-Willemsvaart)"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      5
+     ]
+    }
+   ],
+   "note": "VVV speelde zonder Quaedvlieg en Breuers en \"met een geheel door elkaar gegooid elftal\" (De Telegraaf); de opstelling wordt niet genoemd. \"Een slecht opgekomen publiek\" (De Zuid-Willemsvaart). De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11371,9 +11882,76 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-12-17",
+     "delpher": "MMKB23:001195123:mpeg21:a00027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195123:mpeg21:a00027",
+     "velden": [
+      "verslag",
+      "doelpunten",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1917-12-17",
+     "delpher": "MMKB15:000798108:mpeg21:a00003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB15:000798108:mpeg21:a00003",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "ht": "1-1",
+   "rf": "M. H. Peters",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "de linksbinnen van VVV (naam niet genoemd) schoot in het verlaten doel na een misverstand tussen Gorren en doelman Eggen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Dierickx",
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Ensinck",
+     "notitie": "op aangeven van Dierickx"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Jole"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Ensinck"
+    }
+   ],
+   "note": "De aangewezen scheidsrechter kwam niet; beide clubs speelden onder leiding van NVB-scheidsrechter M. H. Peters (Limburger Koerier). VVV miste H. van Gasselt en had drie invallers (Nieuwsblad van het Zuiden); de opstelling wordt niet genoemd. MSV miste twee strafschoppen."
   },
   {
    "seizoen": "1917-1918",
@@ -11389,9 +11967,40 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Middelburgsche Courant",
+     "datum": "1917-12-27",
+     "delpher": "ddd:010682178:mpeg21:a0019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010682178:mpeg21:a0019",
+     "velden": [
+      "verslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1917-12-28",
+     "delpher": "ddd:010656147:mpeg21:a0141",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010656147:mpeg21:a0141",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1917-12-20",
+     "delpher": "MMKB23:001195127:mpeg21:a00030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001195127:mpeg21:a00030",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "ht": "2-1",
+   "rf": "W. Willing Jr.",
+   "note": "Tweede Kerstdag. Voor rust scoorde VVV twee keer en Middelburg een keer, na rust maakte Middelburg gelijk; volgorde en makers worden niet genoemd (Middelburgsche Courant). Een doelpunt van VVV werd afgekeurd wegens buitenspel. VVV \"miste een paar goede spelers\" (Algemeen Handelsblad). De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11417,12 +12026,22 @@
       "opstelling",
       "verslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-01-23",
+     "delpher": "MMKB23:001197034:mpeg21:a00029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197034:mpeg21:a00029",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
     "J. Delsing",
     "Baas",
+    "A. Schmitz",
     "H. Lamberts",
     "Quaedvlieg",
     "J. Ariaens",
@@ -11432,12 +12051,9 @@
     "Breuers",
     "Dielen"
    ],
-   "genoemd": {
-    "VVV": [
-     "Schmitz (achter)"
-    ]
-   },
-   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 22-1-1918), zonder de gebroeders Van Gasselt en Vullinghs; aanvoerder Quaedvlieg leidde de verdediging, Baas speelde voor het eerst als back. Namen zonder voorletter die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 22-1-1918): Delsing; Baas, Schmitz; Lamberts, Quaedvlieg, Ariaens; Schomers, Tilmans, Stoot, Breuers, Dielen; zonder de gebroeders Van Gasselt en Vullinghs. Aanvoerder Quaedvlieg leidde de verdediging, Baas speelde voor het eerst als back. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\".",
+   "ht": "0-0",
+   "note": "Onder het publiek ongeveer 300 Limburgse militairen. De scheidsrechter is niet gevonden."
   },
   {
    "seizoen": "1917-1918",
@@ -11462,13 +12078,119 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1918-01-29",
+     "delpher": "ddd:010191910:mpeg21:a0053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010191910:mpeg21:a0053",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1918-01-28",
+     "delpher": "ddd:010224633:mpeg21:a0040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010224633:mpeg21:a0040",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Bataviaasch Nieuwsblad",
+     "datum": "1918-06-10",
+     "delpher": "ddd:011038390:mpeg21:a0138",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011038390:mpeg21:a0138",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-01-24",
+     "delpher": "MMKB23:001197035:mpeg21:a00026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197035:mpeg21:a00026",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "Baas",
+    "Breuers",
+    "Dielen"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Limburger Koerier 29-1-1918: J. Delsing."
+   "spelers_notitie": "Geen volledige opstelling. VVV speelde met twee invallers, voor Quaedvlieg en een Van Gasselt (Tilburgsche Courant 29-1-1918); een andere Van Gasselt speelde wel (\"een uitstekende middenspeler\", Nieuwe Tilburgsche Courant). De verslagen noemen verder Delsing, Baas, Breuers en Dielen. Van Gasselt zonder voorletter staat in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Van Gasselt (midden)"
+    ]
+   },
+   "ht": "0-1",
+   "rf": "J. P. Jongh",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Van Son",
+     "notitie": "na vijf minuten (Limburger Koerier); de Nieuwe Tilburgsche Courant noemt geen tijd"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Van Son",
+     "notitie": "kort na rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ],
+     "p": "v. d. Brekel",
+     "notitie": "Delsing liet de bal door zijn benen rollen (Limburger Koerier)"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Breuers",
+     "f": "pen",
+     "notitie": "hands van Mommers"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ],
+     "p": "v. d. Brekel",
+     "notitie": "na een fout van Baas (Limburger Koerier); de bal glipte door de handen van Delsing"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      4
+     ],
+     "p": "Breuers",
+     "f": "pen",
+     "notitie": "opnieuw hands van Mommers"
+    }
+   ],
+   "note": "Volgorde van de doelpunten volgens de Limburger Koerier; de Nieuwe Tilburgsche Courant geeft 0-1, 0-2, 1-2, 1-3, 1-4, 2-4. Scheidsrechter J. P. Jongh (aangekondigd in de Limburger Koerier; \"de Jong\" in het Tilburgse verslag)."
   },
   {
    "seizoen": "1917-1918",
@@ -11493,13 +12215,101 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1918-02-11",
+     "delpher": "MMKB23:001953034:mpeg21:a00021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001953034:mpeg21:a00021",
+     "velden": [
+      "opstelling",
+      "verslag",
+      "doelpunten",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Rotterdamsche Courant",
+     "datum": "1918-02-11",
+     "delpher": "ddd:010035942:mpeg21:a0145",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010035942:mpeg21:a0145",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-02-14",
+     "delpher": "MMGAVL01:000007490:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007490:mpeg21:a0044",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "A. Schmitz",
+    "Baas",
+    "H. Lamberts",
+    "Quaedvlieg",
+    "J. Ariaens",
+    "A. Vullinghs",
+    "F. Vullinghs",
+    "Breuers",
+    "Dielen"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Het nieuws van den dag 11-2-1918: J. Delsing."
+   "spelers_notitie": "Opstelling uit het verslag (Dagblad van Noord-Brabant 11-2-1918, daar van links naar rechts gedrukt): Delsing; Schmitz, Baas; Lamberts, Dr. Quaedflieg, Ariëns; Deltrap, A. Vullings, F. Vullings, Breuers, Dielen. VVV miste Jan Tilmans (Nieuwe Venlosche Courant 14-2-1918). Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Deltrap zonder voorletter past bij meer spelers en staat in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Deltrap (voorhoede)"
+    ]
+   },
+   "rf": "v. Bel",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "doelman Steenhouwer gleed uit; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Linck"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "Dagblad van Noord-Brabant: Stenger, na rust; Nieuwe Rotterdamsche Courant en Het Nieuws van den Dag: Linck met een kopbal, voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "Dagblad van Noord-Brabant: v. d. Willige; Nieuwe Rotterdamsche Courant: Van Doorn of Immink"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "notitie": "Dagblad van Noord-Brabant: Linck met een kopbal; Nieuwe Rotterdamsche Courant: Van Doorn of Immink"
+    }
+   ],
+   "note": "De kranten spreken elkaar tegen over de ruststand: 1-1 volgens de Nieuwe Venlosche Courant en het Dagblad van Noord-Brabant, 2-1 volgens de Nieuwe Rotterdamsche Courant en Het Nieuws van den Dag; daarom geen ruststand. Breuers schoot een strafschop naast. De kop van het verslag in het Dagblad van Noord-Brabant leest in de gescande tekst \"6-1\"; de tekst zelf eindigt op 4-1."
   },
   {
    "seizoen": "1917-1918",
@@ -11515,9 +12325,85 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1917-1918",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1917-1918/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-02-19",
+     "delpher": "MMKB23:001197077:mpeg21:a00049",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197077:mpeg21:a00049",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1918-02-18",
+     "delpher": "ddd:010224668:mpeg21:a0029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010224668:mpeg21:a0029",
+     "velden": [
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-02-16",
+     "delpher": "MMGAVL01:000032590:mpeg21:a0067",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032590:mpeg21:a0067",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-02-14",
+     "delpher": "MMKB23:001197069:mpeg21:a00030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197069:mpeg21:a00030",
+     "velden": [
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "H. Lamberts",
+    "J. Tilmans",
+    "Breuers",
+    "Dielen"
+   ],
+   "spelers_notitie": "Geen opstelling gevonden. VVV miste Quaedvlieg, Baas en Vullinghs (Limburger Koerier 19-2-1918). De verslagen noemen Lamberts, Tilmans, Breuers en Dielen.",
+   "ht": "1-1",
+   "rf": "J. P. Jongh",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "f": "pen",
+     "notitie": "strafschop na hands van Lamberts; maker niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "J. Tilmans",
+     "notitie": "voor rust, na een solo langs enkele tegenstanders"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "J. Tilmans",
+     "notitie": "kopbal uit een hoekschop van Dielen"
+    }
+   ],
+   "note": "Laatste thuisduel van het seizoen. De scheidsrechter is alleen aangekondigd."
   },
   {
    "seizoen": "1917-1918",
@@ -11542,13 +12428,48 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1918-03-05",
+     "delpher": "MMRHCE01:000040274:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000040274:mpeg21:a0007",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1918-03-04",
+     "delpher": "MMKB19:003543053:mpeg21:a00087",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003543053:mpeg21:a00087",
+     "velden": [
+      "verslag",
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
    "spelers": [
-    "J. Delsing"
+    "J. Delsing",
+    "Breuers"
    ],
-   "spelers_notitie": "Doelman Delsing volgens Nieuwe Rotterdamsche Courant 4-3-1918: J. Delsing."
+   "spelers_notitie": "Geen opstelling gevonden; beide ploegen hadden twee invallers (Nieuwe Rotterdamsche Courant 4-3-1918). Genoemd worden doelman Delsing en \"Breuer\" (De Zuid-Willemsvaart 5-3-1918), dat is Breuers.",
+   "ht": "0-0",
+   "rf": "v. d. Dungen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Konings",
+     "notitie": "\"door een bosch van beenen\" (De Zuid-Willemsvaart); na ongeveer een uur (De Courant) of een kwartier voor tijd (Nieuwe Rotterdamsche Courant)"
+    }
+   ],
+   "note": "Een tweede doelpunt van Helmond werd afgekeurd wegens buitenspel."
   },
   {
    "seizoen": "1917-1918",
@@ -11599,14 +12520,24 @@
      "velden": [
       "verslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-05-22",
+     "delpher": "MMGAVL01:000007541:mpeg21:a0021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007541:mpeg21:a0021",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Duel in de Philips-wedstrijden te Maastricht.",
+   "note": "Duel in de Philips-wedstrijden te Maastricht, een afvaltoernooi: VVV verloor in de eerste ronde. Na de strafschop wilden de VVV'ers het veld verlaten; ze bleven terwille van MVV en het publiek, maar volgens de Nieuwe Venlosche Courant werd er daarna eigenlijk niet meer gespeeld.",
    "spelers": [
     "J. Delsing",
     "H. van Gasselt",
+    "A. Schmitz",
     "H. Lamberts",
     "Quaedvlieg",
     "M. van Gasselt",
@@ -11617,11 +12548,61 @@
    ],
    "genoemd": {
     "VVV": [
-     "Schmitz (achter)",
      "Vullinghs (voorhoede)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (Limburger Koerier 21-5-1918, Nieuwe Venlosche Courant 22-5-1918). Namen zonder voorletter die bij meer spelers passen (zoals Van Gasselt, Schmitz, Deltrap, Paes, Heger, Vullinghs en de veldspeler Delsing), staan in genoemd."
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 22-5-1918): Delsing; H. v. Gasselt, Schmitz; Lamberts, Quaedvlieg, M. v. Gasselt; Tilmans, Vullinghs, L. v. Gasselt, Breuers, Dielen. De Limburger Koerier (21-5-1918) geeft dezelfde elf, maar drukt in de middenlinie \"H. van Gasselt\" waar de NVC \"M. v. Gasselt\" heeft. H. v. Gasselt viel drie minuten voor rust geblesseerd uit; VVV had geen invaller. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Vullinghs zonder voorletter staat in genoemd.",
+   "ht": "0-1",
+   "rf": "Boas",
+   "ev": [
+    {
+     "m": "5",
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "L. van Gasselt",
+     "notitie": "na vijf minuten, na een solo"
+    },
+    {
+     "m": "70",
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "twintig minuten voor het einde"
+    },
+    {
+     "m": "75",
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "van Diermen",
+     "f": "pen",
+     "notitie": "vijf minuten later; volgens de Nieuwe Venlosche Courant ten onrechte toegekend"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "van Diermen"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Gerritsen",
+     "notitie": "op voorzet van Van Diermen"
+    }
+   ]
   },
   {
    "seizoen": "1918-1919",
@@ -11665,6 +12646,7 @@
    "note": "Duel in de bekerwedstrijden te Heerlen. Na 3-3 ging MVV door na loting. In de tweede helft kwam MVV terug tot 3-3. Go Ahead won de beker: de finale tegen MVV eindigde in 1-1 en de loting wees Go Ahead als winnaar aan (Nieuwe Venlosche Courant 20-8-1918).",
    "spelers": [
     "J. Delsing",
+    "A. Schmitz",
     "H. Lamberts",
     "J. Ariaens",
     "J. Tilmans",
@@ -11674,12 +12656,11 @@
    ],
    "genoemd": {
     "VVV": [
-     "Schmitz (achter)",
      "Vullinghs (midden)",
      "Paes (voorhoede)"
     ]
    },
-   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 20-8-1918): Delsing; N.N., Schmitz; Lamberts, Vullinghs, Ariaens; Tilmans, Paes, L. v. Gasselt, Breuers, Dielen. Quaedvlieg en Jeu van Gasselt ontbraken; de tweede achterspeler wordt niet genoemd (N.N.). Aangekondigd was (Limburger Koerier 17-8-1918): Delsing; H. van Gasselt, A. Schmits; H. Lamberts, Dr. Quaedvlieg, M. van Gasselt; R. Paas, F. Vullings, L. van Gasselt, G. Breuers, W. Dielen. Namen zonder voorletter in het verslag die bij meer spelers passen (Schmitz, Vullinghs, Paes), staan in genoemd.",
+   "spelers_notitie": "Opstelling uit het verslag (Nieuwe Venlosche Courant 20-8-1918): Delsing; N.N., Schmitz; Lamberts, Vullinghs, Ariaens; Tilmans, Paes, L. v. Gasselt, Breuers, Dielen. Quaedvlieg en Jeu van Gasselt ontbraken; de tweede achterspeler wordt niet genoemd (N.N.). Aangekondigd was (Limburger Koerier 17-8-1918): Delsing; H. van Gasselt, A. Schmits; H. Lamberts, Dr. Quaedvlieg, M. van Gasselt; R. Paas, F. Vullings, L. van Gasselt, G. Breuers, W. Dielen. Schmitz is A. Schmitz: de lijst van eerste elftallen voor oktober 1917 (Dagblad van Noord-Brabant 13-10-1917) en de aankondiging van 17-8-1918 (Limburger Koerier) noemen \"A. Schmits\". Namen zonder voorletter in het verslag die bij meer spelers passen (Vullinghs, Paes), staan in genoemd.",
    "ht": "1-3",
    "ev": [
     {
@@ -64198,6 +65179,363 @@
    "status": "één bron",
    "een_bron": true,
    "note": "Seriewedstrijden van Avanti op het terrein in Ophoven bij Sittard, met VVV, Quick (Sittard), Weert en Tegelen. Volgorde thuis/uit zoals in de krant; neutraal terrein. De krant noemt het een serie \"van eerste klas clubs\", maar zegt niet uitdrukkelijk dat het eerste elftal van VVV speelde. Speelduur en opstelling niet vermeld. Finale. Quick kreeg de ereprijs (zilveren beker), VVV de 1e prijs (verguld zilveren medaille)."
+  },
+  {
+   "seizoen": "1917-1918",
+   "d": "1917-09-09",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "EVV",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-3",
+   "plaats": "Eindhoven",
+   "status": "één bron",
+   "een_bron": true,
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "kort na het begin; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Walter"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "maker niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "notitie": "kort na de 1-2; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "p": "Walter",
+     "notitie": "na rust"
+    }
+   ],
+   "note": "Oefenduel in Eindhoven tegen E.V.V.; VVV had twee invallers. De opstelling en de makers van VVV worden niet genoemd.",
+   "datum_notitie": "Datum afgeleid: aangekondigd in het Eindhovensch Dagblad van vrijdag 7-9-1917, verslag op dinsdag 11-9-1917; de zondag daartussen is 9-9-1917.",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1917-09-11",
+     "delpher": "MMRHCE01:000053278:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000053278:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1917-09-07",
+     "delpher": "MMRHCE01:000053271:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000053271:mpeg21:a0014",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ]
+  },
+  {
+   "seizoen": "1917-1918",
+   "d": "1917-10-07",
+   "tp": "A",
+   "c": "X",
+   "h": 1,
+   "o": "EVV",
+   "gf": 0,
+   "ga": 0,
+   "ht": "0-0",
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel in Venlo, de terugwedstrijd na 9-9-1917. Bij rust gestaakt bij 0-0 (\"met rust gestaakt\", Eindhovensch Dagblad 8-10-1917); de reden staat er niet bij. Niet overgespeeld voor zover bekend.",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1917-10-08",
+     "delpher": "MMRHCE01:000053355:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000053355:mpeg21:a0015",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1917-10-06",
+     "delpher": "MMRHCE01:000053353:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000053353:mpeg21:a0017",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ]
+  },
+  {
+   "seizoen": "1917-1918",
+   "d": "1918-02-03",
+   "tp": "A",
+   "c": "R",
+   "competitie": "Limburgse beker (LVB)",
+   "h": 0,
+   "o": "Heerlen",
+   "gf": 0,
+   "ga": 3,
+   "plaats": "Heerlen",
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Halve finale om de Limburgse beker (beker van de Limburgsche Voetbalbond, niet de KNVB-beker), op het terrein van V.V. Heerlen aan de Valkenburgerweg. VVV speelde met tien man, onder wie zeven invallers; de opstelling staat er niet bij. Heerlen, een eersteklasser van de LVB, speelde zonder zijn topschutter G. Cox. De makers worden niet genoemd.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-02-08",
+     "delpher": "MMKB23:001197061:mpeg21:a00051",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197061:mpeg21:a00051",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-02-01",
+     "delpher": "MMKB23:001197049:mpeg21:a00033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001197049:mpeg21:a00033",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ]
+  },
+  {
+   "seizoen": "1917-1918",
+   "d": "1918-04-01",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "RVV",
+   "gf": 3,
+   "ga": 0,
+   "ht": "1-0",
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "J. Delsing",
+    "J. Tilmans",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt (achter)"
+    ]
+   },
+   "spelers_notitie": "Geen opstelling. VVV had drie invallers, RVV één (Limburger Koerier 18-4-1918). Het verslag noemt Delsing, v. Gasselt, Dielen en Tilmans; v. Gasselt zonder voorletter past bij meer spelers en staat in genoemd.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Dielen",
+     "notitie": "keihard langs doelman Speetjens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "J. Tilmans",
+     "notitie": "na rust, met een zacht schot"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Dielen",
+     "f": "pen",
+     "notitie": "hands van de linksback, via de paal"
+    }
+   ],
+   "note": "Oefenduel. RVV maakte vier doelpunten die wegens buitenspel werden afgekeurd; een hoekschop die onaangeraakt in het VVV-doel ging, telde niet.",
+   "datum_notitie": "Datum niet zeker: het duel was aangekondigd voor Tweede Paasdag, maandag 1-4-1918, om 3 uur aan De Kraal (Nieuwe Venlosche Courant 30-3-1918). Het verslag (Limburger Koerier 18-4-1918) noemt geen datum; in hetzelfde nummer staat MVV–EDO van 14-4-1918, dus 14-4-1918 is ook mogelijk.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1918-04-18",
+     "delpher": "MMKB23:001199025:mpeg21:a00015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001199025:mpeg21:a00015",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-03-30",
+     "delpher": "MMGAVL01:000007514:mpeg21:a0082",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007514:mpeg21:a0082",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ]
+  },
+  {
+   "seizoen": "1917-1918",
+   "d": "1918-05-12",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "gf": 1,
+   "ga": 4,
+   "ht": "0-3",
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Eggen",
+    "H. van Gasselt",
+    "Haanen",
+    "J. Ariaens",
+    "Quaedvlieg",
+    "H. Lamberts",
+    "Beltjens",
+    "Breuers",
+    "Dielen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "J. v. Gasselt (midden)",
+     "Vullinghs (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Aangekondigde opstelling voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aankondiging (Nieuwe Venlosche Courant 11-5-1918): Eggen; H. v. Gasselt, Haanen; Ariaens, Quaedvlieg, J. v. Gasselt; Lamberts, Beltjens, Vullinghs, Breuers, Dielen. Schmitz, L. v. Gasselt, Delsing en Tilmans konden niet. Het verslag (Provinciale Geldersche en Nijmeegsche Courant 13-5-1918) noemt geen Venlose namen en zegt dat verscheidene van de beste spelers wegens militaire dienst niet konden uitkomen. J. v. Gasselt en Vullinghs passen bij meer spelers en staan in genoemd.",
+   "ev": [
+    {
+     "m": "10",
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "M. den Hartog"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "p": "T. Stoltz",
+     "notitie": "bijna onmiddellijk daarna"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ],
+     "p": "T. Stoltz",
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      4
+     ],
+     "p": "von Heyden",
+     "notitie": "na rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      4
+     ],
+     "notitie": "kort voor het einde; maker niet genoemd"
+    }
+   ],
+   "note": "Oefenduel aan De Kraal ter gelegenheid van de opening van een nieuwe tribune, die nog niet klaar was. Uitslag 1-4 volgens het verslag; de uitslagenlijst in hetzelfde nummer geeft 1-3. \"Het talrijke publiek\".",
+   "bronnen": [
+    {
+     "naam": "Provinciale Geldersche en Nijmeegsche Courant",
+     "datum": "1918-05-13",
+     "delpher": "MMRANM02:000019656:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRANM02:000019656:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-05-11",
+     "delpher": "MMGAVL01:000007535:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000007535:mpeg21:a0046",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
+    }
+   ]
+  },
+  {
+   "seizoen": "1918-1919",
+   "d": "1918-08-11",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Officieren (Venlo)",
+   "gf": 12,
+   "ga": 0,
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel tegen een elftal van officieren uit Venlo. Door ziekte hadden de officieren maar vijf of zes man; ze werden aangevuld met spelers van VVV 2. De krant gaf daarom geen verslag: \"de groote overwinning zegt niets voor V.V.V.\" (Nieuwe Venlosche Courant 14-8-1918).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1918-08-14",
+     "delpher": "MMGAVL01:000012149:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012149:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ]
   }
  ],
  "trainers": {
