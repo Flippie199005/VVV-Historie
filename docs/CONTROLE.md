@@ -22,8 +22,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Sterfdatum ontbreekt (geldt als overleden) | 13 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 71 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 80 |
+| Scoreverloop onvolledig of tegenstrijdig | 69 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 88 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 491 |
@@ -84,15 +84,13 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (71)
+## Scoreverloop onvolledig of tegenstrijdig (69)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
 - 1916-09-03 MSV - VVV 7-0: 2 doelpunten in het scoreverloop, uitslag telt 7
 - 1916-10-29 't Gooi - VVV 8-1: 4 doelpunten in het scoreverloop, uitslag telt 9
-- 1925-04-26 Alliance - VVV 1-0: laatste stand in het scoreverloop is niet de eindstand
-- 1925-05-10 RFC Roermond - VVV 7-1: laatste stand in het scoreverloop is niet de eindstand
-- 1925-06-07 VVV - Alliance 3-0: 2 doelpunten in het scoreverloop, uitslag telt 3
+- 1924-11-02 VSC (Tilburg) - VVV 4-2: 4 doelpunten in het scoreverloop, uitslag telt 6
 - 1939-10-29 TOP - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
 - 1939-11-12 Picus - VVV 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1940-03-17 VVV - Tegelen 6-1: 1 doelpunten in het scoreverloop, uitslag telt 7
@@ -160,7 +158,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (80)
+## Doelpunten in de opstelling kloppen niet met de uitslag (88)
 
 Officiële duels met compleet scoreverloop.
 
@@ -184,6 +182,14 @@ Officiële duels met compleet scoreverloop.
 - 1918-02-10 Velocitas - VVV 4-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1922-04-30 NOAD - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1922-12-17 De Valk - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1924-09-28 VVV - Eindhoven 2 4-0: spelers samen 3 doelpunten, VVV scoorde 4
+- 1924-10-12 VVV - Helmond 2-1: spelers samen 1 doelpunten, VVV scoorde 2
+- 1924-10-26 VVV - PSV 2 3-0: spelers samen 2 doelpunten, VVV scoorde 3
+- 1924-11-09 VVV - BVV 2 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1924-11-23 VVV - Roodborstjes 4-0: spelers samen 2 doelpunten, VVV scoorde 4
+- 1924-12-07 VVV - TSV (Tegelen) 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1925-05-10 RFC Roermond - VVV 7-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1925-06-07 VVV - Alliance 3-0: spelers samen 2 doelpunten, VVV scoorde 3
 - 1926-11-14 DEVO - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
 - 1927-01-16 Tegelen - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
 - 1927-03-06 VVV - PSV 4-0: spelers samen 3 doelpunten, VVV scoorde 4
