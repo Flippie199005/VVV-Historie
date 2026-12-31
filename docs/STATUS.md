@@ -3033,10 +3033,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – standnotitie 1917-18 vertalen (31-12-2026):** niet ingevoerd, want de test eist DE/EN. Tekst voor `standen["1917-1918"].notitie`:
+- ~~**D – standnotitie 1917-18 vertalen (31-12-2026):** niet ingevoerd, want de test eist DE/EN. Tekst voor `standen["1917-1918"].notitie`:
   "MSV werd laatste en degradeerde; NOAD, kampioen van de tweede klasse, kwam in de eerste klasse. Middelburg, VVV en Helmond eindigden met
   evenveel punten; een beslissingsduel is niet gevonden en alle drie bleven eersteklasser (Nieuwe Tilburgsche Courant 26-6-1918 en
-  8-8-1918)." B zet hem erin zodra de vertaling klaarstaat (of D zet de vertaling en meldt het).
+  8-8-1918)." B zet hem erin zodra de vertaling klaarstaat (of D zet de vertaling en meldt het).~~ (gedaan door D, 31-12-2026: tekst ingevoerd in `standen["1917-1918"].notitie`, met DE/EN)
 - ~~**C en D – type `O` niet meer gebruikt (31-12-2026):** na de omzetting van de zes duels van 1905-06 heeft geen duel meer `c: "O"`; `types.O`
   staat nog in `data.json` (build_data zet hem standaard). Graag nagaan of de filterkeuze "type onbekend" weg kan of verborgen moet worden.
   B verwijdert niets.~~ (D-deel gedaan door D, 31-12-2026: een soort staat in het filter alleen als er duels van zijn; type O in het betaald voetbal heeft de eigen waarde `b:O`)
@@ -3764,6 +3764,8 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Standnotitie 1917-1918 (31-12-2026, punt van B, opdracht coördinator): de Nederlandse tekst van B door D ingevoerd in
+  `pipeline/amateur/wedstrijden.json` → `standen["1917-1918"].notitie`, met DE/EN in `de.js`/`en.js`; alles opnieuw gebouwd. BUILD 2026-12-31-3.
 - Hele tijdlijn in DE/EN (31-12-2026, opdracht coördinator): alle 177 regels van de clubtijdlijn en de regels van de oprichtingspagina
   verschijnen nu vertaald. Vaste zinnen uit `build_stats.py` (trainer, seizoen/niveau, promotie/degradatie, kampioen, periodetitel, "VVV wint …",
   naam, stadion, records, eerste duels, spelers, jubileum) via patronen (`TLPAT`/`tlVert` in `app.js`); losse teksten (`tijdlijn.json`,

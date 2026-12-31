@@ -1190,4 +1190,5 @@ window.I18N=window.I18N||{};window.I18N.de={"overleden":"verstorben",
 "1 juli 1966 volgens venlonaren.net en de seizoensgids 1977-78":"1. Juli 1966 laut venlonaren.net und dem Saisonführer 1977-78",
 "1 januari 2003 volgens venlonaren.net; het clubarchief noemt VVV tot het eind van seizoen 2002-03":"1. Januar 2003 laut venlonaren.net; das Vereinsarchiv nennt VVV bis zum Ende der Saison 2002-03",
 "of":"oder",
-"KNVB-beker":"KNVB-Pokal"};
+"KNVB-beker":"KNVB-Pokal",
+"MSV werd laatste en degradeerde; NOAD, kampioen van de tweede klasse, kwam in de eerste klasse. Middelburg, VVV en Helmond eindigden met evenveel punten; een beslissingsduel is niet gevonden en alle drie bleven eersteklasser (Nieuwe Tilburgsche Courant 26-6-1918 en 8-8-1918).":"MSV wurde Letzter und stieg ab; NOAD, Meister der zweiten Klasse, kam in die erste Klasse. Middelburg, VVV und Helmond beendeten die Saison punktgleich; ein Entscheidungsspiel wurde nicht gefunden, und alle drei blieben Erstligist (Nieuwe Tilburgsche Courant 26.6.1918 und 8.8.1918)."};
