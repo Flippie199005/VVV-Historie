@@ -5,8 +5,8 @@
    "seizoen": "1904-1905",
    "d": "1905-05-14",
    "tp": "A",
-   "c": null,
-   "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
+   "c": "V",
+   "c_notitie": "Oefenduel: VVV speelde toen nog geen competitie; de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6-1-1907 de eerste competitiewedstrijd. Het woord \"vriendschappelijk\" staat niet bij dit duel zelf, wel in de terugblik op het gedenkboek van VVV: \"Gedurende de eerste jaren werden alleen vriendschappelijke wedstrijden gespeeld\" (Limburger Koerier 12-5-1923).",
    "h": 1,
    "o": "Vitesse (Maastricht)",
    "plaats": "Venlo",
@@ -21,9 +21,39 @@
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000031873:mpeg21:a0011"
     },
     {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1905-05-16",
+     "rubriek": "Uitslag V.V.V. – Vitesse aan de Kraal: 0 tegen 5",
+     "delpher": "MMGAVL01:000031876:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000031876:mpeg21:a0012",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
      "naam": "Limburger Koerier",
      "datum": "1905-05-17",
      "rubriek": "Uitslag voetbalmatch Vitesse – V.V.V. 5–0"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "VVV – Sparta (Eindhoven): de eerste competitiewedstrijd van VVV",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "soort"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-12",
+     "rubriek": "Terugblik op het gedenkboek van VVV: in de eerste jaren alleen vriendschappelijke wedstrijden",
+     "delpher": "ddd:010347048:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347048:mpeg21:a0105",
+     "velden": [
+      "soort"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -32,8 +62,8 @@
    "seizoen": "1904-1905",
    "d": "1905-05-28",
    "tp": "A",
-   "c": null,
-   "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
+   "c": "V",
+   "c_notitie": "Oefenduel: VVV speelde toen nog geen competitie; de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6-1-1907 de eerste competitiewedstrijd. Het woord \"vriendschappelijk\" staat niet bij dit duel zelf, wel in de terugblik op het gedenkboek van VVV: \"Gedurende de eerste jaren werden alleen vriendschappelijke wedstrijden gespeeld\" (Limburger Koerier 12-5-1923).",
    "h": 0,
    "o": "THOR 2 (Venlo)",
    "plaats": "Venlo",
@@ -52,6 +82,16 @@
      "datum": "1905-05-27",
      "rubriek": "Aankondiging: morgen match V.V.V. – T.H.O.R. nabij café De Kraal",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000031883:mpeg21:a0008"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1905-05-28",
+     "rubriek": "Nieuwsbericht: a.s. Zondag T.H.O.R. tegen V.V.V.",
+     "delpher": "MMGAVL01:000004757:mpeg21:a0005",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004757:mpeg21:a0005",
+     "velden": [
+      "aankondiging"
+     ]
     },
     {
      "naam": "Limburger Koerier",
@@ -73,6 +113,26 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "VVV – Sparta (Eindhoven): de eerste competitiewedstrijd van VVV",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "soort"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-12",
+     "rubriek": "Terugblik op het gedenkboek van VVV: in de eerste jaren alleen vriendschappelijke wedstrijden",
+     "delpher": "ddd:010347048:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347048:mpeg21:a0105",
+     "velden": [
+      "soort"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -81,8 +141,8 @@
    "seizoen": "1904-1905",
    "d": "1905-06-11",
    "tp": "A",
-   "c": null,
-   "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
+   "c": "V",
+   "c_notitie": "Oefenduel: VVV speelde toen nog geen competitie; de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6-1-1907 de eerste competitiewedstrijd. Het woord \"vriendschappelijk\" staat niet bij dit duel zelf, wel in de terugblik op het gedenkboek van VVV: \"Gedurende de eerste jaren werden alleen vriendschappelijke wedstrijden gespeeld\" (Limburger Koerier 12-5-1923).",
    "h": 0,
    "o": "Vitesse (Maastricht)",
    "plaats": "Maastricht",
@@ -188,6 +248,26 @@
      "datum": "1905-06-16",
      "rubriek": "Ingezonden: vergissing in het verslag Vitesse – V.V.V.",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001156177:mpeg21:a00028"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "VVV – Sparta (Eindhoven): de eerste competitiewedstrijd van VVV",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "soort"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-12",
+     "rubriek": "Terugblik op het gedenkboek van VVV: in de eerste jaren alleen vriendschappelijke wedstrijden",
+     "delpher": "ddd:010347048:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347048:mpeg21:a0105",
+     "velden": [
+      "soort"
+     ]
     }
    ],
    "status": "één bron",
@@ -197,8 +277,8 @@
    "seizoen": "1905-1906",
    "d": "1905-08-20",
    "tp": "A",
-   "c": null,
-   "c_notitie": "Competitie of vriendschappelijk staat niet in de berichten. In Delpher is geen competitie in 1905-06 gevonden; de eerste bondscompetitie van VVV was 1906-07 (Noord-Brabantsche Voetbalbond, 2e klasse).",
+   "c": "V",
+   "c_notitie": "Oefenduel: VVV speelde toen nog geen competitie; de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6-1-1907 de eerste competitiewedstrijd. Het woord \"vriendschappelijk\" staat niet bij dit duel zelf, wel in de terugblik op het gedenkboek van VVV: \"Gedurende de eerste jaren werden alleen vriendschappelijke wedstrijden gespeeld\" (Limburger Koerier 12-5-1923).",
    "h": 1,
    "o": "Wilhelmina (Roermond)",
    "plaats": "Venlo",
@@ -209,7 +289,22 @@
     {
      "naam": "Limburger Koerier",
      "datum": "1905-08-19",
-     "rubriek": "Aankondiging voetbalmatch V.V.V. – R.V.C. Wilhelmina"
+     "rubriek": "Aankondiging voetbalmatch V.V.V. – R.V.C. Wilhelmina",
+     "delpher": "MMKB23:001154115:mpeg21:a00028",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001154115:mpeg21:a00028",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1905-08-19",
+     "rubriek": "Aankondiging voetbalmatch V.V.V. – R.V.C. Wilhelmina",
+     "delpher": "MMGAVL01:000031944:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000031944:mpeg21:a0007",
+     "velden": [
+      "aankondiging"
+     ]
     },
     {
      "naam": "Venloosche Courant",
@@ -228,6 +323,26 @@
      "datum": "1905-08-25",
      "rubriek": "Uitslag voetbalwedstrijd V.V.V. – R.V.C. Wilhelmina 3–1",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001154127:mpeg21:a00029"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "VVV – Sparta (Eindhoven): de eerste competitiewedstrijd van VVV",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "soort"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-12",
+     "rubriek": "Terugblik op het gedenkboek van VVV: in de eerste jaren alleen vriendschappelijke wedstrijden",
+     "delpher": "ddd:010347048:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347048:mpeg21:a0105",
+     "velden": [
+      "soort"
+     ]
     }
    ],
    "datum_notitie": "De Venloosche Courant met datum 20-08-1905 kondigt de wedstrijd aan voor 'morgen Zondag'; 20-08-1905 was een zondag (de krant verscheen de avond ervoor).",
@@ -236,10 +351,10 @@
   {
    "seizoen": "1905-1906",
    "d": "1905-12-24",
-   "datum_notitie": "Afgeleid: de Venloosche Courant van zaterdag 30-12-1905 spreekt van 'Zondagnamiddag jl.', dus zondag 24-12-1905. Gespeeld op een terrein aan Mijnheerkens.",
+   "datum_notitie": "Zondag 24-12-1905: de Venloosche Courant van zaterdag 30-12-1905 spreekt van 'Zondagnamiddag', de Limburger Koerier (29-12) van een aftrap 'even over twee uur'. Volgens het onderzoek kondigde De Nieuwe Koerier (Roermond) van 23-12-1905 het duel aan voor zondagmiddag 2 uur; die krant staat op archieven.nl en is niet zelf nagelezen. Gespeeld op een terrein aan Mijnheerkens.",
    "tp": "A",
-   "c": null,
-   "c_notitie": "Competitie of vriendschappelijk staat niet in de berichten. In Delpher is geen competitie in 1905-06 gevonden; de eerste bondscompetitie van VVV was 1906-07 (Noord-Brabantsche Voetbalbond, 2e klasse).",
+   "c": "V",
+   "c_notitie": "Oefenduel: VVV speelde toen nog geen competitie; de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6-1-1907 de eerste competitiewedstrijd. Het woord \"vriendschappelijk\" staat niet bij dit duel zelf, wel in de terugblik op het gedenkboek van VVV: \"Gedurende de eerste jaren werden alleen vriendschappelijke wedstrijden gespeeld\" (Limburger Koerier 12-5-1923).",
    "h": 0,
    "o": "Wilhelmina (Roermond)",
    "plaats": "Roermond",
@@ -324,6 +439,26 @@
      "datum": "1905-12-30",
      "rubriek": "Wilhelmina speelde tegen V.V.V. te Venlo",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004993:mpeg21:a0009"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "VVV – Sparta (Eindhoven): de eerste competitiewedstrijd van VVV",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "soort"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-12",
+     "rubriek": "Terugblik op het gedenkboek van VVV: in de eerste jaren alleen vriendschappelijke wedstrijden",
+     "delpher": "ddd:010347048:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347048:mpeg21:a0105",
+     "velden": [
+      "soort"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -332,8 +467,8 @@
    "seizoen": "1905-1906",
    "d": "1906-04-22",
    "tp": "A",
-   "c": null,
-   "c_notitie": "Vriendschappelijke ontmoeting met een Duitse club.",
+   "c": "V",
+   "c_notitie": "Oefenduel: VVV speelde toen nog geen competitie; de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6-1-1907 de eerste competitiewedstrijd. Het woord \"vriendschappelijk\" staat niet bij dit duel zelf, wel in de terugblik op het gedenkboek van VVV: \"Gedurende de eerste jaren werden alleen vriendschappelijke wedstrijden gespeeld\" (Limburger Koerier 12-5-1923).",
    "h": 1,
    "o": "Hochfelder SpV (Duisburg)",
    "plaats": "Venlo",
@@ -388,7 +523,7 @@
       1,
       5
      ],
-     "notitie": "direct vanaf de aftrap, via de middenvoor (OCR onduidelijk)",
+     "notitie": "direct vanaf de aftrap, door een schot van de middenvoor van VVV (naam niet genoemd; op de scan nagelezen in het onderzoek, de OCR is hier onleesbaar)",
      "m": "60"
     },
     {
@@ -439,12 +574,26 @@
     {
      "naam": "Limburger Koerier",
      "datum": "1906-04-21",
-     "rubriek": "Aankondiging voetbalmatch Hochfelder Verein – V.V.V."
+     "rubriek": "Aankondiging voetbalmatch Hochfelder Verein – V.V.V.",
+     "delpher": "MMKB23:001148045:mpeg21:a00046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001148045:mpeg21:a00046",
+     "velden": [
+      "aankondiging"
+     ]
     },
     {
      "naam": "Limburger Koerier",
      "datum": "1906-04-25",
-     "rubriek": "Voetbalmatch Venlo – H. Sp. V. Duisburg tegen V.V.V."
+     "rubriek": "Voetbalmatch Venlo – H. Sp. V. Duisburg tegen V.V.V.",
+     "delpher": "MMKB23:001148052:mpeg21:a00048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001148052:mpeg21:a00048",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "verslag"
+     ]
     },
     {
      "naam": "Venloosch Nieuwsblad",
@@ -480,6 +629,26 @@
      "delpher": "MMGAVL01:000005351:mpeg21:a0007",
      "velden": [
       "uitslag"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "VVV – Sparta (Eindhoven): de eerste competitiewedstrijd van VVV",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "soort"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-12",
+     "rubriek": "Terugblik op het gedenkboek van VVV: in de eerste jaren alleen vriendschappelijke wedstrijden",
+     "delpher": "ddd:010347048:mpeg21:a0105",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010347048:mpeg21:a0105",
+     "velden": [
+      "soort"
      ]
     }
    ],
