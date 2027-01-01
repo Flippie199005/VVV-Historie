@@ -134,6 +134,8 @@ Dit artikel geeft een voorlopig overzicht van '''[[VVV-Venlo]] in het seizoen 20
 | '''43''' || style="text-align: left;" | [[Devy Hendrikx]] || {{NL}} || 15-08-2006 || amateur
 |-
 | '''47''' || style="text-align: left;" | [[Maarten van Grootel]] || {{NL}} || 20-09-2007 || amateur
+|-
+| '''  ''' || style="text-align: left;" | [[Tony Rölke]] || {{DE}} || 22-01-2003 || 2028
 |}
 
 === Aangetrokken spelers ===
@@ -214,6 +216,13 @@ Dit artikel geeft een voorlopig overzicht van '''[[VVV-Venlo]] in het seizoen 20
 | [[Edhy Zuliani]]
 | {{FR-VLAG}} [[Toulouse FC]]
 | Transfervrij, was verhuurd aan {{FR-VLAG}} [[Pau FC]]
+|-
+! style="background: white" colspan="4" | Winter
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Tony Rölke]]
+| {{NL-VLAG}} [[SC Cambuur]]
+| Transfervrij
 |}
 
 === Vertrokken spelers ===
@@ -2710,12 +2719,14 @@ Eerste ronde:
 |- bgcolor="#EBF1F6"
 |align="left"|{{NL-VLAG}} ||[[Amir Rais]] ||10||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''11'''||'''1'''||'''0'''||'''0'''||'''0'''
 |-
+|align="left"|{{DE-VLAG}} ||[[Tony Rölke]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
 |align="left"|{{DE-VLAG}} ||[[Gino Schmidt]] ||12||5||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''13'''||'''5'''||'''0'''||'''0'''||'''0'''
-|- bgcolor="#EBF1F6"
-|align="left"|{{GR-VLAG}} ||[[Mattheos Tsigkas]] ||15||2||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''16'''||'''2'''||'''0'''||'''0'''||'''0'''
 |-
-|align="left"|{{NL-VLAG}} ||<s>[[Dean Zandbergen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]</s> ||4||4||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''4'''||'''0'''||'''0'''||'''0'''
+|align="left"|{{GR-VLAG}} ||[[Mattheos Tsigkas]] ||15||2||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''16'''||'''2'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||<s>[[Dean Zandbergen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]</s> ||4||4||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''4'''||'''0'''||'''0'''||'''0'''
+|-
 |align="left"|{{DZ-VLAG}} ||[[Edhy Zuliani]] ||18||5||4||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''18'''||'''5'''||'''4'''||'''0'''||'''0'''
 |-align="left"
 |-bgcolor="#D7E5EF"
@@ -2924,6 +2935,42 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |}
 ''*'' VVV-Venlo O21 eindigt als 2e en promoveert naar Divisie 2
 
+====Divisie 2-A Voorjaarscompetitie====
+{| class="wikitable" style="text-align: center; font-size: 95%; width: 80%;"
+! style="width: 3%;" | {{afkorting|№|Speelronde}}
+! style="width: 15%;" | Datum
+! style="width: 40%;" | Wedstrijd
+! style="width: 10%;" | Uitslag
+|-
+| '''1''' || 16-01-2027, 15:00 || [[sc Heerenveen]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''2''' || 23-01-2027, 15:00 || [[VVV-Venlo]] O21 – [[FC Dordrecht]] O21 || 
+|-
+| '''3''' || 30-01-2027, 14:00 || [[FC Groningen]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''4''' || 27-02-2027, 15:00 || [[VVV-Venlo]] O21 – [[FC Volendam]] O21 || 
+|-
+| '''5''' || 06-03-2027, 15:15 || [[Go Ahead Eagles Voetbalopleiding|Go Ahead Eagles]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''6''' || 13-03-2027, 15:00 || [[VVV-Venlo]] O21 – [[ADO Den Haag]] O21 || 
+|-
+| '''7''' || 20-03-2027, 16:00 || [[Fortuna Sittard]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''8''' || 03-04-2027, 15:00 || [[VVV-Venlo]] O21 – [[sc Heerenveen]] O21 || 
+|-
+| '''9''' || 10-04-2027, 12:30 || [[FC Dordrecht]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''10''' || 17-04-2027, 15:00 || [[VVV-Venlo]] O21 – [[FC Groningen]] O21 || 
+|-
+| '''11''' || 24-04-2027, 15:00 || [[FC Volendam]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''12''' || 08-05-2027, 15:00 || [[VVV-Venlo]] O21 – [[Go Ahead Eagles Voetbalopleiding|Go Ahead Eagles]] O21 || 
+|-
+| '''13''' || 15-05-2027, 15:00 || [[ADO Den Haag]] O21 – [[VVV-Venlo]] O21 || 
+|-
+| '''14''' || 29-05-2027, 15:00 || [[VVV-Venlo]] O21 – [[Fortuna Sittard]] O21 || 
+|}
+
 ====KNVB Beker====
 {{Sticky header}}
 {| class="wikitable sticky-header" style="text-align: center; font-size: 95%; width: 80%;"
@@ -3021,7 +3068,7 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |-
 | [[Consrich Sprenger]] || {{TZ}} / {{DE}} || 27-02-2007 || {{NL-VLAG}} VVV-Venlo O19 || 2
 |-
-| [[Luca van der Velden]] || {{NL}} || 03-05-2007 || {{NL-VLAG}} VVV-Venlo O19 || 2
+| <s>[[Luca van der Velden]]</s> || {{NL}} || 03-05-2007 || {{NL-VLAG}} VVV-Venlo O19 || 2
 |}
 <sup>'''*1'''</sup> <small>Betreft een speler die ook tot de selectie van het eerste elftal behoort.</small>
 <br />
@@ -3083,6 +3130,13 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 | [[Diego van Zutphen]]
 | {{NL-VLAG}} [[Helmond Sport]]
 | Transfervrij
+|-
+! style="background: white" colspan="4" | Winter
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Luca van der Velden]]
+| {{DE-VLAG}} [[SC Union Nettetal]]
+| Amateur
 |}
 
 {{Navigatie VVV-Venlo (mannen)}}
