@@ -232,6 +232,12 @@ if data:
     if _sz_:
         warnings.append(f"clubnaam in een stand anders dan in de wedstrijden van dat seizoen ({len(_sz_)}): " + "; ".join(_sz_[:4])
                         + (" …" if len(_sz_) > 4 else "") + " (pipeline/club_aliassen.json: overal of standen)")
+# berekende, onvolledige stand (tables[s].berekend = {duels, van}; chat C, 1-1-2027): sluitend en niet samen met tussenstand
+if data:
+    import berekende_stand as _bs
+    for _s, _t in sorted((data.get("tables") or {}).items()):
+        for _f in _bs.fouten(_t):
+            errors.append(f"tables {_s}: {_f} (pipeline/berekende_stand.py)")
 # samengevoegde personen: oud ID door niemand gebruikt, nieuw ID bestaat (build_data.py stopt al; dit vangt een handmatige data.json)
 if data:
     _pids = {p.get("id") for p in data.get("players", []) + data.get("staff", [])}

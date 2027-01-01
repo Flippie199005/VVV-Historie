@@ -128,6 +128,21 @@ for _i, _x in enumerate(_T):
     if _voor or _na or _seiz_na: _fout.append((_sz, _voor[:3], _na[:3], _seiz_na))
 eis('tijdlijn: kampioen met alleen een seizoen na de gebeurtenissen van dat seizoen (1906-07 na januari 1907)', not _fout, _fout)
 
+# berekende, onvolledige stand (tables[s].berekend, 1-1-2027; berekende_stand.py en build_stats.vvv_eindplaats)
+import berekende_stand as _bst
+def _rij(pl, club, w, g, v, voor, tegen, vvv=0): return [str(pl), club, w + g + v, w, g, v, voor, tegen, str(2 * w + g), vvv]
+_br = [_rij(1, 'A', 2, 0, 0, 5, 1), _rij(2, 'VVV', 1, 0, 1, 3, 3, 1), _rij(3, 'B', 0, 0, 2, 1, 5)]   # 3 duels: A-VVV, A-B, VVV-B
+eis('berekend: sluitende stand zonder fouten', _bst.fouten({'rows': _br, 'berekend': {'duels': 3, 'van': 6}}) == [])
+eis('berekend: geen afgeleide eindplaats, wel eindplaats met bron', b.vvv_eindplaats({'rows': _br, 'berekend': {'duels': 3, 'van': 6}}) is None
+    and b.vvv_eindplaats({'rows': _br, 'berekend': {'duels': 3, 'van': 6}, 'eindplaats': {'plaats': 1, 'clubs': 3, 'bron': 'krant'}})['plaats'] == 1)
+eis('berekend: fout bij meer duels dan van, bij een open som en samen met tussenstand',
+    _bst.fouten({'rows': _br, 'berekend': {'duels': 3, 'van': 2}}) and _bst.fouten({'rows': _br, 'berekend': {'duels': 4, 'van': 6}})
+    and _bst.fouten({'rows': _br, 'berekend': {'duels': 3, 'van': 6}, 'tussenstand': '1911-05-28'})
+    and _bst.fouten({'rows': [_br[0][:8] + ['3', 0]] + _br[1:], 'berekend': {'duels': 3, 'van': 6}}))
+_bt = {s_: t_ for s_, t_ in dd['tables'].items() if t_.get('berekend')}
+eis('berekend: elke berekende stand in data.json sluit en geeft geen eindplaats tenzij met bron',
+    all(not _bst.fouten(t_) and (b.vvv_eindplaats(t_) is None) == (not t_.get('eindplaats')) for t_ in _bt.values()), sorted(_bt))
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

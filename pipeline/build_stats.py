@@ -195,11 +195,11 @@ def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file_
 
 def vvv_eindplaats(t):
     """Eindplaats van VVV uit een stand (tables[s]): `eindplaats` {plaats, clubs, bron} gaat voor; bij `tussenstand` (datum: geen
-    eindstand) geen afgeleide plaats; anders de VVV-regel (r[9]). Geeft {plaats, van, bron?} of None (chat C, 23-12-2026)."""
+    eindstand) of `berekend` (onvolledig) geen afgeleide plaats; anders de VVV-regel (r[9]). Geeft {plaats, van, bron?} of None (chat C, 23-12-2026)."""
     if not t: return None
     e = t.get('eindplaats')
     if e: return {'plaats': e['plaats'], 'van': e.get('clubs'), **({'bron': e['bron']} if e.get('bron') else {})}
-    if t.get('tussenstand'): return None
+    if t.get('tussenstand') or t.get('berekend'): return None   # berekend {duels, van}: onvolledige, door ons berekende stand (1-1-2027)
     r9 = next((r for r in t['rows'] if r[9]), None)
     return {'plaats': r9[0], 'van': sum(1 for r in t['rows'] if r[0])} if r9 else None
 

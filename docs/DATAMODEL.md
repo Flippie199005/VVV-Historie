@@ -260,6 +260,12 @@ toont hem bij de stand. `link`? = url van de bron van de stand (bijv. de Delpher
 amateurtijd, `standen[s].tussenstand`). De site toont dan "Tussenstand van <datum>"; `stats.json` leidt er geen eindplaats of
 kampioenschap uit af. `eindplaats`? = `{plaats, clubs?, bron}`: de eindplaats van VVV volgens een bron, los van de stand
 (`standen[s].eindplaats`); gaat vóór de plaats uit de stand (`stats.json` → `seizoenen[s].plek`, erelijst en tijdlijn).
+`berekend`? = `{duels, van}` (1-1-2027, nieuw veld, geen fmt-verhoging; uit `standen[s].berekend`): de stand is door ons berekend uit de
+bekende uitslagen en is niet compleet: `duels` van de `van` competitieduels zijn bekend (bijv. `{"duels": 27, "van": 30}`). De site toont
+dan "Berekende stand (27 van 30 duels)". Net als bij `tussenstand` leidt `stats.json` er geen eindplaats, kampioenschap of record uit af;
+`eindplaats` gaat voor als die er is. Gaat niet samen met `tussenstand` (die blijft de datum van een gedrukte stand). De bouw stopt en
+`scripts/check.py` geeft een FOUT als de stand niet sluit (`pipeline/berekende_stand.py`): `duels` ≤ `van`, som gespeeld = 2 × `duels`,
+per rij gespeeld = w + g + v en punten = 2w + g, zeges = nederlagen, gelijke spelen even, doelpunten voor = tegen.
 Amateurseizoenen (1906-07, 1909-10 en 1911-12 t/m 1953-54) hebben daarnaast `competitie` (bijv. `"2e klasse B"`) en `amateur: true`; VVV staat daar als `"VVV"`. Voor 1911-13, 1914-15 en 1922-23 t/m 1943-44 bestaan wel standen maar (nog) geen duels.
 
 ## Programma `fixtures[]`

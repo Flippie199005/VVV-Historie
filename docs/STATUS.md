@@ -3280,11 +3280,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Concordia – HBS. Final order according to Het Sportblad of 8 June 1911: 1 Concordia, 2 VVV, 3 GSC. MVV and HBS merged at the end
     of December 1910 (playing on as HBS)."
   Laat B het weten als de vertaling staat; B zet dan `standen["1910-1911"]` over (rijen uit `lvb_1910_11.json` → `berekende_stand`).
-- **C – berekende stand in het model (1-1-2027):** `tables[s]` kent alleen `tussenstand` (een datum, getoond als "Tussenstand van …").
-  Een stand die uit onvolledige uitslagen is berekend, is geen tussenstand op een datum. Voorstel: een nieuw veld, bijv.
-  `berekend: {duels: 27, van: 30}`, dat de site toont als "Berekende stand (27 van 30 duels)" en waar `stats.json` geen eindplaats
-  of kampioenschap uit afleidt (zoals bij `tussenstand`). Tot dat er is, zou B `tussenstand: "1911-05-28"` (laatste bekende duel)
-  gebruiken.
+- ~~**C – berekende stand in het model (1-1-2027):** nieuw veld `berekend: {duels, van}`.~~ (gedaan door C, 1-1-2027: zie C *Af 1-1-2027*; B zet `standen["1910-1911"].berekend` met de rijen, géén `tussenstand`, zodra D klaar is)
 - ~~**D – tijdlijnregel LVB 1908 (1-1-2027), alleen als D dat wil:** de regel staat nu op 1908-03-08 met de oude tekst (die vertaald is).
   Voorstel nieuwe tekst:
   - NL: "Oprichting van de Limburgsche Voetbalbond (LVB) in Roermond, met VVV als een van de oprichters. Latere jubileumartikelen
@@ -3429,6 +3425,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 1-1-2027 (berekende, onvolledige stand, punt van B):** nieuw optioneel veld `tables[s].berekend` = `{duels, van}`
+(DATAMODEL, Stand; fmt blijft 4). Het betekent: de tabel is door ons berekend uit de bekende uitslagen en is niet compleet. Het komt uit
+`standen[s].berekend` in `amateur/wedstrijden.json` (build_data geeft het door). `tussenstand` blijft de datum van een gedrukte stand;
+de twee samen geven een fout.
+- Geen afgeleide eindplaats, kampioenschap of record uit zo'n tabel: `build_stats.vvv_eindplaats` geeft dan alleen `eindplaats` met bron
+  (dus `seizoenen[s].plek`, erelijst en tijdlijn). `build_seizoenstatus.py` leidt er geen verwacht aantal duels uit af. Nagelopen: dit
+  zijn de enige plekken die op `tussenstand` letten; `build_week.py` gebruikt alleen de stand van het lopende profseizoen.
+- Nieuw `pipeline/berekende_stand.py`: de stand moet sluiten.
+  - `duels` ≤ `van`;
+  - de som van gespeeld is 2 × `duels`;
+  - per rij: gespeeld = w + g + v en punten = 2w + g;
+  - zeges = nederlagen, gelijke spelen even, doelpunten voor = tegen;
+  - niet samen met `tussenstand`.
+  Een fout stopt de bouw, en `scripts/check.py` geeft dan een FOUT. De tests in `test_stats.py` gebruiken een verzonnen stand en elke
+  berekende stand in data.json, zonder vaste namen.
+- De rijen in `amateur/lvb_1910_11.json` (`berekende_stand`, 27 van 30) sluiten volgens deze controle. De data zelf is niet gewijzigd.
 
 **Af 31-12-2026 (volgorde kampioensregels in de tijdlijn, punt van D):** een kampioensregel met alleen een seizoen staat in
 `stats.json` `tijdlijn` nu direct na het laatste competitieduel (c C) van VVV in dat seizoen. Viert een eerdere gebeurtenis (soort club
@@ -3967,6 +3980,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – berekende stand tonen (1-1-2027):** heeft `tables[s]` het veld `berekend` `{duels, van}`, toon dan boven de stand "Berekende stand
+  ({duels} van {van} duels)" in NL/DE/EN (bijv. DE "Berechnete Tabelle ({0} von {1} Spielen)", EN "Calculated table ({0} of {1} matches)")
+  in plaats van "Eindstand" of "Tussenstand van …". Een korte uitleg kan erbij: "berekend uit de bekende uitslagen; niet compleet". Markeer
+  geen kampioen of eindplaats uit de tabel; staat er `eindplaats` (met bron), toon die zoals bij een tussenstand. `notitie` blijft
+  eronder. Komt als eerste voor bij 1910-1911 zodra B de data overzet.
 - ~~**E – clublogos.json (30-12-2026):** onder een oude naam staan nog logo's: NAC, Wilhelmina'08, Reuver, Roggel, Haelen, SHH, Union Nettetal,
   Wittenhorst. `build_beelden.py` zet ze nu bij de vaste naam (heeft die al logo's, dan gelden die); graag de sleutels hernoemen of weghalen.~~ (gedaan door E, 30-12-2026)
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe

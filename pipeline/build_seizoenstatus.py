@@ -41,7 +41,7 @@ for m in d['matches']:
 # verwacht aantal competitieduels in de amateurtijd uit de eindstand
 verwacht = {}
 for s, st in (am.get('standen') or {}).items():
-    if st.get('tussenstand'): continue   # geen eindstand: aantal duels niet bekend (23-12-2026)
+    if st.get('tussenstand') or st.get('berekend'): continue   # geen (volledige) eindstand: aantal duels niet bekend (23-12-2026, berekend 1-1-2027)
     for r in st.get('rows', []):
         if r[9] == 1: verwacht[s] = r[2]
 alle = sorted(set(per) | set(verwacht))
