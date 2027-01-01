@@ -43820,6 +43820,35 @@
   },
   {
    "seizoen": "1943-1944",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Sittardsche Boys",
+   "d": "1943-08-15",
+   "gf": 3,
+   "ga": 3,
+   "plaats": "Venlo",
+   "spelers": [
+    "Willy Carlier"
+   ],
+   "spelers_notitie": "Onvolledig: het bericht noemt alleen W. Carlier als linksbuiten.",
+   "note": "Oefenduel aan De Kraal; alleen een kort bericht, zonder makers. De speeldag volgt uit de maandagkrant van 16-8-1943.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-08-16",
+     "delpher": "ddd:010309126:mpeg21:a0041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309126:mpeg21:a0041",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1943-1944",
    "d": "1943-08-22",
    "tp": "A",
    "c": "V",
@@ -43840,18 +43869,38 @@
       "verslag",
       "opstelling"
      ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1943-08-23",
+     "delpher": "ddd:010316891:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010316891:mpeg21:a0042",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1943-08-23",
+     "delpher": "ddd:010316890:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010316890:mpeg21:a0044",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "spelers": [
     "Kluitenberg",
     "Schreurs",
+    "Jeu Holthuijsen",
     "Van Oyen",
     "Huskens",
     "Gijs Nass",
     "Joosten",
     "Huys",
-    "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Willy Carlier"
    ],
    "genoemd": {
     "VVV": [
@@ -43859,10 +43908,36 @@
      "J. Berg"
     ]
    },
-   "spelers_notitie": "Opstelling volgens het krantenverslag: Kluitenberg; Schreurs, Holthuysen; Th. van Roy, P. van Oyen, Huskes; J. Berg, G. Nass, Joosten, T. Huys, Carlier. Namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Carlier is Willy Carlier (in 1943-44 de oudere broer van Bart Carlier, die pas vanaf 1946-47 in het eerste speelde).",
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Oefenwedstrijd voor het seizoen 1943-44."
+   "spelers_notitie": "Opstelling volgens het krantenverslag: Kluitenberg; Schreurs, Holthuysen; Th. van Roy, P. van Oyen, Huskes; J. Berg, G. Nass, Joosten, T. Huys, Carlier. Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). Namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Carlier is Willy Carlier (in 1943-44 de oudere broer van Bart Carlier, die pas vanaf 1946-47 in het eerste speelde).",
+   "status": "bevestigd",
+   "note": "Oefenwedstrijd voor het seizoen 1943-44, matige belangstelling. Ruststand niet ingevuld: de Nieuwe Tilburgsche Courant zet de 2-1 voor rust, de NVC in de tweede helft. Eén uitgave van de NTC heeft 3-1 in de kop en 2-1 in de tekst. Na rust viel bij VVV een rechtsbuiten in (naam niet genoemd).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "maker niet genoemd; Holthuysen gaf de voorzet"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Joosten"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Marynissen",
+     "notitie": "de linksbuiten; naam uit de Nieuwe Tilburgsche Courant"
+    }
+   ]
   },
   {
    "seizoen": "1943-1944",
@@ -43902,14 +43977,32 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-09-14",
+     "delpher": "ddd:010694843:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010694843:mpeg21:a0035",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Schreurs",
+    "Grothausen",
+    "Van Oyen",
+    "Kliphuis",
     "Gijs Nass",
+    "Sef Heger",
+    "Huys",
     "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een voorzet van Carlier ineens in: 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd: Willy Carlier.",
+   "spelers_notitie": "Onvolledig: het verslag noemt tien basisspelers en een invaller. Grothausen speelde in plaats van Holthuysen. Van Roy verliet het veld en werd vervangen door Buskes (zo in de krant; op 22-8 \"Huskes\"); beiden staan in genoemd. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger.",
    "ev": [
     {
      "v": 1,
@@ -43917,9 +44010,27 @@
       0,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "uit een voorzet van Carlier die Sef Heger liet lopen; een kwartier voor rust (ZW)"
+    },
+    {
+     "m": "82",
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Verschuren",
+     "notitie": "NVC: acht minuten voor het einde; ZW: tien minuten, door de linksbuiten"
     }
-   ]
+   ],
+   "ht": "0-1",
+   "genoemd": {
+    "VVV": [
+     "Van Roy",
+     "Buskes (invaller voor Van Roy)"
+    ]
+   }
   },
   {
    "seizoen": "1943-1944",
@@ -43959,16 +44070,58 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1943-09-21",
+     "delpher": "ddd:011025599:mpeg21:a0057",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011025599:mpeg21:a0057",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Kliphuis",
     "Gijs Nass",
-    "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Sef Heger",
+    "Huys",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 3-1 uit een voorzet van Willy (Carlier). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd: Willy Carlier.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen. Heger en Huys vielen uit. De Limburger Koerier noemt W. Huys, de NVC op 22-8 T. Huys; ingevoerd als Huys. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger.",
    "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Pennings",
+     "notitie": "de midvoor, uit een voorzet van de linksbuiten"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Sef Heger",
+     "notitie": "kopbal, voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Sef Heger",
+     "notitie": "uit een voorzet van Carlier; kopbal volgens de Limburger Koerier"
+    },
     {
      "v": 1,
      "s": [
@@ -43977,7 +44130,14 @@
      ],
      "p": "Gijs Nass"
     }
-   ]
+   ],
+   "ht": "1-1",
+   "genoemd": {
+    "VVV": [
+     "Pietje (spil)"
+    ]
+   },
+   "note": "De scheidsrechter wordt niet bij naam genoemd."
   },
   {
    "seizoen": "1943-1944",
@@ -44016,37 +44176,97 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1943-09-27",
+     "delpher": "ddd:010311408:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010311408:mpeg21:a0052",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1943-09-28",
+     "delpher": "ddd:010316959:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010316959:mpeg21:a0042",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
     "Hay Brinkman",
+    "Jeu Holthuijsen",
     "Schreurs",
     "Van Leersum",
     "Van Oyen",
     "v.d. Horst",
     "Tusveld",
     "Gijs Nass",
+    "Sef Heger",
     "Joosten",
-    "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Willy Carlier"
    ],
    "genoemd": {
     "VVV": [
-     "Jos. Heger"
+     "\"Den Dieke\" (nam de strafschop)"
     ]
    },
-   "spelers_notitie": "Opstelling volgens het krantenverslag: Brinkman, Holthuysen, Schreurs, Van Leersum, Van Oyen, v.d. Horst, Tusveld, Nass, Jos. Heger, Joosten, Carlier. Namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier is Willy Carlier (in 1943-44 de oudere broer van Bart Carlier, die pas vanaf 1946-47 in het eerste speelde).",
+   "spelers_notitie": "Volledig volgens het krantenverslag (NVC 28-9-1943): Brinkman, Holthuijzen, Schreurs, Van Leersum, Van Oyen, v.d. Horst, Tusveld, Nass, Jos. Heger, Joossen, Carlier. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Joossen is Joosten; Carlier is Willy Carlier.",
    "ev": [
+    {
+     "m": "10",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "de midvoor van Nevelo; NVC: na tien minuten, Limburger Koerier: na een half uur"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Willy Carlier"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Willy Carlier",
+     "notitie": "nog voor de pauze"
+    },
     {
      "v": 1,
      "s": [
       1,
       3
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "65",
+     "notitie": "uit een voorzet van Tusveld; twintig minuten na rust (Dagblad van Noord-Brabant)"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      4
+     ],
+     "f": "pen",
+     "notitie": "kort voor het einde, genomen door \"Den Dieke\"; de krant zegt niet wie dat is"
     }
-   ]
+   ],
+   "ht": "1-2",
+   "plaats": "Helmond"
   },
   {
    "seizoen": "1943-1944",
@@ -44084,27 +44304,104 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-10-05",
+     "delpher": "ddd:010309173:mpeg21:a0107",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309173:mpeg21:a0107",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-10-05",
+     "delpher": "ddd:010309173:mpeg21:a0108",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309173:mpeg21:a0108",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "bevestigd",
-   "spelers_notitie": "Aangekondigde opstelling (Nieuwe Venlosche Courant 1-10-1943): G. Brinkman; M. Holthuijzen, L. Schreurs; Th. v. Roij, P. v. Ooijen, R. v.d. Horst; H. Kliphuis, G. Nass, J. Heger, J. Joosten, W. Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 1-10-1943): G. Brinkman; M. Holthuijzen, L. Schreurs; Th. v. Roij, P. v. Ooijen, R. v.d. Horst; H. Kliphuis, G. Nass, J. Heger, J. Joosten, W. Carlier. Volgens het verslag (NVC 5-10-1943) was Kliphuis afwezig: Carlier speelde rechtsbuiten en Peetjens linksbuiten; Kliphuis staat daarom niet in de opstelling. Na rust viel Grothausen in voor Peetjens. Wie Peetjens is, zegt de krant niet (genoemd). De andere aangekondigde spelers gelden voorlopig als spelers van dit duel. J. Heger is ingevoerd als Jan Heger. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs).",
    "spelers": [
-    "Gijs Nass",
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
     "Schreurs",
     "Van Oyen",
     "v.d. Horst",
-    "Kliphuis",
+    "Gijs Nass",
+    "Jan Heger",
     "Joosten",
-    "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Willy Carlier"
    ],
    "genoemd": {
     "VVV": [
-     "G. Brinkman",
-     "Th. van Roij",
-     "J. Heger"
+     "Th. van Roij (aangekondigd)",
+     "Peetjens (linksbuiten; na rust vervangen door Grothausen)"
     ]
-   }
+   },
+   "ht": "3-1",
+   "rf": "Boere",
+   "invallers": [
+    {
+     "naam": "Grothausen",
+     "m": "46"
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "kopbal van Peetjens uit een voorzet van Carlier"
+    },
+    {
+     "m": "20",
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "volgens VVV buitenspel"
+    },
+    {
+     "m": "35",
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Willy Carlier",
+     "notitie": "tien minuten voor de pauze, uit een voorzet van Peetjens"
+    },
+    {
+     "m": "40",
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Willy Carlier",
+     "notitie": "na een fout in de verdediging van De Valk"
+    },
+    {
+     "m": "65",
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "notitie": "kopbal van de middenvoor van De Valk"
+    }
+   ]
   },
   {
    "seizoen": "1943-1944",
@@ -44142,14 +44439,84 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Dagblad van het Zuiden",
+     "datum": "1943-10-11",
+     "delpher": "ddd:010325645:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010325645:mpeg21:a0035",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Schreurs",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
     "Gijs Nass",
-    "Jeu Holthuijsen"
+    "Sef Heger",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass niets lukte'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Onvolledig: het verslag noemt tien spelers. Schreurs was aanvoerder. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger.",
+   "ht": "1-1",
+   "rf": "Geenen",
+   "plaats": "Eindhoven",
+   "ev": [
+    {
+     "m": "20",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Trines",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Kliphuis",
+     "notitie": "kort voor rust, na een snelle ren"
+    },
+    {
+     "m": "60",
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "v. Doren"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Joosten",
+     "notitie": "uit een voorzet van Kliphuis; NVC: na een half uur in de tweede helft, Dagblad van het Zuiden: tien minuten voor het einde"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "p": "Sef Heger",
+     "notitie": "uit een voorzet van Kliphuis"
+    }
+   ],
+   "note": "De 2-3 staat op naam van Sef Heger (NVC en Limburger Koerier); het Dagblad van het Zuiden geeft de linksbuiten."
   },
   {
    "seizoen": "1943-1944",
@@ -44189,21 +44556,71 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-10-16",
+     "delpher": "ddd:010308896:mpeg21:a0059",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308896:mpeg21:a0059",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Schreurs",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
     "Gijs Nass",
-    "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Sef Heger",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt een terugspeelbal van Carlier in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd: Willy Carlier.",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 16-10-1943): G. Brinkman; M. Holthuyzen, L. Schreurs; Th. v. Roi, P. v. Oijen, J. Joosten; H. Kliphuis, G. Nass, Jos. Heger, Jan Heger, W. Carlier. Het verslag bevestigt \"de gewone opstelling\", met Jan Heger linksbinnen. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
    "ev": [
     {
      "v": 1,
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "s": [
+      1,
+      0
+     ],
+     "m": "35",
+     "notitie": "kopbal"
+    },
+    {
+     "m": "37",
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Jan Heger",
+     "notitie": "uit een voorzet van Kliphuis"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Willy Carlier",
+     "notitie": "meteen na de aftrap"
     }
-   ]
+   ],
+   "ht": "3-0",
+   "rf": "De Vet",
+   "genoemd": {
+    "VVV": [
+     "Th. v. Roi (aangekondigd)"
+    ]
+   },
+   "note": "Drie doelpunten kort voor rust. De Limburger Koerier geeft de 3-0 aan J. Heger, maar die tekst is zwaar beschadigd; de NVC noemt Carlier."
   },
   {
    "seizoen": "1943-1944",
@@ -44243,15 +44660,71 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-10-25",
+     "delpher": "ddd:010308951:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308951:mpeg21:a0046",
+     "velden": [
+      "toeschouwers"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-10-25",
+     "delpher": "ddd:010308951:mpeg21:a0047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308951:mpeg21:a0047",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Van Leersum",
+    "Kliphuis",
     "Gijs Nass",
+    "Sef Heger",
+    "Jan Heger",
     "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass benut een voorzet van Carlier (1-4). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd: Willy Carlier.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen; de doelman wordt niet genoemd. Holthuysen ontbrak; Van Leersum speelde back. \"Jos.\" en \"Sef\" Heger zijn Sef Heger. \"De Grieze\" is Jan Heger.",
    "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Kliphuis"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Kliphuis"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Verberkt"
+    },
     {
      "v": 1,
      "s": [
@@ -44259,8 +44732,40 @@
       4
      ],
      "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      4
+     ],
+     "p": "Verberkt",
+     "notitie": "kopbal"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      5
+     ],
+     "notitie": "NVC: \"de Grieze\" (Jan Heger); Limburger Koerier: Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      6
+     ],
+     "p": "Kliphuis"
     }
-   ]
+   ],
+   "ht": "0-3",
+   "genoemd": {
+    "VVV": [
+     "Pietje (spil)"
+    ]
+   },
+   "note": "Ruim 6000 toeschouwers. De 2-5 heeft geen maker: de NVC noemt \"de Grieze\" (Jan Heger), de Limburger Koerier Sef Heger."
   },
   {
    "seizoen": "1943-1944",
@@ -44299,20 +44804,86 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-11-02",
+     "delpher": "ddd:010694884:mpeg21:a0032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010694884:mpeg21:a0032",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Van Oyen",
+    "Kliphuis",
+    "Gijs Nass",
+    "Sef Heger",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass benut een strafschop (voor rust 0-3). Let op: de NVC geeft Kolping–VVV 0-6, je database 0-5. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger.",
    "ev": [
+    {
+     "m": "10",
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Kliphuis"
+    },
+    {
+     "m": "40",
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Sef Heger"
+    },
     {
      "v": 1,
      "f": "pen",
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "s": [
+      0,
+      3
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "m": "60",
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "p": "Willy Carlier"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      5
+     ],
+     "p": "Jan Heger",
+     "notitie": "vlak voor het einde"
     }
-   ]
+   ],
+   "ht": "0-3",
+   "mp": [
+    {
+     "v": 0,
+     "k": "s",
+     "notitie": "door Brinkman gestopt"
+    }
+   ],
+   "note": "Makers volgens de NVC; De Zuid-Willemsvaart noemt bij de 0-2 en de 0-4 de rechtsbinnen. De kop van de NVC lijkt 0-6 te geven (tekstherkenning); de tekst en de andere kranten hebben 0-5."
   },
   {
    "seizoen": "1943-1944",
@@ -44350,13 +44921,41 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-11-08",
+     "delpher": "ddd:010308962:mpeg21:a0045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308962:mpeg21:a0045",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-11-05",
+     "delpher": "ddd:010308960:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308960:mpeg21:a0052",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Dagblad van het Zuiden",
+     "datum": "1943-11-08",
+     "delpher": "ddd:010325702:mpeg21:a0083",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010325702:mpeg21:a0083",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
     "Gijs Nass"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: hij kreeg de kans om gelijk te maken uit een strafschop, maar schoot recht in de handen van de doelman. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: hij kreeg de kans om gelijk te maken uit een strafschop, maar schoot recht in de handen van de doelman. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "note": "Geen wedstrijdverslag gevonden; de NVC meldt een zwakke wedstrijd. Aangekondigd als scheidsrechter: Tonnaer (Maastricht)."
   },
   {
    "seizoen": "1943-1944",
@@ -44399,11 +44998,61 @@
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Van Leersum",
+    "Joosten",
+    "Kliphuis",
     "Gijs Nass",
-    "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft een pass naar Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd: Willy Carlier."
+   "spelers_notitie": "Onvolledig: het verslag noemt negen spelers. Berg speelde in plaats van Jan Heger. De centervoor heet alleen \"Heger\"; hij staat met Berg in genoemd. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs).",
+   "ht": "1-1",
+   "rf": "Pijnenburgh",
+   "genoemd": {
+    "VVV": [
+     "Heger (centervoor; voornaam niet genoemd)",
+     "Berg (in plaats van Jan Heger)"
+    ]
+   },
+   "ev": [
+    {
+     "m": "25",
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "\"Heger\" uit een corner van Kliphuis, aangegeven door Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "vlak voor de rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Kliphuis",
+     "notitie": "aangegeven door Nass"
+    },
+    {
+     "m": "88",
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "uit een corner"
+    }
+   ],
+   "note": "De 0-1 maakte de centervoor Heger; de krant noemt geen voornaam en Jan Heger deed niet mee."
   },
   {
    "seizoen": "1943-1944",
@@ -44454,22 +45103,118 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-11-27",
+     "delpher": "ddd:010309030:mpeg21:a0055",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309030:mpeg21:a0055",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1943-11-29",
+     "delpher": "ddd:011025655:mpeg21:a0034",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011025655:mpeg21:a0034",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-11-25",
+     "delpher": "ddd:010309028:mpeg21:a0055",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309028:mpeg21:a0055",
+     "velden": [
+      "stand"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1943-12-11",
+     "delpher": "ddd:011025666:mpeg21:a0089",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011025666:mpeg21:a0089",
+     "velden": [
+      "stand"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Schreurs",
+    "Sef Heger",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
     "Gijs Nass",
-    "Jeu Holthuijsen"
+    "Van Leersum",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 3-1 en de 5-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Volledig: aangekondigde opstelling (NVC 27-11-1943) Brinkman; Holthuyzen, Schreurs; Jos. Heger, Van Ooijen, Joosten; Kliphuijs, Nass, Van Leersum, Jan Heger, Carlier; het verslag noemt dezelfde elf. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. \"De Grieze\" is Jan Heger.",
    "ev": [
+    {
+     "m": "13",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Van Leersum",
+     "notitie": "uit een voorzet van Carlier"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Verschuren",
+     "notitie": "vrije trap van ongeveer 30 meter"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Van Leersum",
+     "notitie": "kopbal uit een voorzet van Carlier"
+    },
     {
      "v": 1,
      "s": [
       3,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "kort voor rust, aangegeven door Van Leersum"
+    },
+    {
+     "m": "55",
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Verschuren",
+     "notitie": "vrije trap"
+    },
+    {
+     "m": "75",
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Jan Heger",
+     "f": "pen"
     },
     {
      "v": 1,
@@ -44477,9 +45222,20 @@
       5,
       2
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "77"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      3
+     ]
     }
-   ]
+   ],
+   "ht": "3-1",
+   "rf": "De Vet",
+   "note": "Ongeveer 500 supporters uit Helmond. Een vierde doelpunt van Helmondia (5-4) werd afgekeurd. De uitslag 5-3 staat in de verslagen van de NVC (29-11), De Zuid-Willemsvaart en de Limburger Koerier en past bij de standen: vóór het duel 32-12 (NVC 25-11-1943), na Helmond – VVV 38-16 (Limburger Koerier 11-12-1943). Alleen een kort bericht in de NVC van 30-11 noemt 6-3."
   },
   {
    "seizoen": "1943-1944",
@@ -44530,23 +45286,66 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-12-03",
+     "delpher": "ddd:010309035:mpeg21:a0050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309035:mpeg21:a0050",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-12-06",
+     "delpher": "ddd:010694913:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010694913:mpeg21:a0027",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Schreurs",
+    "Sef Heger",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
+    "Gijs Nass",
+    "Van Leersum",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na rust de 1-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Volledig: de NVC van 3-12-1943 kondigde \"dezelfde opstelling als Zondag j.l.\" aan (zie 28-11); het verslag noemt er negen, onder wie \"de gebroeders Heger\". Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger.",
    "ev": [
+    {
+     "m": "30",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "de rechtsbuiten van Helmond; NVC: na een half uur, ZW: even voor rust"
+    },
     {
      "v": 1,
      "s": [
       1,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "na rust, uit een voorzet van Kliphuis"
     }
-   ]
+   ],
+   "ht": "1-0",
+   "rf": "Heidendaal",
+   "note": "De aangewezen scheidsrechter Zielstra kwam niet; Heidendaal (Eindhoven) floot, een kwartier later dan gepland. De 1-1 staat op naam van Nass; het verslag in de NVC van 6-12-1943 noemt Jan Heger (\"Het was Jan Heger die een goede voorzet van Kliphuys hoog in het doel schoot\") en De Zuid-Willemsvaart de linksbinnen."
   },
   {
    "seizoen": "1943-1944",
@@ -44597,14 +45396,33 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-12-10",
+     "delpher": "ddd:010309041:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309041:mpeg21:a0044",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
+    "Hay Brinkman",
+    "Jeu Holthuijsen",
+    "Schreurs",
+    "Sef Heger",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
     "Gijs Nass",
-    "Jeu Holthuijsen"
+    "Van Leersum",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De wedstrijd van Nass': hij maakt de 1-0 en de 2-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 10-12-1943): G. Brinkman; M. Holthuyzen, L. Schreurs; Jos. Heger, P. van Oyen, J. Joosten; H. Kliphuys, G. Nass, J. van Leersum, Jan Heger, W. Carlier. Het verslag noemt er zeven en geen doelman; de anderen gelden voorlopig als spelers van dit duel. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. \"De Grieze\" is Jan Heger.",
    "ev": [
     {
      "v": 1,
@@ -44621,8 +45439,51 @@
       0
      ],
      "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Van Leersum",
+     "notitie": "aangegeven door Carlier"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Hinssen",
+     "notitie": "nog voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Hinssen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Van Leersum"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      2
+     ],
+     "p": "Willy Carlier"
     }
-   ]
+   ],
+   "ht": "3-1"
   },
   {
    "seizoen": "1943-1944",
@@ -44651,9 +45512,10 @@
    ],
    "spelers": [
     "Gijs Nass",
+    "Kliphuis",
     "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na twintig minuten de 1-0 uit een voorzet van Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier wordt in het verslag in het spel genoemd en is daarom als speler ingevoerd: Willy Carlier.",
+   "spelers_notitie": "Onvolledig: genoemd in het verslag. VVV speelde met twee invallers; een van hen, Wittelings, hield MVV van scoren af, vermoedelijk als doelman (de krant zegt dat niet letterlijk).",
    "ev": [
     {
      "v": 1,
@@ -44661,12 +45523,29 @@
       1,
       0
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "20",
+     "notitie": "uit een voorzet van Carlier"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Kliphuis",
+     "notitie": "in de rebound"
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd op Tweede Kerstdag."
+   "note": "Oefenwedstrijd op Tweede Kerstdag.",
+   "ht": "2-0",
+   "genoemd": {
+    "VVV": [
+     "Wittelings (invaller, waarschijnlijk doelman)"
+    ]
+   }
   },
   {
    "seizoen": "1943-1944",
@@ -44706,23 +45585,129 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-01-08",
+     "delpher": "ddd:010308942:mpeg21:a0023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308942:mpeg21:a0023",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Van Leersum",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
+    "Gijs Nass",
+    "Willy Carlier",
+    "Jan Heger",
+    "Sef Heger"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt een hoekschop van Kliphuis in (6-0). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Aangekondigd (NVC 8-1-1944) zijn negen spelers: Van Leersum (rechtsback), Van Roy, Van Ooijen, Joosten, Kliphuys, Nass, Carlier, Jan Heger en Jos. Heger; doelman en linksback staan er niet bij. \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
    "ev": [
+    {
+     "m": "10",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Kliphuis",
+     "notitie": "aangegeven door Joosten"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Kliphuis",
+     "notitie": "uit een corner"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Jan Heger",
+     "notitie": "nog voor de rust"
+    },
     {
      "v": 1,
      "s": [
       6,
       0
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "kopbal uit een corner van Kliphuis"
+    },
+    {
+     "v": 1,
+     "s": [
+      7,
+      0
+     ],
+     "p": "Jan Heger",
+     "notitie": "tien minuten na de 6-0"
+    },
+    {
+     "m": "75",
+     "v": 1,
+     "s": [
+      8,
+      0
+     ],
+     "p": "Willy Carlier",
+     "notitie": "kopbal"
+    },
+    {
+     "m": "80",
+     "v": 1,
+     "s": [
+      9,
+      0
+     ],
+     "p": "Jan Heger"
+    },
+    {
+     "m": "89",
+     "v": 1,
+     "s": [
+      10,
+      0
+     ],
+     "p": "Willy Carlier"
     }
-   ]
+   ],
+   "ht": "5-0",
+   "genoemd": {
+    "VVV": [
+     "Van Roy (aangekondigd)"
+    ]
+   },
+   "note": "De kop van de NVC zegt 10-1; de tekst en de andere kranten zeggen 10-0."
   },
   {
    "seizoen": "1943-1944",
@@ -44750,9 +45735,42 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1944-01-17",
+     "delpher": "ddd:010317885:mpeg21:a0047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010317885:mpeg21:a0047",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-01-14",
+     "delpher": "ddd:010308947:mpeg21:a0038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308947:mpeg21:a0038",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-01-22",
+     "delpher": "ddd:010308969:mpeg21:a0048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308969:mpeg21:a0048",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "plaats": "Eindhoven",
+   "spelers": [
+    "Martin Driessen"
+   ],
+   "spelers_notitie": "Geen verslag gevonden. Martin Driessen debuteerde als midvoor (NVC 22-1-1944). Vooraf was ook aangekondigd dat Carlier terugkeerde op zijn oude plaats en Sef Heger rechtshalf speelde; dat is niet bevestigd.",
+   "note": "Aftrap om één uur. Makers en ruststand zijn niet bekend."
   },
   {
    "seizoen": "1943-1944",
@@ -44792,23 +45810,62 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1944-02-07",
+     "delpher": "ddd:010329262:mpeg21:a0039",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329262:mpeg21:a0039",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Schreurs",
+    "Van Oyen",
+    "Kliphuis",
+    "Gijs Nass",
+    "Martin Driessen",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 3-0 (volgens de krant buitenspel). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen. Schreurs was aanvoerder. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"De Grieze\" is Jan Heger.",
    "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Jan Heger",
+     "notitie": "uit een scrimmage; Limburger Koerier: \"Heger\""
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Martin Driessen"
+    },
     {
      "v": 1,
      "s": [
       3,
       0
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "volgens beide kranten mogelijk buitenspel"
     }
-   ]
+   ],
+   "ht": "1-0",
+   "rf": "Joosten",
+   "note": "Met deze zege werd VVV eerste in de 2e klasse C. Scheidsrechter Joosten (Venlo) floot omdat de aangewezen scheidsrechter niet kwam; hij is niet de VVV-speler Joosten."
   },
   {
    "seizoen": "1943-1944",
@@ -44836,9 +45893,11 @@
     }
    ],
    "spelers": [
+    "Hay Brinkman",
+    "Schreurs",
     "Gijs Nass"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 1-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in het verslag; volgens de aankondiging kwam VVV met het complete competitie-elftal. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS).",
    "ev": [
     {
      "v": 1,
@@ -44846,12 +45905,22 @@
       1,
       0
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "30"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "uit een corner, na rust"
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Oefenwedstrijd."
+   "note": "Huldigingswedstrijd voor het kampioenschap van de 2e klasse C.",
+   "ht": "1-0"
   },
   {
    "seizoen": "1943-1944",
@@ -44879,9 +45948,79 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1944-02-28",
+     "delpher": "ddd:010329280:mpeg21:a0040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329280:mpeg21:a0040",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-02-28",
+     "delpher": "ddd:010308999:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308999:mpeg21:a0044",
+     "velden": [
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-02-28",
+     "delpher": "ddd:010308999:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308999:mpeg21:a0016",
+     "velden": [
+      "stand"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "ht": "1-1",
+   "spelers": [
+    "Willy Carlier"
+   ],
+   "spelers_notitie": "Onvolledig: het verslag noemt alleen Carlier; keeper en opstelling zijn niet genoemd.",
+   "ev": [
+    {
+     "m": "30",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "de rechtsbuiten van VIOST"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "de midvoor van VVV (Limburger Koerier, zonder naam); de bal rolde door de handen van de doelman"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Willy Carlier"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "de midvoor van VIOST, vlak voor het einde"
+    }
+   ],
+   "note": "Eerst vastgesteld op 19-12-1943; dat duel bleef volgens de NVC van 26-2-1944 in regen en modder steken. De stand na dit duel (NVC 28-2-1944): VVV 17 duels, 13-4-0, 30 punten, 62-20."
   },
   {
    "seizoen": "1943-1944",
@@ -44935,26 +46074,75 @@
     "Joosten",
     "Kliphuis",
     "Gijs Nass",
+    "Sef Heger",
     "Jan Heger",
     "Willy Carlier"
    ],
    "genoemd": {
     "VVV": [
-     "Van Rooy",
-     "Jos Heger"
+     "v. Rooy"
     ]
    },
-   "spelers_notitie": "Opstelling volgens het krantenverslag: Brinkman; Van Leersum, Schreurs; Van Rooy, Van Oyen, Joosten; Kliphuis, Nass, Jos Heger, Jan Heger, Carlier. Namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier is Willy Carlier (in 1943-44 de oudere broer van Bart Carlier, die pas vanaf 1946-47 in het eerste speelde).",
+   "spelers_notitie": "Volledig volgens het verslag in het Dagblad van het Zuiden (13-3-1944): Brinkman; v. Leersum, Schreurs; v. Rooy, van Oyen, Joosten; Kliphuis, Nass, Jos Heger, Jan Heger, Carolier (Carlier). Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
    "ev": [
+    {
+     "m": "10",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "N. Baeten"
+    },
+    {
+     "m": "20",
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Willy Carlier",
+     "notitie": "schot via Maenen"
+    },
+    {
+     "m": "60",
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Sef Heger",
+     "notitie": "aangegeven door Kliphuis"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Jan Heger",
+     "notitie": "vlak na de 1-2"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "p": "Marsmans"
+    },
     {
      "v": 1,
      "s": [
       2,
       4
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "90",
+     "notitie": "in de laatste minuut (NVC)"
     }
-   ]
+   ],
+   "ht": "1-1"
   },
   {
    "seizoen": "1943-1944",
@@ -44967,7 +46155,7 @@
    "gf": 3,
    "ga": 1,
    "plaats": "Venlo",
-   "note": "Kranten melden 3-1 en spreken van VVV als definitief kampioen van 2e klasse C (De Zuid-Willemsvaart en Het Volk, 20-3-1944); voetbalarchieven.nl noemt eveneens 3-1.",
+   "note": "Kranten melden 3-1 en spreken van VVV als definitief kampioen van 2e klasse C (De Zuid-Willemsvaart en Het Volk, 20-3-1944); voetbalarchieven.nl noemt eveneens 3-1. De kop van de Limburger Koerier geeft foutief 3-4.",
    "bronnen": [
     {
      "naam": "De Zuid-Willemsvaart",
@@ -44995,23 +46183,72 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1944-03-21",
+     "delpher": "ddd:010692696:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692696:mpeg21:a0046",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Van Leersum",
+    "Joosten",
+    "Kliphuis",
+    "Gijs Nass",
+    "Jan Heger",
+    "Sef Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Beslissingswedstrijd. Nass maakt de 3-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen (\"de Hegers\"). Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"De Grieze\" is Jan Heger.",
    "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Jan Heger",
+     "f": "pen",
+     "notitie": "strafschop wegens hands"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Willy Carlier",
+     "notitie": "van dichtbij"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Driessen",
+     "notitie": "de rechtsbuiten van De Valk, direct na rust"
+    },
     {
      "v": 1,
      "s": [
       3,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "90",
+     "notitie": "in de laatste minuut, voorbereid door Joosten"
     }
-   ]
+   ],
+   "ht": "2-0"
   },
   {
    "d": "1944-03-26",
@@ -45057,18 +46294,37 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-03-27",
+     "delpher": "ddd:010309073:mpeg21:a0025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309073:mpeg21:a0025",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
    "status": "bevestigd",
-   "note": "Eerste duel van VVV in de promotiecompetitie om één plaats in de 1e klasse Zuid (met Limburgia, Sittardsche Boys, Goes en TSC).",
+   "note": "Eerste duel van VVV in de promotiecompetitie om één plaats in de 1e klasse Zuid (met Limburgia, Sittardsche Boys, Goes en TSC). De 0-3 heeft geen maker: de NVC noemt Jan Heger, de Limburger Koerier \"Jo Heger\". De Zuid-Willemsvaart van 27-3 geeft abusievelijk 0-0.",
    "seizoen": "1943-1944",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
    "c": "P",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Van Leersum",
+    "Schreurs",
+    "Van Oyen",
+    "Kliphuis",
+    "Gijs Nass",
+    "Sef Heger",
+    "Jan Heger",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 0-1 en de 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: het verslag noemt tien basisspelers; Coen Rouleau (Rouleaux) viel een kwartier voor tijd in voor Jan Heger. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
    "ev": [
     {
      "v": 1,
@@ -45076,7 +46332,9 @@
       0,
       1
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "6",
+     "notitie": "aangegeven door Sef Heger"
     },
     {
      "v": 1,
@@ -45084,9 +46342,49 @@
       0,
       2
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "30",
+     "notitie": "aangegeven door Carlier"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "notitie": "nog voor rust; NVC: Jan Heger, Limburger Koerier: \"Jo Heger\""
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "p": "Kliphuis"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ],
+     "f": "ed",
+     "notitie": "eigen doelpunt van Van Rooy (Limburger Koerier); de NVC spreekt van een misverstand in de achterhoede"
     }
-   ]
+   ],
+   "ht": "0-3",
+   "invallers": [
+    {
+     "naam": "Rouleaux",
+     "voor": "Jan Heger",
+     "m": "75"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "van Rooy"
+    ]
+   }
   },
   {
    "d": "1944-04-02",
@@ -45113,20 +46411,66 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-04-03",
+     "delpher": "ddd:010309079:mpeg21:a0049",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309079:mpeg21:a0049",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1944-04-04",
+     "delpher": "ddd:010692707:mpeg21:a0034",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692707:mpeg21:a0034",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Datum afgeleid: het duel valt tussen 27-3 en 15-4-1944; op 9-4 speelde TSC thuis tegen Sittardsche Boys (volgens de PZC van 8-4 het tweede thuisduel van TSC), dus vermoedelijk zondag 2-4-1944 (2e paasdag 10-4 kan ook). Uitslag uit RSSSF; past bij de standen in het Twentsch Nieuwsblad van 17-4 (VVV 3 duels, 4 punten) en het Dagblad voor Leiden van 1-5 (VVV 4 duels, 11-4).",
+   "status": "bevestigd",
+   "note": "Zondag 2-4-1944: de NVC van maandag 3-4 geeft de uitslag onder \"De puntenoogst van gisteren\". De uitslag past bij de standen in het Twentsch Nieuwsblad van 17-4 (VVV 3 duels, 4 punten) en het Dagblad voor Leiden van 1-5 (VVV 4 duels, 11-4). De NVC van 22-6-1944 noemt de scheidsrechter van beide duels tussen TSC en VVV alleen \"dhr. G.\".",
    "seizoen": "1943-1944",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
    "c": "P",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Van Leersum",
+    "Schreurs",
+    "Van Oyen",
+    "Joosten",
+    "Kliphuis",
+    "Gijs Nass",
+    "Sef Heger",
+    "Martin Driessen",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 3-0 en de 4-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen; Jan Heger ontbrak. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger.",
    "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Kliphuis",
+     "notitie": "De Nieuwe Koerier: \"Klefkens\""
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Martin Driessen",
+     "notitie": "kopbal"
+    },
     {
      "v": 1,
      "s": [
@@ -45142,8 +46486,17 @@
       0
      ],
      "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "notitie": "de midvoor van TSC, uit een corner kort voor het einde"
     }
-   ]
+   ],
+   "ht": "0-0"
   },
   {
    "d": "1944-04-16",
@@ -45185,18 +46538,70 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1944-04-17",
+     "delpher": "ddd:010692716:mpeg21:a0033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692716:mpeg21:a0033",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
-   "note": "Volgens het Twentsch Nieuwsblad een onverwachte nederlaag.",
+   "note": "Volgens het Twentsch Nieuwsblad een onverwachte nederlaag. Eerste nederlaag van VVV in dit seizoen. Scheidsrechter Verkerk (Vlissingen).",
    "seizoen": "1943-1944",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
    "c": "P",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Joosten",
+    "Kliphuis",
+    "Gijs Nass",
+    "Willy Carlier",
+    "Rouleaux"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet twee keer tegen de lat. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
+   "ht": "2-0",
+   "rf": "Verkerk",
+   "genoemd": {
+    "VVV": [
+     "v. Roy"
+    ]
+   },
+   "ev": [
+    {
+     "m": "12",
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "v. Vliet"
+    },
+    {
+     "m": "20",
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "v.d. Sluis"
+    },
+    {
+     "m": "86",
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Rouleaux",
+     "notitie": "uit een voorzet van Kliphuis"
+    }
+   ]
   },
   {
    "d": "1944-04-23",
@@ -45250,6 +46655,36 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-04-24",
+     "delpher": "ddd:010309096:mpeg21:a0037",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309096:mpeg21:a0037",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1944-04-25",
+     "delpher": "ddd:010692723:mpeg21:a0032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692723:mpeg21:a0032",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1944-04-22",
+     "delpher": "ddd:010329325:mpeg21:a0065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329325:mpeg21:a0065",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -45262,14 +46697,24 @@
     "Van Leersum",
     "Schreurs",
     "Van Oyen",
+    "Sef Heger",
+    "Kliphuis",
     "Gijs Nass",
     "Joosten",
     "Rouleaux",
-    "Kliphuis",
     "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; hij maakt in de 37e minuut de 2-0. Aangekondigde opstelling: Brinkman; Van Leersum, Schreurs; Van Roij, Van Ooijen, Jos. Heger; Nass, Joosten, Rouleaux, Kliphuis, Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd. Carlier is Willy Carlier (in 1943-44 de oudere broer van Bart Carlier, die pas vanaf 1946-47 in het eerste speelde).",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 21-4 en Limburger Koerier 22-4-1944): G. Brinkman; J. van Leersum, L. Schreurs; Th. van Roij, P. van Ooijen, Jos. Heger; H. Kliphuis, G. Nass, J. Joosten, C. Rouleaux, W. Carlier. Het verslag noemt er zeven; de anderen gelden voorlopig als spelers van dit duel. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
    "ev": [
+    {
+     "m": "25",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "NVC en Limburger Koerier: de doelman van Goes (De Munck) sloeg een voorzet van Kliphuis in eigen doel; De Nieuwe Koerier en het Dagblad van het Zuiden: Joosten"
+    },
     {
      "v": 1,
      "m": "37",
@@ -45282,10 +46727,11 @@
    ],
    "genoemd": {
     "VVV": [
-     "Van Roij",
-     "Jos. Heger"
+     "Van Roij (aangekondigd)"
     ]
-   }
+   },
+   "ht": "2-0",
+   "note": "Aftrap om 11 uur, buitengewoon talrijk publiek. De 1-0 heeft geen maker: volgens de NVC en de Limburger Koerier een eigen doelpunt van de doelman van Goes, volgens De Nieuwe Koerier en het Dagblad van het Zuiden Joosten. Aangekondigd als scheidsrechter: Boere (Eindhoven)."
   },
   {
    "d": "1944-05-06",
@@ -45309,15 +46755,121 @@
      "velden": [
       "datum"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-05-08",
+     "delpher": "ddd:010309183:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309183:mpeg21:a0026",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "toeschouwers"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-05-08",
+     "delpher": "ddd:010309183:mpeg21:a0032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309183:mpeg21:a0032",
+     "velden": [
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-05-08",
+     "delpher": "ddd:010309183:mpeg21:a0033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309183:mpeg21:a0033",
+     "velden": [
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1944-05-08",
+     "delpher": "ddd:010692734:mpeg21:a0038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692734:mpeg21:a0038",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
-   "note": "Gespeeld op zaterdag 6-5-1944 om 18.00 uur (aankondiging Twentsch Nieuwsblad 3-5 en PZC 6-5). Uitslag uit RSSSF; past bij de stand in het Algemeen Handelsblad van 15-5 (VVV na 6 duels 7 punten, 14-8). VVV was op 30-4 vrij.",
+   "status": "bevestigd",
+   "note": "Gespeeld op zaterdag 6-5-1944 om 18.00 uur (aankondiging Twentsch Nieuwsblad 3-5 en PZC 6-5). Uitslag uit RSSSF; past bij de stand in het Algemeen Handelsblad van 15-5 (VVV na 6 duels 7 punten, 14-8). Op 30-4 speelde VVV niet in de promotiecompetitie; Kolping SDW kwam die dag niet opdagen voor het competitieduel. Gespeeld in Rumpen, voor naar schatting 11.000 toeschouwers.",
    "seizoen": "1943-1944",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
-   "c": "P"
+   "c": "P",
+   "ht": "0-0",
+   "rf": "Pijnenborgh",
+   "spelers": [
+    "Hay Brinkman",
+    "Van Leersum",
+    "Van Oyen",
+    "Kliphuis",
+    "Sef Heger",
+    "Jan Heger",
+    "Willy Carlier"
+   ],
+   "genoemd": {
+    "VVV": [
+     "van Roy"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: het verslag noemt acht spelers. Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
+   "ev": [
+    {
+     "m": "50",
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Sef Heger",
+     "notitie": "vrije trap van Van Roy, doorgekopt door Carlier; De Nieuwe Koerier: \"F. Heger\""
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "f": "pen",
+     "notitie": "NVC: Groen; Limburger Koerier en De Nieuwe Koerier: v.d. Wouden"
+    },
+    {
+     "m": "65",
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "v.d. Wouden"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Jan Heger",
+     "f": "pen",
+     "notitie": "NVC: \"de Grieze\", tien minuten voor tijd; De Nieuwe Koerier: vijf minuten na de 2-1"
+    },
+    {
+     "m": "89",
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "De Graaf"
+    }
+   ]
   },
   {
    "d": "1944-05-14",
@@ -45360,6 +46912,17 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-05-15",
+     "delpher": "ddd:010695045:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010695045:mpeg21:a0018",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "toeschouwers"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -45368,9 +46931,16 @@
    "tp": "A",
    "c": "P",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Schreurs",
+    "Van Oyen",
+    "Gijs Nass",
+    "Sef Heger",
+    "Jan Heger",
+    "Kliphuis",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na ruim een half uur de 1-0 uit een pass van Heger. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen (\"twee volledige elftallen\"). Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
    "ev": [
     {
      "v": 1,
@@ -45378,9 +46948,28 @@
       1,
       0
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "31",
+     "notitie": "aangegeven door Sef Heger (NVC, ZW, De Nieuwe Koerier); Limburger Koerier: Jan Heger"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Bartels",
+     "notitie": "uit een vrije trap van Lubeck, na rust"
     }
-   ]
+   ],
+   "ht": "1-0",
+   "rf": "Van Asperen",
+   "genoemd": {
+    "VVV": [
+     "v. Roy"
+    ]
+   },
+   "note": "Ruim 10.000 toeschouwers, aftrap 12 uur. Vooraf was A. E. van Welzenes (Rotterdam) als scheidsrechter aangekondigd; Van Asperen floot."
   },
   {
    "d": "1944-05-21",
@@ -45415,31 +47004,124 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1944-05-22",
+     "delpher": "ddd:010317741:mpeg21:a0043",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010317741:mpeg21:a0043",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1944-05-22",
+     "delpher": "ddd:010329349:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329349:mpeg21:a0042",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "bevestigd",
-   "note": "VVV hield hiermee nog een kleine kans op promotie (Zuidhollandsch Dagblad 22-5).",
+   "note": "VVV hield hiermee nog een kleine kans op promotie (Zuidhollandsch Dagblad 22-5). De 2-4 staat op naam van Nass (NVC); de Limburger Koerier, de NTC en De Nieuwe Koerier noemen de linksbinnen. De 2-5 heeft geen maker: de NVC noemt Carlier, de Limburger Koerier Kliphuis. De NVC van 22-6-1944 noemt de scheidsrechter alleen \"dhr. G.\".",
    "seizoen": "1943-1944",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
    "c": "P",
    "spelers": [
-    "Gijs Nass"
+    "Van Leersum",
+    "Sef Heger",
+    "Jan Heger",
+    "Gijs Nass",
+    "Kliphuis",
+    "Willy Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt tien minuten voor tijd de 2-4. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen; keeper niet genoemd. Van Leersum en Sef Heger vielen uit; Gaal viel in voor Van Leersum, en tegen het einde vulden Grothausen en M. Driessen het elftal aan. \"De Grieze\" is Jan Heger.",
    "ev": [
+    {
+     "m": "17",
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "f": "ed",
+     "notitie": "de spil van TSC (Geerts) kopte in eigen doel"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "notitie": "de midvoor van VVV, naam niet genoemd"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Jan Heger",
+     "notitie": "NVC: \"de Grieze\"; Limburger Koerier: de linksbinnen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "p": "van Halderen",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "p": "Snoeren"
+    },
     {
      "v": 1,
      "s": [
       2,
       4
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "m": "80",
+     "notitie": "tien minuten voor het einde"
+    },
+    {
+     "m": "87",
+     "v": 1,
+     "s": [
+      2,
+      5
+     ],
+     "notitie": "NVC: Carlier op voorzet van Kliphuis; Limburger Koerier: Kliphuis; NTC en De Nieuwe Koerier: de rechtsbuiten"
+    }
+   ],
+   "ht": "0-2",
+   "invallers": [
+    {
+     "naam": "Gaal",
+     "voor": "Van Leersum"
+    },
+    {
+     "naam": "Grothausen"
+    },
+    {
+     "naam": "Martin Driessen"
     }
    ]
   },
   {
-   "d": "1944-05-28",
+   "d": "1944-05-29",
    "h": 1,
    "o": "Sittardsche Boys",
    "gf": 2,
@@ -45460,14 +47142,310 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-05-30",
+     "delpher": "ddd:010309200:mpeg21:a0032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309200:mpeg21:a0032",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-05-30",
+     "delpher": "ddd:010309200:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309200:mpeg21:a0027",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-05-30",
+     "delpher": "ddd:010695056:mpeg21:a0036",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010695056:mpeg21:a0036",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-05-26",
+     "delpher": "ddd:010309198:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309198:mpeg21:a0046",
+     "velden": [
+      "datum"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1944-05-26",
+     "delpher": "ddd:010329353:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329353:mpeg21:a0044",
+     "velden": [
+      "datum"
+     ]
     }
    ],
    "status": "bevestigd",
-   "note": "Laatste wedstrijd van VVV vóór de oorlogsstop; daarna volgde pas op 4-11-1945 weer een officieel duel. Gespeeld in het pinksterweekend; de precieze dag (zondag 28-5 of 2e pinksterdag 29-5) is niet gevonden. Dagblad Noord-Holland (30-5) meldt het gelijke spel en de eindstand (Limburgia 12, Sittardsche Boys 11, VVV 10, Goes 6, TSC 1); de 2-2 komt uit RSSSF. VVV eindigde als derde; Limburgia promoveerde.",
+   "note": "Tweede pinksterdag: het duel was eerst op zaterdag 27-5 gezet en werd op verzoek van VVV naar maandag 29-5 verplaatst, aftrap 16.00 uur. Laatste duel van VVV in de promotiecompetitie: VVV eindigde als derde (Limburgia 12 punten, Sittardsche Boys 11, VVV 10, Goes 6, TSC 1; Dagblad Noord-Holland 30-5-1944); Limburgia promoveerde.",
    "seizoen": "1943-1944",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
    "tp": "A",
-   "c": "P"
+   "c": "P",
+   "ht": "1-0",
+   "spelers": [
+    "Hay Brinkman",
+    "Van Oyen",
+    "Kliphuis",
+    "Joosten",
+    "Sef Heger",
+    "Jan Heger",
+    "Willy Carlier"
+   ],
+   "invallers": [
+    {
+     "naam": "Rouleaux",
+     "voor": "Sef Heger"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "W. Heger (invaller voor Joosten)"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: genoemd in de verslagen. W. Heger viel in voor Joosten (genoemd; niet gekoppeld) en Rouleaux voor Sef Heger (NVC; de Limburger Koerier: Rouleau voor Joosten). Doelman Brinkman is ingevoerd als Hay Brinkman, zoals in de rest van de jaren veertig; de NVC schrijft \"G. Brinkman\" (zie STATUS). \"De Grieze\" is Jan Heger.",
+   "ev": [
+    {
+     "m": "20",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Kliphuis"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "de rechtsbuiten, uit een scrimmage waarbij Brinkman met bal en al in het doel rolde"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Rouleaux"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Puick"
+    }
+   ],
+   "mp": [
+    {
+     "v": 1,
+     "k": "m",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 0,
+     "k": "m"
+    }
+   ]
+  },
+  {
+   "seizoen": "1943-1944",
+   "tp": "A",
+   "competitie": "2e klasse C",
+   "c": "C",
+   "h": 1,
+   "o": "Kolping SDW",
+   "d": "1944-06-04",
+   "gf": 11,
+   "ga": 0,
+   "ht": "7-0",
+   "plaats": "Venlo",
+   "spelers": [
+    "Kluitenberg",
+    "Gijs Nass",
+    "Van Oyen",
+    "Willems",
+    "Rouleaux",
+    "Schreurs"
+   ],
+   "spelers_notitie": "Onvolledig: VVV kwam met een geheel gewijzigde ploeg, met jonge spelers. Nass speelde spil en Van Oyen debuteerde als centervoor; Willems speelde rechtsbinnen en Kluijtenberg (Kluitenberg) stond in het doel.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Van Oyen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Van Oyen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Van Oyen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Van Oyen"
+    },
+    {
+     "v": 1,
+     "p": "Rouleaux",
+     "notitie": "een van de drie doelpunten van 5-0 tot 7-0, voor rust"
+    },
+    {
+     "v": 1,
+     "p": "Rouleaux",
+     "notitie": "een van de drie doelpunten van 5-0 tot 7-0, voor rust"
+    },
+    {
+     "v": 1,
+     "p": "Willems",
+     "notitie": "een van de drie doelpunten van 5-0 tot 7-0, voor rust"
+    },
+    {
+     "v": 1,
+     "p": "Van Oyen",
+     "notitie": "na rust (8-0 tot 11-0)"
+    },
+    {
+     "v": 1,
+     "p": "Willems",
+     "notitie": "na rust (8-0 tot 11-0)"
+    },
+    {
+     "v": 1,
+     "p": "Rouleaux",
+     "notitie": "na rust (8-0 tot 11-0)"
+    },
+    {
+     "v": 1,
+     "p": "Schreurs",
+     "notitie": "na rust (8-0 tot 11-0)"
+    }
+   ],
+   "note": "Laatste competitieduel, aan De Kraal (aftrap half drie). Eerder vastgesteld op 20-2, 5-3 en 30-4-1944; op 30-4 kwam Kolping niet opdagen. Dit was het laatste officiële duel van VVV vóór de oorlogsstop; daarna volgde pas op 4-11-1945 weer een officieel duel. Voor rust 7-0: Van Oyen de eerste vier, Rouleaux twee en Willems één; na rust scoorden Van Oyen, Willems, Rouleaux en Schreurs (NVC 5-6-1944). De volgorde na de 4-0 staat er niet bij.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-06-05",
+     "delpher": "ddd:010309205:mpeg21:a0039",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309205:mpeg21:a0039",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-06-03",
+     "delpher": "ddd:010309204:mpeg21:a0053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309204:mpeg21:a0053",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1944-06-05",
+     "delpher": "ddd:010317765:mpeg21:a0033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010317765:mpeg21:a0033",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van het Zuiden",
+     "datum": "1944-06-05",
+     "delpher": "ddd:010325865:mpeg21:a0034",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010325865:mpeg21:a0034",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1944-06-05",
+     "delpher": "ddd:010692755:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010692755:mpeg21:a0042",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Geldersche Courant",
+     "datum": "1944-06-05",
+     "delpher": "ddd:010522418:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010522418:mpeg21:a0035",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-06-05",
+     "delpher": "MMRHCE01:000047633:mpeg21:a0026",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000047633:mpeg21:a0026",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van het Zuiden",
+     "datum": "1944-05-01",
+     "delpher": "ddd:010325853:mpeg21:a0040",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010325853:mpeg21:a0040",
+     "velden": [
+      "uitstel"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1944-06-16",
+     "delpher": "ddd:010329370:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329370:mpeg21:a0044",
+     "velden": [
+      "uitslag",
+      "opstelling"
+     ]
+    }
+   ],
+   "status": "bevestigd"
   },
   {
    "seizoen": "1943-1944",
@@ -45476,8 +47454,8 @@
    "c": "V",
    "h": 0,
    "o": "Sevenum",
-   "gf": 11,
-   "ga": 0,
+   "gf": 2,
+   "ga": 3,
    "plaats": "Sevenum",
    "bronnen": [
     {
@@ -45493,15 +47471,24 @@
      ]
     },
     {
-     "naam": "Limburger koerier",
-     "datum": "1944-06-16",
-     "rubriek": "SPORTNIEUWS Onze voetbal-familie",
-     "delpher": "ddd:010329370:mpeg21:a0044",
-     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010329370:mpeg21:a0044",
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-06-15",
+     "delpher": "ddd:010309214:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309214:mpeg21:a0042",
      "velden": [
       "uitslag",
       "verslag",
-      "opstelling"
+      "doelpunten",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-06-09",
+     "delpher": "ddd:010309209:mpeg21:a0038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010309209:mpeg21:a0038",
+     "velden": [
+      "aankondiging"
      ]
     }
    ],
@@ -45510,21 +47497,68 @@
     "Grothausen",
     "Schreurs",
     "Kliphuis",
+    "Willems",
     "Van Oyen",
     "Gijs Nass",
     "Willy Carlier",
-    "Jeu Holthuijsen"
+    "Jeu Holthuijsen",
+    "Sef Heger"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: In Sevenum. Aangekondigd met Nass als spil; later: 'Van Oyen speelde midvoor en Nass was spil ... het werd 11-0'. Aangekondigde opstelling: Kluytenberg; M. Holthuysen, J. Grothausen; Van Roy, Nass, Schreurs; Kliphuis, Willems, Van Oyen, Jos. Heger, Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Kluytenberg is Kluitenberg, J. Grothausen is Grothausen. Carlier is Willy Carlier (in 1943-44 de oudere broer van Bart Carlier, die pas vanaf 1946-47 in het eerste speelde).",
-   "status": "bevestigd",
-   "note": "Oefenwedstrijd in Sevenum; Van Oyen speelde midvoor en Nass spil.",
+   "spelers_notitie": "Aangekondigde opstelling (NVC 10-6-1944): Kluytenberg; M. Holthuyzen, J. Grothauzen; Van Roy, Nass, Schreurs; Kliphuys, Willems, Van Oyen, Jos. Heger, Carlier. Het verslag noemt Kluytenberg, Nass, Van Oyen, Kliphuis, Carlier en Heger; Nass en Van Oyen wisselden in de tweede helft van plaats. Aangekondigde spelers gelden voorlopig als spelers van dit duel. Holthuysen/Holthuyzen (M.) is Jeu Holthuijsen (Mathijs). \"Jos.\" en \"Sef\" Heger zijn Sef Heger. Van Roy (ook Van Roij, Van Rooy) staat zoals steeds in genoemd.",
+   "status": "één bron",
+   "note": "Oefenduel tegen Sparta (Sevenum), bij de promotie van Sevenum naar de 3e klasse; uitslag 3-2 voor Sevenum (NVC 15-6-1944). VVV speelde die dag met twee combinatie-elftallen, van spelers van het eerste aangevuld met jongere spelers: dit elftal in Sevenum (de NVC schrijft \"V.V.V. I\"), het andere in Venray tegen Servatius. Hier stond eerder 0-11; dat kwam uit een bericht in de Limburger Koerier van 16-6-1944 dat over VVV – Kolping SDW (11-0, 4-6-1944) gaat.",
    "genoemd": {
     "VVV": [
-     "Van Roy",
-     "Willems",
-     "Jos. Heger"
+     "Van Roy (aangekondigd)"
     ]
-   }
+   },
+   "ht": "1-0",
+   "rf": "Janssen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "de rechtsbinnen van Sevenum"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "na een uitval over rechts"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "de linksbuiten"
+    },
+    {
+     "m": "75",
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Gijs Nass",
+     "notitie": "vlak voor het einde, na een schijnbeweging van Heger"
+    }
+   ],
+   "een_bron": true
   },
   {
    "seizoen": "1944-1945",

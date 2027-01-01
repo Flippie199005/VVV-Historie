@@ -6,9 +6,9 @@ Per seizoen hoe compleet en hoe goed gecontroleerd de wedstrijden zijn. ✔ = ge
 
 Winstpunten: ontbrekend competitieduel 5, officieel duel zonder opstelling 3 (amateurtijd 1), uitslag alleen uit het clubarchief of zonder bron 2, uitslag met één bron 1, VVV-doelpunt zonder maker 1 (oefenduel 0,25), ontbrekende toeschouwers/scheidsrechter 0,5 (betaald voetbal).
 
-## Gecontroleerd (2)
+## Gecontroleerd (3)
 
-1939-1940, 1941-1942
+1939-1940, 1941-1942, 1943-1944
 
 ## Werklijst betaald voetbal (gaat voor), meeste winst eerst
 
@@ -93,7 +93,6 @@ Het lopende seizoen (2026-2027) staat er niet in.
 
 | seizoen | duels | competitie (verwacht) | uitslag ≥2 bronnen | 1 bron | alleen clubarchief of geen bron | officieel zonder opstelling | doelpunt zonder maker (officieel / oefen) | verschillen | winst |
 |---|---|---|---|---|---|---|---|---|---|
-| 1943-1944 | 31 | 17 (18) | 29 | 2 | 0 | 4 | 68 / 14 | 0 | 82.5 |
 | 1932-1933 | 26 | 18 (18) | 15 | 10 | 1 | 24 | 43 / 4 | 0 | 80 |
 | 1946-1947 | 22 | 20 (20) | 5 | 7 | 10 | 10 | 36 / 5 | 0 | 74.2 |
 | 1931-1932 | 21 | 18 (18) | 15 | 6 | 0 | 19 | 45 / 3 | 0 | 70.8 |
@@ -185,7 +184,7 @@ Het lopende seizoen (2026-2027) staat er niet in.
 | 1940-1941 | 33 | 24 (24) | 30 | 3 | 0 | 2 | 53 / 26 | 0 | 64.5 |
 | 1941-1942 ✔ | 25 | 18 (18) | 25 | 0 | 0 | 2 | 42 / 0 | 0 | 44 |
 | 1942-1943 | 28 | 18 (18) | 26 | 1 | 1 | 4 | 43 / 9 | 0 | 52.2 |
-| 1943-1944 | 31 | 17 (18) | 29 | 2 | 0 | 4 | 68 / 14 | 0 | 82.5 |
+| 1943-1944 ✔ | 33 | 18 (18) | 33 | 0 | 0 | 0 | 16 / 4 | 0 | 17 |
 | 1944-1945 | 2 | 0 | 1 | 1 | 0 | 0 | 0 / 3 | 0 | 1.8 |
 | 1945-1946 | 21 | 20 (20) | 8 | 12 | 1 | 1 | 8 / 3 | 0 | 23.8 |
 | 1946-1947 | 22 | 20 (20) | 5 | 7 | 10 | 10 | 36 / 5 | 0 | 74.2 |

@@ -22,8 +22,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Sterfdatum ontbreekt (geldt als overleden) | 13 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 68 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 95 |
+| Scoreverloop onvolledig of tegenstrijdig | 50 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 103 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 491 |
@@ -84,7 +84,7 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (68)
+## Scoreverloop onvolledig of tegenstrijdig (50)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
@@ -121,24 +121,6 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1943-03-07 RFC Roermond - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1943-05-16 VVV - Sevenum 5-0: 2 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-05-23 Weert'08 - VVV 0-2: 1 doelpunten in het scoreverloop, uitslag telt 2
-- 1943-09-12 Helmondia - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
-- 1943-09-19 VVV - VIOST 3-1: 1 doelpunten in het scoreverloop, uitslag telt 4
-- 1943-09-26 Nevelo - VVV 1-4: 1 doelpunten in het scoreverloop, uitslag telt 5
-- 1943-10-17 VVV - Tivoli 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
-- 1943-10-24 SV Blerick - VVV 2-6: 1 doelpunten in het scoreverloop, uitslag telt 8
-- 1943-10-31 Kolping SDW - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
-- 1943-11-28 VVV - Helmondia 5-3: 2 doelpunten in het scoreverloop, uitslag telt 8
-- 1943-12-05 Helmond - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
-- 1943-12-12 VVV - SV Blerick 5-2: 2 doelpunten in het scoreverloop, uitslag telt 7
-- 1944-01-09 VVV - Nevelo 10-0: 1 doelpunten in het scoreverloop, uitslag telt 10
-- 1944-02-06 VVV - Brabantia 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
-- 1944-03-12 De Valk - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
-- 1944-03-19 VVV - De Valk 3-1: 1 doelpunten in het scoreverloop, uitslag telt 4
-- 1944-03-26 Sittardsche Boys - VVV 1-4: 2 doelpunten in het scoreverloop, uitslag telt 5
-- 1944-04-02 VVV - TSC 4-1: 2 doelpunten in het scoreverloop, uitslag telt 5
-- 1944-04-23 VVV - Goes 2-0: 1 doelpunten in het scoreverloop, uitslag telt 2
-- 1944-05-14 VVV - Limburgia 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
-- 1944-05-21 TSC - VVV 2-5: 1 doelpunten in het scoreverloop, uitslag telt 7
 - 1946-03-17 Limburgia - VVV 7-4: 1 doelpunten in het scoreverloop, uitslag telt 11
 - 1946-09-29 Baronie-DNL - VVV 0-4: 2 doelpunten in het scoreverloop, uitslag telt 4
 - 1946-10-13 VVV - Helmondia 4-1: 2 doelpunten in het scoreverloop, uitslag telt 5
@@ -157,7 +139,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (95)
+## Doelpunten in de opstelling kloppen niet met de uitslag (103)
 
 Officiële duels met compleet scoreverloop.
 
@@ -217,6 +199,14 @@ Officiële duels met compleet scoreverloop.
 - 1938-11-27 ESV - VVV 0-4: spelers samen 3 doelpunten, VVV scoorde 4
 - 1938-12-11 VVV - Tegelen 5-0: spelers samen 4 doelpunten, VVV scoorde 5
 - 1943-02-14 VVV - Tivoli 5-0: spelers samen 4 doelpunten, VVV scoorde 5
+- 1943-09-26 Nevelo - VVV 1-4: spelers samen 3 doelpunten, VVV scoorde 4
+- 1943-10-03 VVV - De Valk 3-2: spelers samen 2 doelpunten, VVV scoorde 3
+- 1943-10-24 SV Blerick - VVV 2-6: spelers samen 5 doelpunten, VVV scoorde 6
+- 1943-11-21 De Valk - VVV 2-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1944-02-27 VIOST - VVV 2-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1944-03-26 Sittardsche Boys - VVV 1-4: spelers samen 3 doelpunten, VVV scoorde 4
+- 1944-04-23 VVV - Goes 2-0: spelers samen 1 doelpunten, VVV scoorde 2
+- 1944-05-21 TSC - VVV 2-5: spelers samen 2 doelpunten, VVV scoorde 5 (waarvan 1 eigen doelpunt tegenstander)
 - 1945-11-11 Bleijerheide - VVV 6-4: spelers samen 1 doelpunten, VVV scoorde 4 (waarvan 1 eigen doelpunt tegenstander)
 - 1945-12-02 De Spechten - VVV 0-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1946-02-10 PSV - VVV 2-4: spelers samen 3 doelpunten, VVV scoorde 4
