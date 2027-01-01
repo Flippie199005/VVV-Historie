@@ -121,6 +121,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(!/^ ?\(\d/.test(h.split(zin)[1]||''),l+': '+x.id+' geen leeftijd bij overlijden');ok(/†/.test(txt(L.w,'#main h1')),l+': '+x.id+' kruisje in de titel')}
    const ja=(DD.players.find(x=>x.dj&&/^\d{4}$/.test(x.dj)));if(ja){await go(nw,'#/speler/'+ja.id);ok(txt(nw,'#main .hero').includes('Overleden '+ja.dj),'alleen jaar: Overleden '+ja.dj)}
    const W=JSON.parse(rd('site/week.json'));for(const j of (W.jarigen||[]).filter(j=>dj.some(x=>x.id===j.id)))ok(j.overleden===true,'week.json: '+j.id+' jarig als overleden')}
+  // doelpunten zonder stand (bijv. VVV – Kolping SDW 4-6-1944): elke maker staat in het scoreverloop, zonder "undefined" of lege stand
+  {const m=DD.matches.find(m=>(m.ev||[]).some(e=>!e.s&&e.i!=null)&&(m.ev||[]).some(e=>e.s));ok(!!m,'data heeft een duel met doelpunten zonder stand');
+   if(m){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const L=[...nw.document.querySelectorAll('#main ol.tl li')];const tx=txt(nw,'#main ol.tl');
+    ok(L.length===m.ev.length&&m.ev.every(e=>e.i==null||tx.includes(DD.players[e.i].n||DD.players[e.i])),'duel '+m.d+': alle makers in het scoreverloop');
+    ok(!/undefined|NaN|null/.test(tx)&&!L.some(li=>/(^|\s)-(\s|$)/.test((li.querySelector('.ts')||{}).textContent||'')),'duel '+m.d+': geen lege stand of undefined')}}
   // soortfilter: een type staat er alleen in als er duels van dat type zijn (type O "onbekend" verdwijnt vanzelf; 'O' zelf = alle officiële)
   {await go(nw,'#/wedstrijden');const O=[...nw.document.querySelectorAll('#mf-c option')];const T=DD.types||{};
    for(const k of Object.keys(T)){const bet=DD.matches.some(m=>m.c===k&&m.tp!=='A'&&!m.toernooi),am=DD.matches.some(m=>m.c===k&&m.tp==='A'&&!m.toernooi);

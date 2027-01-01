@@ -252,7 +252,7 @@ td.score{font-size:18px}
 .tl .t-m{grid-column:2;grid-row:1;text-align:center;font-family:var(--head);font-weight:700;font-size:18px}
 .tl .t-h{grid-column:1;grid-row:1;text-align:right}.tl .t-a{grid-column:3;grid-row:1}
 .tl li.vvv{background:linear-gradient(90deg,transparent,var(--me),transparent)}
-.tl .ts{font-family:var(--head);font-size:17px;margin-left:4px}
+.tl .ts{font-family:var(--head);font-size:17px;margin-left:4px;white-space:nowrap}
 .lu td:first-child{min-width:160px}
 .swap{display:inline-block;font-size:13px;margin-right:6px;white-space:nowrap}.swap.in{color:var(--win)}.swap.out{color:var(--loss)}
 .balls{margin-left:2px;font-size:13px}

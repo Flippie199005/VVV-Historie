@@ -1201,4 +1201,5 @@ window.I18N=window.I18N||{};window.I18N.en={"overleden":"deceased",
 "finale":"final",
 "2e klasse B":"2nd class B",
 "2e klasse Zuid B":"2nd class South B",
-"Zilveren Bal (regionaal)":"Zilveren Bal (regional)"};
+"Zilveren Bal (regionaal)":"Zilveren Bal (regional)",
+"Op 6 februari 1944 werd VVV na de 3-0 tegen Brabantia eerste in de 2e klasse C. Omdat de competitie over twee seizoenen liep, moest VVV nog tegen De Valk, de kampioen van 1942-43; na 4-2 en 3-1 was VVV op 19 maart 1944 definitief kampioen en speelde het de promotiecompetitie (derde, achter Limburgia en Sittardsche Boys).":"On 6 February 1944, after a 3-0 win over Brabantia, VVV went top of the 2nd class C. Because the competition ran over two seasons, VVV still had to play De Valk, the 1942-43 champions; after 4-2 and 3-1 VVV were confirmed as champions on 19 March 1944 and played in the promotion competition (third, behind Limburgia and Sittardsche Boys)."};

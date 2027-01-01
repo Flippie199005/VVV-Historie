@@ -3239,7 +3239,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   29-5-1944; `wid` is nu `1944-05-29`. Er verwijst niets in de data, stats of beeldbank naar `1944-05-28`, maar een opgeslagen link
   `#/…/1944-05-28` vindt het duel niet meer. Als C of D een doorverwijzing van oude wedstrijd-ID's wil (zoals bij samengevoegde
   personen), is dit het enige geval: `1944-05-28` → `1944-05-29`.
-- **D – tekst kampioenschap 1943-44 (1-1-2027), alleen als D een seizoens- of tijdlijntekst wil:**
+- ~~**D – tekst kampioenschap 1943-44 (1-1-2027), alleen als D een seizoens- of tijdlijntekst wil:**
   - NL: "Op 6 februari 1944 werd VVV na de 3-0 tegen Brabantia eerste in de 2e klasse C. Omdat de competitie over twee seizoenen liep,
     moest VVV nog tegen De Valk, de kampioen van 1942-43; na 4-2 en 3-1 was VVV op 19 maart 1944 definitief kampioen en speelde het de
     promotiecompetitie (derde, achter Limburgia en Sittardsche Boys)."
@@ -3249,7 +3249,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - EN: "On 6 February 1944, after a 3-0 win over Brabantia, VVV went top of the 2nd class C. Because the competition ran over two
     seasons, VVV still had to play De Valk, the 1942-43 champions; after 4-2 and 3-1 VVV were confirmed as champions on 19 March 1944 and
     played in the promotion competition (third, behind Limburgia and Sittardsche Boys)."
-  - Bronnen: NVC 7-2-1944, 3-12-1943, 21-2-1944 en 20-3-1944; De Telegraaf 30-5-1944 (eindstand promotie).
+  - Bronnen: NVC 7-2-1944, 3-12-1943, 21-2-1944 en 20-3-1944; De Telegraaf 30-5-1944 (eindstand promotie).~~ (gedaan door D, 1-1-2027: standnotitie `standen["1943-1944"]`, met DE/EN)
 - ~~**D – toernooinaam "Zilveren Bal (regionaal)" vertalen (31-12-2026):** "Zilveren Bal" blijft; voorstel DE "Zilveren Bal (regional)",
   EN "Zilveren Bal (regional)". Zoeken op "Zilveren Bal" moet deze twee duels (6-4 en 22-6-1924) blijven vinden.~~ (gedaan door D, 1-1-2027)
 - ~~**D – test zoeken "zilveren bal" (31-12-2026):** `pipeline/test_claude.js` (regel 327) verwacht precies de duels met
@@ -3999,6 +3999,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- 1943-44 (1-1-2027, punt van B, opdracht coördinator): de kampioenstekst van B (NL/DE/EN) door D ingevoerd als standnotitie
+  `standen["1943-1944"].notitie`. VVV – Kolping SDW 4-6-1944: alle elf makers staan in het scoreverloop, de zeven zonder stand zonder
+  "undefined" of lege stand (NL/DE/EN, 390 px); alleen de stand (bijv. "2-0") brak op 390 px midden in af en blijft nu heel (`.tl .ts`
+  nowrap). Test met een duel met doelpunten zonder stand (zonder vaste namen). BUILD 2027-01-01-1.
 - Zilveren Bal (regionaal) 1924 (1-1-2027, besluit Dave 31-12-2026, punten van B): DE/EN "Zilveren Bal (regional)". Zoektest telt nu de duels
   waarvan het toernooi met "Zilveren Bal" begint; nieuwe controle: het filter "Zilveren Bal" bevat de regionale duels niet, de regionale
   Zilveren Bal is een eigen amateurtoernooi in het soortfilter en de erelijst heeft geen Zilveren Bal in dat seizoen. `ISHOOFD` (palmares)
