@@ -10,7 +10,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | zonder toeschouwers | 7 |
 | zonder scheidsrechter | 41 |
 | zonder compleet scoreverloop | 1 |
-| zonder ruststand | 197 |
+| zonder ruststand | 169 |
 | zonder kaarten-gegevens | 1304 |
 
 ## Overzicht
@@ -34,7 +34,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 24 |
-| Bronnen die afwijken van de site | 266 |
+| Bronnen die afwijken van de site | 341 |
 
 ## Geboortedatum verschilt per bron (2)
 
@@ -1007,7 +1007,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (266)
+## Bronnen die afwijken van de site (341)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1019,7 +1019,82 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 11.000 toeschouwers (site: 12.000); scheidsrechter Kiewiet (site: Keeweek (Winschoten))
 - Alkmaar '54 - VVV: Nieuwe provinciale Groninger courant 1958-06-16: noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)
 - VVV - Borussia Mönchengladbach: Wikipedia – VVV in het seizoen 1959/60: thuis/uit: VVV uit (site: VVV thuis)
+- Willem II - VVV: Dagblad voor Noord-Limburg 1960-09-05: doelpunt Frans de Bruin in minuut 23 (site: 29); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 61 (site: 77)
+- Willem II - VVV: De Volkskrant 1960-09-05: doelpunt Frans de Bruin in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 36 (site: 40); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 60 (site: 77); doelpunt Coy Koopal in minuut 64 (site: 80)
+- Willem II - VVV: Limburgsch Dagblad 1960-09-05: doelpunt Frans de Bruin in minuut 39 (site: 29); doelpunt Coy Koopal in minuut 63 (site: 77); doelpunt Coy Koopal in minuut 67 (site: 80)
+- Willem II - VVV: De Nieuwe Limburger 1960-09-05: doelpunt Coy Koopal in minuut 63 (site: 77); doelpunt Coy Koopal in minuut 67 (site: 80)
+- Willem II - VVV: Algemeen Handelsblad 1960-09-05: doelpunt Coy Koopal in minuut 63 (site: 77); doelpunt Coy Koopal in minuut 66 (site: 80)
+- Willem II - VVV: Algemeen Dagblad 1960-09-05: doelpunt Frans de Bruin in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 35 (site: 40); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 60 (site: 77); doelpunt Coy Koopal in minuut 70 (site: 80)
+- VVV - Sittardia: Dagblad voor Noord-Limburg 1960-09-19: doelpunt Gerard Gruisen in minuut 74 (site: 73)
+- VVV - Sittardia: Limburgsch Dagblad 1960-09-19: doelpunt Gerard Gruisen in minuut 75 (site: 73)
+- SC Enschede - VVV: Dagblad voor Noord-Limburg 1960-09-26: doelpunt Graham Edwards in minuut 18 (site: 17)
+- SC Enschede - VVV: Twentsch dagblad Tubantia 1960-09-26: doelpunt Graham Edwards in minuut 16 (site: 17)
+- SC Enschede - VVV: Twentsche courant 1960-09-26: doelpunt Graham Edwards in minuut 20 (site: 17)
+- SC Enschede - VVV: Limburgsch Dagblad 1960-09-26: doelpunt Graham Edwards in minuut 15 (site: 17)
+- SC Enschede - VVV: De Telegraaf 1960-09-26: doelpunt Graham Edwards in minuut 15 (site: 17)
+- SC Enschede - VVV: Algemeen Dagblad 1960-09-26: doelpunt Graham Edwards in minuut 16 (site: 17)
+- SC Enschede - VVV: Deventer dagblad 1960-09-26: doelpunt Graham Edwards in minuut 20 (site: 17)
+- VVV - Alkmaar '54: Het Parool 1960-10-10: doelpunt Tibor Lőrincz in minuut 82 (site: 83)
+- VVV - Alkmaar '54: Algemeen Dagblad 1960-10-10: doelpunt Frans de Bruin in minuut 59 (site: 61)
+- VVV - Alkmaar '54: Nieuwsblad van het Zuiden 1960-10-10: doelpunt Frans de Bruin in minuut 59 (site: 61); doelpunt Piet Buis in minuut 75 (site: 80); doelpunt Tibor Lőrincz in minuut 80 (site: 83); doelpunt Tibor Lőrincz in minuut 82 (site: 85)
+- ADO Den Haag - VVV: Het Rotterdamsch Parool 1960-10-17: doelpunt Jan Schatorjé in minuut 36 (site: 34)
+- ADO Den Haag - VVV: Dagblad voor Noord-Limburg 1960-10-17: doelpunt Jan Schatorjé in minuut 35 (site: 34); doelpunt Herman Teeuwen in minuut 66 (site: 65)
+- ADO Den Haag - VVV: Limburgsch Dagblad 1960-10-17: doelpunt Jan Schatorjé in minuut 36 (site: 34)
+- ADO Den Haag - VVV: Het vaderland 1960-10-17: doelpunt Jan Schatorjé in minuut 37 (site: 34); doelpunt Herman Teeuwen in minuut 66 (site: 65)
+- ADO Den Haag - VVV: Algemeen Dagblad 1960-10-17: doelpunt Jan Schatorjé in minuut 35 (site: 34); doelpunt Herman Teeuwen in minuut 63 (site: 65)
+- VVV - Sparta Rotterdam: De Nieuwe Limburger 1960-10-24: doelpunt Joop Daniëls in minuut 60 (site: 61)
+- VVV - Sparta Rotterdam: Algemeen Dagblad 1960-10-24: doelpunt Cor de Meulemeester in minuut 64 (site: 65)
+- VVV - Sparta Rotterdam: Nieuwsblad van het Zuiden 1960-10-24: doelpunt Joop Daniëls in minuut 60 (site: 61)
+- VVV - Sparta Rotterdam: Het Vrije Volk 1960-10-24: doelpunt Joop Daniëls in minuut 58 (site: 61); doelpunt Cor de Meulemeester in minuut 61 (site: 65)
+- VVV - DWS: Limburgsch Dagblad 1960-11-14: doelpunt Cor de Meulemeester in minuut 29 (site: 30)
+- VVV - DWS: Het Rotterdamsch Parool 1960-11-14: doelpunt Cor de Meulemeester in minuut 29 (site: 30); doelpunt Cor de Meulemeester in minuut 86 (site: 85)
+- VVV - DWS: Algemeen Dagblad 1960-11-14: doelpunt Cor de Meulemeester in minuut 29 (site: 30); doelpunt Cor de Meulemeester in minuut 75 (site: 85)
+- VVV - DWS: Nieuwsblad van het Zuiden 1960-11-14: doelpunt Cor de Meulemeester in minuut 28 (site: 30)
+- DOS - VVV: Het Rotterdamsch Parool 1960-11-21: doelpunt Bert Theunissen in minuut 29 (site: 31)
+- DOS - VVV: Nieuwsblad van het Zuiden 1960-11-21: doelpunt Bert Theunissen in minuut 29 (site: 31)
+- DOS - VVV: Twentsch dagblad Tubantia 1960-11-21: doelpunt Bert Theunissen in minuut 29 (site: 31)
+- VVV - NOAD: Limburgsch Dagblad 1960-11-28: doelpunt Jan Schatorjé in minuut 67 (site: 68); doelpunt Ton van den Hurk in minuut 86 (site: 85)
+- VVV - NOAD: Dagblad voor Noord-Limburg 1960-11-28: doelpunt Cor de Meulemeester in minuut 63 (site: 61); doelpunt Jan Schatorjé in minuut 69 (site: 68)
+- MVV Maastricht - VVV: Het Rotterdamsch Parool 1960-12-12: doelpunt Herman Teeuwen in minuut 6 (site: 7); doelpunt Herman Teeuwen in minuut 60 (site: 62)
+- MVV Maastricht - VVV: Limburgsch Dagblad 1960-12-12: doelpunt Herman Teeuwen in minuut 61 (site: 62)
+- VVV - Rapid JC: Algemeen Dagblad 1960-12-19: doelpunt Mat Loo in minuut 45 (site: 44)
+- VVV - Rapid JC: Limburgsch Dagblad 1960-12-19: doelpunt Herman Teeuwen in minuut 64 (site: 65); doelpunt Wiel Smeets in minuut 88 (site: 89)
+- VVV - Rapid JC: Twentsch dagblad Tubantia 1960-12-19: doelpunt Herman Teeuwen in minuut 64 (site: 65); doelpunt Wiel Smeets in minuut 88 (site: 89)
+- VVV - Rapid JC: Het Rotterdamsch Parool 1960-12-19: doelpunt Mat Loo in minuut 45 (site: 44); doelpunt Wiel Smeets in minuut 90 (site: 89)
+- VVV - NAC Breda: Het Rotterdamsch Parool 1960-12-27: doelpunt Herman Teeuwen in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 64 (site: 63)
+- VVV - NAC Breda: Dagblad voor Noord-Limburg 1960-12-27: doelpunt Herman Teeuwen in minuut 74 (site: 73)
+- VVV - NAC Breda: De Nieuwe Limburger 1960-12-27: doelpunt Herman Teeuwen in minuut 45 (site: 44); doelpunt Frans de Bruin in minuut 85 (site: 84)
+- VVV - NAC Breda: Algemeen Dagblad 1960-12-27: doelpunt Herman Teeuwen in minuut 27 (site: 29); doelpunt Herman Teeuwen in minuut 69 (site: 73); doelpunt Frans de Bruin in minuut 83 (site: 84)
+- VVV - NAC Breda: Limburgsch Dagblad 1960-12-27: doelpunt Jan Schatorjé in minuut 59 (site: 60); doelpunt Herman Teeuwen in minuut 72 (site: 73)
+- Elinkwijk - VVV: Algemeen Dagblad 1961-02-06: doelpunt Hans Sleven in minuut 47 (site: 48)
+- Elinkwijk - VVV: Limburgsch Dagblad 1961-02-06: doelpunt Hans Sleven in minuut 47 (site: 48)
+- Elinkwijk - VVV: De Volkskrant 1961-02-06: doelpunt Hans Sleven in minuut 49 (site: 48); doelpunt Jan Schatorjé in minuut 82 (site: 83)
+- Elinkwijk - VVV: Nieuwe Tilburgsche courant 1961-02-06: doelpunt Jan Schatorjé in minuut 81 (site: 83)
+- VVV - Willem II: Limburgsch Dagblad 1961-02-20: doelpunt Gerrit de Wit in minuut 75 (site: 73); doelpunt Hans-Georg Lambert in minuut 77 (site: 76)
+- VVV - Willem II: De Telegraaf 1961-02-20: doelpunt Gerrit de Wit in minuut 74 (site: 73)
+- Fortuna '54 - VVV: Limburgsch Dagblad 1961-02-27: doelpunt Harrie Heijnen in minuut 86 (site: 85)
+- Fortuna '54 - VVV: Algemeen Dagblad 1961-02-27: doelpunt Cor de Meulemeester in minuut 34 (site: 33)
+- Fortuna '54 - VVV: Nieuwe Tilburgsche courant 1961-02-27: doelpunt Cor de Meulemeester in minuut 34 (site: 33)
+- Fortuna '54 - VVV: De waarheid 1961-02-27: doelpunt Harrie Heijnen in minuut 80 (site: 85)
+- Alkmaar '54 - VVV: Het Rotterdamsch Parool 1961-03-13: doelpunt Harrie Heijnen in minuut 29 (site: 30); doelpunt Siem Tijm in minuut 64 (site: 65); doelpunt Harrie Heijnen in minuut 81 (site: 80); doelpunt Cor Blaauw in minuut 82 (site: 84)
+- Alkmaar '54 - VVV: Algemeen Dagblad 1961-03-13: doelpunt Siem Tijm in minuut 76 (site: 65)
+- Alkmaar '54 - VVV: Limburgsch Dagblad 1961-03-13: doelpunt Harrie Heijnen in minuut 75 (site: 80)
+- Alkmaar '54 - VVV: De Nieuwe Limburger 1961-03-13: doelpunt Harrie Heijnen in minuut 31 (site: 30)
+- Alkmaar '54 - VVV: De Tijd/De Maasbode 1961-03-13: doelpunt Herman Teeuwen in minuut 3 (site: 4); doelpunt Harrie Heijnen in minuut 83 (site: 80)
+- VVV - ADO Den Haag: Het Rotterdamsch Parool 1961-03-20: doelpunt Cor de Meulemeester in minuut 82 (site: 81)
+- VVV - ADO Den Haag: Algemeen Dagblad 1961-03-20: doelpunt Cor de Meulemeester in minuut 39 (site: 38); doelpunt Harrie Heijnen in minuut 52 (site: 61); doelpunt Cor de Meulemeester in minuut 83 (site: 81)
+- VVV - ADO Den Haag: De Telegraaf 1961-03-20: doelpunt Harrie Heijnen in minuut 63 (site: 61)
+- VVV - ADO Den Haag: Limburgsch Dagblad 1961-03-20: doelpunt Cor de Meulemeester in minuut 37 (site: 38)
+- VVV - DOS: Limburgsch Dagblad 1961-04-24: doelpunt Tonny van der Linden in minuut 87 (site: 85)
+- VVV - DOS: Het Rotterdamsch Parool 1961-04-24: doelpunt Tonny van der Linden in minuut 86 (site: 85)
 - VVV - SC Irene: Wikipedia – VVV in het seizoen 1960/61: thuis/uit: VVV uit (site: VVV thuis)
+- NOAD - VVV: Limburgsch Dagblad 1961-05-08: doelpunt Frits Louer in minuut 11 (site: 10); doelpunt Hans Sleven in minuut 37 (site: 32)
+- NOAD - VVV: Nieuwe Tilburgsche courant 1961-05-08: doelpunt Hans Sleven in minuut 33 (site: 32)
+- VVV - PSV: Limburgsch Dagblad 1961-05-26: doelpunt Cor de Meulemeester in minuut 56 (site: 46); doelpunt Willy Erkens in minuut 85 (site: 86)
+- VVV - PSV: De Nieuwe Limburger 1961-05-27: doelpunt Cor de Meulemeester in minuut 57 (site: 46); doelpunt Willy Erkens in minuut 85 (site: 86)
+- VVV - Feyenoord: Limburgsch Dagblad 1961-06-05: doelpunt Coen Moulijn in minuut 43 (site: 42)
+- VVV - Feyenoord: Algemeen Dagblad 1961-06-05: doelpunt Cor de Meulemeester in minuut 18 (site: 17)
+- VVV - Feyenoord: Het Vrije Volk 1961-06-05: doelpunt Cor de Meulemeester in minuut 18 (site: 17); doelpunt Coen Moulijn in minuut 41 (site: 42)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1968/69/Wedstrijden: doelpunten PEC Zwolle: Theo Kok, Jan Fiechter, Benny Carelsz (site: Theo Kok, Jan Fiechter, Puck van der Horst)
 - VVV - PEC Zwolle: De Volkskrant 1968-10-14: 4-3 van Carelsz (site: Van der Horst)

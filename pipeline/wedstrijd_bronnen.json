@@ -8738,15 +8738,69 @@
    "naam": "Dagblad voor Noord-Limburg",
    "datum": "1960-08-16",
    "velden": [
-    "doelpunten"
+    "doelpunten",
+    "uitslag",
+    "ruststand"
    ]
   },
   {
    "naam": "Het Vrije Volk",
    "datum": "1960-08-15",
    "velden": [
-    "doelpunten"
+    "doelpunten",
+    "uitslag",
+    "ruststand"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-08-16",
+   "delpher": "MMCC02:211191039:mpeg21:a00075",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-08-16",
+   "delpher": "MMKB23:001933039:mpeg21:a00097",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Eindhovensch Dagblad",
+   "datum": "1960-08-16",
+   "delpher": "MMRHCE02:163637039:mpeg21:a00118",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 85 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1960-08-15",
+   "delpher": "ddd:010951126:mpeg21:a0172",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
   }
  ],
  "1962-08-26|Excelsior": [
@@ -9970,6 +10024,29 @@
     "ruststand"
    ],
    "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1961-06-02",
+   "delpher": "MMGAGM01:234870051:mpeg21:a00148",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Tijd/De Maasbode",
+   "datum": "1961-06-02",
+   "delpher": "ddd:011232664:mpeg21:a0168",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
   }
  ],
  "1962-04-29|Vitesse": [
@@ -52892,6 +52969,3028 @@
    ],
    "noemt_minuten": true,
    "notitie": "wedstrijdtabel per editie: datum, uitslag, makers met minuten en de strafschoppenserie"
+  }
+ ],
+ "1960-09-04|Willem II": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-09-05",
+   "delpher": "MMCC02:211191056:mpeg21:a00055",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans de Bruin in minuut 23 (site: 29)",
+    "doelpunt Jan Schatorjé in minuut 57 (site: 59)",
+    "doelpunt Coy Koopal in minuut 61 (site: 77)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1960-09-05",
+   "delpher": "ABCDDD:010875423:mpeg21:a0189",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans de Bruin in minuut 30 (site: 29)",
+    "doelpunt Jan Schatorjé in minuut 36 (site: 40)",
+    "doelpunt Jan Schatorjé in minuut 57 (site: 59)",
+    "doelpunt Coy Koopal in minuut 60 (site: 77)",
+    "doelpunt Coy Koopal in minuut 64 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Arnhemsche courant",
+   "datum": "1960-09-05",
+   "delpher": "MMKB19:000322057:mpeg21:a00027",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Deventer dagblad",
+   "datum": "1960-09-05",
+   "delpher": "MMHCO02:163935057:mpeg21:a00077",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-09-05",
+   "delpher": "MMKB23:001933056:mpeg21:a00104",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans de Bruin in minuut 39 (site: 29)",
+    "doelpunt Coy Koopal in minuut 63 (site: 77)",
+    "doelpunt Coy Koopal in minuut 67 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-09-05",
+   "delpher": "MMCC01:048064004:mpeg21:a00062",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Coy Koopal in minuut 63 (site: 77)",
+    "doelpunt Coy Koopal in minuut 67 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1960-09-05",
+   "delpher": "KBNRC01:000036173:mpeg21:a0155",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Coy Koopal in minuut 63 (site: 77)",
+    "doelpunt Coy Koopal in minuut 66 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-09-05",
+   "delpher": "MMKB19:000343004:mpeg21:a00147",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans de Bruin in minuut 30 (site: 29)",
+    "doelpunt Jan Schatorjé in minuut 35 (site: 40)",
+    "doelpunt Jan Schatorjé in minuut 57 (site: 59)",
+    "doelpunt Coy Koopal in minuut 60 (site: 77)",
+    "doelpunt Coy Koopal in minuut 70 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-09-18|Sittardia": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-09-19",
+   "delpher": "MMCC02:211191068:mpeg21:a00057",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Gerard Gruisen in minuut 74 (site: 73)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-09-19",
+   "delpher": "MMCC01:048064016:mpeg21:a00037",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-09-19",
+   "delpher": "MMKB23:001933068:mpeg21:a00053",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Gerard Gruisen in minuut 75 (site: 73)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1960-09-19",
+   "delpher": "ddd:010951156:mpeg21:a0184",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-09-25|SC Enschede": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-09-26",
+   "delpher": "MMCC02:211191073:mpeg21:a00053",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 18 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-09-26",
+   "delpher": "MMCC01:048064022:mpeg21:a00048",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1960-09-26",
+   "delpher": "ABCDDD:010875441:mpeg21:a0167",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1960-09-26",
+   "delpher": "MMHCO02:163783022:mpeg21:a00155",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 16 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsche courant",
+   "datum": "1960-09-26",
+   "delpher": "MMCOLO01:280951074:mpeg21:a00065",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 20 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-09-26",
+   "delpher": "MMKB23:001933074:mpeg21:a00074",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 15 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1960-09-26",
+   "delpher": "ddd:110588038:mpeg21:a0185",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 15 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-09-26",
+   "delpher": "MMKB19:000343022:mpeg21:a00135",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 16 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwe Tilburgsche courant",
+   "datum": "1960-09-26",
+   "delpher": "MMKB19:000263074:mpeg21:a00059",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Provinciale Overijsselsche en Zwolsche courant",
+   "datum": "1960-09-26",
+   "delpher": "MMHCO02:163883075:mpeg21:a00055",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1960-09-26",
+   "delpher": "ddd:010615739:mpeg21:a0152",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Deventer dagblad",
+   "datum": "1960-09-26",
+   "delpher": "MMHCO02:163935075:mpeg21:a00088",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Graham Edwards in minuut 20 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-10-09|Alkmaar '54": [
+  {
+   "naam": "Het Parool",
+   "datum": "1960-10-10",
+   "delpher": "ABCDDD:010838822:mpeg21:a0236",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Tibor Lőrincz in minuut 82 (site: 83)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-10-10",
+   "delpher": "MMKB23:001934008:mpeg21:a00068",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-10-10",
+   "delpher": "MMCC02:211192008:mpeg21:a00046",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-10-10",
+   "delpher": "MMCC01:048064034:mpeg21:a00072",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-10-10",
+   "delpher": "MMKB19:000343034:mpeg21:a00095",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans de Bruin in minuut 59 (site: 61)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-10-10",
+   "delpher": "MMKB19:000655008:mpeg21:a00044",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans de Bruin in minuut 59 (site: 61)",
+    "doelpunt Piet Buis in minuut 75 (site: 80)",
+    "doelpunt Tibor Lőrincz in minuut 80 (site: 83)",
+    "doelpunt Tibor Lőrincz in minuut 82 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1960-10-10",
+   "delpher": "ABCDDD:010875453:mpeg21:a0140",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Deventer dagblad",
+   "datum": "1960-10-10",
+   "delpher": "MMHCO02:163936008:mpeg21:a00062",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-10-16|ADO Den Haag": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-10-17",
+   "delpher": "MMKB23:001934014:mpeg21:a00057",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 36 (site: 34)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-10-17",
+   "delpher": "MMSARO02:164911014:mpeg21:a00079",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 36 (site: 34)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-10-17",
+   "delpher": "MMCC02:211192014:mpeg21:a00041",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 35 (site: 34)",
+    "doelpunt Herman Teeuwen in minuut 66 (site: 65)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-10-17",
+   "delpher": "MMKB23:001934014:mpeg21:a00051",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 36 (site: 34)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het vaderland",
+   "datum": "1960-10-17",
+   "delpher": "MMKB19:000860040:mpeg21:a00093",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 37 (site: 34)",
+    "doelpunt Herman Teeuwen in minuut 66 (site: 65)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1960-10-17",
+   "delpher": "ddd:010471333:mpeg21:a0132",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1960-10-17",
+   "delpher": "KBNRC01:000036292:mpeg21:a0155",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-10-17",
+   "delpher": "MMKB19:000343040:mpeg21:a00113",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 35 (site: 34)",
+    "doelpunt Herman Teeuwen in minuut 63 (site: 65)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Eindhovensch Dagblad",
+   "datum": "1960-10-17",
+   "delpher": "MMRHCE02:163638014:mpeg21:a00106",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Tijd/De Maasbode",
+   "datum": "1960-10-17",
+   "delpher": "ddd:011234130:mpeg21:a0150",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1960-10-17",
+   "delpher": "ABCDDD:010838828:mpeg21:a0164",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-10-23|Sparta Rotterdam": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-10-24",
+   "delpher": "MMKB23:001934020:mpeg21:a00066",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-10-24",
+   "delpher": "MMSARO02:164911020:mpeg21:a00115",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-10-24",
+   "delpher": "MMCC02:211192020:mpeg21:a00056",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-10-24",
+   "delpher": "MMCC01:048065012:mpeg21:a00063",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Joop Daniëls in minuut 60 (site: 61)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-10-24",
+   "delpher": "MMKB19:000343046:mpeg21:a00125",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 64 (site: 65)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-10-24",
+   "delpher": "MMKB19:000655020:mpeg21:a00042",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Joop Daniëls in minuut 60 (site: 61)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1960-10-24",
+   "delpher": "ddd:010951186:mpeg21:a0253",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Joop Daniëls in minuut 58 (site: 61)",
+    "doelpunt Cor de Meulemeester in minuut 61 (site: 65)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1960-10-24",
+   "delpher": "ABCDDD:010838834:mpeg21:a0171",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-11-13|DWS": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-11-14",
+   "delpher": "MMKB23:001934037:mpeg21:a00063",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 28 (site: 30)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-11-14",
+   "delpher": "MMKB23:001934037:mpeg21:a00073",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 29 (site: 30)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-11-14",
+   "delpher": "MMSARO02:164911038:mpeg21:a00073",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 29 (site: 30)",
+    "doelpunt Cor de Meulemeester in minuut 86 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-11-14",
+   "delpher": "MMKB19:000344012:mpeg21:a00126",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 29 (site: 30)",
+    "doelpunt Cor de Meulemeester in minuut 75 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-11-14",
+   "delpher": "MMCC01:048065029:mpeg21:a00067",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-11-14",
+   "delpher": "MMCC02:211192037:mpeg21:a00049",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-11-14",
+   "delpher": "MMKB19:000655037:mpeg21:a00050",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 28 (site: 30)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1960-11-14",
+   "delpher": "ABCDDD:010877897:mpeg21:a0210",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwe Tilburgsche courant",
+   "datum": "1960-11-14",
+   "delpher": "MMKB19:000270037:mpeg21:a00105",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-11-20|DOS": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-11-21",
+   "delpher": "MMKB23:001934043:mpeg21:a00066",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-11-21",
+   "delpher": "MMSARO02:164911044:mpeg21:a00078",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Bert Theunissen in minuut 29 (site: 31)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-11-21",
+   "delpher": "MMKB19:000344018:mpeg21:a00132",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-11-21",
+   "delpher": "MMKB19:000655043:mpeg21:a00036",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Bert Theunissen in minuut 29 (site: 31)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1960-11-21",
+   "delpher": "MMHCO02:163784018:mpeg21:a00152",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Bert Theunissen in minuut 29 (site: 31)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-11-21",
+   "delpher": "MMCC02:211192043:mpeg21:a00051",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-11-21",
+   "delpher": "MMCC02:211192043:mpeg21:a00050",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 51 (site: 50)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-11-21",
+   "delpher": "MMCC01:048066001:mpeg21:a00054",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Martin Okhuijsen in minuut 6 (site: 8)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-11-21",
+   "delpher": "MMKB23:001934043:mpeg21:a00082",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-11-27|NOAD": [
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-11-28",
+   "delpher": "MMSARO02:164911050:mpeg21:a00067",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-11-28",
+   "delpher": "MMKB23:001934049:mpeg21:a00059",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 67 (site: 68)",
+    "doelpunt Ton van den Hurk in minuut 86 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-11-28",
+   "delpher": "MMCC02:211192049:mpeg21:a00053",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 63 (site: 61)",
+    "doelpunt Jan Schatorjé in minuut 69 (site: 68)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-11-28",
+   "delpher": "MMCC01:048066007:mpeg21:a00064",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 28 (site: 26)",
+    "doelpunt Cor de Meulemeester in minuut 34 (site: 32)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-11-28",
+   "delpher": "MMKB19:000655049:mpeg21:a00052",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1960-11-28",
+   "delpher": "ABCDDD:010838991:mpeg21:a0187",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-12-11|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-12",
+   "delpher": "MMKB23:001934061:mpeg21:a00055",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 21 (site: 20)",
+    "doelpunt Herman Teeuwen in minuut 61 (site: 62)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-12",
+   "delpher": "MMKB23:001934061:mpeg21:a00050",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 21 (site: 20)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-12-12",
+   "delpher": "MMCC02:211192061:mpeg21:a00047",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-12-12",
+   "delpher": "MMSARO02:164911062:mpeg21:a00075",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 6 (site: 7)",
+    "doelpunt Herman Teeuwen in minuut 60 (site: 62)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-12-12",
+   "delpher": "MMKB19:000344036:mpeg21:a00123",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1960-12-12",
+   "delpher": "ABCDDD:010877921:mpeg21:a0191",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1960-12-12",
+   "delpher": "ABCDDD:010839003:mpeg21:a0181",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-12",
+   "delpher": "MMKB23:001934061:mpeg21:a00052",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 61 (site: 62)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-12-18|Rapid JC": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-12-19",
+   "delpher": "MMCC02:211192067:mpeg21:a00059",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-12-19",
+   "delpher": "MMKB19:000344042:mpeg21:a00153",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Mat Loo in minuut 45 (site: 44)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-12-19",
+   "delpher": "MMCC01:048066025:mpeg21:a00038",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Huub Lenz in minuut 36 (site: 35)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-19",
+   "delpher": "MMKB23:001934067:mpeg21:a00052",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-19",
+   "delpher": "MMKB23:001934067:mpeg21:a00053",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 64 (site: 65)",
+    "doelpunt Wiel Smeets in minuut 88 (site: 89)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1960-12-19",
+   "delpher": "ABCDDD:010877927:mpeg21:a0180",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 15 (site: 16)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1960-12-19",
+   "delpher": "ABCDDD:010839009:mpeg21:a0165",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-19",
+   "delpher": "MMKB23:001934067:mpeg21:a00057",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 64 (site: 65)",
+    "doelpunt Wiel Smeets in minuut 88 (site: 89)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1960-12-19",
+   "delpher": "MMHCO02:163785016:mpeg21:a00142",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 64 (site: 65)",
+    "doelpunt Wiel Smeets in minuut 88 (site: 89)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-12-19",
+   "delpher": "MMSARO02:164911068:mpeg21:a00087",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Mat Loo in minuut 45 (site: 44)",
+    "doelpunt Wiel Smeets in minuut 90 (site: 89)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1960-12-19",
+   "delpher": "ddd:010949352:mpeg21:a0176",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1960-12-26|NAC Breda": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-27",
+   "delpher": "MMKB23:001934073:mpeg21:a00058",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 59 (site: 60)",
+    "doelpunt Herman Teeuwen in minuut 72 (site: 73)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1960-12-27",
+   "delpher": "MMSARO02:164911074:mpeg21:a00068",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 30 (site: 29)",
+    "doelpunt Jan Schatorjé in minuut 64 (site: 63)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-12-27",
+   "delpher": "MMCC02:211192073:mpeg21:a00069",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 74 (site: 73)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1960-12-27",
+   "delpher": "MMCC01:048066031:mpeg21:a00063",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 45 (site: 44)",
+    "doelpunt Frans de Bruin in minuut 85 (site: 84)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-12-27",
+   "delpher": "MMKB19:000344048:mpeg21:a00125",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 27 (site: 29)",
+    "doelpunt Herman Teeuwen in minuut 69 (site: 73)",
+    "doelpunt Frans de Bruin in minuut 83 (site: 84)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-12-27",
+   "delpher": "MMKB23:001934073:mpeg21:a00074",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 59 (site: 60)",
+    "doelpunt Herman Teeuwen in minuut 72 (site: 73)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1960-12-27",
+   "delpher": "ABCDDD:010839015:mpeg21:a0160",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-01-01|Fortuna '54": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-01-02",
+   "delpher": "MMKB23:001931001:mpeg21:a00084",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-01-02",
+   "delpher": "MMCC01:048067001:mpeg21:a00037",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-01-02",
+   "delpher": "ABCDDD:010880197:mpeg21:a0145",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-01-02",
+   "delpher": "ABCDDD:010839125:mpeg21:a0187",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwe Haarlemsche courant",
+   "datum": "1961-01-02",
+   "delpher": "MMNHA03:179271001:mpeg21:a00160",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1961-01-02",
+   "delpher": "ddd:010615822:mpeg21:a0156",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-01-08|Feyenoord": [
+  {
+   "naam": "Het Parool",
+   "datum": "1961-01-09",
+   "delpher": "ABCDDD:010839131:mpeg21:a0165",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-01-09",
+   "delpher": "MMCC01:048067007:mpeg21:a00078",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-01-09",
+   "delpher": "MMSARO03:259010007:mpeg21:a00113",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-01-09",
+   "delpher": "MMKB23:001931007:mpeg21:a00061",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-01-09",
+   "delpher": "ABCDDD:010880203:mpeg21:a0170",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1961-01-09",
+   "delpher": "MMGAGM01:234871007:mpeg21:a00060",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-01-09",
+   "delpher": "MMKB23:001931007:mpeg21:a00056",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-01-09",
+   "delpher": "MMSARO03:259010007:mpeg21:a00081",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1961-01-09",
+   "delpher": "MMHCO02:163786007:mpeg21:a00145",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-01-15|Ajax": [
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-01-16",
+   "delpher": "MMCC01:048067013:mpeg21:a00039",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-01-16",
+   "delpher": "MMKB23:001931013:mpeg21:a00078",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1961-01-16",
+   "delpher": "ddd:110588132:mpeg21:a0191",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-01-16",
+   "delpher": "KBPERS01:002803013:mpeg21:a00126",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Hans Sleven in minuut 89 (site: 87)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Tijd/De Maasbode",
+   "datum": "1961-01-16",
+   "delpher": "ddd:011234233:mpeg21:a0135",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-01-16",
+   "delpher": "MMSARO03:259010013:mpeg21:a00095",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-01-16",
+   "delpher": "MMKB23:001931013:mpeg21:a00073",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1961-01-16",
+   "delpher": "MMHCO02:163786013:mpeg21:a00148",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-02-05|Elinkwijk": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-02-06",
+   "delpher": "MMKB23:001931031:mpeg21:a00058",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Hans Sleven in minuut 47 (site: 48)",
+    "doelpunt Jan Schatorjé in minuut 85 (site: 83)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-02-06",
+   "delpher": "KBPERS01:002803031:mpeg21:a00093",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Hans Sleven in minuut 47 (site: 48)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-02-06",
+   "delpher": "MMKB23:001931031:mpeg21:a00080",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Hans Sleven in minuut 47 (site: 48)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-02-06",
+   "delpher": "MMCC01:048067031:mpeg21:a00035",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-02-06",
+   "delpher": "ABCDDD:010880226:mpeg21:a0156",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Hans Sleven in minuut 49 (site: 48)",
+    "doelpunt Jan Schatorjé in minuut 82 (site: 83)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1961-02-06",
+   "delpher": "ddd:010371005:mpeg21:a0098",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1961-02-06",
+   "delpher": "ddd:010615850:mpeg21:a0159",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwe Tilburgsche courant",
+   "datum": "1961-02-06",
+   "delpher": "MMKB19:000279031:mpeg21:a00044",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Jan Schatorjé in minuut 81 (site: 83)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Ons Noorden",
+   "datum": "1961-02-06",
+   "delpher": "MMRHCG04:235402031:mpeg21:a00056",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-02-19|Willem II": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-02-20",
+   "delpher": "MMKB23:001931043:mpeg21:a00074",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Gerrit de Wit in minuut 75 (site: 73)",
+    "doelpunt Hans-Georg Lambert in minuut 77 (site: 76)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-02-20",
+   "delpher": "ABCDDD:010839167:mpeg21:a0181",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-02-20",
+   "delpher": "KBPERS01:002803043:mpeg21:a00114",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-02-20",
+   "delpher": "MMCC01:048068004:mpeg21:a00061",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-02-20",
+   "delpher": "MMKB23:001931043:mpeg21:a00079",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Gerrit de Wit in minuut 75 (site: 73)",
+    "doelpunt Hans-Georg Lambert in minuut 77 (site: 76)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1961-02-20",
+   "delpher": "ddd:110588213:mpeg21:a0234",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Gerrit de Wit in minuut 74 (site: 73)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1961-02-20",
+   "delpher": "MMGAGM01:234871043:mpeg21:a00053",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-02-26|Fortuna '54": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-02-27",
+   "delpher": "MMKB23:001931049:mpeg21:a00046",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 86 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-02-27",
+   "delpher": "MMKB23:001931049:mpeg21:a00043",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 86 (site: 85)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-02-27",
+   "delpher": "KBPERS01:002803049:mpeg21:a00103",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 34 (site: 33)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-02-27",
+   "delpher": "MMCC01:048068010:mpeg21:a00043",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1961-02-27",
+   "delpher": "ddd:110588219:mpeg21:a0270",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwe Tilburgsche courant",
+   "datum": "1961-02-27",
+   "delpher": "MMKB19:000279049:mpeg21:a00047",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 34 (site: 33)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1961-02-27",
+   "delpher": "ddd:010371023:mpeg21:a0094",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 80 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-03-12|Alkmaar '54": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-03-13",
+   "delpher": "MMKB23:001931061:mpeg21:a00052",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 3 (site: 4)",
+    "doelpunt Harrie Heijnen in minuut 81 (site: 80)",
+    "doelpunt Cor Blaauw in minuut 83 (site: 84)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-03-13",
+   "delpher": "MMSARO03:259011011:mpeg21:a00083",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 29 (site: 30)",
+    "doelpunt Siem Tijm in minuut 64 (site: 65)",
+    "doelpunt Harrie Heijnen in minuut 81 (site: 80)",
+    "doelpunt Cor Blaauw in minuut 82 (site: 84)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-03-13",
+   "delpher": "KBPERS01:002793011:mpeg21:a00139",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Siem Tijm in minuut 76 (site: 65)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-03-13",
+   "delpher": "MMKB23:001931061:mpeg21:a00064",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 75 (site: 80)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-03-13",
+   "delpher": "MMCC01:048068022:mpeg21:a00057",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-03-13",
+   "delpher": "MMCC01:048068022:mpeg21:a00058",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 31 (site: 30)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-03-13",
+   "delpher": "ABCDDD:010877259:mpeg21:a0176",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1961-03-13",
+   "delpher": "ddd:010615880:mpeg21:a0130",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Twentsche courant",
+   "datum": "1961-03-13",
+   "delpher": "MMCOLO01:280953061:mpeg21:a00074",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Tijd/De Maasbode",
+   "datum": "1961-03-13",
+   "delpher": "ddd:011234153:mpeg21:a0142",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Herman Teeuwen in minuut 3 (site: 4)",
+    "doelpunt Harrie Heijnen in minuut 83 (site: 80)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-03-13",
+   "delpher": "ABCDDD:010839260:mpeg21:a0186",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-03-19|ADO Den Haag": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-03-20",
+   "delpher": "MMKB23:001931067:mpeg21:a00056",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 37 (site: 38)",
+    "doelpunt Ton van den Hurk in minuut 75 (site: 74)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-03-20",
+   "delpher": "MMKB23:001931067:mpeg21:a00071",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Ton van den Hurk in minuut 75 (site: 74)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-03-20",
+   "delpher": "MMSARO03:259011017:mpeg21:a00080",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 82 (site: 81)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-03-20",
+   "delpher": "KBPERS01:002793017:mpeg21:a00088",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 39 (site: 38)",
+    "doelpunt Harrie Heijnen in minuut 52 (site: 61)",
+    "doelpunt Cor de Meulemeester in minuut 83 (site: 81)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1961-03-20",
+   "delpher": "ddd:110588186:mpeg21:a0224",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Harrie Heijnen in minuut 63 (site: 61)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-03-20",
+   "delpher": "MMCC01:048068028:mpeg21:a00050",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-03-20",
+   "delpher": "MMKB23:001931067:mpeg21:a00070",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 37 (site: 38)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-03-20",
+   "delpher": "ABCDDD:010839266:mpeg21:a0177",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-04-01|PSV": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-04",
+   "delpher": "MMKB23:001929002:mpeg21:a00054",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-04",
+   "delpher": "MMKB23:001929002:mpeg21:a00106",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-04-04",
+   "delpher": "MMSARO03:259011028:mpeg21:a00079",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-04-04",
+   "delpher": "ABCDDD:010877277:mpeg21:a0189",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-04-04",
+   "delpher": "MMCC01:048069007:mpeg21:a00080",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-04-16|DWS": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-17",
+   "delpher": "MMKB23:001929013:mpeg21:a00058",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-04-17",
+   "delpher": "MMSARO03:259011039:mpeg21:a00089",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-17",
+   "delpher": "MMKB23:001929013:mpeg21:a00059",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-17",
+   "delpher": "MMKB23:001929013:mpeg21:a00060",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1961-04-17",
+   "delpher": "ddd:010953510:mpeg21:a0183",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-04-17",
+   "delpher": "MMCC01:048069018:mpeg21:a00065",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-04-17",
+   "delpher": "ABCDDD:010839288:mpeg21:a0175",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-04-23|DOS": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-24",
+   "delpher": "MMKB23:001929019:mpeg21:a00063",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Tonny van der Linden in minuut 87 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-24",
+   "delpher": "MMKB23:001929019:mpeg21:a00082",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Tonny van der Linden in minuut 87 (site: 85)"
+   ],
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-04-24",
+   "delpher": "MMSARO03:259011045:mpeg21:a00071",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Tonny van der Linden in minuut 86 (site: 85)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-04-24",
+   "delpher": "KBPERS01:002793046:mpeg21:a00146",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1961-04-24",
+   "delpher": "ddd:010953516:mpeg21:a0201",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-04-24",
+   "delpher": "ABCDDD:010839294:mpeg21:a0159",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-04-24",
+   "delpher": "MMCC01:048069024:mpeg21:a00051",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-04-29|Roda Sport": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-01",
+   "delpher": "MMKB23:001929025:mpeg21:a00073",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-05-01",
+   "delpher": "MMCC01:048070001:mpeg21:a00046",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-05-01",
+   "delpher": "ABCDDD:010877376:mpeg21:a0210",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Tijd/De Maasbode",
+   "datum": "1961-05-02",
+   "delpher": "ddd:011234070:mpeg21:a0161",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-05-07|NOAD": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-05-08",
+   "delpher": "KBPERS01:002794007:mpeg21:a00124",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-08",
+   "delpher": "MMKB23:001929031:mpeg21:a00108",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frits Louer in minuut 11 (site: 10)",
+    "doelpunt Hans Sleven in minuut 37 (site: 32)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-05-08",
+   "delpher": "MMSARO03:259012007:mpeg21:a00073",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-05-08",
+   "delpher": "MMCC01:048070007:mpeg21:a00047",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwe Tilburgsche courant",
+   "datum": "1961-05-08",
+   "delpher": "MMKB19:000283030:mpeg21:a00059",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Hans Sleven in minuut 33 (site: 32)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1961-05-08",
+   "delpher": "KBNRC01:000036181:mpeg21:a0128",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1961-05-08",
+   "delpher": "ddd:110588227:mpeg21:a0188",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-05-08",
+   "delpher": "ABCDDD:010840683:mpeg21:a0174",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-05-20|MVV Maastricht": [
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-05-23",
+   "delpher": "MMSARO03:259012018:mpeg21:a00063",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-05-23",
+   "delpher": "MMCC01:048070018:mpeg21:a00048",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-23",
+   "delpher": "MMKB23:001929042:mpeg21:a00077",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Frans Rutten in minuut 8 (site: 9)",
+    "doelpunt Willy Erkens in minuut 27 (site: 29)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-23",
+   "delpher": "MMKB23:001929042:mpeg21:a00079",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-05-23",
+   "delpher": "ABCDDD:010877393:mpeg21:a0175",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1961-05-23",
+   "delpher": "ddd:110588238:mpeg21:a0206",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-05-25|PSV": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-26",
+   "delpher": "MMKB23:001929045:mpeg21:a00176",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 56 (site: 46)",
+    "doelpunt Willy Erkens in minuut 85 (site: 86)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-05-27",
+   "delpher": "MMCC01:048070022:mpeg21:a00251",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 57 (site: 46)",
+    "doelpunt Willy Erkens in minuut 85 (site: 86)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-05-26",
+   "delpher": "MMSARO03:259012021:mpeg21:a00183",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-05-26",
+   "delpher": "ABCDDD:010877396:mpeg21:a0299",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "wissels"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-05-28|NAC Breda": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-29",
+   "delpher": "MMKB23:001929047:mpeg21:a00062",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-05-29",
+   "delpher": "MMKB23:001929047:mpeg21:a00078",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-05-29",
+   "delpher": "MMSARO03:259012023:mpeg21:a00097",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-05-29",
+   "delpher": "KBPERS01:002794023:mpeg21:a00131",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-05-29",
+   "delpher": "MMCC01:048070023:mpeg21:a00056",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1961-05-29",
+   "delpher": "ddd:010953543:mpeg21:a0272",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-06-04|Feyenoord": [
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-06-05",
+   "delpher": "MMSARO03:259012029:mpeg21:a00062",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-06-05",
+   "delpher": "MMKB23:001929053:mpeg21:a00056",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Coen Moulijn in minuut 43 (site: 42)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-06-05",
+   "delpher": "KBPERS01:002794029:mpeg21:a00099",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 18 (site: 17)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-06-05",
+   "delpher": "MMCC01:048070029:mpeg21:a00047",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1961-06-05",
+   "delpher": "ddd:010953549:mpeg21:a0197",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Cor de Meulemeester in minuut 18 (site: 17)",
+    "doelpunt Coen Moulijn in minuut 41 (site: 42)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-06-05",
+   "delpher": "MMSARO03:259012029:mpeg21:a00100",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "noemt_minuten": true,
+   "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
   }
  ]
 }

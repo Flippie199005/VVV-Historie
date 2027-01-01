@@ -5004,13 +5004,13 @@
  "1960-08-14|De Valk": {
   "ev": [
    {
-    "m": null,
     "s": [
      0,
      1
     ],
     "v": 1,
-    "pn": "Jan Schatorjé"
+    "pn": "Jan Schatorjé",
+    "m": "45"
    },
    {
     "m": "60",
@@ -5022,28 +5022,30 @@
     "pn": "Bennie Slaats"
    },
    {
-    "m": null,
     "s": [
      0,
      3
     ],
     "v": 1,
-    "pn": "Cor de Meulemeester"
+    "pn": "Cor de Meulemeester",
+    "m": "75"
    },
    {
-    "m": null,
     "s": [
      0,
      4
     ],
     "v": 1,
-    "pn": "Cor de Meulemeester"
+    "pn": "Cor de Meulemeester",
+    "m": "80"
    }
   ],
-  "_ev_bron": "0-2 een kwartier na rust: Dagblad voor Noord-Limburg (één bron); rust 0-1: Het Vrije Volk.",
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld. Minuten deels uit één krant.",
   "een_bron_velden": [
    "doelpunten"
-  ]
+  ],
+  "ht": "0-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
  },
  "1962-08-26|Excelsior": {
   "ev": [
@@ -7366,7 +7368,8 @@
   "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Doelpuntenmakers kloppen met de database; 2-2 na 90 minuten. De tegenstander speelde toen als HVC. 1-2 viel kort voor rust (Volkskrant), 2-2 kort na rust. 3-2 uit een vrije trap in de 2e (Parool, Nieuwe Haarlemsche Courant) of 3e minuut (Alg. Dagblad, Volkskrant) van de tweede verlenging. Minuut maar in één bron: 23 (Houtveen), 31 (Hans Sleven).",
   "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
   "verlenging": 30,
-  "_verlenging_bron": "Na verlenging volgens de kranten (kranten_scoreverloop_1955_1993.json) en de notitie van het clubarchief (stand na 90 minuten)."
+  "_verlenging_bron": "Na verlenging volgens de kranten (kranten_scoreverloop_1955_1993.json) en de notitie van het clubarchief (stand na 90 minuten).",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
  },
  "1962-04-29|Vitesse": {
   "ev": [
@@ -20677,5 +20680,1084 @@
    }
   ],
   "_bron": "Wikipedia – Herman & Wiel Teeuwen Memorial (besluit Dave 29-12-2026: toernooi apart oormerken)"
+ },
+ "1960-09-04|Willem II": {
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-09-18|Sittardia": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Herman Teeuwen",
+    "m": null
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Gerard Gruisen",
+    "m": "73"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "1-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-09-25|SC Enschede": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Graham Edwards",
+    "m": "17"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "0-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-10-09|Alkmaar '54": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Frans de Bruin",
+    "m": "61"
+   },
+   {
+    "p": "Piet Buis",
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "m": "80"
+   },
+   {
+    "p": "Tibor Lőrincz",
+    "v": 0,
+    "s": [
+     1,
+     2
+    ],
+    "m": "83"
+   },
+   {
+    "p": "Tibor Lőrincz",
+    "v": 0,
+    "s": [
+     1,
+     3
+    ],
+    "m": "85"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "0-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-10-16|ADO Den Haag": {
+  "ev": [
+   {
+    "m": "34",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "65",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "0-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-10-23|Sparta Rotterdam": {
+  "ev": [
+   {
+    "p": "Joop Daniëls",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "m": "61"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "65"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "0-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-11-13|DWS": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "30"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "85"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "1-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-11-20|DOS": {
+  "ev": [
+   {
+    "m": "8",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Martin Okhuijsen"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Tonny van der Linden"
+   },
+   {
+    "m": "31",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0,
+    "p": "Bert Theunissen"
+   },
+   {
+    "m": "50",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "János Hanek"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "3-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-11-27|NOAD": {
+  "ev": [
+   {
+    "m": "26",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "32",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "40",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Nico de Bruijn"
+   },
+   {
+    "m": "61",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "68",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "74",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": null,
+    "s": [
+     7,
+     1
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "m": "85",
+    "s": [
+     8,
+     1
+    ],
+    "v": 1,
+    "pn": "Ton van den Hurk"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "2-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-12-11|MVV Maastricht": {
+  "ev": [
+   {
+    "m": "7",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "20",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "62",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "0-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-12-18|Rapid JC": {
+  "ev": [
+   {
+    "m": "16",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "35",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Huub Lenz"
+   },
+   {
+    "m": "44",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Mat Loo"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     3
+    ],
+    "v": 0,
+    "p": "Huub Hanneman"
+   },
+   {
+    "m": "65",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "89",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0,
+    "p": "Wiel Smeets"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "1-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1960-12-26|NAC Breda": {
+  "ev": [
+   {
+    "m": "25",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Hein van Gastel"
+   },
+   {
+    "m": "29",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "44",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "60",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "63",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "73",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "84",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans de Bruin"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "2-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-01-01|Fortuna '54": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Hans Sleven",
+    "m": null
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Herman Teeuwen",
+    "m": "37"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     2
+    ],
+    "p": "Spitz Kohn",
+    "m": null
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     3
+    ],
+    "pn": "Jan Schatorjé",
+    "m": "55"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld. Minuten deels uit één krant.",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "ht": "0-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-01-08|Feyenoord": {
+  "ht": "2-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-01-15|Ajax": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Hans Sleven",
+    "m": null
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Hans Sleven",
+    "m": "87"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "1-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-02-05|Elinkwijk": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Hans Sleven",
+    "m": "48"
+   },
+   {
+    "p": "Jan Schatorje",
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Jan Schatorjé",
+    "m": "83"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "0-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-02-19|Willem II": {
+  "ev": [
+   {
+    "m": "25",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Frans de Bruin"
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Gerrit de Wit"
+   },
+   {
+    "m": "76",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Hans-Georg Lambert"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "1-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-02-26|Fortuna '54": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "33",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "85",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "0-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-03-12|Alkmaar '54": {
+  "ev": [
+   {
+    "m": "4",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "30",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "65",
+    "s": [
+     1,
+     3
+    ],
+    "v": 0,
+    "p": "Siem Tijm"
+   },
+   {
+    "m": "80",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "m": "84",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0,
+    "p": "Cor Blaauw"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "0-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-03-19|ADO Den Haag": {
+  "ev": [
+   {
+    "m": "38",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "51",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "61",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "m": "74",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Ton van den Hurk"
+   },
+   {
+    "m": "81",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "1-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-04-01|PSV": {
+  "ev": [
+   {
+    "p": "Piet Kruiver",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "m": "35"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "65"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "0-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-04-16|DWS": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Theo van Doorneveld"
+   },
+   {
+    "m": "88",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "1-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-04-23|DOS": {
+  "ev": [
+   {
+    "m": "15",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "János Hanek"
+   },
+   {
+    "m": "65",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Bert Theunissen"
+   },
+   {
+    "m": "85",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Tonny van der Linden"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "0-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-04-29|Roda Sport": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "20"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Hans Sleven",
+    "m": "72"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "f": "pen",
+    "pn": "Ton van den Hurk",
+    "m": "75"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "ht": "1-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-05-07|NOAD": {
+  "ev": [
+   {
+    "m": "2",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "10",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Frits Louer"
+   },
+   {
+    "m": "32",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "49",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "53",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     5
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "1-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-05-20|MVV Maastricht": {
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Frans Rutten"
+   },
+   {
+    "m": "20",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "29",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   },
+   {
+    "m": "32",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "60",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Frans Rutten"
+   },
+   {
+    "m": "80",
+    "s": [
+     4,
+     2
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "86",
+    "s": [
+     5,
+     2
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   },
+   {
+    "m": null,
+    "s": [
+     6,
+     2
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd. Minuten deels uit één krant.",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "ht": "3-1",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-05-25|PSV": {
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-05-28|NAC Breda": {
+  "ht": "2-0",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-06-04|Feyenoord": {
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Coen Moulijn"
+   },
+   {
+    "m": "42",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Coen Moulijn"
+   },
+   {
+    "m": "80",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
+  "ht": "1-2",
+  "_krantenonderzoek": "krantenonderzoek 1960-61"
  }
 }
