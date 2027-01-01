@@ -3358,6 +3358,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     found. VVV's first place is certain; the order of Sparta and Helmond 2 is that of the newspaper. Sparta – VVV has been counted as 1-6
     (the Venloosche Courant gives 6-0). As division champions VVV then played for the 2nd-class title: 4-1 against Vriendenschaar
     (24-3-1907) and a no-show against Willem II 2 (14-4-1907), who became champions."
+  (D, 1-1-2027: de DE/EN-vertaling hierboven staat in `de.js`/`en.js`; de huidige notitie en vertaling blijven tot B de rijen, bron en notitie omzet. B kan nu omzetten.)
 - **C – kampioenschap 2e klasse 1907 als nacompetitie (1-1-2027):** Het Sportblad 18-4-1907 (p. 20) geeft de stand: Willem II 2 2 2-0-0
   17-4 4, VVV 2 1-0-1 4-8 2, Vriendenschaar 2 0-0-2 5-16 0. De eigen duels van VVV (`c` P) zijn Vriendenschaar – VVV 1-4 (24-3-1907,
   Nijmegen) en Willem II 2 – VVV 5-0 w.n.o. (14-4-1907). Volgens de eigen duels is VVV 4-6, niet 4-8; dan kloppen voor en tegen in de
@@ -4188,6 +4189,13 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Standnotitie 1906-07 en controle 1906-10 (1-1-2027, punt van B, opdracht coördinator): de nieuwe notitie van B staat in DE/EN klaar in
+  `de.js`/`en.js` (een vertaling die nog niet gebruikt wordt geeft geen fout, dus de brondata is niet door D aangepast; de oude notitie
+  en vertaling blijven tot B omzet). Nagekeken op 390 px en 1280 px in NL/DE/EN: de seizoenen 1906-07 t/m 1909-10, hun selectiepagina's
+  en alle 46 duels. Geen horizontale scroll en geen fouten (alleen geblokkeerde externe video-plaatjes). Makers zonder naam staan
+  als "onbekend"/"unbekannt"/"unknown", strafschoppen vertaald. Duelnotities (`note`) en `ev.notitie`/`genoemd` worden niet vertaald
+  (het model kent daar geen DE/EN voor); `ev.notitie` en `genoemd` komen niet op de site. Punten voor C en C/B onder Klaar voor andere
+  chat. BUILD 2027-01-01-5.
 - Uitslag na protest (1-1-2027, punt van C, besluit Dave): heeft een duel `na_protest`, dan staat "(2-2)" (thuis-uit, zoals de uitslag)
   achter de uitslag, klein, cursief en grijs (klasse `.np`): in de wedstrijdlijsten (seizoen, club, zoeken, via `matchTable`), in de
   duellijst op de spelerspagina en op de wedstrijdpagina. Uitleg in NL/DE/EN: "na toegewezen protest: 2-2; telt als 2-1" (DE "nach
@@ -4650,6 +4658,14 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **C – selectie van seizoenen met alleen oefenduels (1-1-2027):** `stats.json` → `seizoenen[s].selectie` telt alleen officiële duels.
+  Daardoor hebben 1907-08 en 1908-09 geen selectie (op de site: geen spelers), en 1909-10 alleen Th. Buskes, terwijl B nu spelers in
+  oefenduels heeft ingevoerd (bijv. Germanicus 15-11-1908, Helmondia 17-1-1909, Barmer FK 10-4-1910, Limburgsch elftal 22-5-1910). Volgens de
+  telregel hoort wie in een seizoen voor VVV speelde bij de selectie van dat seizoen. Graag oefenduels meenemen in de selectie (of een apart
+  veld), zonder dat ze meetellen voor totalen; D toont dan wat er staat.
+- **C/B – 1908-09 "geen competitie" (1-1-2027):** kan niet zonder data. De seizoenspagina toont geen tijdlijnregels en er is geen
+  seizoensnotitie. Voorstel: een tijdlijnregel (1909-04, bron Limburger Koerier 20-4-1909) of een veld `seizoenen[s].notitie` met bron in
+  data.json; D toont die dan op de seizoenspagina (met DE/EN).
 - **C – volgorde tijdlijn (31-12-2026):** in `stats.json` → `tijdlijn` staan regels met een seizoen als datum (bijv. "Kampioen van de
   afdeling 2e klasse … (1906-1907)", soort `prijs`) vóór de regels uit dat seizoen met een maand of datum (1906-09, 1906-10, 1906-12,
   1907-01-06). Een kampioenschap hoort na de beslissende duels. De site toont de volgorde van `stats.json`; graag in `build_stats.py` oplossen.
