@@ -30980,7 +30980,7 @@
    "h": 0,
    "o": "Wilhelmina",
    "d": "1936-12-13",
-   "gf": 3,
+   "gf": 2,
    "ga": 2,
    "bronnen": [
     {
@@ -31043,10 +31043,30 @@
       "doelpunten"
      ],
      "notitie": "gescande tekst (OCR) gelezen"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-01-25",
+     "rubriek": "Protest van Wilhelmina toegewezen: 2—2 in plaats van 2—3",
+     "delpher": "MMGAVL01:000016834:mpeg21:a0062",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000016834:mpeg21:a0062",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-04-26",
+     "rubriek": "eindstand 2e klasse B: VVV 18 5 4 9 36—41",
+     "delpher": "ddd:011025816:mpeg21:a0190",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011025816:mpeg21:a0190",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
-   "note": "VVV probeerde een nieuwe opstelling met Simons als rechtsback en Jan Heger als middenvoor. Scheidsrechter Segelaar (Breda) stuurde de Bossche grensrechter van het veld omdat die Wilhelmina-spelers aanwijzingen gaf (Nieuwe Venlosche Courant).",
+   "note": "Op het veld won VVV met 3-2, na een 2-0 achterstand; de derde VVV-goal maakte Pannemans enkele minuten voor het einde. Wilhelmina protesteerde na afloop tegen dat doelpunt wegens vermeend buitenspel. Het protest werd toegewezen: de uitslag werd 2-2 (Nieuwe Venlosche Courant 25-1-1937). VVV probeerde een nieuwe opstelling met Simons als rechtsback en Jan Heger als middenvoor. Scheidsrechter Segelaar (Breda) stuurde de Bossche grensrechter van het veld omdat die Wilhelmina-spelers aanwijzingen gaf (Nieuwe Venlosche Courant).",
    "spelers": [
     "Weber",
     "Simons",
@@ -31099,15 +31119,6 @@
      ],
      "p": "v.d. Horst",
      "f": "pen"
-    },
-    {
-     "v": 1,
-     "s": [
-      2,
-      3
-     ],
-     "p": "Pannemans",
-     "notitie": "enkele minuten voor het einde"
     }
    ],
    "spelers_notitie": "Opstelling volgens de Provinciale Noordbrabantsche Courant van 14-12-1936: Weber; Simons, Iddink; Grossfeldt, v.d. Horst, S. Heger; Bouten, Jans, J. Heger, (v.) Beek, Pannemans. De strafschop van Van der Horst (2-2) staat ook in De Zuid-Willemsvaart van 14-12-1936."
@@ -31313,7 +31324,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Drie kranten noemen 4-1. De stand in de Limburger Koerier telt VVV vanaf deze week één doelpunt minder, en ook de eindstand (36-41, ook bij voetbalarchieven.nl) komt uit op een doelpunt minder dan de som van de uitslagen (37-41)."
+   "note": "Drie kranten noemen 4-1. Dat de stand in de Limburger Koerier VVV vanaf deze week één doelpunt minder geeft, komt door het toegewezen protest van Wilhelmina: Wilhelmina – VVV van 13-12-1936 werd 2-2 in plaats van 2-3."
   },
   {
    "seizoen": "1936-1937",
