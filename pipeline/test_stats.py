@@ -153,6 +153,23 @@ eis('na_protest: telt niet mee (resultaat en stand volgen gf/ga)',
     all(b.uitslag(m) == b.uitslag({k: v for k, v in m.items() if k != 'na_protest'}) and b.stand(m) == b.stand({k: v for k, v in m.items() if k != 'na_protest'})
         for m in _np + [{'d': '1910-11-13', 'h': 0, 'gf': 1, 'ga': 2, 'c': 'C', 'na_protest': [2, 2]}]))
 
+# selectie amateurtijd met spelers die alleen in oefenduels speelden (1-1-2027); seizoensnotitie in drie talen (seizoen_notities.json)
+_fa = []
+for _s, _r in st['seizoenen'].items():
+    for _x in _r.get('selectie', []):
+        if _x.get('alleen_oefen'):
+            if _s >= '1954-1955' and not any(m.get('tp') == 'A' and (m.get('s') or b.seizoen_van(m)) == _s for m in dd['matches']): _fa.append((_s, _x['id'], 'betaald'))
+            if _x['wedstrijden'] or _x['goals'] or _x['minuten'] or not _x.get('oefenduels'): _fa.append((_s, _x['id'], 'telt mee'))
+    _ids = [x['id'] for x in _r.get('selectie', [])]
+    if len(_ids) != len(set(_ids)): _fa.append((_s, 'dubbel'))
+eis('selectie: alleen-oefenspelers alleen in de amateurtijd, met 0 officiële duels en een aantal oefenduels, niemand dubbel', not _fa, _fa[:5])
+_lu_v = {(b.seizoen_van(m), dd['players'][l[0]]['id']) for m in dd['matches'] if m['c'] == 'V' and m.get('tp') == 'A' for l in m.get('lu') or []}
+eis('selectie: wie in de amateurtijd in een oefenduel in de opstelling stond, staat in de selectie van dat seizoen',
+    all(p_ in {x['id'] for x in st['seizoenen'].get(s_, {}).get('selectie', [])} for s_, p_ in _lu_v))
+_sn = json.load(open(os.path.join(HERE, 'seizoen_notities.json'), encoding='utf-8'))['seizoenen']
+eis('seizoensnotitie: elk seizoen uit seizoen_notities.json heeft nl, de, en en bronnen in stats.json',
+    all(all((st['seizoenen'][s_].get('notitie') or {}).get(t) for t in ('nl', 'de', 'en', 'bronnen')) for s_ in _sn), sorted(_sn))
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

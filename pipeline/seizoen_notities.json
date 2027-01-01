@@ -1,0 +1,22 @@
+{
+ "_uitleg": "Korte regel met bron bij een seizoen, getoond op de seizoenspagina (stats.json → seizoenen[s].notitie). Alle drie de talen verplicht (nl, de, en) en minstens één bron {naam, link?}; anders stopt build_stats.py. Chat C (1-1-2027); teksten en bronnen van chat B.",
+ "seizoenen": {
+  "1907-1908": {
+   "nl": "Geen competitie: VVV speelde alleen oefenduels. De Limburgsche Voetbalbond (LVB) werd pas op 8 maart 1908 opgericht.",
+   "de": "Keine Meisterschaft: VVV bestritt nur Freundschaftsspiele. Der Limburger Fußballverband (LVB) wurde erst am 8. März 1908 gegründet.",
+   "en": "No league: VVV played only friendlies. The Limburg Football Association (LVB) was not founded until 8 March 1908.",
+   "bronnen": [
+    {"naam": "Voetbal-jaarboekje 1910-1911 (NVB), pagina Limburgsche Voetbalbond", "link": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMKB16:002107001:00190"}
+   ]
+  },
+  "1908-1909": {
+   "nl": "VVV speelde dit seizoen geen competitie in de Limburgsche Voetbalbond (LVB).",
+   "de": "VVV spielte in dieser Saison keine Meisterschaft im Limburger Fußballverband (LVB).",
+   "en": "VVV did not play in the Limburg Football Association (LVB) league this season.",
+   "bronnen": [
+    {"naam": "De Courant 21-1-1909", "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003524034:mpeg21:a00041"},
+    {"naam": "Limburger Koerier 20-4-1909", "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001166028:mpeg21:a00022"}
+   ]
+  }
+ }
+}

@@ -172,6 +172,20 @@ def clubnaam_regels(clubnamen, eerste_officieel):
     return uit
 
 
+def seizoen_notities(pad=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'seizoen_notities.json')):
+    """pipeline/seizoen_notities.json: seizoen -> {nl, de, en, bronnen[{naam, link?}]} (chat C, 1-1-2027). Alle drie de talen en
+    minstens één bron met naam verplicht, anders stopt de bouw."""
+    if not os.path.exists(pad): return {}
+    uit = {}
+    for s_, x in json.load(open(pad, encoding='utf-8')).get('seizoenen', {}).items():
+        if not re.match(r'^\d{4}-\d{4}$', s_): raise SystemExit(f'seizoen_notities.json: {s_!r} is geen seizoen JJJJ-JJJJ')
+        mis = [t for t in ('nl', 'de', 'en') if not (x.get(t) or '').strip()]
+        if mis: raise SystemExit(f'seizoen_notities.json: {s_} mist de taal {", ".join(mis)}')
+        if not x.get('bronnen') or not all(b.get('naam') for b in x['bronnen']): raise SystemExit(f'seizoen_notities.json: {s_} zonder bron')
+        uit[s_] = {t: x[t].strip() for t in ('nl', 'de', 'en')} | {'bronnen': [{k: b[k] for k in ('naam', 'link') if b.get(k)} for b in x['bronnen']]}
+    return uit
+
+
 def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'selectie_extra.json'), delen=None):
     """pipeline/selectie_extra.json: seizoen -> [{id, bron, notitie?, deel?}] (chat C, 22-12-2026). Spelers die volgens een bron (bijv.
     een kampioensplaat) bij de selectie horen, ook zonder bekend duel. Onbekende persoons-ID of ontbrekende bron stopt de bouw.
@@ -899,6 +913,9 @@ def main():
     tabellen = d.get('tables', {})
     PID = {p['id']: i for i, p in enumerate(P)}
     SELECTIE_EXTRA = selectie_extra(PID, delen=d.get('seizoen_delen', {}))
+    SZ_NOTITIE = seizoen_notities()
+    _zonder = set(SZ_NOTITIE) - {seizoen_van(m) for m in M}
+    if _zonder: raise SystemExit(f'seizoen_notities.json: seizoen zonder duels: {sorted(_zonder)}')
     squads_s = (d.get('squads') or {}).get('s', {}); cur_s = (d.get('squads') or {}).get('cur') or d['squad']['s']
     per_sz = collections.defaultdict(list)
     for i, m in enumerate(M): per_sz[seizoen_van(m)].append(i)
@@ -961,7 +978,22 @@ def main():
             sel.append({'id': x['id'], 'naam': P[pi]['n'], **({'pos': P[pi]['pos']} if P[pi].get('pos') else {}), **nul,
                         'zonder_duel': True, 'bronnen': [x['bron']], **({'notitie': x['notitie']} if x.get('notitie') else {}),
                         **({'deel': x['deel']} if x.get('deel') else {})})
+        # (na selectie_extra: wie daar al staat, blijft zoals hij was)
+        # amateurtijd: wie alleen in oefenduels speelde (in `lu`, niet alleen `genoemd`) hoort ook bij de selectie (telregel "wie in een
+        # seizoen voor VVV speelde"; melding D 1-1-2027): 0 officiële duels, `oefenduels` = aantal, `alleen_oefen: true`. Telt nergens mee.
+        # Betaald voetbal niet (proefspelers in oefenduels). Een combinatie-elftal van VVV staat niet apart in het model en telt dus mee.
+        oefen = collections.Counter()
+        for i in idx:
+            m = M[i]
+            if m['c'] == 'V' and tijdperk(m) == 'A':
+                for pi_ in dict.fromkeys(l[0] for l in m.get('lu') or []): oefen[pi_] += 1
+        in_sel = {r['id'] for r in sel}
+        for pi_, n_ in sorted(oefen.items(), key=lambda x: (-x[1], P[x[0]]['n'])):
+            if P[pi_]['id'] in in_sel: continue
+            sel.append({'id': P[pi_]['id'], 'naam': P[pi_]['n'], **({'pos': P[pi_]['pos']} if P[pi_].get('pos') else {}), **nul,
+                        'alleen_oefen': True, 'oefenduels': n_})
         if sel: rec['selectie'] = sel
+        if sz in SZ_NOTITIE: rec['notitie'] = SZ_NOTITIE[sz]   # korte regel met bron (pipeline/seizoen_notities.json, 1-1-2027)
         top = sorted(((r['goals'], r['naam'], r['id']) for r in sel if r['goals']), key=lambda x: (-x[0], x[1]))[:5]
         if top: rec['topscorers'] = [{'id': i_, 'naam': n_, 'goals': g_} for g_, n_, i_ in top]
         # seizoensdelen (1954-55: NBVB, KNVB-najaar, KNVB na de fusie): een W-G-V-blok en topscorers per deel

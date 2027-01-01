@@ -3367,7 +3367,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   stand wel (26-26), en Willem II 2 – Vriendenschaar is dan 12-4 (niet als uitslag gevonden). De controle van `stand_krant` in
   `nacompetitie.json` wijst de krantenstand daarom af. Voorstel: C beslist of de groep erbij komt (uitslagen met de afgeleide 12-4, of
   een uitzondering voor een krantenstand met een drukfout). De groep van 1907 staat nog niet in `nacompetitie.json`.
-- **C – regels bij de seizoenen 1907-08 en 1908-09 (1-1-2027, opdracht coördinator):** alleen tekst en bronnen; C kiest waar het komt.
+- ~~**C – regels bij de seizoenen 1907-08 en 1908-09 (1-1-2027, opdracht coördinator):**~~ (gedaan door C, 1-1-2027: in `pipeline/seizoen_notities.json` → `stats.json` `seizoenen[s].notitie`) alleen tekst en bronnen; C kiest waar het komt.
   - 1908-09, NL: "VVV speelde dit seizoen geen competitie in de Limburgsche Voetbalbond (LVB)."
     DE: "VVV spielte in dieser Saison keine Meisterschaft im Limburger Fußballverband (LVB)."
     EN: "VVV did not play in the Limburg Football Association (LVB) league this season."
@@ -3539,6 +3539,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 1-1-2027 (selectie in de amateurtijd, seizoensregel 1907-08/1908-09, nacompetitie 1907; punten van D en B):**
+- **Selectie:** in de amateurtijd staat wie alleen in oefenduels in de opstelling (`lu`) stond nu ook in `stats.json` →
+  `seizoenen[s].selectie`: `alleen_oefen: true`, nullen bij de officiële tellingen en `oefenduels` = aantal (DATAMODEL). Wie alleen
+  `genoemd` is, komt er niet bij; wie al via `selectie_extra` in de selectie stond, blijft zoals hij was. Een combinatie-elftal van VVV
+  staat niet apart in het model (alleen in de notitie, bijv. Sevenum 11-6-1944) en telt dus mee. Er komen 91 spelers bij in 31 seizoenen
+  (1908-09: 5, 1909-10: 4 naast Th. Buskes). 1907-08 blijft leeg: geen van de vijf oefenduels heeft een opstelling. Vóór en na vergeleken:
+  alles in `stats.json` buiten `seizoenen` is gelijk (spelers, totalen, records, ranglijsten, tijdlijn), evenals elk bestaand seizoensveld en
+  elke bestaande selectieregel (volgorde ook); week.json is gelijk. In het betaald voetbal zou het 4 spelers schelen (4 seizoen-speler-paren);
+  niet aangepast.
+- **Seizoensregel:** nieuw `pipeline/seizoen_notities.json` (seizoen → `{nl, de, en, bronnen[{naam, link?}]}`, teksten en bronnen van B)
+  → `stats.json` → `seizoenen[s].notitie` (DATAMODEL). De bouw stopt als een taal, de bron of de duels van het seizoen ontbreken; test
+  op de drie talen. Gevuld: 1907-08 (Voetbal-jaarboekje 1910-1911) en 1908-09 (De Courant 21-1-1909, Limburger Koerier 20-4-1909).
+- **Kampioenschap 2e klasse 1907 als nacompetitie: niet gedaan.** `stand_krant` eist dat de VVV-rij gelijk is aan de eigen duels. De
+  krant geeft VVV 4-8, de eigen duels 4-6 (4-1 tegen Vriendenschaar, niet opgekomen tegen Willem II 2). Een afwijking toelaten zou juist
+  die controle verzwakken. De duels staan als `P` bij het seizoen en de uitleg staat in de standnotitie 1906-07.
 
 **Af 1-1-2027 (uitslag na protest, besluit Dave 1-1-2027):** nieuw optioneel wedstrijdveld `na_protest: [thuis, uit]`
 (DATAMODEL, Wedstrijd; fmt blijft 4). Het is de uitslag die volgt uit een toegewezen protest, als geen bron die als officiële uitslag noemt.
@@ -4103,6 +4119,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – selectie en seizoensregel (1-1-2027):**
+  - `seizoenen[s].selectie[]` met `alleen_oefen: true`: toon ze in de selectie van het seizoen, gemarkeerd als "alleen oefenduels
+    ({oefenduels})" (DE "nur Freundschaftsspiele", EN "friendlies only"), met 0 officiële duels. Ze hebben geen eigen blok in de
+    selectietotalen en horen niet bij "wie speelde" in de officiële tellingen. Nu in 31 amateurseizoenen (bijv. 1908-09: 5 spelers).
+  - `seizoenen[s].notitie` `{nl, de, en, bronnen[{naam, link?}]}`: toon de tekst in de gekozen taal bovenaan de seizoenspagina, met de
+    bronnen (naam als link). Nu bij 1907-08 en 1908-09.
 - ~~**D – uitslag na protest (1-1-2027):** heeft een duel `na_protest` `[thuis, uit]`, toon dan achter de uitslag "(2-2)" (thuis-uit,
   zoals de uitslag zelf) met een title/tooltip "uitslag na toegewezen protest, niet officieel" (DE "Ergebnis nach stattgegebenem Protest,
   nicht offiziell", EN "score after upheld protest, not official"). Dat geldt op de wedstrijdpagina (kop), in de wedstrijdlijsten (seizoen,
@@ -4672,14 +4694,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
-- **C – selectie van seizoenen met alleen oefenduels (1-1-2027):** `stats.json` → `seizoenen[s].selectie` telt alleen officiële duels.
-  Daardoor hebben 1907-08 en 1908-09 geen selectie (op de site: geen spelers), en 1909-10 alleen Th. Buskes, terwijl B nu spelers in
-  oefenduels heeft ingevoerd (bijv. Germanicus 15-11-1908, Helmondia 17-1-1909, Barmer FK 10-4-1910, Limburgsch elftal 22-5-1910). Volgens de
-  telregel hoort wie in een seizoen voor VVV speelde bij de selectie van dat seizoen. Graag oefenduels meenemen in de selectie (of een apart
-  veld), zonder dat ze meetellen voor totalen; D toont dan wat er staat.
-- **C/B – 1908-09 "geen competitie" (1-1-2027):** kan niet zonder data. De seizoenspagina toont geen tijdlijnregels en er is geen
-  seizoensnotitie. Voorstel: een tijdlijnregel (1909-04, bron Limburger Koerier 20-4-1909) of een veld `seizoenen[s].notitie` met bron in
-  data.json; D toont die dan op de seizoenspagina (met DE/EN).
+- ~~**C – selectie van seizoenen met alleen oefenduels (1-1-2027):** oefenspelers in de selectie.~~ (gedaan door C, 1-1-2027: `alleen_oefen`/`oefenduels`, zie C *Af* en C *Klaar voor andere chat*)
+- ~~**C/B – 1908-09 "geen competitie" (1-1-2027):** seizoensnotitie.~~ (gedaan door C, 1-1-2027: `stats.json` → `seizoenen[s].notitie`)
 - **C – volgorde tijdlijn (31-12-2026):** in `stats.json` → `tijdlijn` staan regels met een seizoen als datum (bijv. "Kampioen van de
   afdeling 2e klasse … (1906-1907)", soort `prijs`) vóór de regels uit dat seizoen met een maand of datum (1906-09, 1906-10, 1906-12,
   1907-01-06). Een kampioenschap hoort na de beslissende duels. De site toont de volgorde van `stats.json`; graag in `build_stats.py` oplossen.
