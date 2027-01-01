@@ -39,7 +39,8 @@
    "naam": "Louis Dielen",
    "naam_1953": "L. Dielen",
    "woonplaats_1953": "Heerlen",
-   "in_leven_1953": true
+   "in_leven_1953": true,
+   "notitie": "in 1910 2e commissaris van de Limburgsche Voetbalbond (LVB), woonplaats Venlo (Voetbal-jaarboekje 1910-1911)"
   },
   {
    "naam": "Harrij Drost",
@@ -200,8 +201,9 @@
   },
   {
    "kop": "Limburgsche Voetbalbond (LVB)",
-   "tekst": "VVV-voorzitter H.C. van Grinsven en secretaris Th. Buskes waren medeoprichters van de Limburgsche Voetbalbond (LVB), opgericht in Roermond in hotel Du Lion d'Or. VVV was bij de oprichting vertegenwoordigd; J. de Heer uit Venlo werd penningmeester. In de eerste LVB-competitie werd VVV tweede achter Concordia (Maastricht).",
+   "tekst": "VVV-voorzitter H.C. van Grinsven en secretaris Th. Buskes waren medeoprichters van de Limburgsche Voetbalbond (LVB), opgericht op 8 maart 1908 in Roermond in hotel Du Lion d'Or (Voetbal-jaarboekje 1910-1911; latere jubileumartikelen noemen maart 1909). VVV was bij de oprichting vertegenwoordigd; J. de Heer uit Venlo werd penningmeester. In de eerste LVB-competitie werd VVV tweede achter Concordia (Maastricht). In het Voetbal-jaarboekje van 1910 staat VVV als eerste op de ledenlijst van de LVB, en oprichter Louis Dielen (Venlo) als 2e commissaris in het bondsbestuur.",
    "bronnen": [
+    "vjb-1910",
     "gvl-1953-03-09",
     "dvnl-1953-04-20",
     "nvc-1943-01-26"
@@ -279,9 +281,10 @@
    ]
   },
   {
-   "datum": "1908 of 1909",
+   "datum": "1908-03-08",
    "tekst": "Oprichting van de Limburgsche Voetbalbond (LVB) in Roermond, met VVV als een van de oprichters (de bronnen noemen 8 maart 1908 en maart 1909; het jubileumboek van 1978 noemt maart 1909).",
    "bronnen": [
+    "vjb-1910",
     "gvl-1953-03-09",
     "dvnl-1953-04-20",
     "jb-1978"
@@ -434,7 +437,7 @@
   "Naam V.V.V.: de naam V.V.V. staat pas vanaf mei 1905 in de kranten. Het Dagblad voor Noord-Limburg van 10-05-1958 zegt dat de Venlose voetballers zich pas een jaar na 1903 als VVV verenigden. (De 'V. V. V. Concordia' in de Venloosche Courant van 21-12-1904 is de Venlosche Voetbal-Vereeniging Concordia, die in maart 1905 THOR werd, en niet VVV: Venloosche Courant 19-3-1905.)",
   "Broederschool: de Gazet van Limburg (1953) noemt dat als eerste naam; het Dagblad voor Noord-Limburg (1958) noemt De Broederschool een club van vóór VVV.",
   "Vitos en THOR: volgens de jubileumartikelen sloten ze zich kort na de oprichting aan. De kranten laten zien dat THOR tussen juni en december 1905 opging in VVV (Venloosche Courant 31-5-1905, Limburger Koerier 29-12-1905) en dat Vitos op 2-5-1906 nog als eigen club speelde (Limburger Koerier 2-5-1906). Wanneer Vitos zich aansloot, is nog niet gevonden.",
-  "Oprichtingsjaar Limburgsche Voetbalbond (LVB): 8 maart 1908 (Gazet van Limburg 09-03-1953) of maart 1909 (jubileumartikelen VVV).",
+  "Oprichtingsdatum Limburgsche Voetbalbond (LVB): 8 maart 1908 volgens het Voetbal-jaarboekje 1910-1911 en de Gazet van Limburg (09-03-1953); de jubileumartikelen van VVV noemen maart 1909. Wanneer VVV lid werd, staat er niet bij; in 1910 staat VVV op de ledenlijst.",
   "Koppeling roepnamen en voorletters van de oprichters (zie koppeling_onzeker), en waarom eerste voorzitter M. van Gasselt niet bij de oprichters staat.",
   "De gedenkboeken van 1923, 1928 en 1953 bevatten de chronologie, bestuurslijsten en foto's van de eerste elftallen; ze staan niet in Delpher maar liggen in het clubarchief (Dave bekijkt ze)."
  ],
@@ -1326,6 +1329,18 @@
      ]
     }
    ]
+  },
+  {
+   "naam": "Louis Dielen",
+   "rollen": [
+    {
+     "rol": "2e commissaris van de Limburgsche Voetbalbond (LVB)",
+     "periode": "1910",
+     "bronnen": [
+      "vjb-1910"
+     ]
+    }
+   ]
   }
  ],
  "onderscheiden_1953": {
@@ -1399,6 +1414,12 @@
    "titel": "Jubileumboek 75 jaar V.V.V. '03",
    "jaar": 1978,
    "notitie": "Uitgegeven bij het 75-jarig bestaan; bevat veel foto's, zonder vermelding van de fotobronnen."
+  },
+  {
+   "id": "vjb-1910",
+   "titel": "Voetbal-jaarboekje, 13e jaargang 1910-1911 (NVB)",
+   "jaar": 1910,
+   "notitie": "Pagina Limburgsche Voetbalbond: opgericht 8 maart 1908, bestuur en toegetreden verenigingen (als eerste V.V.V. Venlo). In Delpher (tijdschriften)."
   }
  ]
 }

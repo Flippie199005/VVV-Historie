@@ -1370,6 +1370,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Voetbal-jaarboekje 1910-1911, pagina Limburgsche Voetbalbond (1-1-2027, opdracht coördinator, zelf nagelezen op Delpher):**
+  - LVB "Opgericht 8 Maart 1908": tijdlijnregel in `oprichting.json` nu gedateerd 1908-03-08 (was "1908 of 1909"), bron toegevoegd
+    (`boeken`: `vjb-1910`). De tijdlijntekst zelf is niet gewijzigd, omdat de DE/EN-vertaling op de tekst sleutelt (voorstel voor D
+    onder Klaar voor andere chat). Verhaaltekst "Limburgsche Voetbalbond (LVB)" en het open punt over het oprichtingsjaar bijgewerkt:
+    8 maart 1908 (jaarboekje 1910 en Gazet van Limburg 1953), maart 1909 alleen in latere jubileumartikelen. Geen toetredingsdatum
+    van VVV: het boekje zegt alleen dat VVV in 1910 (als eerste) op de ledenlijst staat.
+  - Louis Dielen (oprichter): "Louis Dielen, 2e Commissaris, Venlo" in het bondsbestuur. Toegevoegd als rol in `oprichting.json`
+    (`personen`, periode 1910) en in de toelichting bij de oprichters. Gekoppeld op volledige naam en woonplaats; het boekje noemt
+    VVV niet bij zijn naam. Niet W. Dielen of Sef Dielen.
+  - A. Berendsen: nieuw in `club.txt`, Bestuur & Management 1910-1911, zonder functie, met de afgesproken notitie; nieuw ID
+    `a-berendsen` (door de bouw aangevuld). Niet gekoppeld aan Toon Berendsen (zie Openstaand).
 - **Seizoen 1943-44 aangevuld (1-1-2027, opdracht coördinator; onderzoek van Dave, elke bron zelf herlezen):**
   - Nieuw: **VVV – Kolping SDW 11-0 (zondag 4-6-1944, De Kraal, rust 7-0)**, NVC 5-6-1944 en zes andere kranten. Makers: Van Oyen 5
     (de eerste vier), Rouleaux 3, Willems 2, Schreurs 1; na de 4-0 is de volgorde onbekend, die doelpunten staan zonder stand. Op 30-4
@@ -2746,6 +2757,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **A. Berendsen (1910) en Toon Berendsen, voor Dave (1-1-2027):** in het Voetbal-jaarboekje 1910-1911 staat A. Berendsen (Venlo) als
+  naam achter VVV op de LVB-ledenlijst (vermoedelijk het secretariaat). Speler Toon Berendsen (`berendsen`, Antonius, geboren
+  28-2-1894) was toen 16, en bij hem staat "A. Berendsen" al als schrijfwijze. Niet gekoppeld; de clubmens heeft een eigen ID
+  (`a-berendsen`). Advies: apart laten tot een bron de functie of voornaam geeft (een vader of familielid ligt voor de hand).
 - **1943-44, voor Dave (1-1-2027):**
   - ~~**Helmond – VVV 5-12-1943, de 1-1:** bij ons Nass; NVC 6-12-1943 Jan Heger, De Zuid-Willemsvaart de linksbinnen.~~ Afgehandeld
     1-1-2027, besluit Dave: "zet op jan heger". Maker is nu Jan Heger; de notitie noemt ook de Limburger Koerier van 6-12-1943, die Nass
@@ -3235,6 +3250,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – tijdlijnregel LVB 1908 (1-1-2027), alleen als D dat wil:** de regel staat nu op 1908-03-08 met de oude tekst (die vertaald is).
+  Voorstel nieuwe tekst:
+  - NL: "Oprichting van de Limburgsche Voetbalbond (LVB) in Roermond, met VVV als een van de oprichters. Latere jubileumartikelen
+    noemen maart 1909."
+  - DE: "Gründung des Limburgsche Voetbalbond (LVB) in Roermond, mit VVV als einem der Gründer. Spätere Jubiläumsartikel nennen März 1909."
+  - EN: "The Limburgsche Voetbalbond (LVB) is founded in Roermond, with VVV as one of its founders. Later anniversary articles give March 1909."
+  Bij vervanging: de tekst in `pipeline/oprichting.json` (tijdlijn 1908-03-08) en in `de.js`/`en.js` samen wijzigen; B past
+  `oprichting.json` aan zodra D de vertaling heeft gezet.
 - **C/D – wedstrijd-ID 1944-05-28 vervallen (1-1-2027):** VVV – Sittardsche Boys (promotie) is verplaatst naar de echte speeldag
   29-5-1944; `wid` is nu `1944-05-29`. Er verwijst niets in de data, stats of beeldbank naar `1944-05-28`, maar een opgeslagen link
   `#/…/1944-05-28` vindt het duel niet meer. Als C of D een doorverwijzing van oude wedstrijd-ID's wil (zoals bij samengevoegde
