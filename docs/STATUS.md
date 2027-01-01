@@ -1370,6 +1370,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1925-26 (1-1-2027, opdracht coördinator, onderzoek Dave):** zeven competitieduels erbij (20-9 TSV – VVV 1-2, 25-10 VVV – VOS
+  5-2, 1-11 Boxtel – VVV 0-2, 13-12 VVV – Longa 6-0, 10-1 VVV – Boxtel 2-0, 14-2 VVV – TSV 2-0, 21-3 Zaltbommel – VVV 1-3), de elf
+  bestaande aangevuld met ruststand, scheidsrechter, verloop en spelers. Controle: 18 duels, 12-2-4, 41-21, 26 punten; gelijk aan de
+  krantenstanden van 2-11-1925 (6 4-0-2 15-9), 31-1 (10 7-1-2 26-10), 14-2 (12 8-1-3 29-14) en 28-3-1926 (17 12-1-4 41-21).
+  - Gestaakt Helmond – VVV 20-12-1925 (1-1, regen; `c` X, regel `1925-12-20|Helmond` in `gestaakte_duels.json`), overgespeeld 28-2-1926.
+  - NVB-beker: VSC – VVV 2-4 (11-4-1926) gespeeld in Venlo; zoals Zwolsche Boys – VVV (18-4-1927) blijft `h` 0 (officiële thuisclub),
+    met `plaats` Venlo en de uitleg in de notitie. Klarenbeek maakte alle vier. Helmond – VVV 1-0 (18-4) is de tweede ronde.
+  - Twaalf oefenduels erbij (2-8, 9-8, 16-8, 23-8, 30-8, 6-9, 13-9, 26-12-1925; 28-3, 5-4, 24-5, 13-6-1926), NOAD 6-6 aangevuld.
+    Het "V.V.V.-comb." – M.Gladbach (2-5-1926) niet ingevoerd: combinatie-elftal.
+  - Ruststand thuis-uit hersteld: Longa – VVV 11-10-1925 is 3-1 (stond 1-3); De Valk – VVV 19-9-1926 is 0-1 (stond 1-0; eigen verloop:
+    0-1 na 25 minuten, De Valk draaide de stand pas na rust om). Alle andere amateurduels met verloop en ruststand zijn nagelopen: geen
+    andere ruststand of stand die aantoonbaar is omgedraaid (RFC Roermond 3-6-1923, 1-1 op het veld en 1-0 na protest, is geen fout).
+  - Makers Longa – VVV 11-10 niet gewijzigd (zie Openstaand). VVV – Longa 13-12: NVC en Limburger Koerier spreken elkaar tegen over vijf
+    van de zes makers; alleen de 4-0 (Schlüter) heeft een naam, beide lezingen per doelpunt. Volgens dezelfde werkwijze heeft de 2-0 bij
+    VVV – Zaltbommel 7-3-1926 geen maker meer (NVC Van de Ven, Limburger Koerier Heger); VVV – VOS 25-10: 5-2 zonder maker (NVC eigen
+    doelpunt Van de Perre, Limburger Koerier Wolf); PSV – VVV 7-2: 2-0 zonder maker (ED Hermans, NVC eigen doelpunt Heger).
+  - Ruststand niet ingevoerd bij VVV – Boxtel 10-1 (NVC tweemaal 2-0, Limburger Koerier 1-0) en Helmond – VVV 28-2 (NVC 2-0,
+    De Zuid-Willemsvaart 3-0); beide lezingen in de notitie.
+  - Personen: A. Heger doelman, S. Heger halfspeler; "M. Heger" (NVC) = S. Heger (Simon, bijnaam Mondje). De aankondiging NTC 10-10-1925
+    wisselt A. en S.; onze verdeling blijft, met de tegenspraak in de notitie. Nieuw: Derix (ook "Derckx"; niet gekoppeld aan L. Derkx
+    uit 1923-24, geen bewijs), De Wit en Janssen (zonder voorletter). "Van Gasselt" zonder voornaam = Joe van Gasselt, zoals al bij 18-10
+    (aannemelijk). H. Brull en H. Vassen (aankondiging Emma 24-5-1926) staan onder genoemd; Kessler (alleen aangekondigd 13-8-1925) niet.
+  - Volledige elftallen in officiële duels: was 0, nu 4 (11-10 met aankondiging, 25-10, 1-11 via "elftal ongewijzigd", 31-1).
+    Bekende VVV-makers in officiële duels: was 13 van 23, nu 38 van 45. Topscorer officieel: Klarenbeek 13 (alle duels 24).
 - **Zilveren Bal 1924 apart gekenmerkt (31-12-2026, besluit Dave: "Dan niet op erelijst, en wel kenmerk apart regionaal toernooi
   was"):** 6-4-1924 (Eicken) en 22-6-1924 (NOAD) hebben nu `toernooi`/`competitie` "Zilveren Bal (regionaal)", geen `prijs` (niet op de
   erelijst, niet als prijs in de tijdlijn). Notitie bij beide: apart regionaal toernooi met vier clubs, niet de Zilveren Bal in
@@ -2684,6 +2708,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1925-26, voor Dave (1-1-2027):**
+  - **Makers Longa – VVV 11-10-1925 (4-3):** er zijn drie lezingen. Nu staat (besluit Dave 29-12-2026, Tilburgsche Courant): 1-1 en 4-2
+    Schlüter, 4-3 Klarenbeek. Advies: 1-1 en 4-2 Schlüter laten staan (twee van drie kranten); de 4-3 zonder naam (TC Klarenbeek, NTC
+    Pannemans, NVC geen naam). Niet gewijzigd; Dave beslist.
+  - **Doelman 9-5-1926 (Gudok – VVV):** de Tilburgsche Courant schrijft "Delsing in 't V.V.V.-doel", zonder voorletter; de NTC noemt hem
+    niet. Geen hard bewijs welke Delsing; J. Delsing (Joep Sr.) blijft staan (regel: de doelman uit het verslag geldt; J. Delsing was de
+    oud-doelman en in 1925-26 "leider" van VVV volgens de aankondiging NTC 10-10-1925).
+  - **Niet gespeeld of alleen aangekondigd (niet ingevoerd):** 27-9 VVV – Boxtel (→ 10-1), 22-11 Zaltbommel – VVV (→ 21-3), 29-11
+    VVV – Gudok (→ 14-3), 6-12 PSV – VVV (ijs, → 7-2), 17-1 PSV – VVV en 24-1 VVV – Gudok, 28-3 Gudok – VVV (→ 9-5), 2-5 VVV – De Valk
+    (door VVV afgezegd), 4-7-1926 tegen de combinatie TSV/TAC (geen uitslag), een VVV-combinatie tegen (vermoedelijk) Lintfort.
+  - **Combinatie-elftal 2-5-1926:** "V.V.V.-comb." – M.Gladbach 2-1 (NVC 3-5-1926; Klarenbeek en gast Linssen scoorden). Niet ingevoerd;
+    invoeren alleen als Dave een combinatie-elftal als VVV-duel wil tellen.
+  - **Clubnamen:** "Oberhausen-Styrum" (9-8-1925) en "Oberhausen" (6-9-1925, de NVC noemt geen andere naam) staan apart; of het
+    dezelfde club is, staat niet in de kranten. "Amsterdamsch elftal" (5-4-1926) is een gelegenheidsploeg in plaats van AFC.
 - **1923-24, vragen voor Dave (31-12-2026):**
   - **Doelman 20-1-1924 (VVV – Helmond 0-2):** alleen het Eindhovensch Dagblad noemt een doelman: "Hertzberger en Delsing zijn op hun
     post" en "voor Delsing onhoudbaar". De NVC en de Limburger Koerier van 21-1 noemen geen doelman en geen Heger, en ook geen Delsing als
