@@ -3986,11 +3986,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – uitslag na protest (1-1-2027):** heeft een duel `na_protest` `[thuis, uit]`, toon dan achter de uitslag "(2-2)" (thuis-uit,
+- ~~**D – uitslag na protest (1-1-2027):** heeft een duel `na_protest` `[thuis, uit]`, toon dan achter de uitslag "(2-2)" (thuis-uit,
   zoals de uitslag zelf) met een title/tooltip "uitslag na toegewezen protest, niet officieel" (DE "Ergebnis nach stattgegebenem Protest,
   nicht offiziell", EN "score after upheld protest, not official"). Dat geldt op de wedstrijdpagina (kop), in de wedstrijdlijsten (seizoen,
   club, zoeken) en op de clubpagina. Niet in standen, totalen of de W/G/V-pil; het resultaat blijft dat van `gf`/`ga`. Eerste geval:
-  Wilhelmina (Maastricht) – VVV 2-1 (2-2), 13-11-1910.
+  Wilhelmina (Maastricht) – VVV 2-1 (2-2), 13-11-1910.~~ (gedaan door D, 1-1-2027: zie D *Af*)
 - ~~**D – berekende stand tonen (1-1-2027):** heeft `tables[s]` het veld `berekend` `{duels, van}`, toon dan boven de stand "Berekende stand
   ({duels} van {van} duels)" in NL/DE/EN (bijv. DE "Berechnete Tabelle ({0} von {1} Spielen)", EN "Calculated table ({0} of {1} matches)")
   in plaats van "Eindstand" of "Tussenstand van …". Een korte uitleg kan erbij: "berekend uit de bekende uitslagen; niet compleet". Markeer
@@ -4086,6 +4086,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Uitslag na protest (1-1-2027, punt van C, besluit Dave): heeft een duel `na_protest`, dan staat "(2-2)" (thuis-uit, zoals de uitslag)
+  achter de uitslag, klein, cursief en grijs (klasse `.np`): in de wedstrijdlijsten (seizoen, club, zoeken, via `matchTable`), in de
+  duellijst op de spelerspagina en op de wedstrijdpagina. Uitleg in NL/DE/EN: "na toegewezen protest: 2-2; telt als 2-1" (DE "nach
+  stattgegebenem Protest: …; zählt als …", EN "after an upheld protest: …; counts as …"), in lijsten als tooltip, op de wedstrijdpagina
+  zichtbaar onder de uitslag (ook voor schermlezers in de kop). Niet in standen, totalen of de W/G/V-pil. Test zonder vaste namen.
+  Nagekeken op 390 px in drie talen: geen afbreken van de uitslag, geen horizontale scroll, geen consolefouten. BUILD 2027-01-01-4.
 - Berekende stand 1910-11 (1-1-2027, punten van B en C, opdracht coördinator): een stand met `tables[s].berekend` krijgt de kop
   "Berekende stand (27 van 30 duels)" (DE "Berechnete Tabelle (27 von 30 Spielen)", EN "Calculated table (27 of 30 matches)") en één zin
   uitleg (klasse `.berekendnoot`); geen kampioen of eindplaats uit de tabel, alleen `eindplaats` met bron (nu met 2. / 2nd in DE/EN).

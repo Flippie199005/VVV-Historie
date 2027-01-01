@@ -1207,4 +1207,5 @@ window.I18N=window.I18N||{};window.I18N.de={"overleden":"verstorben",
 "berekend uit de gevonden uitslagen (kranten 1910-1911)":"berechnet aus den gefundenen Ergebnissen (Zeitungen 1910-1911)",
 "Berekende stand ({0} van {1} duels)":"Berechnete Tabelle ({0} von {1} Spielen)",
 "Door ons berekend uit de gevonden uitslagen, niet uit een gedrukte stand; de volgorde is geen eindklassering.":"Von uns aus den gefundenen Ergebnissen berechnet, nicht aus einer gedruckten Tabelle; die Reihenfolge ist keine Endplatzierung.",
-"1e klasse Limburgsche Voetbalbond (LVB)":"1. Klasse Limburgsche Voetbalbond (LVB)"};
+"1e klasse Limburgsche Voetbalbond (LVB)":"1. Klasse Limburgsche Voetbalbond (LVB)",
+"na toegewezen protest: {0}; telt als {1}":"nach stattgegebenem Protest: {0}; zählt als {1}"};

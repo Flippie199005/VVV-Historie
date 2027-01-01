@@ -130,6 +130,18 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
    if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
     ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
+  // uitslag na toegewezen protest (na_protest): "(x-y)" achter de uitslag in lijsten en op de wedstrijdpagina, met uitleg; de uitslag zelf blijft
+  {const NP=(DD.matches||[]).filter(m=>Array.isArray(m.na_protest));ok(NP.length>0,'data heeft een duel met na_protest');
+   for(const m of NP){const w=m.wid||m.d;const hs=m.h?m.gf:m.ga,as=m.h?m.ga:m.gf,ns=m.na_protest.join('-');
+     await go(nw,'#/wedstrijd/'+w);const big=nw.document.querySelector('.mh .big'),npx=nw.document.querySelector('.mh .npx');
+     ok(big&&big.textContent.trim()===hs+'-'+as,'na_protest '+w+': uitslag blijft '+hs+'-'+as);
+     ok(npx&&npx.textContent.includes('('+ns+')')&&npx.textContent.includes('telt als '+hs+'-'+as),'na_protest '+w+': (x-y) met zichtbare uitleg');
+     await go(nw,'#/seizoen/'+m.s);const a=[...nw.document.querySelectorAll('#main tr[data-href="#/wedstrijd/'+w+'"]')];
+     ok(a.length>0&&a.every(r=>{const e=r.querySelector('td.score .np');return e&&e.textContent==='('+ns+')'&&/protest/.test(e.title)}),'na_protest '+w+': (x-y) met uitleg in de wedstrijdlijst')}
+   const zonder=(DD.matches||[]).find(m=>!m.na_protest&&m.gf!=null&&m.s===NP[0].s);if(zonder)ok(!nw.document.querySelector('#main tr[data-href="#/wedstrijd/'+(zonder.wid||zonder.d)+'"] .np'),'geen (x-y) zonder na_protest');
+   ok(!nw.document.querySelector('#main table.stand .np'),'geen (x-y) in de stand');
+   for(const l of ['de','en']){const L=loadNew('#/wedstrijd/'+(NP[0].wid||NP[0].d),l);await sleep(1500);const W=L.w;const x=W.document.querySelector('.mh .npx');
+     ok(x&&!/toegewezen|telt als/.test(x.textContent)&&x.textContent.includes(NP[0].na_protest.join('-')),l+': uitleg na protest vertaald')}}
   // berekende stand (tables[s].berekend): kop "Berekende stand (x van y duels)" met uitleg, eindplaats alleen met bron; in DE/EN vertaald
   {const B=Object.entries(DD.tables||{}).filter(([,t])=>t.berekend);ok(B.length>0,'data heeft een berekende stand');
    for(const [sn,t] of B){await go(nw,'#/seizoen/'+sn);const kop='Berekende stand ('+t.berekend.duels+' van '+t.berekend.van+' duels)';
