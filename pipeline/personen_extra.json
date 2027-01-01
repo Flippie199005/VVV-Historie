@@ -3007,10 +3007,26 @@
      "delpher": "MMGAVL01:000032548:mpeg21:a0044",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032548:mpeg21:a0044",
      "notitie": "gescande tekst (OCR) gelezen; elftal van Nederlands-Limburg: \"H. Faessen (V.V.V.)\""
+    },
+    {
+     "naam": "Het Sportblad 19-5-1910",
+     "datum": "1910-05-19",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321018:mpeg21",
+     "notitie": "gescande tekst (OCR) gelezen; Limburgsch elftal: \"Achter: F. v. Oppen en H. Faessen\""
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant 21-5-1910",
+     "datum": "1910-05-21",
+     "delpher": "MMGAVL01:000012547:mpeg21:a0013",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000012547:mpeg21:a0013",
+     "notitie": "gescande tekst (OCR) gelezen; \"De V. V. V. spelers Faassen en Buskes spelen in het Limb. Elftal\""
     }
    ],
    "een_bron": true,
-   "notitie": "Voorletter uit het Limburgs elftal (1912) en het elftal van Nederlands-Limburg (1913)."
+   "notitie": "Voorletter uit het Limburgs elftal (1912) en het elftal van Nederlands-Limburg (1913). In 1906-1909 schrijven de kranten \"Faassen\". [[intern: Samengevoegd met Faassen (besluit Dave 1-1-2027: samenvoegen bij genoeg sterke punten). Basis: Het Sportblad 19-5-1910 noemt H. Faessen in het Limburgsch elftal, de Nieuwe Venlosche Courant 21-5-1910 noemt dezelfde VVV-speler in dat elftal Faassen; bij het 10-jarig bestaan (1913) werd Faessen gehuldigd als oudste speler die alle jaren voor VVV speelde; de ledenopgaven geven H. Faassen (1907) en H. Faessen (1909); beide speelden achterin. J. Faessen (ledenlijst 1909), Karel Faasen en Pierre Faessen zijn andere personen.]]",
+   "schrijfwijzen": [
+    "Faassen"
+   ]
   },
   "de-lauwere": {
    "naam": "A. de Lauwere",

@@ -1406,6 +1406,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Faassen samengevoegd met H. Faessen (1-1-2027, besluit Dave: "als jij genoeg sterkte punten hebt om samen te voegen, dan mag je het samenvoegen"):** blijvend ID `faessen` (H. Faessen, schrijfwijze "Faassen"), `faassen` in `personen_samengevoegd.json`. Basis: Het Sportblad 19-5-1910 "Achter: F. v. Oppen en H. Faessen" en Nieuwe Venlosche Courant 21-5-1910 "De V. V. V. spelers Faassen en Buskes spelen in het Limb. Elftal" (beide nagelezen: dezelfde speler in hetzelfde Limburgsch elftal); huldiging bij 10 jaar VVV (1913) van Faessen als oudste speler die alle jaren voor VVV speelde; ledenopgaven H. Faassen (1907) en H. Faessen (1909); beide achterin. Drie duels erbij: 22-4-1906, 6-1-1907 (officieel) en 17-1-1909. J. Faessen (ledenlijst 1909), Karel Faasen en Pierre Faessen blijven apart; "Faassen" komt na 1909 nergens in de data voor.
 - **Stand 1906-07 omgezet (1-1-2027, opdracht coördinator):** rijen, bron en notitie volgens Het Sportblad 14-3-1907 (p. 16): VVV 4 2-2-0 17-8 6, Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Helmond 2 – Sparta 5-2 (ongeldig verklaard) telt niet meer mee. Notitie gelijk aan de vertaalde tekst van D.
 - **VVV 1903 – juli 1910, krantenonderzoek van Dave (1-1-2027, opdracht coördinator):** alle Delpher-citaten uit het onderzoek
   nagelezen via resolver.kb.nl (138 citaten; twee verwijzingen naar een hele pagina waren niet op te halen). De Duitse kranten op
@@ -2829,8 +2830,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **1903 – juli 1910, voor Dave (1-1-2027):**
-  - Faassen (1906-1909, `faassen`) en Faessen (H. Faessen, 1910-1915, `faessen`): de ledenopgaven geven H. Faassen (1907) en
-    H. Faessen (1909). Advies: samenvoegen tot één persoon. Nu apart gelaten.
+  - ~~Faassen (1906-1909, `faassen`) en Faessen (H. Faessen, 1910-1915, `faessen`): de ledenopgaven geven H. Faassen (1907) en
+    H. Faessen (1909). Advies: samenvoegen tot één persoon. Nu apart gelaten.~~ Besluit Dave 1-1-2027: samengevoegd (zie Af).
   - "Breuers" in 1907 staat als Th. Breuers (de enige Breuers in de ledenopgave van januari 1907), niet als Gerard Breuers (geboren
     1896). Advies: zo laten; of hij oprichter Theij Breuers is, is niet bewezen.
   - Drost (1907): in de ledenopgave staan J. en H. Drost. Jansen (1907): ledenopgave H. Janssen. L. v. Wijlick (1907) en Van Wijlick
@@ -3210,7 +3211,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     onbekend (nu twee personen).
   - **Dielen:** de bond noemt een L. Dielen, de verslagen en het Noord-Limburgse elftal een W. Dielen
     (mogelijk een OCR-fout). Ingevoerd als "Dielen".
-  - **Faessen** (H. Faessen, oudste speler) staat los van "Faassen" (1922-23) en "Pierre Faessen".
+  - **Faessen** (H. Faessen, oudste speler) staat los van "Pierre Faessen" en Karel Faasen. (Correctie 1-1-2027: een "Faassen" in 1922-23 bestaat in de data niet; de enige "Faassen" was die van 1906-1909, nu samengevoegd met H. Faessen.)
   - **"Wielke"** is een bijnaam van een doelpuntenmaker (3 duels); de speler is niet geïdentificeerd.
   - ~~**Wilhelmina–VVV 13-11-1910 (2-1):** het protest van VVV tegen een afgekeurd doelpunt werd op
     8-4-1911 toegewezen. Niet gevonden of het doelpunt alsnog telde (2-2) of dat er werd overgespeeld.~~ (besluit Dave 1-1-2027: telt als 2-1, weergave met "(2-2)"; C)
