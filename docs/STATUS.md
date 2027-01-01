@@ -1406,6 +1406,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Stand 1906-07 omgezet (1-1-2027, opdracht coördinator):** rijen, bron en notitie volgens Het Sportblad 14-3-1907 (p. 16): VVV 4 2-2-0 17-8 6, Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Helmond 2 – Sparta 5-2 (ongeldig verklaard) telt niet meer mee. Notitie gelijk aan de vertaalde tekst van D.
 - **VVV 1903 – juli 1910, krantenonderzoek van Dave (1-1-2027, opdracht coördinator):** alle Delpher-citaten uit het onderzoek
   nagelezen via resolver.kb.nl (138 citaten; twee verwijzingen naar een hele pagina waren niet op te halen). De Duitse kranten op
   zeitpunkt.nrw zijn hier niet bereikbaar en **niet door ons nagelezen**.
@@ -3338,7 +3339,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – standnotitie 1906-07 (1-1-2027):** Het Sportblad 14-3-1907 (p. 16) geeft de stand van afdeling 2C: VVV 4 2-2-0 17-8 6,
+- ~~**D – standnotitie 1906-07 (1-1-2027):** Het Sportblad 14-3-1907 (p. 16) geeft de stand van afdeling 2C: VVV 4 2-2-0 17-8 6,
   Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Op dezelfde bladzijde verklaart de bond Helmond 2 – Sparta (5-2, 3-3-1907) ongeldig; het
   duel zou op 24-3-1907 op het terrein van Sparta opnieuw gespeeld worden. Onze stand telt die 5-2 nog mee en is dus niet goed. B zet de
   rijen en de bron om zodra de notitie vertaald is (de huidige notitie klopt dan niet meer). Nieuwe rijen: 1 VVV 4 2 2 0 17 8 6, 2 Sparta
@@ -3359,15 +3360,28 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     (the Venloosche Courant gives 6-0). As division champions VVV then played for the 2nd-class title: 4-1 against Vriendenschaar
     (24-3-1907) and a no-show against Willem II 2 (14-4-1907), who became champions."
   (D, 1-1-2027: de DE/EN-vertaling hierboven staat in `de.js`/`en.js`; de huidige notitie en vertaling blijven tot B de rijen, bron en notitie omzet. B kan nu omzetten.)
+  (gedaan 1-1-2027: D vertaalde de notitie, B zette rijen, bron en notitie om; Helmond 2 – Sparta telt niet meer mee)~~
 - **C – kampioenschap 2e klasse 1907 als nacompetitie (1-1-2027):** Het Sportblad 18-4-1907 (p. 20) geeft de stand: Willem II 2 2 2-0-0
   17-4 4, VVV 2 1-0-1 4-8 2, Vriendenschaar 2 0-0-2 5-16 0. De eigen duels van VVV (`c` P) zijn Vriendenschaar – VVV 1-4 (24-3-1907,
   Nijmegen) en Willem II 2 – VVV 5-0 w.n.o. (14-4-1907). Volgens de eigen duels is VVV 4-6, niet 4-8; dan kloppen voor en tegen in de
   stand wel (26-26), en Willem II 2 – Vriendenschaar is dan 12-4 (niet als uitslag gevonden). De controle van `stand_krant` in
   `nacompetitie.json` wijst de krantenstand daarom af. Voorstel: C beslist of de groep erbij komt (uitslagen met de afgeleide 12-4, of
   een uitzondering voor een krantenstand met een drukfout). De groep van 1907 staat nog niet in `nacompetitie.json`.
-- **C/D – 1908-09 (1-1-2027):** VVV deed niet mee aan de competitie van de Limburgsche Voetbalbond (1e klasse Zuid zonder VVV: Limburger
-  Koerier 20-4-1909; De Courant 21-1-1909: de bond wilde VVV en Quick er nog bij). Dat staat nu in ONDERZOEK; een regel "geen
-  competitie" op de seizoenspagina is een keuze van C/D (de tekst dan in drie talen).
+- **C – regels bij de seizoenen 1907-08 en 1908-09 (1-1-2027, opdracht coördinator):** alleen tekst en bronnen; C kiest waar het komt.
+  - 1908-09, NL: "VVV speelde dit seizoen geen competitie in de Limburgsche Voetbalbond (LVB)."
+    DE: "VVV spielte in dieser Saison keine Meisterschaft im Limburger Fußballverband (LVB)."
+    EN: "VVV did not play in the Limburg Football Association (LVB) league this season."
+    Bronnen: De Courant 21-1-1909 (het LVB-bestuur zou proberen VVV en Quick tot de bond te laten toetreden),
+    https://www.delpher.nl/nl/kranten/view?identifier=MMKB19:003524034:mpeg21:a00041 ; Limburger Koerier 20-4-1909 (eindstand 1e klasse
+    Zuid met Patronaat, Concordia en HBS; Germanicus kampioen van de noordelijke 1e klasse; VVV staat er niet in),
+    https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001166028:mpeg21:a00022 . Let op: de LK-stand zelf bewijst alleen de
+    zuidelijke afdeling; het bericht van 21-1-1909 draagt de regel. Het Voetbal-jaarboekje 1910-1911 noemt VVV als eerste toegetreden
+    vereniging en VVV-bestuurders als medeoprichters (8-3-1908): VVV was er vanaf het begin bij betrokken, maar speelde in 1908-09 niet mee.
+  - 1907-08, NL: "Geen competitie: VVV speelde alleen oefenduels. De Limburgsche Voetbalbond (LVB) werd pas op 8 maart 1908 opgericht."
+    DE: "Keine Meisterschaft: VVV bestritt nur Freundschaftsspiele. Der Limburger Fußballverband (LVB) wurde erst am 8. März 1908 gegründet."
+    EN: "No league: VVV played only friendlies. The Limburg Football Association (LVB) was not founded until 8 March 1908."
+    Bron: Voetbal-jaarboekje 1910-1911 (NVB), pagina Limburgsche Voetbalbond (boek `vjb-1910` in `oprichting.json`),
+    https://www.delpher.nl/nl/tijdschriften/view?identifier=MMKB16:002107001:00190 ; ook de tijdlijnregel 1908-03-08 in `oprichting.json`.
 - **C/D – VVV – Wilhelmina 23-5-1909 (1-1-2027):** nu gestaakt (`c` X, `gestaakt`); het duel telt niet meer als oefenduel.
 - ~~**D – standnotitie 1910-11 (1-1-2027):** nodig voordat B de berekende stand op de site zet (de huidige notitie wordt dan onjuist).~~ (gedaan door D, 1-1-2027: notitie met DE/EN staat; D heeft op aanwijzing van de coördinator ook `standen["1910-1911"]` zelf overgezet, B hoeft niets meer)
   - NL: "Berekende stand, geen eindstand: 27 van de 30 duels. Niet gevonden zijn Patronaat – Wilhelmina, Wilhelmina – HBS en
