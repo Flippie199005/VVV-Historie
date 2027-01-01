@@ -4120,7 +4120,7 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – selectie en seizoensregel (1-1-2027):**
+- ~~**D – selectie en seizoensregel (1-1-2027):**~~ (gedaan door D, 1-1-2027: zie D *Af*)
   - `seizoenen[s].selectie[]` met `alleen_oefen: true`: toon ze in de selectie van het seizoen, gemarkeerd als "alleen oefenduels
     ({oefenduels})" (DE "nur Freundschaftsspiele", EN "friendlies only"), met 0 officiële duels. Ze hebben geen eigen blok in de
     selectietotalen en horen niet bij "wie speelde" in de officiële tellingen. Nu in 31 amateurseizoenen (bijv. 1908-09: 5 spelers).
@@ -4226,6 +4226,15 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Oefenspelers en seizoensnotitie (1-1-2027, punt van C, opdracht coördinator): spelers met `alleen_oefen` staan op de seizoenspagina
+  onder de tabel met officiële duels ("Alleen in oefenduels (tellen niet mee): naam (alleen oefenduels (n))"). Zijn er geen officiële spelers,
+  dan staat er een eigen blok "Spelers". Op de selectiepagina hebben ze een kaart met "alleen oefenduels (n)" en een uitlegregel. Ze staan
+  niet in de sorteerbare tabel, dus tellingen, sortering en gemiddelden blijven zoals ze waren. `seizoenen[s].notitie` staat in de gekozen
+  taal in de kop van de seizoenspagina, met de bronnen als link (1907-08, 1908-09). De dubbele "· ·" in de kopregel van een seizoen zonder
+  niveau is weg. De oude, ongebruikte vertaling van de standnotitie 1906-07 is opgeruimd. Alles in NL/DE/EN; tests zonder vaste namen.
+  Nagekeken op 390 en 1280 px in drie talen: 1906-07 t/m 1909-10, 1943-44 en 1990-91 (ook de selectie), de spelerpagina van H. Faessen,
+  zoeken op "Faassen" (vindt H. Faessen) en `#/speler/faassen` (gaat naar `faessen`). Geen horizontale scroll en geen consolefouten.
+  Vraag voor C onder Klaar voor andere chat. BUILD 2027-01-01-6.
 - Standnotitie 1906-07 en controle 1906-10 (1-1-2027, punt van B, opdracht coördinator): de nieuwe notitie van B staat in DE/EN klaar in
   `de.js`/`en.js` (een vertaling die nog niet gebruikt wordt geeft geen fout, dus de brondata is niet door D aangepast; de oude notitie
   en vertaling blijven tot B omzet). Nagekeken op 390 px en 1280 px in NL/DE/EN: de seizoenen 1906-07 t/m 1909-10, hun selectiepagina's
@@ -4695,6 +4704,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **C – seizoenen van een speler met oefenduels (1-1-2027), vraag:** de spelerpagina toont de seizoenen uit de officiële duels. H. Faessen
+  staat daardoor op "1906–1907, 1910–1911, 1913–1915", terwijl hij in 1908-09 en 1909-10 als `alleen_oefen` in de selectie staat. Is dat zo
+  bedoeld (alleen officieel), of wil C een apart veld met de seizoenen inclusief oefenduels? D toont dan wat er staat.
 - ~~**C – selectie van seizoenen met alleen oefenduels (1-1-2027):** oefenspelers in de selectie.~~ (gedaan door C, 1-1-2027: `alleen_oefen`/`oefenduels`, zie C *Af* en C *Klaar voor andere chat*)
 - ~~**C/B – 1908-09 "geen competitie" (1-1-2027):** seizoensnotitie.~~ (gedaan door C, 1-1-2027: `stats.json` → `seizoenen[s].notitie`)
 - **C – volgorde tijdlijn (31-12-2026):** in `stats.json` → `tijdlijn` staan regels met een seizoen als datum (bijv. "Kampioen van de

@@ -130,6 +130,16 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
    if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
     ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
+  // seizoen: oefenspelers (selectie[].alleen_oefen) apart met "alleen oefenduels (n)", niet in de tabel met officiële duels; seizoensnotitie in de gekozen taal met bron
+  {const SZ=ST.seizoenen||{};const sOe=Object.keys(SZ).find(s=>(SZ[s].selectie||[]).some(r=>r.alleen_oefen));ok(!!sOe,'stats heeft oefenspelers in een selectie');
+   if(sOe){const oe=SZ[sOe].selectie.filter(r=>r.alleen_oefen);await go(nw,'#/seizoen/'+sOe);const blok=nw.document.querySelector('#main .oefenspelers');
+     ok(blok&&oe.every(r=>blok.querySelector('a[href="#/speler/'+r.id+'"]')&&blok.textContent.includes('alleen oefenduels ('+r.oefenduels+')')),'seizoen '+sOe+': oefenspelers met aantal');
+     ok(!oe.some(r=>nw.document.querySelector('#spl a[href="#/speler/'+r.id+'"]')),'seizoen '+sOe+': oefenspelers niet in de tabel met officiële duels');
+     await go(nw,'#/seizoen/'+sOe+'/selectie');ok(oe.every(r=>{const a=nw.document.querySelector('#main a.sq[href="#/speler/'+r.id+'"]');return a&&a.textContent.includes('alleen oefenduels ('+r.oefenduels+')')}),'selectie '+sOe+': oefenspelers gemarkeerd')}
+   const sN=Object.keys(SZ).find(s=>SZ[s].notitie);ok(!!sN,'stats heeft een seizoensnotitie');
+   if(sN){const n=SZ[sN].notitie;await go(nw,'#/seizoen/'+sN);const e=nw.document.querySelector('.hero .sznnoot');
+     ok(e&&e.textContent.includes(n.nl)&&(n.bronnen||[]).every(b=>e.textContent.includes(b.naam)),'seizoen '+sN+': notitie met bronnen');
+     for(const l of ['de','en']){const L=loadNew('#/seizoen/'+sN,l);await sleep(1500);const x=L.w.document.querySelector('.hero .sznnoot');ok(x&&x.textContent.includes(n[l]),l+': seizoensnotitie in de gekozen taal')}}}
   // uitslag na toegewezen protest (na_protest): "(x-y)" achter de uitslag in lijsten en op de wedstrijdpagina, met uitleg; de uitslag zelf blijft
   {const NP=(DD.matches||[]).filter(m=>Array.isArray(m.na_protest));ok(NP.length>0,'data heeft een duel met na_protest');
    for(const m of NP){const w=m.wid||m.d;const hs=m.h?m.gf:m.ga,as=m.h?m.ga:m.gf,ns=m.na_protest.join('-');

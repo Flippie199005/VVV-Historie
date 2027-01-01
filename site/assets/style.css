@@ -682,3 +682,7 @@ th abbr[title]{text-decoration:none;cursor:help}
 .np{display:inline-block;font:italic 600 .72em var(--body);color:var(--muted);margin-left:3px;white-space:nowrap}
 .mh .npx{font-size:12px;line-height:1.3;color:var(--muted);margin-top:4px;max-width:11em;margin-left:auto;margin-right:auto}
 .mh .npx .np{font-size:15px;margin-left:0}
+/* seizoensnotitie (stats.json → seizoenen[s].notitie) en oefenspelers bij het seizoen */
+.sznnoot{max-width:46em;margin:.4rem 0 .6rem;font-weight:600}
+.sznnoot .small{font-weight:400}
+.oefenspelers{margin-top:.6rem}
