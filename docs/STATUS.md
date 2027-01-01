@@ -3145,11 +3145,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – toernooinaam "Zilveren Bal (regionaal)" vertalen (31-12-2026):** "Zilveren Bal" blijft; voorstel DE "Zilveren Bal (regional)",
-  EN "Zilveren Bal (regional)". Zoeken op "Zilveren Bal" moet deze twee duels (6-4 en 22-6-1924) blijven vinden.
-- **D – test zoeken "zilveren bal" (31-12-2026):** `pipeline/test_claude.js` (regel 327) verwacht precies de duels met
+- ~~**D – toernooinaam "Zilveren Bal (regionaal)" vertalen (31-12-2026):** "Zilveren Bal" blijft; voorstel DE "Zilveren Bal (regional)",
+  EN "Zilveren Bal (regional)". Zoeken op "Zilveren Bal" moet deze twee duels (6-4 en 22-6-1924) blijven vinden.~~ (gedaan door D, 1-1-2027)
+- ~~**D – test zoeken "zilveren bal" (31-12-2026):** `pipeline/test_claude.js` (regel 327) verwacht precies de duels met
   `toernooi === 'Zilveren Bal'` (13); de zoekfunctie vindt nu 15, ook de twee van "Zilveren Bal (regionaal)", zoals Dave wil. Daardoor
-  is nu 1 van de 1214 controles rood. Voorstel: tel `m.toernooi && m.toernooi.startsWith('Zilveren Bal')`. B wijzigt de test niet.
+  is nu 1 van de 1214 controles rood. Voorstel: tel `m.toernooi && m.toernooi.startsWith('Zilveren Bal')`. B wijzigt de test niet.~~ (gedaan door D, 1-1-2027)
 - ~~**D – standnotitie 1923-24 (31-12-2026), alleen als D dat wil:** de eindstand staat ook in het Nieuwsblad van het Zuiden van 24-3-1924
   en de Nieuwe Tilburgsche Courant van 1-4-1924 (ddd:010234149:mpeg21:a0103), met VVV 18 6 7 5 23-20 19. Een tekst met DE/EN is niet
   nodig; zie ook het punt voor C over een tweede bron bij een stand.~~ (D: niet ingevoerd; geen tekst nodig volgens B, de tweede bron is een punt voor C)
@@ -3894,6 +3894,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Zilveren Bal (regionaal) 1924 (1-1-2027, besluit Dave 31-12-2026, punten van B): DE/EN "Zilveren Bal (regional)". Zoektest telt nu de duels
+  waarvan het toernooi met "Zilveren Bal" begint; nieuwe controle: het filter "Zilveren Bal" bevat de regionale duels niet, de regionale
+  Zilveren Bal is een eigen amateurtoernooi in het soortfilter en de erelijst heeft geen Zilveren Bal in dat seizoen. `ISHOOFD` (palmares)
+  sluit "Zilveren Bal (regionaal)" uit; het soortfilter en de toernooien gebruiken al de exacte naam. 390 px in NL/DE/EN bij beide duels en
+  seizoen 1923-24 nagekeken. BUILD 2026-12-31-5.
 - 1923-25 (31-12-2026, punten van B, opdracht coördinator):
   - Standnotitie 1924-1925 (kampioen 15-2-1925): tekst van B door D ingevoerd in `standen["1924-1925"].notitie`, met DE/EN.
   - Zoeken: de clubs in de zoekresultaten komen nu uit alle tegenstanders, ook clubs met alleen oefenduels, en linken altijd naar hun

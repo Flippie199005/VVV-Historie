@@ -1200,4 +1200,5 @@ window.I18N=window.I18N||{};window.I18N.en={"overleden":"deceased",
 "halve finale":"semi-final",
 "finale":"final",
 "2e klasse B":"2nd class B",
-"2e klasse Zuid B":"2nd class South B"};
+"2e klasse Zuid B":"2nd class South B",
+"Zilveren Bal (regionaal)":"Zilveren Bal (regional)"};

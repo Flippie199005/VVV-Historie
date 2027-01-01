@@ -913,7 +913,7 @@ function prijsTrainer(e){const m=e.wedstrijd&&MID[e.wedstrijd.w];if(m&&m.tr)retu
   const dl=delenVan(e.seizoen);if(!dl)return '';const x=dl.find(y=>(e.tijdperk==='A')===!!y.amateur&&y.trainer);return x?x.trainer:''}
 /* ---------- PALMARES (stats.json → erelijst, met tijdperk A/B) ---------- */
 function palmares(){
-  const E=SS().erelijst||[];/* de Zilveren Bal 1954 telt als hoofdprijs (besluit Dave 10-12-2026): vooraan, niet in de amateurtabel */const ISHOOFD=e=>/^Zilveren Bal/.test(e.prijs||'');const H=E.filter(ISHOOFD);const B=E.filter(e=>e.tijdperk!=='A'&&!ISHOOFD(e)),A=E.filter(e=>e.tijdperk==='A'&&!ISHOOFD(e));
+  const E=SS().erelijst||[];/* de Zilveren Bal 1954 telt als hoofdprijs (besluit Dave 10-12-2026): vooraan, niet in de amateurtabel */const ISHOOFD=e=>/^Zilveren Bal(?! \(regionaal\))/.test(e.prijs||'');/* niet de regionale Zilveren Bal van 1924 (besluit Dave 31-12-2026) */const H=E.filter(ISHOOFD);const B=E.filter(e=>e.tijdperk!=='A'&&!ISHOOFD(e)),A=E.filter(e=>e.tijdperk==='A'&&!ISHOOFD(e));
   const sl=s=>`<a href="${U.season(s)}">${esc(s)}</a>`;
   const trs=s=>((SZN(s)||{}).trainers||[]);const tk=n=>TID[n]?`<a href="${U.person(TID[n])}">${esc(n)}</a>`:esc(n);
   const foto=s=>{const f=hoofdTeamfoto(s);return f&&!isMedia(f)?`<a href="${U.sel(s)}"><img loading="lazy" src="${esc(bsrc(f.kthumb||f.thumb||f.bestand))}" alt="${$t("Selectie {0}",[esc(s)])}" style="width:100%;border-radius:4px;margin-bottom:8px"></a>`:''};
