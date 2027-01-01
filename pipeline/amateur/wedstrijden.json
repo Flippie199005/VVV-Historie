@@ -729,9 +729,45 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1907-01-17",
+     "rubriek": "p. 29, Brabantsche Voetbalbond, bondsbericht",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2319003:mpeg21",
+     "velden": [
+      "spelers"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Faassen",
+    "v. Gasselt",
+    "Carman",
+    "Lebesque",
+    "Th. Breuers",
+    "Jansen",
+    "L. v. Wijlick",
+    "Frits Wille",
+    "Drost",
+    "Hutgens"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Faassen",
+     "van Gasselt",
+     "Carman",
+     "Lebesque",
+     "Breuers",
+     "Jansen",
+     "L. v. Wijlick",
+     "Frits Wille",
+     "Drost",
+     "Hutgens"
+    ]
+   },
+   "spelers_notitie": "Tien van de elf spelers, uit een bericht van de Brabantsche Voetbalbond (Het Sportblad 17-1-1907) dat hen noemt als meespelers in dit duel; de volgorde is die van het bericht, geen opstelling naar plaats. De elfde speler is niet bekend. \"Breuers\" is ingevoerd als Th. Breuers: hij is de enige Breuers in de ledenopgave van VVV van januari 1907 (Het Sportblad 31-1-1907); niet dezelfde als de latere speler Gerard Breuers (geboren 1896). \"van Gasselt\" zonder voorletter staat als v. Gasselt."
   },
   {
    "seizoen": "1906-1907",
@@ -776,9 +812,29 @@
       "ruststand",
       "uitslag"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1907-01-17",
+     "rubriek": "p. 29, Brabantsche Voetbalbond, bondsbericht",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2319003:mpeg21",
+     "velden": [
+      "spelers"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Poos",
+    "Th. Buskes"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Poos",
+     "Bushes (drukfout voor Buskes)"
+    ]
+   },
+   "spelers_notitie": "Alleen twee namen bekend, uit een bericht van de Brabantsche Voetbalbond (Het Sportblad 17-1-1907) dat hen noemt als meespelers in dit duel. \"Bushes\" is gelezen als Buskes (Th. Buskes en L. Poos staan in de ledenopgave van 31-1-1907)."
   },
   {
    "seizoen": "1906-1907",
@@ -1295,12 +1351,26 @@
      "rubriek": "Sport: V.V.V. – Germanicus 5-4",
      "delpher": "MMGAVL01:000004043:mpeg21:a0016",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "verslag",
+      "ruststand",
+      "scheidsrechter"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Th. Buskes",
+    "Chr. van Gasselt"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Buskus",
+     "Ch. van Gasselt"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: het verslag noemt alleen Buskus (Buskes) en Ch. van Gasselt."
   },
   {
    "seizoen": "1908-1909",
@@ -1334,7 +1404,22 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "M. van Gasselt",
+    "Faassen",
+    "W. Dielen",
+    "Chr. van Gasselt"
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. v. Gasselt (verdediging)",
+     "Faassen (verdediging)",
+     "W. Dielen (voorhoede, drie doelpunten)",
+     "Ch. van Gasselt (voorhoede)"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt (Nieuwe Venlosche Courant 19-1-1909)."
   },
   {
    "seizoen": "1908-1909",
@@ -1964,7 +2049,17 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Th. Buskes"
+   ],
+   "genoemd": {
+    "VVV": [
+     "keeper Dielen (zonder voorletter)",
+     "Busker (linksbuiten; drukfout voor Buskes)"
+    ]
+   },
+   "spelers_notitie": "Onvolledig. Het verslag (Het Sportblad 7-4-1910) noemt keeper Dielen en linksbuiten \"Busker\" (Buskes). Dielen staat alleen bij genoemd: zonder voorletter is niet zeker welke Dielen het was."
   },
   {
    "seizoen": "1909-1910",
@@ -1991,7 +2086,16 @@
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "v. Gasselt"
+   ],
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt (voorhoede, \"als ster\"; volgens hetzelfde verslag blonk de rechtsbuiten uit)"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: het verslag noemt alleen v. Gasselt."
   },
   {
    "seizoen": "1909-1910",
@@ -2114,10 +2218,36 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-05-26",
+     "rubriek": "p. 10, Limburgsch voetbal",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321019:mpeg21",
+     "velden": [
+      "verslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Toebosch",
+    "Chr. van Gasselt",
+    "Faessen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Toebosch (een doelpunt)",
+     "C. van Gasselt",
+     "Faessen (met Van Gasselt de beste)",
+     "Buskes (viel op het laatst uit het Limburgsch elftal)"
+    ]
+   },
+   "spelers_notitie": "Onvolledig: Toebosch en C. van Gasselt (Nieuwe Venlosche Courant 24-5-1910), Faessen (Het Sportblad 26-5-1910). De twee VVV-spelers uit het Limburgsch elftal (volgens de aankondiging Faassen en Buskes) vielen op het laatst af \"om Venlo niet te verzwakken\"; dat Buskes voor VVV speelde, staat er niet met zoveel woorden. M. v. Gasselt viel na twintig minuten in bij het Limburgsch elftal."
   },
   {
    "seizoen": "1910-1911",
