@@ -95,3 +95,12 @@ Links: https://www.openarchieven.nl/ + de code.
 - Niet gevonden (geen kandidaat in de akten): `mansvelders`, `c-schluter`, `heidens`, `vink`, `luther`, `meijer`, `soetekouw`, `v-d-water`, `broossens`, `sjerp`, `tieleman`. Sporen: Heidens kwam uit Hamborn (gezinskaarten Venlo, Stadtarchiv Duisburg); Soetekouw en Sjerp waren waarschijnlijk militairen in garnizoen (militieregisters, stamboeken Nationaal Archief).
 - Vervolg: de scan van de Rotterdamse geboorteakte van Wim Klarenbeek (index 20-12-1903, gezinskaart en bidprentje 20-11-1903) en de
   overlijdensakte van Petrus Johannes Marie Ramaekers (1956, leeftijd) kunnen uitsluitsel geven.
+
+## LVB 1e klasse 1910-11: eindstand (rol B, 1-1-2027)
+27 van de 30 duels zijn bekend (`pipeline/amateur/lvb_1910_11.json`, `berekende_stand` en `open_duels`). Open: Patronaat – Wilhelmina,
+Wilhelmina – HBS, Concordia – HBS, en het gevolg van het toegewezen protest bij Wilhelmina – VVV (13-11-1910). Delpher, Het Sportblad
+en De Nieuwe Koerier (archieven.nl) zijn doorzocht. Bronnen op papier die nog kunnen helpen:
+- *Sport en Spel*, officieel orgaan van den Limburgschen Voetbalbond (december 1910 – 1912): de officiële mededelingen, niet in Delpher;
+- Jubileumboek 1908-1928 van de Limburgsche Voetbal-Bond;
+- Theo Vaessen, *Driekwart eeuw voetbal in bronsgroen* (1983).
+

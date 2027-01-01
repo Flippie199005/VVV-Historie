@@ -1370,6 +1370,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **LVB 1e klasse 1910-11, eindstand-onderzoek van Dave (1-1-2027, opdracht coördinator):** in `pipeline/amateur/lvb_1910_11.json`
+  (wordt niet door de bouw gelezen):
+  - erbij: HBS – Patronaat 1-1 (2-4-1911) en GSC – Patronaat 5-1 (28-5-1911, "waarschijnlijk competitieduel": de krant noemt het
+    "eene match"). Beide alleen uit De Nieuwe Koerier op archieven.nl, die hier niet bereikbaar is: **die citaten zijn niet door ons
+    nagelezen**, alleen overgenomen. De Delpher-bronnen (NVC 23-2, 15-4 en 24-5-1911; LK 25-3 en 27-5-1911; Het Sportblad 23-2 en
+    8-6-1911; Limburgsch Dagblad 30-4-1938) zijn wel nagelezen en kloppen.
+  - nieuw `open_duels`: Patronaat – Wilhelmina, Wilhelmina – HBS en Concordia – HBS, status onbekend, met bronnen.
+  - nieuw `berekende_stand` (27 van 30 duels, zelf nagerekend uit alle uitslagen, gelijk aan Dave's tabel): Concordia 9 7-1-1 31-14 15;
+    VVV 10 6-1-3 30-20 13; GSC 10 6-1-3 34-22 13; HBS 8 1-3-4 11-19 5; Patronaat 9 1-3-5 10-24 5; Wilhelmina 8 1-1-6 11-28 3.
+    Uitgangspunten: Wilhelmina – VVV 2-1, zonder de ongeldige 10-3, met GSC – Patronaat 5-1.
+  - **De stand op de site is nog niet vervangen.** Elke standnotitie moet DE/EN hebben (`test_claude.js`), en de huidige notitie klopt
+    niet meer bij de nieuwe tabel: daar staat dat de 10-3 nog meetelt. Daarom blijft de gedrukte stand van 14-2-1911 staan, met zijn
+    notitie, tot D de vertaling heeft gezet (zie Klaar voor andere chat). Daarna zet B de tabel over. VVV's 10 duels en totalen zijn
+    niet veranderd; eindplaats 2 van 6 (Het Sportblad 8-6-1911) blijft.
+  - Twijfelpunten bijgewerkt; de boeken op papier staan in `docs/ONDERZOEK.md`.
 - **Voetbal-jaarboekje 1910-1911, pagina Limburgsche Voetbalbond (1-1-2027, opdracht coördinator, zelf nagelezen op Delpher):**
   - LVB "Opgericht 8 Maart 1908": tijdlijnregel in `oprichting.json` nu gedateerd 1908-03-08 (was "1908 of 1909"), bron toegevoegd
     (`boeken`: `vjb-1910`). De tijdlijntekst zelf is niet gewijzigd, omdat de DE/EN-vertaling op de tekst sleutelt (voorstel voor D
@@ -2757,6 +2772,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **Wilhelmina – VVV 13-11-1910, voor Dave (1-1-2027):** het protest van VVV tegen een afgekeurd doelpunt werd op 8-4-1911 toegewezen
+  (NVC 15-4-1911), maar geen bron geeft het gevolg. Dave's onderzoek leidt een 2-2 af: dan staat VVV alleen tweede (14 punten, GSC 13),
+  zoals Het Sportblad van 8-6-1911 het zet; bij 2-1 hebben VVV en GSC er elk 13. Dat is afgeleid, niet bewezen. De uitslag blijft 2-1.
+  Vraag: 2-1 laten staan (advies), of op 2-2 zetten als besluit?
 - **A. Berendsen (1910) en Toon Berendsen, voor Dave (1-1-2027):** in het Voetbal-jaarboekje 1910-1911 staat A. Berendsen (Venlo) als
   naam achter VVV op de LVB-ledenlijst (vermoedelijk het secretariaat). Speler Toon Berendsen (`berendsen`, Antonius, geboren
   28-2-1894) was toen 16, en bij hem staat "A. Berendsen" al als schrijfwijze. Niet gekoppeld; de clubmens heeft een eigen ID
@@ -3250,6 +3269,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – standnotitie 1910-11 (1-1-2027):** nodig voordat B de berekende stand op de site zet (de huidige notitie wordt dan onjuist).
+  - NL: "Berekende stand, geen eindstand: 27 van de 30 duels. Niet gevonden zijn Patronaat – Wilhelmina, Wilhelmina – HBS en
+    Concordia – HBS. Eindvolgorde volgens Het Sportblad 8-6-1911: 1 Concordia, 2 VVV, 3 GSC. MVV en HBS gingen eind december 1910
+    samen verder (als HBS)."
+  - DE: "Berechnete Tabelle, keine Abschlusstabelle: 27 der 30 Spiele. Nicht gefunden sind Patronaat – Wilhelmina, Wilhelmina – HBS
+    und Concordia – HBS. Endreihenfolge laut Het Sportblad vom 8. 6. 1911: 1 Concordia, 2 VVV, 3 GSC. MVV und HBS spielten ab Ende
+    Dezember 1910 gemeinsam weiter (als HBS)."
+  - EN: "Calculated table, not a final table: 27 of the 30 matches. Not found: Patronaat – Wilhelmina, Wilhelmina – HBS and
+    Concordia – HBS. Final order according to Het Sportblad of 8 June 1911: 1 Concordia, 2 VVV, 3 GSC. MVV and HBS merged at the end
+    of December 1910 (playing on as HBS)."
+  Laat B het weten als de vertaling staat; B zet dan `standen["1910-1911"]` over (rijen uit `lvb_1910_11.json` → `berekende_stand`).
+- **C – berekende stand in het model (1-1-2027):** `tables[s]` kent alleen `tussenstand` (een datum, getoond als "Tussenstand van …").
+  Een stand die uit onvolledige uitslagen is berekend, is geen tussenstand op een datum. Voorstel: een nieuw veld, bijv.
+  `berekend: {duels: 27, van: 30}`, dat de site toont als "Berekende stand (27 van 30 duels)" en waar `stats.json` geen eindplaats
+  of kampioenschap uit afleidt (zoals bij `tussenstand`). Tot dat er is, zou B `tussenstand: "1911-05-28"` (laatste bekende duel)
+  gebruiken.
 - ~~**D – tijdlijnregel LVB 1908 (1-1-2027), alleen als D dat wil:** de regel staat nu op 1908-03-08 met de oude tekst (die vertaald is).
   Voorstel nieuwe tekst:
   - NL: "Oprichting van de Limburgsche Voetbalbond (LVB) in Roermond, met VVV als een van de oprichters. Latere jubileumartikelen

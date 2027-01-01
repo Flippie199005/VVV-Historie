@@ -1,5 +1,5 @@
 {
- "_uitleg": "Bronbestand LVB 1e klasse 1910-11 (krantenonderzoek in Delpher, aangeleverd door de beheerder 23-12-2026): plaatsen 1-3 volgens Het Sportblad 8-6-1911, drie tussenstanden, uitslagen ook zonder VVV, twijfelpunten. Wordt (nog) niet door de bouw gelezen; de duels van VVV staan in wedstrijden.json. Een volledige eindstand ontbreekt.",
+ "_uitleg": "Bronbestand LVB 1e klasse 1910-11 (krantenonderzoek in Delpher, aangeleverd door de beheerder 23-12-2026): plaatsen 1-3 volgens Het Sportblad 8-6-1911, drie tussenstanden, een berekende stand (27 van 30 duels), de drie open duels, uitslagen ook zonder VVV, twijfelpunten. Wordt (nog) niet door de bouw gelezen; de duels van VVV staan in wedstrijden.json. Een volledige eindstand ontbreekt.",
  "eindstand": {
   "bron": "Het Sportblad 1911-06-08, p. 9, ingezonden stuk 'Uit het uiterste Zuiden' (J. van Limburg): alleen de plaatsen 1 t/m 3, geen cijfers",
   "url": "https://resolver.kb.nl/resolve?urn=dts:2322021:mpeg21:0009",
@@ -492,6 +492,16 @@
    "gelezen": "scan"
   },
   {
+   "datum": "1911-04-02",
+   "thuis": "HBS",
+   "uit": "Patronaat",
+   "uitslag": "1-1",
+   "bron": "De Nieuwe Koerier, Maas- en Roerbode (archieven.nl, Gemeentearchief Roermond) 1911-04-08",
+   "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1911&minr=1970756&miview=ldt",
+   "gelezen": "niet door ons nagelezen (archieven.nl)",
+   "opmerking": "Programma 2 april in De Nieuwe Koerier van 1-4-1911 (https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1911&minr=1970744&miview=ldt). De pagina staat op archieven.nl als 6-4-1911, maar hoort bij het nummer van 8 april."
+  },
+  {
    "datum": "1911-05-21",
    "thuis": "Concordia",
    "uit": "VVV",
@@ -500,6 +510,17 @@
    "url": "https://resolver.kb.nl/resolve?urn=MMKB23:001181100:mpeg21:a00022",
    "gelezen": "scan",
    "opmerking": "overgespeeld duel van 1911-02-12"
+  },
+  {
+   "datum": "1911-05-28",
+   "thuis": "GSC",
+   "uit": "Patronaat",
+   "uitslag": "5-1",
+   "status": "waarschijnlijk competitieduel",
+   "bron": "De Nieuwe Koerier, Maas- en Roerbode (archieven.nl, Gemeentearchief Roermond) 1911-06-01",
+   "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1911&minr=1970922&miview=ldt",
+   "gelezen": "niet door ons nagelezen (archieven.nl)",
+   "opmerking": "Ruststand 2-1. De krant noemt het \"eene match\" en zegt niet dat het een competitieduel was; het duel stond op 9-4-1911 op het bondsprogramma (De Nieuwe Koerier 8-4-1911) en van die dag is geen uitslag gevonden."
   }
  ],
  "antwoorden_bronnen": [
@@ -536,7 +557,7 @@
  ],
  "twijfel": [
   "Geen volledige eindstand gevonden. De nummers 4 t/m 6 en alle eindcijfers ontbreken.",
-  "Vijf duels zonder gevonden uitslag: Concordia - HBS, GSC - Patronaat, HBS - Patronaat, Patronaat - Wilhelmina, Wilhelmina - HBS. Niet zeker is of ze gespeeld zijn.",
+  "Drie duels zonder gevonden uitslag: Concordia - HBS, Patronaat - Wilhelmina, Wilhelmina - HBS (zie open_duels). HBS - Patronaat (1-1, 2-4-1911) en GSC - Patronaat (5-1, 28-5-1911, waarschijnlijk competitie) zijn gevonden in De Nieuwe Koerier (archieven.nl; niet door ons nagelezen).",
   "30-10-1910 GSC - Wilhelmina: Het Sportblad van 3-11-1910 geeft op p. 21 '6-1' in het verslag en op p. 25 'GSC 1 R-MSV 7-1' in de bondslijst. 6-1 past bij de latere standen.",
   "30-10-1910 HBS - VVV: de bondslijst in Het Sportblad van 3-11-1910, p. 25, geeft 'HBS 1-VVV 1 5-0'; het verslag op p. 21 laat Venlo met 5-0 winnen.",
   "13-11-1910 Patronaat - Concordia: de bondslijst in Het Sportblad van 17-11-1910, p. 17, geeft 'PVC 1-Concordia 1 4-1'; het verslag op p. 14 en de Limburger Koerier laten Concordia met 4-1 winnen.",
@@ -544,11 +565,129 @@
   "5-2-1911 GSC - Concordia: de bondslijst in Het Sportblad van 9-2-1911, p. 25, geeft 'GSC 1-MFC 1 3-1'; de Limburger Koerier en de Nieuwe Venlosche Courant geven 1-3.",
   "12-2-1911 Concordia - VVV: de bondslijst in Het Sportblad van 16-2-1911, p. 24, meldt 'MFC 1-VVV 1 niet gesp.', terwijl de kranten 10-3 geven.",
   "26-3-1911 HBS - Concordia: aangekondigd in de Limburger Koerier van 25-3-1911, geen uitslag gevonden. Het duel op het HBS-veld was al op 29-1 gespeeld (0-0).",
-  "Concordia heet in de bronnen ook M.V.V. Conc., M.F. Concordia en M.F.C.; HBS ook Houdt Braef Stant en M.V.V.-H.B.S.; Wilhelmina ook Mil. S.C./S.V. en MSV."
+  "Concordia heet in de bronnen ook M.V.V. Conc., M.F. Concordia en M.F.C.; HBS ook Houdt Braef Stant en M.V.V.-H.B.S.; Wilhelmina ook Mil. S.C./S.V. en MSV.",
+  "Protest Wilhelmina - VVV 13-11-1910 toegewezen op 8-4-1911 (Nieuwe Venlosche Courant 15-4-1911); het gevolg is niet gevonden. Een 2-2 zou passen bij VVV alleen op plaats 2, maar is afgeleid, niet bewezen. De uitslag blijft 2-1 (aan Dave voorgelegd)."
  ],
  "antwoorden": {
   "21-5-1911": "Alleen het overgespeelde duel van 12-2. De Nieuwe Venlosche Courant van 15-4-1911 meldt het besluit om over te spelen (toen nog op 14-5). De Limburger Koerier van 27-5-1911 noemt het 'de beslissende wedstrijd', maar meldt ook dat Concordia de zondag erna nog een laatste competitieduel had, tegen de MVV-HBS-combinatie. Geen bron noemt een gelijke stand of een extra beslissingswedstrijd.",
   "protest Wilhelmina": "Het protest ging over een doelpunt van VVV dat voor buitenspel was afgekeurd. De Protestcommissie wees het op 8-4-1911 toe. Het gepubliceerde besluit noemt geen nieuwe uitslag, geen overspelen en geen punten. Het gevolg is niet gevonden.",
   "terugtrekking": "Geen van de zes clubs trok zich voor zover gevonden terug en puntenaftrek is niet gevonden. Vooraf vielen Sparta (Sittard, naar de 2e klasse) en MVV 1 (geen terrein) af. MVV en HBS werden eind december 1910 opgeheven en gingen op in de MVV-HBS-combinatie, die de competitie uitspeelde onder de naam HBS."
- }
+ },
+ "open_duels": [
+  {
+   "thuis": "Patronaat",
+   "uit": "Wilhelmina",
+   "status": "onbekend",
+   "opmerking": "Niet gespeeld op 12-2 en uitgesteld op 19-2-1911 (\"Uitgesteld\", Nieuwe Venlosche Courant 23-2-1911; \"niet gesp. op verz.\", Het Sportblad 23-2-1911). Geen nieuwe datum, uitslag of beslissing gevonden.",
+   "bronnen": [
+    "https://resolver.kb.nl/resolve?urn=MMGAVL01:000004259:mpeg21:a0011",
+    "https://resolver.kb.nl/resolve?urn=dts:2322008:mpeg21:0024",
+    "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1911&minr=1970676&miview=ldt"
+   ]
+  },
+  {
+   "thuis": "Wilhelmina",
+   "uit": "HBS",
+   "status": "onbekend",
+   "opmerking": "Op het programma voor 9-4-1911 (De Nieuwe Koerier 8-4-1911); geen uitslag of uitstel gevonden.",
+   "bronnen": [
+    "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1911&minr=1970756&miview=ldt"
+   ]
+  },
+  {
+   "thuis": "Concordia",
+   "uit": "HBS",
+   "status": "onbekend",
+   "opmerking": "Aangekondigd voor 26-3 (Limburger Koerier 25-3-1911, op het HBS-veld) en als laatste competitieduel van Concordia voor 28-5-1911 (Limburger Koerier 27-5-1911). Geen uitslag. Op 31-5-1911 ging Concordia op in de MVV-HBS-combinatie (Limburgsch Dagblad 30-4-1938); het duel kan daardoor zijn vervallen, maar een bericht is niet gevonden.",
+   "bronnen": [
+    "https://resolver.kb.nl/resolve?urn=MMKB23:001182130:mpeg21:a00023",
+    "https://resolver.kb.nl/resolve?urn=MMKB23:001181100:mpeg21:a00022",
+    "https://resolver.kb.nl/resolve?urn=ddd:010933565:mpeg21:a0307"
+   ]
+  }
+ ],
+ "berekende_stand": {
+  "soort": "berekend uit de bekende uitslagen, onvolledig; geen gedrukte eindstand",
+  "duels": 27,
+  "van": 30,
+  "ontbreken": [
+   "Patronaat – Wilhelmina",
+   "Wilhelmina – HBS",
+   "Concordia – HBS"
+  ],
+  "uitgangspunten": "Wilhelmina – VVV 13-11-1910 telt als 2-1 (het protest werd op 8-4-1911 toegewezen, het gevolg is niet gevonden); Concordia – VVV 10-3 (12-2-1911) telt niet, het overgespeelde duel van 21-5-1911 (2-1) wel; GSC – Patronaat 5-1 (28-5-1911) telt mee. Volgorde VVV vóór GSC volgens Het Sportblad 8-6-1911; HBS vóór Patronaat op gemiddelde.",
+  "rijen": [
+   {
+    "plaats": 1,
+    "club": "Concordia",
+    "gespeeld": 9,
+    "gewonnen": 7,
+    "gelijk": 1,
+    "verloren": 1,
+    "voor": 31,
+    "tegen": 14,
+    "punten": 15
+   },
+   {
+    "plaats": 2,
+    "club": "VVV",
+    "gespeeld": 10,
+    "gewonnen": 6,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 30,
+    "tegen": 20,
+    "punten": 13
+   },
+   {
+    "plaats": 3,
+    "club": "GSC",
+    "gespeeld": 10,
+    "gewonnen": 6,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 34,
+    "tegen": 22,
+    "punten": 13
+   },
+   {
+    "plaats": 4,
+    "club": "HBS",
+    "gespeeld": 8,
+    "gewonnen": 1,
+    "gelijk": 3,
+    "verloren": 4,
+    "voor": 11,
+    "tegen": 19,
+    "punten": 5
+   },
+   {
+    "plaats": 5,
+    "club": "Patronaat",
+    "gespeeld": 9,
+    "gewonnen": 1,
+    "gelijk": 3,
+    "verloren": 5,
+    "voor": 10,
+    "tegen": 24,
+    "punten": 5
+   },
+   {
+    "plaats": 6,
+    "club": "Wilhelmina",
+    "gespeeld": 8,
+    "gewonnen": 1,
+    "gelijk": 1,
+    "verloren": 6,
+    "voor": 11,
+    "tegen": 28,
+    "punten": 3
+   }
+  ]
+ },
+ "nog_te_raadplegen_op_papier": [
+  "Sport en spel, officieel orgaan van den Limburgschen Voetbalbond (dec. 1910-1912)",
+  "Jubileumboek 1908-1928 Limburgsche Voetbal-Bond",
+  "Theo Vaessen, Driekwart eeuw voetbal in bronsgroen (1983)"
+ ]
 }
