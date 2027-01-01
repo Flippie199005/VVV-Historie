@@ -1406,6 +1406,25 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **VVV 1903 – juli 1910, krantenonderzoek van Dave (1-1-2027, opdracht coördinator):** alle Delpher-citaten uit het onderzoek
+  nagelezen via resolver.kb.nl (138 citaten; twee verwijzingen naar een hele pagina waren niet op te halen). De Duitse kranten op
+  zeitpunkt.nrw zijn hier niet bereikbaar en **niet door ons nagelezen**.
+  - spelers (uit verslag of bondsbericht, niet uit aankondigingen): VVV – Sparta 6-1-1907 tien namen (bondsbericht, Het Sportblad
+    17-1-1907), Helmond 2 – VVV 13-1-1907 Poos en Th. Buskes ("Bushes"), Germanicus 15-11-1908 Th. Buskes ("Buskus") en Chr. van Gasselt,
+    Helmondia 17-1-1909 M. van Gasselt, Faassen, W. Dielen (drie doelpunten) en Chr. van Gasselt, HBS 3-4-1910 Th. Buskes ("Busker"),
+    Barmer FK 10-4-1910 v. Gasselt, Limburgsch elftal 22-5-1910 Toebosch, Chr. van Gasselt ("C.") en Faessen. Spelers vóór augustus 1910:
+    3 → 18. Nieuwe personen (9): Carman, Lebesque, Th. Breuers, Jansen, L. v. Wijlick, Frits Wille, Drost, Hutgens, Poos.
+    Niet geteld: de drie namen bij Borussia 28-3-1910 (aankondiging), keeper Dielen 3-4-1910 (alleen in genoemd, voorletter onbekend),
+    Faessen bij Bismarck 28-3-1909 (prijs in de seriewedstrijden, niet in de match) en Buskes op 22-5-1910 (niet met zoveel woorden).
+  - ruststand erbij bij 16 duels (7 → 23 tot en met juli 1910), scoreverloop bij 12 duels, scheidsrechter bij 10 duels (alleen wie
+    floot, niet wie "aangewezen" was). Toeschouwers geven de kranten niet als getal.
+  - nieuw: VVV – Weseler FV 8-1 (26-12-1909, LK 28-12-1909; OCR "B—l"), Eintracht Mönchengladbach – VVV 6-2 (13-3-1910; alleen
+    Westdeutsche Landeszeitung, niet nagelezen), VVV – Rhenania (Krefeld) 1-1 gestaakt (5-6-1910, LK 7-6-1910), VVV – Eintracht
+    Mönchengladbach 2-8 (31-7-1910, LK 2-8-1910, seizoen 1910-11). Duels tot en met juli 1910: 50 → 54.
+  - VVV – Wilhelmina 23-5-1909 is nu gestaakt (3-1, `c` X, `gestaakte_duels.json`), met een neutrale notitie over het verschil van
+    mening tussen de clubs.
+  - Willem II 2 – VVV 14-4-1907: Het Sportblad 18-4-1907 meldt dat VVV niet voor promotie in aanmerking wenste te komen (in de notitie).
+  - stand 1906-07 vergeleken met Het Sportblad 14-3-1907 (zie Klaar voor D); aan de stand zelf is nog niets veranderd.
 - **LVB 1e klasse 1910-11, eindstand-onderzoek van Dave (1-1-2027, opdracht coördinator):** in `pipeline/amateur/lvb_1910_11.json`
   (wordt niet door de bouw gelezen):
   - erbij: HBS – Patronaat 1-1 (2-4-1911) en GSC – Patronaat 5-1 (28-5-1911, "waarschijnlijk competitieduel": de krant noemt het
@@ -2808,6 +2827,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1903 – juli 1910, voor Dave (1-1-2027):**
+  - Faassen (1906-1909, `faassen`) en Faessen (H. Faessen, 1910-1915, `faessen`): de ledenopgaven geven H. Faassen (1907) en
+    H. Faessen (1909). Advies: samenvoegen tot één persoon. Nu apart gelaten.
+  - "Breuers" in 1907 staat als Th. Breuers (de enige Breuers in de ledenopgave van januari 1907), niet als Gerard Breuers (geboren
+    1896). Advies: zo laten; of hij oprichter Theij Breuers is, is niet bewezen.
+  - Drost (1907): in de ledenopgave staan J. en H. Drost. Jansen (1907): ledenopgave H. Janssen. L. v. Wijlick (1907) en Van Wijlick
+    (1933), Lebesque (ledenopgave L. Lebesque, oprichter Louis Lebesque), Carman (L.), Hutgens (L. of J.), Poos (L.): allemaal apart
+    gehouden. Advies: zo laten tot een bron de voorletter geeft.
+  - keeper Dielen (HBS – VVV 3-4-1910): W., L. of H. Dielen (alle drie lid in 1909). Advies: niet koppelen.
+  - Buskes op 22-5-1910: viel "om Venlo niet te verzwakken" uit het Limburgsch elftal; waarschijnlijk speelde hij voor VVV. Advies: laten
+    tot een verslag hem noemt.
+  - niet ingevoerd: VVV – Quick 10-2 (10-5-1908) en het gecombineerde elftal tegen Geldern 0-2 (15-8-1909), omdat niet zeker is dat het
+    het eerste elftal was (advies: niet invoeren); duels zonder cijfers (Hilden 2-12-1906, Krefeld 19-5-1907 en 12-9-1909, M'gladbach
+    13-2-1910) en alleen aangekondigde duels; initialen (H. J., R. de H., D. W.), "Matie", "de heer E." en Snep als speler.
+  - tegenspraken, nu zo gelaten: 13-9-1908 4-1 (NVC, verslag) of 5-1 (LK, slecht leesbaar): advies 4-1; 8-8-1909 3-2 (NVC) of 4-2 (LK):
+    advies 3-2; 3-5-1908 plaats Krefeld (afgeleid): laten; 28-11-1909 rust 2-0 (NVC) of 2-1 (Het Sportblad, dat ook de makers anders
+    geeft): advies 2-0 invullen met het scoreverloop van de NVC.
 - ~~**Wilhelmina – VVV 13-11-1910, voor Dave (1-1-2027):** 2-1 laten staan of op 2-2 zetten?~~ Besluit Dave 1-1-2027: de uitslag blijft 2-1 en telt als 2-1, met "(2-2)" erachter in de weergave (`na_protest: [2, 2]`; gedaan door C, 1-1-2027)
 - **A. Berendsen (1910) en Toon Berendsen, voor Dave (1-1-2027):** in het Voetbal-jaarboekje 1910-1911 staat A. Berendsen (Venlo) als
   naam achter VVV op de LVB-ledenlijst (vermoedelijk het secretariaat). Speler Toon Berendsen (`berendsen`, Antonius, geboren
@@ -3302,6 +3338,36 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – standnotitie 1906-07 (1-1-2027):** Het Sportblad 14-3-1907 (p. 16) geeft de stand van afdeling 2C: VVV 4 2-2-0 17-8 6,
+  Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Op dezelfde bladzijde verklaart de bond Helmond 2 – Sparta (5-2, 3-3-1907) ongeldig; het
+  duel zou op 24-3-1907 op het terrein van Sparta opnieuw gespeeld worden. Onze stand telt die 5-2 nog mee en is dus niet goed. B zet de
+  rijen en de bron om zodra de notitie vertaald is (de huidige notitie klopt dan niet meer). Nieuwe rijen: 1 VVV 4 2 2 0 17 8 6, 2 Sparta
+  (Eindhoven) 2 0 1 1 6 11 1, 3 Helmond 2 (HVV Helmond) 2 0 1 1 2 6 1; bron Het Sportblad 14-3-1907, p. 16.
+  - NL: "Stand van de Brabantsche Voetbalbond in Het Sportblad van 14-3-1907, na de vier duels van VVV. Helmond 2 – Sparta (5-2 op
+    3-3-1907) werd door de bond ongeldig verklaard en zou op 24-3-1907 opnieuw gespeeld worden; die uitslag en Sparta – Helmond 2 zijn
+    niet gevonden. De eerste plaats van VVV staat vast; de volgorde van Sparta en Helmond 2 is die van de krant. Sparta – VVV is als 1-6
+    gerekend (de Venloosche Courant geeft 6-0). Als afdelingskampioen speelde VVV daarna om het kampioenschap van de 2e klasse: 4-1 tegen
+    Vriendenschaar (24-3-1907) en niet opgekomen tegen Willem II 2 (14-4-1907), dat kampioen werd."
+  - DE: "Tabelle des Brabanter Fußballverbands in Het Sportblad vom 14. 3. 1907, nach den vier Spielen von VVV. Helmond 2 – Sparta (5:2
+    am 3. 3. 1907) wurde vom Verband für ungültig erklärt und sollte am 24. 3. 1907 neu gespielt werden; dieses Ergebnis und Sparta –
+    Helmond 2 wurden nicht gefunden. Der erste Platz von VVV steht fest; die Reihenfolge von Sparta und Helmond 2 ist die der Zeitung.
+    Sparta – VVV wird als 1:6 gewertet (die Venloosche Courant nennt 6:0). Als Abteilungsmeister spielte VVV danach um die Meisterschaft
+    der 2. Klasse: 4:1 gegen Vriendenschaar (24. 3. 1907) und nicht angetreten gegen Willem II 2 (14. 4. 1907), das Meister wurde."
+  - EN: "Table of the Brabant Football Association in Het Sportblad of 14-3-1907, after VVV's four matches. Helmond 2 – Sparta (5-2 on
+    3-3-1907) was declared void by the association and was to be replayed on 24-3-1907; that result and Sparta – Helmond 2 have not been
+    found. VVV's first place is certain; the order of Sparta and Helmond 2 is that of the newspaper. Sparta – VVV has been counted as 1-6
+    (the Venloosche Courant gives 6-0). As division champions VVV then played for the 2nd-class title: 4-1 against Vriendenschaar
+    (24-3-1907) and a no-show against Willem II 2 (14-4-1907), who became champions."
+- **C – kampioenschap 2e klasse 1907 als nacompetitie (1-1-2027):** Het Sportblad 18-4-1907 (p. 20) geeft de stand: Willem II 2 2 2-0-0
+  17-4 4, VVV 2 1-0-1 4-8 2, Vriendenschaar 2 0-0-2 5-16 0. De eigen duels van VVV (`c` P) zijn Vriendenschaar – VVV 1-4 (24-3-1907,
+  Nijmegen) en Willem II 2 – VVV 5-0 w.n.o. (14-4-1907). Volgens de eigen duels is VVV 4-6, niet 4-8; dan kloppen voor en tegen in de
+  stand wel (26-26), en Willem II 2 – Vriendenschaar is dan 12-4 (niet als uitslag gevonden). De controle van `stand_krant` in
+  `nacompetitie.json` wijst de krantenstand daarom af. Voorstel: C beslist of de groep erbij komt (uitslagen met de afgeleide 12-4, of
+  een uitzondering voor een krantenstand met een drukfout). De groep van 1907 staat nog niet in `nacompetitie.json`.
+- **C/D – 1908-09 (1-1-2027):** VVV deed niet mee aan de competitie van de Limburgsche Voetbalbond (1e klasse Zuid zonder VVV: Limburger
+  Koerier 20-4-1909; De Courant 21-1-1909: de bond wilde VVV en Quick er nog bij). Dat staat nu in ONDERZOEK; een regel "geen
+  competitie" op de seizoenspagina is een keuze van C/D (de tekst dan in drie talen).
+- **C/D – VVV – Wilhelmina 23-5-1909 (1-1-2027):** nu gestaakt (`c` X, `gestaakt`); het duel telt niet meer als oefenduel.
 - ~~**D – standnotitie 1910-11 (1-1-2027):** nodig voordat B de berekende stand op de site zet (de huidige notitie wordt dan onjuist).~~ (gedaan door D, 1-1-2027: notitie met DE/EN staat; D heeft op aanwijzing van de coördinator ook `standen["1910-1911"]` zelf overgezet, B hoeft niets meer)
   - NL: "Berekende stand, geen eindstand: 27 van de 30 duels. Niet gevonden zijn Patronaat – Wilhelmina, Wilhelmina – HBS en
     Concordia – HBS. Eindvolgorde volgens Het Sportblad 8-6-1911: 1 Concordia, 2 VVV, 3 GSC. MVV en HBS gingen eind december 1910

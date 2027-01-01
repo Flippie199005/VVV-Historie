@@ -96,6 +96,20 @@ Links: https://www.openarchieven.nl/ + de code.
 - Vervolg: de scan van de Rotterdamse geboorteakte van Wim Klarenbeek (index 20-12-1903, gezinskaart en bidprentje 20-11-1903) en de
   overlijdensakte van Petrus Johannes Marie Ramaekers (1956, leeftijd) kunnen uitsluitsel geven.
 
+## VVV 1903 – juli 1910: krantenonderzoek (rol B, 1-1-2027)
+Ingevoerd uit Delpher (Limburger Koerier, (Nieuwe) Venlosche Courant, Venloosch Nieuwsblad, De Zuid-Willemsvaart, Het Sportblad): spelers
+uit verslagen en bondsberichten, ruststanden, scoreverloop en scheidsrechters, vier nieuwe duels en twee gestaakte duels (zie STATUS B).
+Nog open:
+- duels zonder uitslag: Hilden 2-12-1906 (verloren), Krefeld 19-5-1907 en 12-9-1909, M'gladbach 13-2-1910 (gestaakt), en de alleen
+  aangekondigde duels; VVV – Quick 10-2 (10-5-1908) en het gecombineerde elftal tegen Geldern (15-8-1909): niet zeker het eerste elftal;
+- tegenspraken: 13-9-1908 (4-1 of 5-1), 8-8-1909 (3-2 of 4-2), plaats 3-5-1908, rust 28-11-1909 (2-0 of 2-1);
+- de stand 1906-07 na het ongeldig verklaarde Helmond 2 – Sparta (overgespeeld op 24-3-1907?) en Sparta – Helmond 2;
+- 1908-09: VVV deed niet mee aan de competitie van de LVB (1e klasse Zuid zonder VVV: Limburger Koerier 20-4-1909; De Courant
+  21-1-1909: de bond wilde VVV en Quick er nog bij hebben).
+Niet doorzocht: de Duitse kranten op zeitpunkt.nrw (vanuit de pipeline niet bereikbaar; de uitslagen 13-3-1910 en 31-7-1910 daaruit
+zijn niet door ons nagelezen), De Nieuwe Koerier en de Maas- en Roerbode (archieven.nl), de andere Roermondse kranten, de beeldbank
+en de archieven van het Gemeentearchief Venlo, en de gedenkboeken van 1923, 1928, 1933 en 1953 (niet digitaal).
+
 ## LVB 1e klasse 1910-11: eindstand (rol B, 1-1-2027)
 27 van de 30 duels zijn bekend (`pipeline/amateur/lvb_1910_11.json`, `berekende_stand` en `open_duels`). Open: Patronaat – Wilhelmina,
 Wilhelmina – HBS, Concordia – HBS, en het gevolg van het toegewezen protest bij Wilhelmina – VVV (13-11-1910). Delpher, Het Sportblad

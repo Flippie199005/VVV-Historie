@@ -1122,7 +1122,7 @@
    "plaats": "Helmond",
    "gf": 0,
    "ga": 5,
-   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd met 5-0 toe en daarmee het kampioenschap. Telt als nederlaag. De reden voor het wegblijven noemen de kranten niet.",
+   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd met 5-0 toe en daarmee het kampioenschap. Telt als nederlaag. Het Sportblad van 18-4-1907 meldt bij de uitslag dat VVV niet voor promotie in aanmerking wenste te komen; de bond liet daarom de kampioenen van 2A en 2B tegen de nummers laatst van de 1e klasse spelen.",
    "bronnen": [
     {
      "naam": "De Zuid-Willemsvaart",
@@ -1150,6 +1150,16 @@
      "delpher": "MMGAVL01:000005514:mpeg21:a0007",
      "velden": [
       "uitslag"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1907-04-18",
+     "rubriek": "p. 19, Brabantsche Voetbalbond, uitslagen",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2319016:mpeg21",
+     "velden": [
+      "uitslag",
+      "opmerking"
      ]
     }
    ],
