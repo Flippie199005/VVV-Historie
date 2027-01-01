@@ -5045,7 +5045,9 @@
    "doelpunten"
   ],
   "ht": "0-1",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "rf": "Gerard van Oostrom",
+  "_rf_bron": "krantenonderzoek 1960-61: de kranten noemen \"Van Oostrom (Den Haag)\"; voornaam van de enige scheidsrechter met die achternaam in deze jaren."
  },
  "1962-08-26|Excelsior": {
   "ev": [
@@ -7369,7 +7371,10 @@
   "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
   "verlenging": 30,
   "_verlenging_bron": "Na verlenging volgens de kranten (kranten_scoreverloop_1955_1993.json) en de notitie van het clubarchief (stand na 90 minuten).",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "rf": "Dries van Leeuwen",
+  "_rf_bron": "krantenonderzoek 1960-61: de kranten noemen \"Van Leeuwen\"; voornaam van de enige scheidsrechter met die achternaam in deze jaren.",
+  "a": 4000
  },
  "1962-04-29|Vitesse": {
   "ev": [
@@ -20682,7 +20687,67 @@
   "_bron": "Wikipedia – Herman & Wiel Teeuwen Memorial (besluit Dave 29-12-2026: toernooi apart oormerken)"
  },
  "1960-09-04|Willem II": {
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1,
+    0,
+    0,
+    0,
+    "U80"
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Willy Erkens",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1
+   ],
+   [
+    "Harrie Heijnen",
+    1
+   ],
+   [
+    "Bennie Slaats",
+    1
+   ],
+   [
+    "Cor de Meulemeester",
+    1
+   ],
+   [
+    "Frans de Bruin",
+    1,
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1,
+    2
+   ],
+   [
+    "Jacky Cordang",
+    0,
+    0,
+    0,
+    0,
+    "I80"
+   ]
+  ]
  },
  "1960-09-18|Sittardia": {
   "ev": [
@@ -20707,7 +20772,68 @@
   ],
   "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
   "ht": "1-0",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "rf": "Cees Arkenbout",
+  "_rf_bron": "krantenonderzoek 1960-61: de kranten noemen \"Arkenbout\"; voornaam van de enige scheidsrechter met die achternaam in deze jaren.",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Willy Erkens",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1,
+    1
+   ],
+   [
+    "Jozef Theuws",
+    1
+   ],
+   [
+    "Frans de Bruin",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1
+   ],
+   [
+    "Bennie Slaats",
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ],
+   [
+    "Jacky Cordang",
+    0,
+    0,
+    0,
+    0,
+    "I46"
+   ]
+  ]
  },
  "1960-09-25|SC Enschede": {
   "ev": [
@@ -20816,7 +20942,66 @@
   ],
   "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
   "ht": "0-0",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Willy Erkens",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1,
+    0,
+    0,
+    0,
+    "U40"
+   ],
+   [
+    "Harrie Heijnen",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1
+   ],
+   [
+    "Cor de Meulemeester",
+    1,
+    1
+   ],
+   [
+    "Frans de Bruin",
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ],
+   [
+    "Harrie Steegh",
+    0,
+    0,
+    0,
+    0,
+    "I40"
+   ]
+  ]
  },
  "1960-11-13|DWS": {
   "ev": [
@@ -21192,7 +21377,9 @@
    "doelpunten"
   ],
   "ht": "0-2",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "rf": "Jan Bronkhorst",
+  "_rf_bron": "krantenonderzoek 1960-61: de kranten noemen \"Bronkhorst\"; voornaam van de enige scheidsrechter met die achternaam in deze jaren."
  },
  "1961-01-08|Feyenoord": {
   "ht": "2-1",
@@ -21565,7 +21752,8 @@
   ],
   "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
   "ht": "1-0",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "note": "Gemiste strafschop: Kikken (Roda Sport) schoot bij 1-0, een kwartier na rust, naast."
  },
  "1961-05-07|NOAD": {
   "ev": [
@@ -21708,7 +21896,8 @@
    "doelpunten"
   ],
   "ht": "3-1",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "note": "Gemiste strafschop: Janssen (MVV) stopte in de 53e minuut een strafschop van Ton van den Hurk."
  },
  "1961-05-25|PSV": {
   "_krantenonderzoek": "krantenonderzoek 1960-61"
@@ -21759,5 +21948,180 @@
   "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
   "ht": "1-2",
   "_krantenonderzoek": "krantenonderzoek 1960-61"
+ },
+ "1961-04-09|FC Groningen": {
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Harrie Steegh",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Willy Erkens",
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    "Harrie Heijnen",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1
+   ],
+   [
+    "Cor de Meulemeester",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ]
+  ],
+  "cd": [
+   {
+    "m": "85",
+    "v": 0,
+    "k": "r",
+    "p": "Tardy"
+   },
+   {
+    "m": "86",
+    "v": 1,
+    "k": "r",
+    "pn": "Willy Erkens"
+   }
+  ],
+  "een_bron_velden": [
+   "kaarten"
+  ],
+  "note": "Gemiste strafschop: Kuiper (GVAV) schoot rond het uur tegen de paal.",
+  "_kaarten_bron": "krantenonderzoek 1960-61: Het Vrije Volk (40e en 41e minuut na rust), De Nieuwe Limburger (vijf minuten voor het einde, een minuut later); Nieuwsblad van het Noorden 85 en 87."
+ },
+ "1961-04-03|PSV": {
+  "note": "Gemiste strafschop: Swinkels stopte in de beginfase een strafschop van Van der Kuil (PSV)."
+ },
+ "1960-08-06|Kreis Elftal Moers": {
+  "ev": [
+   {
+    "m": "53",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Smyck"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": null,
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   }
+  ],
+  "ht": "0-0",
+  "a": 2000,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: De Nieuwe Limburger en Limburgsch Dagblad geven hetzelfde verloop; 0-1 acht minuten na rust (De Nieuwe Limburger); 3-1 zeven (De Nieuwe Limburger) of vijf minuten voor tijd (Limburgsch Dagblad)."
+ },
+ "1960-09-28|NEC": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "p": "Teeuwsen",
+    "f": "ed"
+   },
+   {
+    "m": "9",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Frans de Bruin"
+   },
+   {
+    "m": "38",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Meijling"
+   },
+   {
+    "m": "57",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Meijling"
+   },
+   {
+    "m": "85",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   }
+  ],
+  "ht": "1-2",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "note": "Avondwedstrijd onder kunstlicht in De Goffert.",
+  "_ev_bron": "krantenonderzoek 1960-61: Nijmeegsch Dagblad en Dagblad voor Noord-Limburg; eigen doelpunt van Teeuwsen in de 4e of 5e minuut."
  }
 }

@@ -8,6 +8,26 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Krantenonderzoek 1960-61 (1-1-2027, opdracht Dave).** Alle 243 artikelen uit de aanlevering zelf nagelezen (OCR via de KB-resolver);
+  ingevoerd via `match_fix.json` en `wedstrijd_bronnen.json` (kranten met `velden`, `noemt_minuten` en verschillen). In de 40 officiële
+  duels: ruststand ontbrak bij 28, nu bij 0; doelpunten zonder minuut 112 van 145 (29 duels), nu 28 (15 duels); scheidsrechter ontbrak
+  bij 5, nu bij 1 (Roda Sport: alleen "de Eindhovense referee"); toeschouwers HVC 4.000 (Het Parool).
+  - Volgorde van de doelpunten volgens de kranten in 15 duels (ADO uit en thuis, DOS uit en thuis, NOAD thuis en uit, MVV thuis en uit,
+    Rapid JC, NAC, Willem II thuis, Fortuna '54 uit, Alkmaar '54 uit, DWS uit, Feyenoord thuis); telkens minstens twee onafhankelijke
+    kranten, gelijk aan de ruststand. Makers en aantallen gelijk: `stats.json` per speler vóór en na vergeleken, duels en doelpunten
+    van alle 859 spelers ongewijzigd.
+  - Minuten: bestaande minuten (TM, clubarchief) blijven staan; een nieuwe minuut alleen als de meeste onafhankelijke herkomsten
+    dezelfde minuut geven (persbureaulijstjes samen één herkomst, twee artikelen uit één krant één bron). Bij een gelijke stand geen
+    minuut. Op één krant: De Valk 0-1, Fortuna '54 beker 1-3 en MVV thuis 5-2 (`een_bron_velden`). HVC 3-2 (verlenging) zonder minuut:
+    107 en 108 staan gelijk.
+  - Scheidsrechters: De Valk Gerard van Oostrom, Sittardia Cees Arkenbout, Fortuna '54 (beker) Jan Bronkhorst, HVC Dries van Leeuwen
+    (de kranten noemen alleen de achternaam; de enige scheidsrechter met die naam in deze jaren).
+  - Wisselminuten: Willem II uit (Cordang voor Swinkels, 80), Sittardia (46), Sparta (Steegh voor Teeuwen, 40).
+  - Rode kaarten VVV – GVAV 9-4-1961: Tardy 85, Willy Erkens 86 (Het Vrije Volk, De Nieuwe Limburger; `een_bron_velden` kaarten).
+  - Gemiste strafschoppen in de notitie: PSV uit 3-4-1961 (Van der Kuil), GVAV thuis (Kuiper), Roda Sport (Kikken), MVV thuis
+    (Van den Hurk).
+  - Oefenduels: Kreis Elftal Moers (verloop, rust 0-0, 2.000 toeschouwers) en NEC uit (verloop, rust 1-2, avondwedstrijd in De Goffert;
+    datum en uitslag nu met twee kranten). Wissen, Siegen en Patro Eisden: niets nieuws. VVV – SC Irene blijft onbevestigd.
 - **Buskes en Drost (29-12-2026, door B):** Th. Buskes ook erevoorzitter (genoemd september 1948, seizoen 1948-1949), Jac. Drost als
   2e penningmeester (juni 1914).
 - **Bestuur 1914 en Th. Buskes (29-12-2026, besluit Dave, ingevoerd door B in opdracht):** `club.txt`, artikelen zelf gelezen
@@ -1150,6 +1170,26 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Wacht op Dave: krantenonderzoek 1960-61 (1-1-2027); niets aangepast.**
+    - Feyenoord – VVV 8-1-1961 (3-3): drie van de vijf kranten geven 0-1 Teeuwen, 1-1 Schouten, 2-1 Van der Gijp, 2-2 De Bruin, 3-2
+      Moulijn, 3-3 Sleven (89); wij hebben Sleven tweemaal. Advies: De Bruin invoeren als Dave akkoord is (meerderheid, en het
+      persbureau is één van de drie).
+    - Strafschoppen die de kranten noemen maar wij niet: Van den Hurk (NOAD 27-11-1960, 8-1), Smeets (Rapid JC, 2-4), Hanek (DOS thuis,
+      0-1), Rutten (MVV thuis, 3-2), Moulijn (Feyenoord thuis, 1-2). Advies: invoeren, steeds twee of meer kranten.
+    - Grote minuutverschillen: Willem II – VVV 4-9-1960, Koopal 77 en 80 (TM) tegenover 60-63 en 66-67 in zes kranten; VVV – PSV
+      25-5-1961 (beker), 46 tegenover 56/57. Advies: de krantenminuten, maar alleen met akkoord. Verder geven 75 krantenartikelen kleine
+      minuutverschillen (1-3 minuten) met TM; die staan open in CONTROLE.md.
+    - Alkmaar '54 – VVV 12-3-1961, 0-3: schot van Sleven via Tijm; alleen Twentsche Courant noemt een eigen doelpunt. Advies: Sleven.
+    - NOAD – VVV 7-5-1961, 0-1: De Meulemeester (vijf kranten) of Heijnen (Limburgsch Dagblad, De Telegraaf). Ingevoerd volgens de
+      meerderheid (De Meulemeester); de aantallen blijven alleen zo gelijk. Graag bevestigen.
+    - VVV – PSV 25-5-1961 (beker): volgens de kranten in Eindhoven gespeeld; stadion nog niet aangepast.
+    - Elinkwijk – VVV: Limburgsch Dagblad noemt scheidsrechter "T. Ravens"; wij hebben Lau van Ravens. Toeschouwers De Valk (1.000 of
+      2.000) en Roda Sport (500 of 150) spreken elkaar tegen: leeg gelaten. Wisselminuut SC Enschede (43 of 40): leeg gelaten.
+    - Losse krantenvermeldingen, één krant tegen de rest: eigen doelpunt Donners (SC Enschede uit, Leeuwarder Courant) en Lamberts (NOAD
+      uit 1-1, De Nieuwe Limburger); 5-2 Heijnen in plaats van Erkens (MVV thuis, Leeuwarder Courant). Niets aangepast.
+    - Andere seizoenen: in bijna alle duels zonder minuten uit het clubarchief staan de VVV-doelpunten vóór die van de tegenstander
+      (volgorde afgeleid, niet het echte verloop). Advies: zelfde krantenonderzoek voor de seizoenen 1955-1965, te beginnen bij duels
+      waar de volgorde niet past bij de ruststand.
   - **Uitzetten: `docs/prompts/laatste_doelpunten.md` (26-12-2026).** 80 duels in 2 rondes; het antwoord voert rol A in.
   - **Wacht op Dave: Ajax – VVV 30-9-2007, de 4-1 (31').** Wikipedia (VVV-Venlo in het seizoen 2007/08) noemt een eigen doelpunt van
     Begois in de 32e minuut; wij, Transfermarkt en voetbal.com noemen Rommedahl. Verschil kwam boven na de verbetering in

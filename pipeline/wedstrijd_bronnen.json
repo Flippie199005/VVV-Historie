@@ -4785,8 +4785,22 @@
    "datum": "1960-08-08",
    "delpher": "MMCC01:048063033:mpeg21:a00048",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten",
+    "ruststand"
    ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1960-08-08",
+   "delpher": "MMKB23:001933033:mpeg21:a00085",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "toeschouwers"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
   }
  ],
  "1962-08-18|FC Wageningen": [
@@ -8759,7 +8773,8 @@
    "velden": [
     "uitslag",
     "doelpunten",
-    "ruststand"
+    "ruststand",
+    "scheidsrechter"
    ],
    "noemt_minuten": true,
    "_bron": "krantenonderzoek 1960-61"
@@ -8783,7 +8798,8 @@
    "velden": [
     "uitslag",
     "doelpunten",
-    "ruststand"
+    "ruststand",
+    "scheidsrechter"
    ],
    "noemt_minuten": true,
    "verschillen": [
@@ -13647,6 +13663,28 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Nijmeegsch Dagblad",
+   "datum": "1960-09-29",
+   "delpher": "RANM03:048421078:mpeg21:a00150",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-09-29",
+   "delpher": "MMCC02:211191076:mpeg21:a00017",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
   }
  ],
  "1961-08-13|VOS": [
@@ -53140,7 +53178,8 @@
     "uitslag",
     "doelpunten",
     "ruststand",
-    "wissels"
+    "wissels",
+    "scheidsrechter"
    ],
    "noemt_minuten": true,
    "verschillen": [
@@ -54431,7 +54470,8 @@
    "velden": [
     "uitslag",
     "doelpunten",
-    "ruststand"
+    "ruststand",
+    "scheidsrechter"
    ],
    "noemt_minuten": true,
    "_bron": "krantenonderzoek 1960-61"
@@ -54466,7 +54506,8 @@
    "velden": [
     "uitslag",
     "doelpunten",
-    "ruststand"
+    "ruststand",
+    "scheidsrechter"
    ],
    "_bron": "krantenonderzoek 1960-61"
   },
@@ -55990,6 +56031,59 @@
    ],
    "noemt_minuten": true,
    "notitie": "ander artikel in dezelfde krant",
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-04-09|FC Groningen": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1961-04-10",
+   "delpher": "ddd:010953504:mpeg21:a0287",
+   "velden": [
+    "kaarten"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1961-04-10",
+   "delpher": "MMCC01:048069012:mpeg21:a00055",
+   "velden": [
+    "kaarten"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-04-10",
+   "delpher": "MMKB23:001929007:mpeg21:a00064",
+   "velden": [
+    "kaarten"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1961-04-10",
+   "delpher": "ddd:010678899:mpeg21:a0248",
+   "velden": [
+    "kaarten"
+   ],
+   "verschillen": [
+    "rode kaart Willy Erkens in minuut 87 (site: 86)"
+   ],
+   "_bron": "krantenonderzoek 1960-61"
+  }
+ ],
+ "1961-04-03|PSV": [
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1961-04-04",
+   "delpher": "MMSARO03:259011028:mpeg21:a00079",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
    "_bron": "krantenonderzoek 1960-61"
   }
  ]
