@@ -130,6 +130,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
    if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
     ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
+  // berekende stand (tables[s].berekend): kop "Berekende stand (x van y duels)" met uitleg, eindplaats alleen met bron; in DE/EN vertaald
+  {const B=Object.entries(DD.tables||{}).filter(([,t])=>t.berekend);ok(B.length>0,'data heeft een berekende stand');
+   for(const [sn,t] of B){await go(nw,'#/seizoen/'+sn);const kop='Berekende stand ('+t.berekend.duels+' van '+t.berekend.van+' duels)';
+     ok([...nw.document.querySelectorAll('#main h2')].some(h=>h.textContent.includes(kop))&&!!nw.document.querySelector('#main .berekendnoot'),'stand '+sn+': kop berekende stand met uitleg');
+     ok(!t.eindplaats||!!nw.document.querySelector('#main .eindplaats'),'stand '+sn+': eindplaats met bron');
+     ok(![...nw.document.querySelectorAll('#main h2')].some(h=>/^Eindstand/.test(h.textContent.trim())&&h.closest('section').querySelector('.berekendnoot')),'stand '+sn+': niet als eindstand')}
+   for(const l of ['de','en']){const [sn,t]=B[0];const L=loadNew('#/seizoen/'+sn,l);await sleep(1500);const W=L.w;const kop=W.$t("Berekende stand ({0} van {1} duels)",[t.berekend.duels,t.berekend.van]);
+     ok(!kop.startsWith('Berekende')&&[...W.document.querySelectorAll('#main h2')].some(h=>h.textContent.includes(kop))&&!/Door ons berekend/.test(txt(W,'#main')),l+': berekende stand vertaald')}}
   // soortfilter: een type staat er alleen in als er duels van dat type zijn (type O "onbekend" verdwijnt vanzelf; 'O' zelf = alle officiële)
   {await go(nw,'#/wedstrijden');const O=[...nw.document.querySelectorAll('#mf-c option')];const T=DD.types||{};
    for(const k of Object.keys(T)){const bet=DD.matches.some(m=>m.c===k&&m.tp!=='A'&&!m.toernooi),am=DD.matches.some(m=>m.c===k&&m.tp==='A'&&!m.toernooi);

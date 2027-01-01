@@ -79170,61 +79170,61 @@
     [
      "1",
      "Concordia (Maastricht)",
-     8,
-     6,
+     9,
+     7,
      1,
      1,
-     33,
-     16,
-     "13",
+     31,
+     14,
+     "15",
      0
     ],
     [
      "2",
-     "GSC (Roermond)",
-     8,
-     5,
-     1,
-     2,
-     28,
-     18,
-     "11",
-     0
-    ],
-    [
-     "3",
      "VVV",
-     9,
-     5,
+     10,
+     6,
      1,
      3,
-     29,
-     27,
-     "11",
+     30,
+     20,
+     "13",
      1
     ],
     [
-     "4",
-     "Patronaat (Maastricht)",
+     "3",
+     "GSC (Roermond)",
+     10,
      6,
      1,
-     2,
      3,
-     8,
-     12,
+     34,
+     22,
+     "13",
+     0
+    ],
+    [
      "4",
+     "HBS (Maastricht)",
+     8,
+     1,
+     3,
+     4,
+     11,
+     19,
+     "5",
      0
     ],
     [
      "5",
-     "HBS (Maastricht)",
-     7,
+     "Patronaat (Maastricht)",
+     9,
      1,
-     2,
-     4,
+     3,
+     5,
      10,
-     18,
-     "4",
+     24,
+     "5",
      0
     ],
     [
@@ -79241,16 +79241,18 @@
     ]
    ],
    "bron": {
-    "naam": "Limburger Koerier 14-2-1911, stand Limburgsche Voetbalbond",
-    "delpher": "MMKB23:001182067:mpeg21:a00024"
+    "naam": "berekend uit de gevonden uitslagen (kranten 1910-1911)"
    },
-   "tussenstand": "1911-02-14",
+   "berekend": {
+    "duels": 27,
+    "van": 30
+   },
    "eindplaats": {
     "plaats": 2,
     "clubs": 6,
     "bron": "Het Sportblad 8-6-1911, p. 9, 'Uit het uiterste Zuiden' (dts:2322021:mpeg21:0009)"
    },
-   "notitie": "Volledige eindstand niet gevonden. Eindvolgorde volgens Het Sportblad 8-6-1911: 1 Concordia, 2 VVV, 3 GSC. MVV en HBS gingen eind december 1910 samen verder (als HBS). In deze tussenstand telt de later ongeldig verklaarde 10-3 van Concordia – VVV (12-2-1911) nog mee."
+   "notitie": "Berekende stand, geen eindstand: 27 van de 30 duels. Niet gevonden zijn Patronaat – Wilhelmina, Wilhelmina – HBS en Concordia – HBS. Eindvolgorde volgens Het Sportblad 8-6-1911: 1 Concordia, 2 VVV, 3 GSC. MVV en HBS gingen eind december 1910 samen verder (als HBS)."
   },
   "1906-1907": {
    "competitie": "afdeling 2e klasse Noord-Brabantsche Voetbalbond",

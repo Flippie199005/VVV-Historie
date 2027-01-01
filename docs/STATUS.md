@@ -3269,7 +3269,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – standnotitie 1910-11 (1-1-2027):** nodig voordat B de berekende stand op de site zet (de huidige notitie wordt dan onjuist).
+- ~~**D – standnotitie 1910-11 (1-1-2027):** nodig voordat B de berekende stand op de site zet (de huidige notitie wordt dan onjuist).~~ (gedaan door D, 1-1-2027: notitie met DE/EN staat; D heeft op aanwijzing van de coördinator ook `standen["1910-1911"]` zelf overgezet, B hoeft niets meer)
   - NL: "Berekende stand, geen eindstand: 27 van de 30 duels. Niet gevonden zijn Patronaat – Wilhelmina, Wilhelmina – HBS en
     Concordia – HBS. Eindvolgorde volgens Het Sportblad 8-6-1911: 1 Concordia, 2 VVV, 3 GSC. MVV en HBS gingen eind december 1910
     samen verder (als HBS)."
@@ -3980,11 +3980,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – berekende stand tonen (1-1-2027):** heeft `tables[s]` het veld `berekend` `{duels, van}`, toon dan boven de stand "Berekende stand
+- ~~**D – berekende stand tonen (1-1-2027):** heeft `tables[s]` het veld `berekend` `{duels, van}`, toon dan boven de stand "Berekende stand
   ({duels} van {van} duels)" in NL/DE/EN (bijv. DE "Berechnete Tabelle ({0} von {1} Spielen)", EN "Calculated table ({0} of {1} matches)")
   in plaats van "Eindstand" of "Tussenstand van …". Een korte uitleg kan erbij: "berekend uit de bekende uitslagen; niet compleet". Markeer
   geen kampioen of eindplaats uit de tabel; staat er `eindplaats` (met bron), toon die zoals bij een tussenstand. `notitie` blijft
-  eronder. Komt als eerste voor bij 1910-1911 zodra B de data overzet.
+  eronder. Komt als eerste voor bij 1910-1911 zodra B de data overzet.~~ (gedaan door D, 1-1-2027: zie D *Af*)
 - ~~**E – clublogos.json (30-12-2026):** onder een oude naam staan nog logo's: NAC, Wilhelmina'08, Reuver, Roggel, Haelen, SHH, Union Nettetal,
   Wittenhorst. `build_beelden.py` zet ze nu bij de vaste naam (heeft die al logo's, dan gelden die); graag de sleutels hernoemen of weghalen.~~ (gedaan door E, 30-12-2026)
 - **A, B, E – interne opmerkingen (29-12-2026, ter info):** het publicatiefilter haalt ze bij de bouw weg, dus niets is verplicht. Nieuwe
@@ -4075,6 +4075,15 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Berekende stand 1910-11 (1-1-2027, punten van B en C, opdracht coördinator): een stand met `tables[s].berekend` krijgt de kop
+  "Berekende stand (27 van 30 duels)" (DE "Berechnete Tabelle (27 von 30 Spielen)", EN "Calculated table (27 of 30 matches)") en één zin
+  uitleg (klasse `.berekendnoot`); geen kampioen of eindplaats uit de tabel, alleen `eindplaats` met bron (nu met 2. / 2nd in DE/EN).
+  Data (door de coördinator aan D toegewezen): `standen["1910-1911"]` in `pipeline/amateur/wedstrijden.json` vervangen door de rijen uit
+  `lvb_1910_11.json` → `berekende_stand` (VVV boven GSC), met `berekend: {"duels":27,"van":30}`, zonder `tussenstand`, met B's notitie
+  (DE/EN erbij; de oude notitie en vertaling zijn weg); eindplaats 2 van 6 (Het Sportblad 8-6-1911) blijft. De bron is nu "berekend uit de
+  gevonden uitslagen (kranten 1910-1911)" zonder link, niet meer de Limburger Koerier 14-2-1911. Brontekst van een stand loopt nu via
+  `$tv`; "1e klasse Limburgsche Voetbalbond (LVB)" vertaald. Test zonder vaste namen (kop, uitleg, eindplaats, DE/EN). Nagekeken in
+  NL/DE/EN op 390 px: kop, tabel, notitie, eindplaats, seizoenenlijst (2/6*); geen consolefouten. BUILD 2027-01-01-3.
 - LVB 1908 en A. Berendsen (1-1-2027, punt van B, opdracht coördinator): nieuwe tijdlijntekst voor de oprichting van de LVB door D in
   `pipeline/oprichting.json` (regel 1908-03-08) gezet, met DE/EN; de oude vertaling is weg. Nagekeken in NL/DE/EN op 390 px: datum
   "8 mrt 1908" op de clubtijdlijn en de oprichtingspagina, gedrukte bron `vjb-1910` bij de regel. Clubmens `a-berendsen`: geen lege
