@@ -2709,9 +2709,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **1925-26, voor Dave (1-1-2027):**
-  - **Makers Longa – VVV 11-10-1925 (4-3):** er zijn drie lezingen. Nu staat (besluit Dave 29-12-2026, Tilburgsche Courant): 1-1 en 4-2
-    Schlüter, 4-3 Klarenbeek. Advies: 1-1 en 4-2 Schlüter laten staan (twee van drie kranten); de 4-3 zonder naam (TC Klarenbeek, NTC
-    Pannemans, NVC geen naam). Niet gewijzigd; Dave beslist.
+  - ~~**Makers Longa – VVV 11-10-1925 (4-3):** drie lezingen; advies 1-1 en 4-2 Schlüter, 4-3 zonder naam.~~ Afgehandeld 1-1-2027,
+    besluit Dave: "ja 4-3 zonder maker en klarenbeek laten staan." De 4-3 heeft geen maker (uitleg: TC Klarenbeek, NTC Pannemans, NVC
+    geen naam); 1-1 en 4-2 blijven Schlüter met de afwijkende lezingen; Klarenbeek blijft in de opstelling.
   - **Doelman 9-5-1926 (Gudok – VVV):** de Tilburgsche Courant schrijft "Delsing in 't V.V.V.-doel", zonder voorletter; de NTC noemt hem
     niet. Geen hard bewijs welke Delsing; J. Delsing (Joep Sr.) blijft staan (regel: de doelman uit het verslag geldt; J. Delsing was de
     oud-doelman en in 1925-26 "leider" van VVV volgens de aankondiging NTC 10-10-1925).
