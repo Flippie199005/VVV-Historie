@@ -3250,14 +3250,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – tijdlijnregel LVB 1908 (1-1-2027), alleen als D dat wil:** de regel staat nu op 1908-03-08 met de oude tekst (die vertaald is).
+- ~~**D – tijdlijnregel LVB 1908 (1-1-2027), alleen als D dat wil:** de regel staat nu op 1908-03-08 met de oude tekst (die vertaald is).
   Voorstel nieuwe tekst:
   - NL: "Oprichting van de Limburgsche Voetbalbond (LVB) in Roermond, met VVV als een van de oprichters. Latere jubileumartikelen
     noemen maart 1909."
   - DE: "Gründung des Limburgsche Voetbalbond (LVB) in Roermond, mit VVV als einem der Gründer. Spätere Jubiläumsartikel nennen März 1909."
   - EN: "The Limburgsche Voetbalbond (LVB) is founded in Roermond, with VVV as one of its founders. Later anniversary articles give March 1909."
   Bij vervanging: de tekst in `pipeline/oprichting.json` (tijdlijn 1908-03-08) en in `de.js`/`en.js` samen wijzigen; B past
-  `oprichting.json` aan zodra D de vertaling heeft gezet.
+  `oprichting.json` aan zodra D de vertaling heeft gezet.~~ (gedaan door D, 1-1-2027: nieuwe tekst in `oprichting.json` en in `de.js`/`en.js`, oude sleutel weg)
 - **C/D – wedstrijd-ID 1944-05-28 vervallen (1-1-2027):** VVV – Sittardsche Boys (promotie) is verplaatst naar de echte speeldag
   29-5-1944; `wid` is nu `1944-05-29`. Er verwijst niets in de data, stats of beeldbank naar `1944-05-28`, maar een opgeslagen link
   `#/…/1944-05-28` vindt het duel niet meer. Als C of D een doorverwijzing van oude wedstrijd-ID's wil (zoals bij samengevoegde
@@ -4022,6 +4022,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- LVB 1908 en A. Berendsen (1-1-2027, punt van B, opdracht coördinator): nieuwe tijdlijntekst voor de oprichting van de LVB door D in
+  `pipeline/oprichting.json` (regel 1908-03-08) gezet, met DE/EN; de oude vertaling is weg. Nagekeken in NL/DE/EN op 390 px: datum
+  "8 mrt 1908" op de clubtijdlijn en de oprichtingspagina, gedrukte bron `vjb-1910` bij de regel. Clubmens `a-berendsen`: geen lege
+  functieregel (soort "Bestuur en management"), maar de pagina zei "Bron: VVV-Venlo clubarchief." terwijl de bron het Voetbal-jaarboekje
+  is: een clubmens met `src` toont nu die bron(nen) (met link; "beheer" telt niet), anders blijft het clubarchief. Ook vertaald: "1e klasse".
+  De notitie bij een clubmens blijft Nederlands (geen vertaalveld). Test zonder vaste namen. BUILD 2027-01-01-2.
 - 1943-44 (1-1-2027, punt van B, opdracht coördinator): de kampioenstekst van B (NL/DE/EN) door D ingevoerd als standnotitie
   `standen["1943-1944"].notitie`. VVV – Kolping SDW 4-6-1944: alle elf makers staan in het scoreverloop, de zeven zonder stand zonder
   "undefined" of lege stand (NL/DE/EN, 390 px); alleen de stand (bijv. "2-0") brak op 390 px midden in af en blijft nu heel (`.tl .ts`

@@ -126,6 +126,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    if(m){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const L=[...nw.document.querySelectorAll('#main ol.tl li')];const tx=txt(nw,'#main ol.tl');
     ok(L.length===m.ev.length&&m.ev.every(e=>e.i==null||tx.includes(DD.players[e.i].n||DD.players[e.i])),'duel '+m.d+': alle makers in het scoreverloop');
     ok(!/undefined|NaN|null/.test(tx)&&!L.some(li=>/(^|\s)-(\s|$)/.test((li.querySelector('.ts')||{}).textContent||'')),'duel '+m.d+': geen lege stand of undefined')}}
+  // clubmens met eigen bron (staff[].src) en zonder functie: de bron staat op de pagina, geen "clubarchief" en geen lege functieregel
+  {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
+   if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
+    ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
   // soortfilter: een type staat er alleen in als er duels van dat type zijn (type O "onbekend" verdwijnt vanzelf; 'O' zelf = alle officiële)
   {await go(nw,'#/wedstrijden');const O=[...nw.document.querySelectorAll('#mf-c option')];const T=DD.types||{};
    for(const k of Object.keys(T)){const bet=DD.matches.some(m=>m.c===k&&m.tp!=='A'&&!m.toernooi),am=DD.matches.some(m=>m.c===k&&m.tp==='A'&&!m.toernooi);
