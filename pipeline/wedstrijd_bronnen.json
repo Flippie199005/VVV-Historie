@@ -53024,7 +53024,7 @@
    "verschillen": [
     "doelpunt Frans de Bruin in minuut 23 (site: 29)",
     "doelpunt Jan Schatorjé in minuut 57 (site: 59)",
-    "doelpunt Coy Koopal in minuut 61 (site: 77)"
+    "doelpunt Coy Koopal in minuut 61 (site: 63)"
    ],
    "_bron": "krantenonderzoek 1960-61"
   },
@@ -53043,8 +53043,8 @@
     "doelpunt Frans de Bruin in minuut 30 (site: 29)",
     "doelpunt Jan Schatorjé in minuut 36 (site: 40)",
     "doelpunt Jan Schatorjé in minuut 57 (site: 59)",
-    "doelpunt Coy Koopal in minuut 60 (site: 77)",
-    "doelpunt Coy Koopal in minuut 64 (site: 80)"
+    "doelpunt Coy Koopal in minuut 60 (site: 63)",
+    "doelpunt Coy Koopal in minuut 64 (site: 67)"
    ],
    "_bron": "krantenonderzoek 1960-61"
   },
@@ -53083,9 +53083,7 @@
    ],
    "noemt_minuten": true,
    "verschillen": [
-    "doelpunt Frans de Bruin in minuut 39 (site: 29)",
-    "doelpunt Coy Koopal in minuut 63 (site: 77)",
-    "doelpunt Coy Koopal in minuut 67 (site: 80)"
+    "doelpunt Frans de Bruin in minuut 39 (site: 29)"
    ],
    "_bron": "krantenonderzoek 1960-61"
   },
@@ -53099,10 +53097,6 @@
     "ruststand"
    ],
    "noemt_minuten": true,
-   "verschillen": [
-    "doelpunt Coy Koopal in minuut 63 (site: 77)",
-    "doelpunt Coy Koopal in minuut 67 (site: 80)"
-   ],
    "_bron": "krantenonderzoek 1960-61"
   },
   {
@@ -53116,8 +53110,7 @@
    ],
    "noemt_minuten": true,
    "verschillen": [
-    "doelpunt Coy Koopal in minuut 63 (site: 77)",
-    "doelpunt Coy Koopal in minuut 66 (site: 80)"
+    "doelpunt Coy Koopal in minuut 66 (site: 67)"
    ],
    "_bron": "krantenonderzoek 1960-61"
   },
@@ -53135,8 +53128,8 @@
     "doelpunt Frans de Bruin in minuut 30 (site: 29)",
     "doelpunt Jan Schatorjé in minuut 35 (site: 40)",
     "doelpunt Jan Schatorjé in minuut 57 (site: 59)",
-    "doelpunt Coy Koopal in minuut 60 (site: 77)",
-    "doelpunt Coy Koopal in minuut 70 (site: 80)"
+    "doelpunt Coy Koopal in minuut 60 (site: 63)",
+    "doelpunt Coy Koopal in minuut 70 (site: 67)"
    ],
    "_bron": "krantenonderzoek 1960-61"
   }
@@ -54544,6 +54537,10 @@
     "doelpunten",
     "ruststand"
    ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Henk Schouten in minuut 7 (site: 8)"
+   ],
    "_bron": "krantenonderzoek 1960-61"
   },
   {
@@ -54554,6 +54551,10 @@
     "uitslag",
     "doelpunten",
     "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Henk Schouten in minuut 7 (site: 8)"
    ],
    "_bron": "krantenonderzoek 1960-61"
   },
@@ -54566,6 +54567,11 @@
     "doelpunten",
     "ruststand"
    ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Henk Schouten in minuut 7 (site: 8)",
+    "doelpunt Cor van der Gijp in minuut 25 (site: 24)"
+   ],
    "_bron": "krantenonderzoek 1960-61"
   },
   {
@@ -54577,6 +54583,7 @@
     "doelpunten",
     "ruststand"
    ],
+   "noemt_minuten": true,
    "_bron": "krantenonderzoek 1960-61"
   },
   {
@@ -54588,6 +54595,7 @@
     "doelpunten",
     "ruststand"
    ],
+   "noemt_minuten": true,
    "_bron": "krantenonderzoek 1960-61"
   },
   {
@@ -54599,7 +54607,11 @@
     "doelpunten",
     "ruststand"
    ],
-   "_bron": "krantenonderzoek 1960-61"
+   "noemt_minuten": true,
+   "_bron": "krantenonderzoek 1960-61",
+   "verschillen": [
+    "2-2 van Hans Sleven (site: Frans de Bruin)"
+   ]
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -54610,8 +54622,12 @@
     "doelpunten",
     "ruststand"
    ],
+   "noemt_minuten": true,
    "notitie": "ander artikel in dezelfde krant",
-   "_bron": "krantenonderzoek 1960-61"
+   "_bron": "krantenonderzoek 1960-61",
+   "verschillen": [
+    "2-2 van Hans Sleven (site: Frans de Bruin)"
+   ]
   },
   {
    "naam": "Het Rotterdamsch Parool",
@@ -54621,6 +54637,12 @@
     "uitslag",
     "doelpunten",
     "ruststand"
+   ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Henk Schouten in minuut 7 (site: 8)",
+    "doelpunt Cor van der Gijp in minuut 25 (site: 24)",
+    "doelpunt Coen Moulijn in minuut 66 (site: 67)"
    ],
    "notitie": "ander artikel in dezelfde krant",
    "_bron": "krantenonderzoek 1960-61"
@@ -54634,7 +54656,21 @@
     "doelpunten",
     "ruststand"
    ],
+   "noemt_minuten": true,
+   "verschillen": [
+    "doelpunt Henk Schouten in minuut 9 (site: 8)",
+    "doelpunt Cor van der Gijp in minuut 25 (site: 24)",
+    "doelpunt Coen Moulijn in minuut 70 (site: 67)"
+   ],
    "_bron": "krantenonderzoek 1960-61"
+  },
+  {
+   "bron": "De Gooi- en Eemlander 1961-01-09",
+   "beoordeling": "Volgens besluit Dave 1-1-2027 volgt de site de kranten: de meeste kranten (Het Parool, De Nieuwe Limburger, Het Rotterdamsch Parool, Tubantia) noemen Frans de Bruin."
+  },
+  {
+   "bron": "Limburgsch Dagblad 1961-01-09",
+   "beoordeling": "Volgens besluit Dave 1-1-2027 volgt de site de kranten: de meeste kranten (Het Parool, De Nieuwe Limburger, Het Rotterdamsch Parool, Tubantia) noemen Frans de Bruin."
   }
  ],
  "1961-01-15|Ajax": [
@@ -55829,7 +55865,7 @@
    ],
    "noemt_minuten": true,
    "verschillen": [
-    "doelpunt Cor de Meulemeester in minuut 56 (site: 46)",
+    "doelpunt Cor de Meulemeester in minuut 56 (site: 57)",
     "doelpunt Willy Erkens in minuut 85 (site: 86)"
    ],
    "_bron": "krantenonderzoek 1960-61"
@@ -55845,7 +55881,6 @@
    ],
    "noemt_minuten": true,
    "verschillen": [
-    "doelpunt Cor de Meulemeester in minuut 57 (site: 46)",
     "doelpunt Willy Erkens in minuut 85 (site: 86)"
    ],
    "_bron": "krantenonderzoek 1960-61"

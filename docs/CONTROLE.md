@@ -34,7 +34,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 24 |
-| Bronnen die afwijken van de site | 342 |
+| Bronnen die afwijken van de site | 345 |
 
 ## Geboortedatum verschilt per bron (2)
 
@@ -1004,7 +1004,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (342)
+## Bronnen die afwijken van de site (345)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1016,12 +1016,11 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 11.000 toeschouwers (site: 12.000); scheidsrechter Kiewiet (site: Keeweek (Winschoten))
 - Alkmaar '54 - VVV: Nieuwe provinciale Groninger courant 1958-06-16: noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)
 - VVV - Borussia Mönchengladbach: Wikipedia – VVV in het seizoen 1959/60: thuis/uit: VVV uit (site: VVV thuis)
-- Willem II - VVV: Dagblad voor Noord-Limburg 1960-09-05: doelpunt Frans de Bruin in minuut 23 (site: 29); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 61 (site: 77)
-- Willem II - VVV: De Volkskrant 1960-09-05: doelpunt Frans de Bruin in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 36 (site: 40); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 60 (site: 77); doelpunt Coy Koopal in minuut 64 (site: 80)
-- Willem II - VVV: Limburgsch Dagblad 1960-09-05: doelpunt Frans de Bruin in minuut 39 (site: 29); doelpunt Coy Koopal in minuut 63 (site: 77); doelpunt Coy Koopal in minuut 67 (site: 80)
-- Willem II - VVV: De Nieuwe Limburger 1960-09-05: doelpunt Coy Koopal in minuut 63 (site: 77); doelpunt Coy Koopal in minuut 67 (site: 80)
-- Willem II - VVV: Algemeen Handelsblad 1960-09-05: doelpunt Coy Koopal in minuut 63 (site: 77); doelpunt Coy Koopal in minuut 66 (site: 80)
-- Willem II - VVV: Algemeen Dagblad 1960-09-05: doelpunt Frans de Bruin in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 35 (site: 40); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 60 (site: 77); doelpunt Coy Koopal in minuut 70 (site: 80)
+- Willem II - VVV: Dagblad voor Noord-Limburg 1960-09-05: doelpunt Frans de Bruin in minuut 23 (site: 29); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 61 (site: 63)
+- Willem II - VVV: De Volkskrant 1960-09-05: doelpunt Frans de Bruin in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 36 (site: 40); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 60 (site: 63); doelpunt Coy Koopal in minuut 64 (site: 67)
+- Willem II - VVV: Limburgsch Dagblad 1960-09-05: doelpunt Frans de Bruin in minuut 39 (site: 29)
+- Willem II - VVV: Algemeen Handelsblad 1960-09-05: doelpunt Coy Koopal in minuut 66 (site: 67)
+- Willem II - VVV: Algemeen Dagblad 1960-09-05: doelpunt Frans de Bruin in minuut 30 (site: 29); doelpunt Jan Schatorjé in minuut 35 (site: 40); doelpunt Jan Schatorjé in minuut 57 (site: 59); doelpunt Coy Koopal in minuut 60 (site: 63); doelpunt Coy Koopal in minuut 70 (site: 67)
 - VVV - Sittardia: Dagblad voor Noord-Limburg 1960-09-19: doelpunt Gerard Gruisen in minuut 74 (site: 73)
 - VVV - Sittardia: Limburgsch Dagblad 1960-09-19: doelpunt Gerard Gruisen in minuut 75 (site: 73)
 - SC Enschede - VVV: Dagblad voor Noord-Limburg 1960-09-26: doelpunt Graham Edwards in minuut 18 (site: 17)
@@ -1063,6 +1062,10 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - NAC Breda: De Nieuwe Limburger 1960-12-27: doelpunt Herman Teeuwen in minuut 45 (site: 44); doelpunt Frans de Bruin in minuut 85 (site: 84)
 - VVV - NAC Breda: Algemeen Dagblad 1960-12-27: doelpunt Herman Teeuwen in minuut 27 (site: 29); doelpunt Herman Teeuwen in minuut 69 (site: 73); doelpunt Frans de Bruin in minuut 83 (site: 84)
 - VVV - NAC Breda: Limburgsch Dagblad 1960-12-27: doelpunt Jan Schatorjé in minuut 59 (site: 60); doelpunt Herman Teeuwen in minuut 72 (site: 73)
+- Feyenoord - VVV: Het Parool 1961-01-09: doelpunt Henk Schouten in minuut 7 (site: 8)
+- Feyenoord - VVV: De Nieuwe Limburger 1961-01-09: doelpunt Henk Schouten in minuut 7 (site: 8)
+- Feyenoord - VVV: Het Rotterdamsch Parool 1961-01-09: doelpunt Henk Schouten in minuut 7 (site: 8); doelpunt Cor van der Gijp in minuut 25 (site: 24); doelpunt Coen Moulijn in minuut 66 (site: 67)
+- Feyenoord - VVV: Twentsch dagblad Tubantia 1961-01-09: doelpunt Henk Schouten in minuut 9 (site: 8); doelpunt Cor van der Gijp in minuut 25 (site: 24); doelpunt Coen Moulijn in minuut 70 (site: 67)
 - Elinkwijk - VVV: Algemeen Dagblad 1961-02-06: doelpunt Hans Sleven in minuut 47 (site: 48)
 - Elinkwijk - VVV: Limburgsch Dagblad 1961-02-06: doelpunt Hans Sleven in minuut 47 (site: 48)
 - Elinkwijk - VVV: De Volkskrant 1961-02-06: doelpunt Hans Sleven in minuut 49 (site: 48); doelpunt Jan Schatorjé in minuut 82 (site: 83)
@@ -1088,8 +1091,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - SC Irene: Wikipedia – VVV in het seizoen 1960/61: thuis/uit: VVV uit (site: VVV thuis)
 - NOAD - VVV: Limburgsch Dagblad 1961-05-08: doelpunt Frits Louer in minuut 11 (site: 10); doelpunt Hans Sleven in minuut 37 (site: 32)
 - NOAD - VVV: Nieuwe Tilburgsche courant 1961-05-08: doelpunt Hans Sleven in minuut 33 (site: 32)
-- VVV - PSV: Limburgsch Dagblad 1961-05-26: doelpunt Cor de Meulemeester in minuut 56 (site: 46); doelpunt Willy Erkens in minuut 85 (site: 86)
-- VVV - PSV: De Nieuwe Limburger 1961-05-27: doelpunt Cor de Meulemeester in minuut 57 (site: 46); doelpunt Willy Erkens in minuut 85 (site: 86)
+- VVV - PSV: Limburgsch Dagblad 1961-05-26: doelpunt Cor de Meulemeester in minuut 56 (site: 57); doelpunt Willy Erkens in minuut 85 (site: 86)
+- VVV - PSV: De Nieuwe Limburger 1961-05-27: doelpunt Willy Erkens in minuut 85 (site: 86)
 - VVV - Feyenoord: Limburgsch Dagblad 1961-06-05: doelpunt Coen Moulijn in minuut 43 (site: 42)
 - VVV - Feyenoord: Algemeen Dagblad 1961-06-05: doelpunt Cor de Meulemeester in minuut 18 (site: 17)
 - VVV - Feyenoord: Het Vrije Volk 1961-06-05: doelpunt Cor de Meulemeester in minuut 18 (site: 17); doelpunt Coen Moulijn in minuut 41 (site: 42)

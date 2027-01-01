@@ -20747,7 +20747,58 @@
     0,
     "I80"
    ]
-  ]
+  ],
+  "ev": [
+   {
+    "m": "29",
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Frans de Bruin"
+   },
+   {
+    "m": "40",
+    "p": "Jan Schatorje",
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "59",
+    "p": "Jan Schatorje",
+    "v": 1,
+    "s": [
+     0,
+     3
+    ],
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "63",
+    "p": "Coy Koopal",
+    "v": 0,
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "m": "67",
+    "p": "Coy Koopal",
+    "v": 0,
+    "s": [
+     2,
+     3
+    ]
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld.",
+  "_minuten_bron": "besluit Dave 1-1-2027: minuten volgens de kranten (meeste onafhankelijke kranten; bij gelijke stand de letterlijk genoemde minuut)."
  },
  "1960-09-18|Sittardia": {
   "ev": [
@@ -21161,7 +21212,8 @@
      1
     ],
     "v": 1,
-    "pn": "Ton van den Hurk"
+    "pn": "Ton van den Hurk",
+    "f": "pen"
    }
   ],
   "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
@@ -21256,7 +21308,8 @@
      4
     ],
     "v": 0,
-    "p": "Wiel Smeets"
+    "p": "Wiel Smeets",
+    "f": "pen"
    }
   ],
   "_ev_bron": "krantenonderzoek 1960-61: volgorde van de doelpunten volgens de kranten; doelpuntenmakers en aantallen ongewijzigd.",
@@ -21383,7 +21436,114 @@
  },
  "1961-01-08|Feyenoord": {
   "ht": "2-1",
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "8",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Henk Schouten"
+   },
+   {
+    "m": "24",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Cor van der Gijp"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Frans de Bruin"
+   },
+   {
+    "m": "67",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Coen Moulijn"
+   },
+   {
+    "m": "89",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61, besluit Dave 1-1-2027 (\"je mag de krant volgen\"): verloop volgens de kranten; de 2-2 is van Frans de Bruin in plaats van een tweede doelpunt van Hans Sleven.",
+  "note": "De 2-2 staat bij de meeste kranten op naam van Frans de Bruin; De Gooi- en Eemlander en het spelverloop in het Limburgsch Dagblad noemen Hans Sleven.",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Harrie Steegh",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Willy Erkens",
+    1
+   ],
+   [
+    "Frans de Bruin",
+    1,
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1,
+    1
+   ],
+   [
+    "Cor de Meulemeester",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1,
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ]
+  ]
  },
  "1961-01-15|Ajax": {
   "ev": [
@@ -21694,7 +21854,8 @@
      1
     ],
     "v": 0,
-    "p": "János Hanek"
+    "p": "János Hanek",
+    "f": "pen"
    },
    {
     "m": "65",
@@ -21861,7 +22022,8 @@
      2
     ],
     "v": 0,
-    "p": "Frans Rutten"
+    "p": "Frans Rutten",
+    "f": "pen"
    },
    {
     "m": "80",
@@ -21900,7 +22062,44 @@
   "note": "Gemiste strafschop: Janssen (MVV) stopte in de 53e minuut een strafschop van Ton van den Hurk."
  },
  "1961-05-25|PSV": {
-  "_krantenonderzoek": "krantenonderzoek 1960-61"
+  "_krantenonderzoek": "krantenonderzoek 1960-61",
+  "ev": [
+   {
+    "m": "57",
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "70",
+    "p": "Jan van den Heuvel",
+    "v": 0,
+    "s": [
+     1,
+     1
+    ]
+   },
+   {
+    "m": "86",
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Willy Erkens"
+   }
+  ],
+  "_ev_bron": "krantenonderzoek 1960-61: doelpuntminuten uit de kranten aangevuld. Minuten deels uit één krant.",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "plaats": "Eindhoven",
+  "note": "Thuisduel van VVV, gespeeld in Eindhoven op het terrein van PSV.",
+  "_plaats_bron": "Limburgsch Dagblad 26-5-1961 (\"op eigen terrein\" van PSV), De Volkskrant 26-5-1961 (\"op het terrein van de Eindhovense ploeg\"), De Nieuwe Limburger 27-5-1961 (\"in Eindhoven\").",
+  "_minuten_bron": "besluit Dave 1-1-2027: minuten volgens de kranten (meeste onafhankelijke kranten; bij gelijke stand de letterlijk genoemde minuut)."
  },
  "1961-05-28|NAC Breda": {
   "ht": "2-0",
@@ -21933,7 +22132,8 @@
      2
     ],
     "v": 0,
-    "p": "Coen Moulijn"
+    "p": "Coen Moulijn",
+    "f": "pen"
    },
    {
     "m": "80",

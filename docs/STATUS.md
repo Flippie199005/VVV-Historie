@@ -8,6 +8,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **1960-61, besluit Dave 1-1-2027 ("je mag de krant volgen dat is bron die we hebben").** `match_fix.json`, `wedstrijd_bronnen.json`,
+  `stadions.json`:
+  - Feyenoord – VVV 8-1-1961 (3-3): verloop volgens de kranten, 0-1 Teeuwen, 1-1 Schouten (8), 2-1 Van der Gijp (24), rust, 2-2 Frans de
+    Bruin, 3-2 Moulijn (67), 3-3 Sleven (89); 0-1 en 2-2 zonder minuut (5/6 en 55/56 staan gelijk). Notitie: De Gooi- en Eemlander en het
+    spelverloop in het Limburgsch Dagblad noemen Sleven (verschil beoordeeld). Sleven 1 doelpunt minder (116), De Bruin 1 meer (16);
+    verder geen totaal veranderd (stats.json per speler vergeleken).
+  - Strafschoppen gemarkeerd: Van den Hurk (NOAD, 8-1), Smeets (Rapid JC, 2-4), Hanek (DOS, 0-1), Rutten (MVV, 3-2), Moulijn (Feyenoord
+    thuis, 1-2).
+  - Minuten volgens de kranten: Willem II – VVV 4-9-1960 Koopal 63 en 67 (was 77 en 80; drie en twee kranten); VVV – PSV beker 25-5-1961
+    1-0 De Meulemeester 57 (was 46): 56 (Limburgsch Dagblad, "11e minuut van de tweede helft") en 57 (De Nieuwe Limburger, "57ste
+    minuut") staan gelijk, de letterlijk genoemde minuut gaat voor (één bron, `een_bron_velden`).
+  - VVV – PSV beker: `plaats` Eindhoven, stadion Philips Stadion via `stadions.json` → `wedstrijden` ("op eigen terrein" van PSV,
+    Limburgsch Dagblad; "op het terrein van de Eindhovense ploeg", De Volkskrant), met notitie.
+  - Blijven zo: NOAD – VVV 0-1 De Meulemeester, Alkmaar '54 – VVV 0-3 Sleven, scheidsrechter Lau van Ravens (Elinkwijk).
 - **Krantenonderzoek 1960-61 (1-1-2027, opdracht Dave).** Alle 243 artikelen uit de aanlevering zelf nagelezen (OCR via de KB-resolver);
   ingevoerd via `match_fix.json` en `wedstrijd_bronnen.json` (kranten met `velden`, `noemt_minuten` en verschillen). In de 40 officiële
   duels: ruststand ontbrak bij 28, nu bij 0; doelpunten zonder minuut 112 van 145 (29 duels), nu 28 (15 duels); scheidsrechter ontbrak
@@ -1170,26 +1184,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
-  - **Wacht op Dave: krantenonderzoek 1960-61 (1-1-2027); niets aangepast.**
-    - Feyenoord – VVV 8-1-1961 (3-3): drie van de vijf kranten geven 0-1 Teeuwen, 1-1 Schouten, 2-1 Van der Gijp, 2-2 De Bruin, 3-2
-      Moulijn, 3-3 Sleven (89); wij hebben Sleven tweemaal. Advies: De Bruin invoeren als Dave akkoord is (meerderheid, en het
-      persbureau is één van de drie).
-    - Strafschoppen die de kranten noemen maar wij niet: Van den Hurk (NOAD 27-11-1960, 8-1), Smeets (Rapid JC, 2-4), Hanek (DOS thuis,
-      0-1), Rutten (MVV thuis, 3-2), Moulijn (Feyenoord thuis, 1-2). Advies: invoeren, steeds twee of meer kranten.
-    - Grote minuutverschillen: Willem II – VVV 4-9-1960, Koopal 77 en 80 (TM) tegenover 60-63 en 66-67 in zes kranten; VVV – PSV
-      25-5-1961 (beker), 46 tegenover 56/57. Advies: de krantenminuten, maar alleen met akkoord. Verder geven 75 krantenartikelen kleine
-      minuutverschillen (1-3 minuten) met TM; die staan open in CONTROLE.md.
-    - Alkmaar '54 – VVV 12-3-1961, 0-3: schot van Sleven via Tijm; alleen Twentsche Courant noemt een eigen doelpunt. Advies: Sleven.
-    - NOAD – VVV 7-5-1961, 0-1: De Meulemeester (vijf kranten) of Heijnen (Limburgsch Dagblad, De Telegraaf). Ingevoerd volgens de
-      meerderheid (De Meulemeester); de aantallen blijven alleen zo gelijk. Graag bevestigen.
-    - VVV – PSV 25-5-1961 (beker): volgens de kranten in Eindhoven gespeeld; stadion nog niet aangepast.
-    - Elinkwijk – VVV: Limburgsch Dagblad noemt scheidsrechter "T. Ravens"; wij hebben Lau van Ravens. Toeschouwers De Valk (1.000 of
-      2.000) en Roda Sport (500 of 150) spreken elkaar tegen: leeg gelaten. Wisselminuut SC Enschede (43 of 40): leeg gelaten.
-    - Losse krantenvermeldingen, één krant tegen de rest: eigen doelpunt Donners (SC Enschede uit, Leeuwarder Courant) en Lamberts (NOAD
-      uit 1-1, De Nieuwe Limburger); 5-2 Heijnen in plaats van Erkens (MVV thuis, Leeuwarder Courant). Niets aangepast.
-    - Andere seizoenen: in bijna alle duels zonder minuten uit het clubarchief staan de VVV-doelpunten vóór die van de tegenstander
-      (volgorde afgeleid, niet het echte verloop). Advies: zelfde krantenonderzoek voor de seizoenen 1955-1965, te beginnen bij duels
-      waar de volgorde niet past bij de ruststand.
+  - **Krantenonderzoek 1960-61, lijst a-e: afgehandeld (besluit Dave 1-1-2027, "je mag de krant volgen dat is bron die we hebben"),
+    zie *Af*.** Nog open: 75 kleine minuutverschillen (1-3 minuten) met TM in CONTROLE.md, op besluit niet nu.
   - **Uitzetten: `docs/prompts/laatste_doelpunten.md` (26-12-2026).** 80 duels in 2 rondes; het antwoord voert rol A in.
   - **Wacht op Dave: Ajax – VVV 30-9-2007, de 4-1 (31').** Wikipedia (VVV-Venlo in het seizoen 2007/08) noemt een eigen doelpunt van
     Begois in de 32e minuut; wij, Transfermarkt en voetbal.com noemen Rommedahl. Verschil kwam boven na de verbetering in
