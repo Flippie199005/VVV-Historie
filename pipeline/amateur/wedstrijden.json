@@ -834,7 +834,54 @@
      "Bushes (drukfout voor Buskes)"
     ]
    },
-   "spelers_notitie": "Alleen twee namen bekend, uit een bericht van de Brabantsche Voetbalbond (Het Sportblad 17-1-1907) dat hen noemt als meespelers in dit duel. \"Bushes\" is gelezen als Buskes (Th. Buskes en L. Poos staan in de ledenopgave van 31-1-1907)."
+   "spelers_notitie": "Alleen twee namen bekend, uit een bericht van de Brabantsche Voetbalbond (Het Sportblad 17-1-1907) dat hen noemt als meespelers in dit duel. \"Bushes\" is gelezen als Buskes (Th. Buskes en L. Poos staan in de ledenopgave van 31-1-1907).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "een middenspeler van VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      4
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      5
+     ],
+     "notitie": "even voor tijd"
+    }
+   ]
   },
   {
    "seizoen": "1906-1907",
@@ -954,12 +1001,35 @@
      "velden": [
       "uitslag",
       "scoreverloop",
-      "speelplaats"
+      "speelplaats",
+      "ruststand"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "1-1",
+   "ev": [
+    {
+     "m": "15",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "\"na ongeveer een kwartier\"; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Konings",
+     "f": "pen",
+     "notitie": "Konings (Helmond), strafschop"
+    }
+   ]
   },
   {
    "seizoen": "1906-1907",
@@ -1147,12 +1217,14 @@
      "rubriek": "Ingezonden verslag: Match Borussia M.-Gladbach – V.V.V. 3-2",
      "delpher": "MMGAVL01:000005619:mpeg21:a0005",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "ruststand"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "2-0"
   },
   {
    "seizoen": "1907-1908",
@@ -1233,7 +1305,8 @@
      "rubriek": "Sport: le en 2e elftal V.V.V. tegen Rhenania uit Crefeld, 0-7 (2e elftal 5-1)",
      "delpher": "MMGAVL01:000003810:mpeg21:a0011",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "ruststand"
      ]
     },
     {
@@ -1247,7 +1320,8 @@
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "2-0"
   },
   {
    "seizoen": "1907-1908",
@@ -1293,12 +1367,50 @@
      "delpher": "MMGAVL01:000003922:mpeg21:a0008",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "ruststand",
+      "scoreverloop"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "f": "pen",
+     "notitie": "strafschop, genomen door de middenvoor van VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "middenvoor van Rolduc"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "linksbuiten van Rolduc"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "middenvoor van VVV, uit een voorzet van de rechtsbuiten"
+    }
+   ]
   },
   {
    "seizoen": "1908-1909",
@@ -1318,7 +1430,8 @@
      "rubriek": "Provinciaal Nieuws: voetbalwedstrijd V.V.V. – militair elftal",
      "delpher": "MMGAVL01:000003966:mpeg21:a0007",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "ruststand"
      ]
     },
     {
@@ -1331,7 +1444,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "ht": "2-1"
   },
   {
    "seizoen": "1908-1909",
@@ -1370,7 +1484,9 @@
      "Ch. van Gasselt"
     ]
    },
-   "spelers_notitie": "Onvolledig: het verslag noemt alleen Buskus (Buskes) en Ch. van Gasselt."
+   "spelers_notitie": "Onvolledig: het verslag noemt alleen Buskus (Buskes) en Ch. van Gasselt.",
+   "ht": "4-2",
+   "rf": "Smitshüijsen"
   },
   {
    "seizoen": "1908-1909",
@@ -1382,7 +1498,7 @@
    "plaats": "Venlo",
    "gf": 4,
    "ga": 1,
-   "note": "Helmondia speelde in de 1e klasse van de Zuidelijke Nederlandsche Voetbalbond, maar kwam met een gemengd elftal; VVV was op twee spelers na compleet. Scheidsrechter Snep.",
+   "note": "Helmondia speelde in de 1e klasse van de Zuidelijke Nederlandsche Voetbalbond, maar kwam met een gemengd elftal; VVV was op twee spelers na compleet.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1391,7 +1507,10 @@
      "delpher": "MMGAVL01:000004459:mpeg21:a0008",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter"
      ]
     },
     {
@@ -1419,7 +1538,54 @@
      "Ch. van Gasselt (voorhoede)"
     ]
    },
-   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt (Nieuwe Venlosche Courant 19-1-1909)."
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt (Nieuwe Venlosche Courant 19-1-1909).",
+   "ht": "1-1",
+   "rf": "Snep",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "W. Dielen",
+     "notitie": "na een scrimmage voor het doel"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "de bal ging via de rug van een speler in het doel"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "W. Dielen",
+     "notitie": "de keeper werkte onvoldoende weg"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "W. Dielen",
+     "notitie": "kort daarna"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "notitie": "na een corner"
+    }
+   ]
   },
   {
    "seizoen": "1908-1909",
@@ -1458,13 +1624,13 @@
    "seizoen": "1908-1909",
    "d": "1909-05-23",
    "tp": "A",
-   "c": "V",
+   "c": "X",
    "h": 1,
    "o": "Wilhelmina (Roermond)",
    "plaats": "Venlo",
    "gf": 3,
    "ga": 1,
-   "note": "Stand bij de rust 3-1; in de tweede helft staakte de wedstrijd door regen (Wilhelmina weigerde door te spelen). De Venlose kranten rekenen 3-1 als uitslag; een bestuurslid van Wilhelmina betwistte dit in een ingezonden stuk (Limburger Koerier 28-5) en verwees naar de ongeschikte toestand van het veld.",
+   "note": "Gestaakt bij 3-1, ongeveer tien minuten na de rust, in een regen- en onweersbui; telt niet mee. Volgens het Venlose verslag (Nieuwe Venlosche Courant 29-5-1909) weigerde Wilhelmina verder te spelen toen de regen ophield en won VVV met 3-1. Een bestuurslid van Wilhelmina schreef in de Limburger Koerier van 28-5-1909 dat het veld onder water stond en dat een niet uitgespeelde wedstrijd niet beslist is. De clubs waren het dus oneens over de uitslag.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1473,7 +1639,10 @@
      "delpher": "MMGAVL01:000004938:mpeg21:a0046",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter"
      ]
     },
     {
@@ -1495,7 +1664,44 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "ht": "3-1",
+   "rf": "Westeberg",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "linksbinnen van VVV, na ongeveer tien minuten"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "f": "pen",
+     "notitie": "strafschop"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "rechtsbuiten van Wilhelmina"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "voor rust"
+    }
+   ]
   },
   {
    "seizoen": "1908-1909",
@@ -1598,7 +1804,8 @@
      "rubriek": "Provinciaal Nieuws: V.V.V. – Roermond 3-2",
      "delpher": "MMGAVL01:000005149:mpeg21:a0005",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "ruststand"
      ]
     },
     {
@@ -1611,7 +1818,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "ht": "1-2"
   },
   {
    "seizoen": "1909-1910",
@@ -1631,7 +1839,9 @@
      "rubriek": "Provinciaal Nieuws: V.V.V. 1 – Duisburg 1 (verslag)",
      "delpher": "MMGAVL01:000005160:mpeg21:a0007",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "ruststand",
+      "scoreverloop"
      ]
     },
     {
@@ -1644,7 +1854,34 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "ht": "0-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "rechtsbuiten van VVV, na samenspel met de rechtsbinnen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "rechtsbinnen van VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "na een voorzet van de rechtsbuiten van VVV en een misverstand tussen back en keeper van Duisburg"
+    }
+   ]
   },
   {
    "seizoen": "1909-1910",
@@ -1733,7 +1970,7 @@
    "plaats": "Maastricht",
    "gf": 1,
    "ga": 7,
-   "note": "Eerste competitiewedstrijd van VVV in de 1e klasse van de Limburgsche Voetbalbond (LVB; terrein aan de Scharnderweg). VVV miste de trein, kwam per autocar en begon met 8 man; ook 2e-klassers speelden mee. Concordia won na 1-0 met 7-1.",
+   "note": "Eerste competitiewedstrijd van VVV in de 1e klasse van de Limburgsche Voetbalbond (LVB; terrein aan de Scharnderweg). VVV miste de trein, kwam per autocar en begon met 8 man en was pas na rust compleet; ook 2e-klassers speelden mee. Concordia won na 1-0 met 7-1.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1742,12 +1979,83 @@
      "delpher": "MMGAVL01:000005218:mpeg21:a0088",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "4-1",
+   "rf": "Lambooy",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "rechtsbinnen M. van Concordia"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "B. van Concordia"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "M. van Concordia, uit een corner van B."
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "na een doorbraak van de linkervleugel van VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      1
+     ],
+     "notitie": "kort na rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      1
+     ],
+     "notitie": "rechtsbinnen van Concordia"
+    },
+    {
+     "v": 0,
+     "s": [
+      7,
+      1
+     ],
+     "notitie": "rechtsbinnen van Concordia"
+    }
+   ]
   },
   {
    "seizoen": "1909-1910",
@@ -1779,10 +2087,21 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1909-11-25",
+     "rubriek": "p. 17, Limburgsch voetbal",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2334045:mpeg21",
+     "velden": [
+      "ruststand",
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "1-2"
   },
   {
    "seizoen": "1909-1910",
@@ -1795,7 +2114,7 @@
    "plaats": "Venlo",
    "gf": 4,
    "ga": 1,
-   "note": "Scheidsrechter Gielissen; Patronaat won de toss en koos de wind mee.",
+   "note": "Patronaat won de toss en koos de wind mee. De Nieuwe Venlosche Courant (30-11-1909) geeft 2-0 bij de rust, Het Sportblad (2-12-1909) 2-1; de ruststand is daarom niet ingevuld.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1806,10 +2125,21 @@
       "uitslag",
       "verslag"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1909-12-02",
+     "rubriek": "p. 16, Limburgsch voetbal",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2334046:mpeg21",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "rf": "Gielissen"
   },
   {
    "seizoen": "1909-1910",
@@ -1841,9 +2171,48 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1909-12-09",
+     "rubriek": "p. 13, Limburgsch voetbal",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2334047:mpeg21",
+     "velden": [
+      "ruststand",
+      "scheidsrechter",
+      "verslag"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "ht": "2-0",
+   "rf": "Bevers"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-12-26",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Weseler FV",
+   "plaats": "Venlo",
+   "gf": 8,
+   "ga": 1,
+   "note": "Tweede Kerstdag, op het terrein van VVV, tegen de Weseler Fussball-Verein.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-12-28",
+     "delpher": "MMKB23:001169124:mpeg21:a00015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001169124:mpeg21:a00015",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1909-1910",
@@ -1856,7 +2225,7 @@
    "gf": 5,
    "ga": 2,
    "ht": "4-0",
-   "note": "Rust 4-0; 'veel belangstelling' volgens de Nieuwe Venlosche Courant.",
+   "note": "Rust 4-0; 'veel belangstelling' volgens de Nieuwe Venlosche Courant. VVV speelde met vier invallers, NES met drie.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1865,7 +2234,9 @@
      "delpher": "MMGAVL01:000005275:mpeg21:a0008",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "scoreverloop",
+      "scheidsrechter"
      ]
     },
     {
@@ -1878,7 +2249,63 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "rf": "Snep",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "kopbal van de middenvoor van VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "linksbuiten van VVV, uit een voorzet van de rechtsbuiten"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "notitie": "voor rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      2
+     ],
+     "notitie": "kort voor tijd"
+    }
+   ]
   },
   {
    "seizoen": "1909-1910",
@@ -1910,10 +2337,97 @@
      "velden": [
       "aankondiging"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-01-13",
+     "rubriek": "p. 19, Limburg's voetbal",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321002:mpeg21",
+     "velden": [
+      "verslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter"
+     ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "ht": "3-1",
+   "rf": "Nederkoorn",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "rechtsbinnen van Concordia"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "na een misverstand in de verdediging van Concordia"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Brüggeman",
+     "notitie": "Brüggeman (Concordia), direct na rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "notitie": "terugspringende bal nadat de keeper van Concordia wegtrapte tegen de voet van een eigen half"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      3
+     ],
+     "notitie": "Concordia, kopbal uit een corner"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      4
+     ],
+     "notitie": "Concordia"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      5
+     ],
+     "notitie": "Concordia, zelfde maker als bij 4-4"
+    }
+   ]
   },
   {
    "seizoen": "1909-1910",
@@ -1945,6 +2459,38 @@
      "velden": [
       "stand"
      ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-03-13",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Eintracht Mönchengladbach",
+   "plaats": "Mönchengladbach",
+   "gf": 2,
+   "ga": 6,
+   "note": "Eintracht 1901 won met 6-2; de tweede elftallen speelden 4-4.",
+   "bronnen": [
+    {
+     "naam": "Westdeutsche Landeszeitung",
+     "datum": "1910-03-14",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "volgens het onderzoek op de scan gelezen (6:2); door ons niet zelf nagelezen"
+    },
+    {
+     "naam": "Westdeutsche Landeszeitung",
+     "datum": "1910-03-12",
+     "velden": [
+      "aankondiging"
+     ],
+     "notitie": "volgens het onderzoek; door ons niet zelf nagelezen"
     }
    ],
    "status": "één bron",
@@ -2047,6 +2593,17 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-04-07",
+     "rubriek": "p. 18, Limburg's voetbal",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321013:mpeg21",
+     "velden": [
+      "verslag",
+      "ruststand",
+      "scoreverloop"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -2059,7 +2616,34 @@
      "Busker (linksbuiten; drukfout voor Buskes)"
     ]
    },
-   "spelers_notitie": "Onvolledig. Het verslag (Het Sportblad 7-4-1910) noemt keeper Dielen en linksbuiten \"Busker\" (Buskes). Dielen staat alleen bij genoemd: zonder voorletter is niet zeker welke Dielen het was."
+   "spelers_notitie": "Onvolledig. Het verslag (Het Sportblad 7-4-1910) noemt keeper Dielen en linksbuiten \"Busker\" (Buskes). Dielen staat alleen bij genoemd: zonder voorletter is niet zeker welke Dielen het was.",
+   "ht": "0-2",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "rechtsbinnen van VVV, uit een voorzet van links"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "notitie": "vijf minuten voor rust"
+    }
+   ],
+   "mp": [
+    {
+     "v": 0,
+     "k": "m",
+     "p": "Van Oppen",
+     "notitie": "Van Oppen (HBS) schoot na rust een strafschop over het doel"
+    }
+   ]
   },
   {
    "seizoen": "1909-1910",
@@ -2072,7 +2656,7 @@
    "gf": 10,
    "ga": 4,
    "ht": "4-3",
-   "note": "Barmer Fussballklub speelde in de 1e klasse van de Duitsche Voetbalbond. Rust 4-3, na rust scoorde VVV zes keer. Scheidsrechter Snep.",
+   "note": "Barmer Fussballklub speelde in de 1e klasse van de Duitsche Voetbalbond. Rust 4-3, na rust scoorde VVV zes keer.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -2081,7 +2665,9 @@
      "delpher": "MMGAVL01:000012524:mpeg21:a0010",
      "velden": [
       "uitslag",
-      "verslag"
+      "verslag",
+      "scoreverloop",
+      "scheidsrechter"
      ]
     }
    ],
@@ -2095,7 +2681,63 @@
      "v. Gasselt (voorhoede, \"als ster\"; volgens hetzelfde verslag blonk de rechtsbuiten uit)"
     ]
    },
-   "spelers_notitie": "Onvolledig: het verslag noemt alleen v. Gasselt."
+   "spelers_notitie": "Onvolledig: het verslag noemt alleen v. Gasselt.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "de middenspil van VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "binnen ruim twintig minuten"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "notitie": "na een mistrap van een back van Barmen"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      3
+     ],
+     "notitie": "voor rust, in het verlaten doel"
+    }
+   ],
+   "rf": "Snep"
   },
   {
    "seizoen": "1909-1910",
@@ -2199,7 +2841,7 @@
    "plaats": "Venlo",
    "gf": 3,
    "ga": 4,
-   "note": "Wedstrijd onder leiding van J. Wijnmalen van de Nederlandsche Voetbalbond (secretaris Propaganda- en Prijscommissie). Het Limburgsch elftal bestond vooral uit spelers van andere Maastrichtse clubs omdat MVV-spelers bedankt hadden; de VVV-spelers Faassen en Buskes speelden in het Limburgse elftal. Toebosch scoorde 'een fraai doelpunt' voor VVV.",
+   "note": "Wedstrijd onder leiding van J. Wijnmalen van de Nederlandsche Voetbalbond (secretaris Propaganda- en Prijscommissie). Het Limburgsch elftal bestond vooral uit spelers van andere Maastrichtse clubs omdat MVV-spelers bedankt hadden, en begon met tien man. Toebosch maakte een van de drie doelpunten van VVV; welk staat er niet bij.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -2247,7 +2889,91 @@
      "Buskes (viel op het laatst uit het Limburgsch elftal)"
     ]
    },
-   "spelers_notitie": "Onvolledig: Toebosch en C. van Gasselt (Nieuwe Venlosche Courant 24-5-1910), Faessen (Het Sportblad 26-5-1910). De twee VVV-spelers uit het Limburgsch elftal (volgens de aankondiging Faassen en Buskes) vielen op het laatst af \"om Venlo niet te verzwakken\"; dat Buskes voor VVV speelde, staat er niet met zoveel woorden. M. v. Gasselt viel na twintig minuten in bij het Limburgsch elftal."
+   "spelers_notitie": "Onvolledig: Toebosch en C. van Gasselt (Nieuwe Venlosche Courant 24-5-1910), Faessen (Het Sportblad 26-5-1910). De twee VVV-spelers uit het Limburgsch elftal (volgens de aankondiging Faassen en Buskes) vielen op het laatst af \"om Venlo niet te verzwakken\"; dat Buskes voor VVV speelde, staat er niet met zoveel woorden. M. v. Gasselt viel na twintig minuten in bij het Limburgsch elftal.",
+   "ht": "0-1",
+   "rf": "J. Wijnmalen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "Meys (Limburg), na ruim twintig minuten"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "kopbal van de rechtsbinnen van VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "via een half van Limburg van richting veranderd"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "notitie": "hoog boogschot"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      4
+     ],
+     "notitie": "in de laatste minuten"
+    }
+   ]
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-06-05",
+   "tp": "A",
+   "c": "X",
+   "h": 1,
+   "o": "Rhenania (Krefeld)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 1,
+   "note": "Gestaakt bij 1-1: na een geschil tussen de clubs staakte Rhenania de wedstrijd; telt niet mee. Het 2e elftal van VVV won dezelfde dag met 3-1.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-06-07",
+     "delpher": "MMKB23:001170108:mpeg21:a00020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001170108:mpeg21:a00020",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1910-1911",
@@ -2269,6 +2995,40 @@
      "velden": [
       "uitslag"
      ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-07-31",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Eintracht Mönchengladbach",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 8,
+   "note": "Internationaal duel in Venlo, doorgespeeld in hevige regenbuien; minder publiek dan gewoonlijk. De tweede elftallen speelden 3-3. In de OCR staat \"B—2 voor Gladbach\"; volgens het onderzoek staat er 8-2 op de scan, wat een Duitse krant (Westdeutsche Landeszeitung 3-8-1910) bevestigt.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-08-02",
+     "delpher": "MMKB23:001171054:mpeg21:a00032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001171054:mpeg21:a00032",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Westdeutsche Landeszeitung",
+     "datum": "1910-08-03",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "volgens het onderzoek; door ons niet zelf nagelezen"
     }
    ],
    "status": "één bron",

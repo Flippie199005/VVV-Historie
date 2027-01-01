@@ -23,7 +23,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 50 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 103 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 105 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 488 |
@@ -139,10 +139,12 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (103)
+## Doelpunten in de opstelling kloppen niet met de uitslag (105)
 
 Officiële duels met compleet scoreverloop.
 
+- 1907-01-13 Helmond 2 (HVV Helmond) - VVV 1-5: spelers samen 0 doelpunten, VVV scoorde 5
+- 1910-04-03 HBS (Maastricht) - VVV 0-2: spelers samen 0 doelpunten, VVV scoorde 2
 - 1911-01-08 Patronaat (Maastricht) - VVV 2-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1911-02-19 GSC (Roermond) - VVV 1-3: spelers samen 0 doelpunten, VVV scoorde 3
 - 1913-10-19 Velocitas - VVV 8-1: spelers samen 0 doelpunten, VVV scoorde 1

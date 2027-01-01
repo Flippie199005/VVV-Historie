@@ -1,6 +1,14 @@
 {
   "_uitleg": "Gestaakte duels (besluit Dave 22-12-2026): ze houden c \"X\" (tellen niet mee), maar krijgen gestaakt: true en c_orig = de soort waarin ze gespeeld werden (C competitie, B beker, ...). overgespeeld = wid van het overgespeelde duel of het restant (optioneel). Sleutel: datum|tegenstander. Toegepast door gestaakt.py (beheer_laag.toepassen). Chat C.",
   "duels": {
+    "1909-05-23|Wilhelmina (Roermond)": {
+      "c_orig": "V",
+      "_bron": "Nieuwe Venlosche Courant 29-5-1909: ongeveer tien minuten na rust gestaakt wegens regen bij 3-1; Limburger Koerier 28-5-1909: Wilhelmina betwistte de uitslag; niet overgespeeld voor zover bekend"
+    },
+    "1910-06-05|Rhenania (Krefeld)": {
+      "c_orig": "V",
+      "_bron": "Limburger Koerier 7-6-1910: na een geschil door Rhenania gestaakt bij 1-1"
+    },
     "1914-11-15|Roode Kruis-elftal": {
       "c_orig": "V",
       "_bron": "Nieuwe Venlosche Courant 17-11-1914: de tweede helft maar half uitgespeeld wegens regen, wind en sneeuw (stand 5-2); niet overgespeeld"
