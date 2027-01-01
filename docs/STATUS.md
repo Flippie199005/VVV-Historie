@@ -1370,6 +1370,31 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Seizoen 1943-44 aangevuld (1-1-2027, opdracht coördinator; onderzoek van Dave, elke bron zelf herlezen):**
+  - Nieuw: **VVV – Kolping SDW 11-0 (zondag 4-6-1944, De Kraal, rust 7-0)**, NVC 5-6-1944 en zes andere kranten. Makers: Van Oyen 5
+    (de eerste vier), Rouleaux 3, Willems 2, Schreurs 1; na de 4-0 is de volgorde onbekend, die doelpunten staan zonder stand. Op 30-4
+    kwam Kolping niet opdagen (Dagblad van het Zuiden 1-5). 2e klasse C klopt nu met de stand: 18 duels, 14-4-0, 73-20, 32 punten
+    (NVC 28-2-1944: 17 duels 13-4-0 62-20, plus deze 11-0). Dit is nu het laatste officiële duel vóór de oorlogsstop; die zin is
+    weggehaald bij Sittardsche Boys.
+  - Nieuw oefenduel: VVV – Sittardsche Boys 3-3 (15-8-1943, NVC 16-8; alleen W. Carlier genoemd).
+  - **VVV – Sittardsche Boys 2-2 verplaatst van 28-5 naar maandag 29-5-1944** (2e pinksterdag, eerst op zaterdag 27-5 gezet; NVC en
+    LK 26-5). Het wedstrijd-ID is nu `1944-05-29`; een oude link naar `1944-05-28` werkt niet meer (zie Klaar voor andere chat, C/D).
+  - **Sevenum – VVV: 3-2 voor Sevenum, niet 0-11** (NVC 15-6-1944, "Sevenum—V.V.V. I (3—2)", volledig verslag; Nass 3-1 en 3-2).
+    Het LK-bericht van 16-6-1944 dat als bron voor de 0-11 stond, gaat over "haar laatsten competitiewedstrijd" (11-0, Van Oyen
+    midvoor, Nass spil), dus over Kolping; die bron is bij Sevenum weggehaald en bij Kolping gezet. Het blijft een oefenduel (`V`);
+    het was een combinatie-elftal (eerste-elftalspelers plus jongeren, NVC 9-6), het andere speelde in Venray.
+  - Alle overige duels: ruststanden, scheidsrechters, toeschouwers waar bekend, opstellingen volgens verslag (aankondiging alleen
+    als het verslag er niet tegenin gaat; Kliphuis staat niet in 3-10-1943) en het scoreverloop. Volledige elftallen: 0 → 4; ev-regels
+    24 → 141 (van 154 doelpunten); VVV-makers bekend 102 van 111. Bestaande makers zijn nergens gewijzigd; tegengestelde lezingen staan
+    met naam in de duelnotitie.
+  - Doelpunten Gijs Nass 1943-44: competitie 13, promotie 9 (officieel 22, ongewijzigd), oefen 4 (was 2; de twee in Sevenum). Topscorers officieel (C+P): Nass 22, Carlier 12,
+    Jan Heger 12, Kliphuis 11, Sef Heger 8, Rouleaux 5, Van Oyen 5.
+  - Nieuwe personen: `martin-driessen` (Martin Driessen, midvoor, debuut 16-1-1944) en `willems` (Willems, rechtsbinnen juni 1944; niet
+    samengevoegd met H. Willems van 1948-50). Namen: "Jos."/"Sef" Heger = Sef Heger, "de Grieze" = Jan Heger (NVC), M. Holthuyzen =
+    Jeu Holthuijsen, G. Brinkman ingevoerd als Hay Brinkman (zoals de rest van de jaren veertig; zie Openstaand). Alleen in genoemd:
+    Van Roy/Van Roij/Van Rooy, Buskes, Peetjens, Pietje, Berg, "Heger" (21-11), W. Heger (29-5), Wittelings, "Den Dieke".
+    Scheidsrechter Joosten (Venlo, 6-2-1944) is niet aan de speler gekoppeld.
+  - VVV – Helmondia 5-3: notitie aangevuld met de standen (32-12 vóór, 38-16 na Helmond – VVV).
 - **Wilhelmina – VVV 13-12-1936 officieel 2-2 (1-1-2027, opdracht coördinator):** op het veld 2-3; Wilhelmina protesteerde tegen de
   derde VVV-goal (Pannemans, vermeend buitenspel; NVC 14-12-1936) en het protest werd toegewezen: "De uitslag … wordt daardoor 2—2,
   inplaats van 2—3" (NVC 25-1-1937). Zoals bij Helmond – VVV 10-10-1937 en RFC 3-6-1923 volgt het scoreverloop de officiële uitslag:
@@ -2721,6 +2746,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **1943-44, voor Dave (1-1-2027):**
+  - **Helmond – VVV 5-12-1943, de 1-1:** bij ons Nass; het verslag in de NVC van 6-12-1943 zegt "Het was Jan Heger die een goede
+    voorzet van Kliphuys hoog in het doel schoot (1—1)" en De Zuid-Willemsvaart noemt de linksbinnen (Jan Heger speelde linksbinnen).
+    Niet gewijzigd; het staat in de duelnotitie. Advies: maker Jan Heger (officieel Nass 22 → 21, Jan Heger 12 → 13).
+  - **TSC – VVV 21-5-1944, de 2-4:** bij ons Nass, zoals de NVC; de Limburger Koerier, NTC en De Nieuwe Koerier noemen "de linksbinnen"
+    (meestal Jan Heger). Advies: Nass laten staan (eigen krant, met naam).
+  - Verder wijkt geen bestaande maker af van het onderzoek.
+  - **G. Brinkman / Hay Brinkman:** de NVC schrijft in 1943-44 steeds "G. Brinkman"; wij hebben Hay Brinkman (ook 1946-53) en Sjraar
+    Brinkman, geboren 1920. "G." zou bij Sjraar (Gerard) kunnen passen. Geen bewijs gevonden; niet samengevoegd of gesplitst. Advies: een bron
+    met voornaam of geboortejaar van de keeper van 1943-44 zoeken (bidprentje, jubileumboek).
+  - **M. Holthuyzen = Jeu Holthuijsen:** zo ingevoerd volgens het besluit van 29-12-2026 (Jeu = Mathijs; "M." past).
+  - **Willems (1944)** en **H. Willems (1948-50)**: niet samengevoegd; geen voornaam in 1944.
+  - **Alleen aangekondigd, geen uitslag gevonden** (niet ingevoerd): VVV – SVV Schiedam 5-9-1943, VVV – Eindhoven 23-1-1944,
+    Servatius – VVV-combinatie 11-6-1944 (Venray), VVV – Maurits 15-8-1944, VVV – PSV 20-8-1944, PSV – VVV 27-8-1944. Op 2-9-1944
+    meldt de NVC dat VVV voorlopig geen wedstrijden meer speelt.
 - **1925-26, voor Dave (1-1-2027):**
   - ~~**Makers Longa – VVV 11-10-1925 (4-3):** drie lezingen; advies 1-1 en 4-2 Schlüter, 4-3 zonder naam.~~ Afgehandeld 1-1-2027,
     besluit Dave: "ja 4-3 zonder maker en klarenbeek laten staan." De 4-3 heeft geen maker (uitleg: TC Klarenbeek, NTC Pannemans, NVC
@@ -3109,9 +3149,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 - Blok 1938-1944 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
   - ~~**1942-43: doelpuntensom 51-15, eindstand zegt 50-15.**~~ Opgelost 1-1-2027: VVV – Tivoli 14-2-1943 is 5-0, niet 6-0 (zie Af).
-  - **1943-44: VVV–Kolping SDW (thuis) ontbreekt.** Uit de eindstand (14-4-0, 73-20) volgt een
+  - ~~**1943-44: VVV–Kolping SDW (thuis) ontbreekt.** Uit de eindstand (14-4-0, 73-20) volgt een
     thuisoverwinning van 11-0, maar de datum en uitslag zijn niet in een krant teruggevonden; niet
-    ingevoerd.
+    ingevoerd.~~ Opgelost 1-1-2027: 11-0 op 4-6-1944 (NVC 5-6-1944), zie Af.
   - **1943-44: VVV–Helmondia 28-11-1943** is 5-3 (meerderheid van de bronnen, besluit Dave 13-12-2026); de 6-3 uit de
     Nieuwe Venlosche Courant van 30-11-1943 staat als verschil bij de bronnen (`wedstrijd_bronnen.json`). Opgelost.
   - **Promotie 1944:** De Valk–VVV 12-3-1944 (4-2 voor VVV) en VVV–De Valk 19-3-1944 (3-1) zijn ingevoerd.
@@ -3195,6 +3235,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **C/D – wedstrijd-ID 1944-05-28 vervallen (1-1-2027):** VVV – Sittardsche Boys (promotie) is verplaatst naar de echte speeldag
+  29-5-1944; `wid` is nu `1944-05-29`. Er verwijst niets in de data, stats of beeldbank naar `1944-05-28`, maar een opgeslagen link
+  `#/…/1944-05-28` vindt het duel niet meer. Als C of D een doorverwijzing van oude wedstrijd-ID's wil (zoals bij samengevoegde
+  personen), is dit het enige geval: `1944-05-28` → `1944-05-29`.
+- **D – tekst kampioenschap 1943-44 (1-1-2027), alleen als D een seizoens- of tijdlijntekst wil:**
+  - NL: "Op 6 februari 1944 werd VVV na de 3-0 tegen Brabantia eerste in de 2e klasse C. Omdat de competitie over twee seizoenen liep,
+    moest VVV nog tegen De Valk, de kampioen van 1942-43; na 4-2 en 3-1 was VVV op 19 maart 1944 definitief kampioen en speelde het de
+    promotiecompetitie (derde, achter Limburgia en Sittardsche Boys)."
+  - DE: "Am 6. Februar 1944 wurde VVV nach dem 3:0 gegen Brabantia Erster der 2. Klasse C. Weil die Meisterschaft über zwei Spielzeiten
+    lief, musste VVV noch gegen De Valk antreten, den Meister von 1942-43; nach 4:2 und 3:1 stand VVV am 19. März 1944 als Meister fest
+    und spielte die Aufstiegsrunde (Dritter hinter Limburgia und Sittardsche Boys)."
+  - EN: "On 6 February 1944, after a 3-0 win over Brabantia, VVV went top of the 2nd class C. Because the competition ran over two
+    seasons, VVV still had to play De Valk, the 1942-43 champions; after 4-2 and 3-1 VVV were confirmed as champions on 19 March 1944 and
+    played in the promotion competition (third, behind Limburgia and Sittardsche Boys)."
+  - Bronnen: NVC 7-2-1944, 3-12-1943, 21-2-1944 en 20-3-1944; De Telegraaf 30-5-1944 (eindstand promotie).
 - ~~**D – toernooinaam "Zilveren Bal (regionaal)" vertalen (31-12-2026):** "Zilveren Bal" blijft; voorstel DE "Zilveren Bal (regional)",
   EN "Zilveren Bal (regional)". Zoeken op "Zilveren Bal" moet deze twee duels (6-4 en 22-6-1924) blijven vinden.~~ (gedaan door D, 1-1-2027)
 - ~~**D – test zoeken "zilveren bal" (31-12-2026):** `pipeline/test_claude.js` (regel 327) verwacht precies de duels met
