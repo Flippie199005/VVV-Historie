@@ -2747,9 +2747,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **1943-44, voor Dave (1-1-2027):**
-  - **Helmond – VVV 5-12-1943, de 1-1:** bij ons Nass; het verslag in de NVC van 6-12-1943 zegt "Het was Jan Heger die een goede
-    voorzet van Kliphuys hoog in het doel schoot (1—1)" en De Zuid-Willemsvaart noemt de linksbinnen (Jan Heger speelde linksbinnen).
-    Niet gewijzigd; het staat in de duelnotitie. Advies: maker Jan Heger (officieel Nass 22 → 21, Jan Heger 12 → 13).
+  - ~~**Helmond – VVV 5-12-1943, de 1-1:** bij ons Nass; NVC 6-12-1943 Jan Heger, De Zuid-Willemsvaart de linksbinnen.~~ Afgehandeld
+    1-1-2027, besluit Dave: "zet op jan heger". Maker is nu Jan Heger; de notitie noemt ook de Limburger Koerier van 6-12-1943, die Nass
+    geeft (de oorspronkelijke bron van onze Nass). Nass blijft in de opstelling. Officieel 1943-44: Nass 21, Jan Heger 13.
   - **TSC – VVV 21-5-1944, de 2-4:** bij ons Nass, zoals de NVC; de Limburger Koerier, NTC en De Nieuwe Koerier noemen "de linksbinnen"
     (meestal Jan Heger). Advies: Nass laten staan (eigen krant, met naam).
   - Verder wijkt geen bestaande maker af van het onderzoek.
