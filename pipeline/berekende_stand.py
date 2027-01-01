@@ -1,4 +1,4 @@
-"""Controle van een berekende, onvolledige stand (tables[s].berekend = {duels, van}; chat C, 1-1-2027).
+"""Controle van een berekende, onvolledige stand en van `matches[].na_protest` (tables[s].berekend = {duels, van}; chat C, 1-1-2027).
 
 Een berekende stand is door ons opgemaakt uit de bekende uitslagen en is niet compleet: `duels` van de `van` duels van de
 competitie zijn bekend. Er volgt geen eindplaats, kampioenschap of record uit (build_stats.vvv_eindplaats), alleen uit
@@ -33,3 +33,14 @@ def fouten(t):
     if sum(r[4] for r in rows) % 2: f.append('berekend: aantal gelijke spelen is oneven')
     if sum(r[6] for r in rows) != sum(r[7] for r in rows): f.append('berekend: doelpunten voor en tegen sluiten niet')
     return f
+
+
+def na_protest_fouten(m):
+    """`matches[].na_protest` = [thuis, uit] (1-1-2027): twee hele getallen (>= 0), anders dan de uitslag [thuis, uit]; [] = in orde."""
+    np_ = m.get('na_protest')
+    if np_ is None: return []
+    if not (isinstance(np_, list) and len(np_) == 2 and all(isinstance(v, int) and not isinstance(v, bool) and v >= 0 for v in np_)):
+        return [f'na_protest moet [thuis, uit] met twee hele getallen zijn, niet {np_!r}']
+    if m.get('gf') is None or m.get('ga') is None: return ['na_protest zonder uitslag (gf/ga)']
+    veld = [m['gf'], m['ga']] if m.get('h') else [m['ga'], m['gf']]
+    return [f'na_protest {np_} is gelijk aan de uitslag'] if np_ == veld else []

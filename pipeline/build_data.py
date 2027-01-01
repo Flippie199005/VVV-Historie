@@ -1412,7 +1412,7 @@ if os.path.exists(_AM):
     for _w in _AMJ['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
-        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'a', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging', 'pen') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026); pen = [VVV, tegenstander] (chat C 29-12-2026)
+        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'a', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging', 'pen', 'na_protest') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026); pen = [VVV, tegenstander] (chat C 29-12-2026)
         if _CA_SV.get(_r['o'], {}).get('naam_toen'): _r['ot'] = _r['o']   # naam van toen bij een samengevoegde club
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
         if _r.get('ot') == _r['o']: del _r['ot']

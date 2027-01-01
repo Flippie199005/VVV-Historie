@@ -143,6 +143,16 @@ _bt = {s_: t_ for s_, t_ in dd['tables'].items() if t_.get('berekend')}
 eis('berekend: elke berekende stand in data.json sluit en geeft geen eindplaats tenzij met bron',
     all(not _bst.fouten(t_) and (b.vvv_eindplaats(t_) is None) == (not t_.get('eindplaats')) for t_ in _bt.values()), sorted(_bt))
 
+# uitslag na een toegewezen protest (matches[].na_protest, besluit Dave 1-1-2027): alleen weergave, telt niet mee
+eis('na_protest: goed, gelijk aan de uitslag, geen getallen',
+    _bst.na_protest_fouten({'h': 0, 'gf': 1, 'ga': 2, 'na_protest': [2, 2]}) == [] and _bst.na_protest_fouten({'h': 0, 'gf': 1, 'ga': 2, 'na_protest': [2, 1]})
+    and _bst.na_protest_fouten({'h': 1, 'gf': 1, 'ga': 2, 'na_protest': ['2', 2]}) and _bst.na_protest_fouten({'h': 1, 'gf': 1, 'ga': 2, 'na_protest': [2]}))
+_np = [m for m in dd['matches'] if 'na_protest' in m]
+eis('na_protest: elk duel met na_protest is in orde en is een amateurduel', all(not _bst.na_protest_fouten(m) and m.get('tp') == 'A' for m in _np), [m['d'] for m in _np])
+eis('na_protest: telt niet mee (resultaat en stand volgen gf/ga)',
+    all(b.uitslag(m) == b.uitslag({k: v for k, v in m.items() if k != 'na_protest'}) and b.stand(m) == b.stand({k: v for k, v in m.items() if k != 'na_protest'})
+        for m in _np + [{'d': '1910-11-13', 'h': 0, 'gf': 1, 'ga': 2, 'c': 'C', 'na_protest': [2, 2]}]))
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

@@ -2492,9 +2492,13 @@
    "plaats": "Maastricht",
    "gf": 1,
    "ga": 2,
+   "na_protest": [
+    2,
+    2
+   ],
    "ht": "1-0",
    "rf": "Nederkoorn",
-   "note": "Uitduel tegen de Militaire Sportvereniging Wilhelmina (militairen uit Maastricht), gespeeld 'in de Kommen'. Wilhelmina leidde bij rust met 1-0. VVV protesteerde omdat een doelpunt van VVV (van de linkshalf) voor buitenspel was afgekeurd; de protestcommissie van de LVB wees het protest op 8 april 1911 toe, omdat de bal van een tegenstander kwam (Nieuwe Venlosche Courant 15-4-1911). Het besluit noemt geen nieuwe uitslag, geen overspelen en geen punten; het gevolg is niet gevonden, dus de uitslag staat als 2-1.",
+   "note": "Uitduel tegen de Militaire Sportvereniging Wilhelmina (militairen uit Maastricht), gespeeld 'in de Kommen'. Wilhelmina leidde bij rust met 1-0. VVV protesteerde omdat een doelpunt van VVV (van de linkshalf) voor buitenspel was afgekeurd; de protestcommissie van de LVB wees het protest op 8 april 1911 toe, omdat de bal van een tegenstander kwam (Nieuwe Venlosche Courant 15-4-1911). Met het afgekeurde doelpunt toegekend wordt het 2-2; een officiële nieuwe uitslag is niet gevonden, dus het duel telt als 2-1.",
    "bronnen": [
     {
      "naam": "Het Sportblad",

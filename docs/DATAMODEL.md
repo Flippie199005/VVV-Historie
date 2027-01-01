@@ -122,6 +122,7 @@ Type `E` (Europees, Intertoto 1961 en 1978) bestaat sinds fmt 4 niet meer: die d
 | `o` | `"Ajax"` | tegenstander |
 | `ot` | `"NAC"` | naam van de tegenstander in die tijd, alleen bij een samengevoegde club (`club_aliassen.json` `samengevoegd` met `naam_toen: true`, besluit Dave 30-12-2026). `o` is dan de vaste naam van de clubpagina (bijv. `NAC Breda`) en `n` toont de naam van toen (`VVV - NAC`). Nieuw veld, geen fmt-verhoging (30-12-2026) |
 | `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |
+| `na_protest` | `[2, 2]` | alleen weergave: de uitslag [thuis, uit] die volgt uit een toegewezen protest, als geen bron die als officiële uitslag noemt (1-1-2027, besluit Dave: Wilhelmina – VVV 13-11-1910 blijft 2-1 met "(2-2)" erachter). Telt nergens mee: `gf`/`ga`, totalen, standen en reeksen blijven de uitslag op het veld. Is de nieuwe uitslag wel officieel (Helmond – VVV 1937, Wilhelmina 1936), dan zijn `gf`/`ga` aangepast en ontbreekt dit veld. Uit `pipeline/amateur/wedstrijden.json`; nieuw veld, geen fmt-verhoging |
 | `ht` | `"1-1"` | ruststand (thuis-uit). Waar geen bron hem geeft, berekend uit een compleet scoreverloop; dan staat `src.ht = "berekend"` |
 | `k` | `1` | hoe de **bron** VVV bij deze wedstrijd noemt: ontbreekt = "VVV-Venlo", 1 = "VVV", 2 = "FC VVV". Wisselt per wedstrijd; **niet** gebruiken als clubnaamgeschiedenis (zie `clubnamen`, gepland) |
 | `n` | `"VVV - BVV"` | volledige wedstrijdnaam als die afwijkt van het standaardpatroon |

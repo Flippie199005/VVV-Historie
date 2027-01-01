@@ -2772,10 +2772,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
-- **Wilhelmina – VVV 13-11-1910, voor Dave (1-1-2027):** het protest van VVV tegen een afgekeurd doelpunt werd op 8-4-1911 toegewezen
-  (NVC 15-4-1911), maar geen bron geeft het gevolg. Dave's onderzoek leidt een 2-2 af: dan staat VVV alleen tweede (14 punten, GSC 13),
-  zoals Het Sportblad van 8-6-1911 het zet; bij 2-1 hebben VVV en GSC er elk 13. Dat is afgeleid, niet bewezen. De uitslag blijft 2-1.
-  Vraag: 2-1 laten staan (advies), of op 2-2 zetten als besluit?
+- ~~**Wilhelmina – VVV 13-11-1910, voor Dave (1-1-2027):** 2-1 laten staan of op 2-2 zetten?~~ Besluit Dave 1-1-2027: de uitslag blijft 2-1 en telt als 2-1, met "(2-2)" erachter in de weergave (`na_protest: [2, 2]`; gedaan door C, 1-1-2027)
 - **A. Berendsen (1910) en Toon Berendsen, voor Dave (1-1-2027):** in het Voetbal-jaarboekje 1910-1911 staat A. Berendsen (Venlo) als
   naam achter VVV op de LVB-ledenlijst (vermoedelijk het secretariaat). Speler Toon Berendsen (`berendsen`, Antonius, geboren
   28-2-1894) was toen 16, en bij hem staat "A. Berendsen" al als schrijfwijze. Niet gekoppeld; de clubmens heeft een eigen ID
@@ -3142,8 +3139,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     (mogelijk een OCR-fout). Ingevoerd als "Dielen".
   - **Faessen** (H. Faessen, oudste speler) staat los van "Faassen" (1922-23) en "Pierre Faessen".
   - **"Wielke"** is een bijnaam van een doelpuntenmaker (3 duels); de speler is niet geïdentificeerd.
-  - **Wilhelmina–VVV 13-11-1910 (2-1):** het protest van VVV tegen een afgekeurd doelpunt werd op
-    8-4-1911 toegewezen. Niet gevonden of het doelpunt alsnog telde (2-2) of dat er werd overgespeeld.
+  - ~~**Wilhelmina–VVV 13-11-1910 (2-1):** het protest van VVV tegen een afgekeurd doelpunt werd op
+    8-4-1911 toegewezen. Niet gevonden of het doelpunt alsnog telde (2-2) of dat er werd overgespeeld.~~ (besluit Dave 1-1-2027: telt als 2-1, weergave met "(2-2)"; C)
   - **Concordia–VVV 12-2-1911 (10-3):** ruststand 6-2 volgens de NVC, 5-1 volgens de Limburger
     Koerier (niet ingevuld).
   - **Scheidsrechter VVV–Concordia 9-10-1910:** OCR "Nedoikorver", vermoedelijk Nederkoorn (niet
@@ -3425,6 +3422,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 1-1-2027 (uitslag na protest, besluit Dave 1-1-2027):** nieuw optioneel wedstrijdveld `na_protest: [thuis, uit]`
+(DATAMODEL, Wedstrijd; fmt blijft 4). Het is de uitslag die volgt uit een toegewezen protest, als geen bron die als officiële uitslag noemt.
+Het is alleen weergave en telt nergens mee: `gf`/`ga`, totalen, stand en reeksen blijven de uitslag op het veld. Is de nieuwe uitslag wel
+officieel (Helmond 1937, Wilhelmina 1936), dan zijn `gf`/`ga` aangepast en ontbreekt het veld. build_data geeft het door uit
+`amateur/wedstrijden.json`. `check.py` geeft een FOUT bij iets anders dan twee hele getallen of bij een waarde gelijk aan de uitslag
+(`berekende_stand.na_protest_fouten`). Tests in `test_stats.py` zonder vaste namen. Data (toegewezen door de coördinator): Wilhelmina – VVV
+13-11-1910 heeft `na_protest: [2, 2]`, met de laatste zin van de notitie aangepast. Punt voor Dave bij B (Openstaand) doorgestreept.
+data.json: alleen dit veld en de notitie veranderen; stats.json en week.json blijven gelijk.
 
 **Af 1-1-2027 (berekende, onvolledige stand, punt van B):** nieuw optioneel veld `tables[s].berekend` = `{duels, van}`
 (DATAMODEL, Stand; fmt blijft 4). Het betekent: de tabel is door ons berekend uit de bekende uitslagen en is niet compleet. Het komt uit
@@ -3980,6 +3986,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – uitslag na protest (1-1-2027):** heeft een duel `na_protest` `[thuis, uit]`, toon dan achter de uitslag "(2-2)" (thuis-uit,
+  zoals de uitslag zelf) met een title/tooltip "uitslag na toegewezen protest, niet officieel" (DE "Ergebnis nach stattgegebenem Protest,
+  nicht offiziell", EN "score after upheld protest, not official"). Dat geldt op de wedstrijdpagina (kop), in de wedstrijdlijsten (seizoen,
+  club, zoeken) en op de clubpagina. Niet in standen, totalen of de W/G/V-pil; het resultaat blijft dat van `gf`/`ga`. Eerste geval:
+  Wilhelmina (Maastricht) – VVV 2-1 (2-2), 13-11-1910.
 - ~~**D – berekende stand tonen (1-1-2027):** heeft `tables[s]` het veld `berekend` `{duels, van}`, toon dan boven de stand "Berekende stand
   ({duels} van {van} duels)" in NL/DE/EN (bijv. DE "Berechnete Tabelle ({0} von {1} Spielen)", EN "Calculated table ({0} of {1} matches)")
   in plaats van "Eindstand" of "Tussenstand van …". Een korte uitleg kan erbij: "berekend uit de bekende uitslagen; niet compleet". Markeer

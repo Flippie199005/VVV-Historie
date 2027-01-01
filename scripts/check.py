@@ -238,6 +238,10 @@ if data:
     for _s, _t in sorted((data.get("tables") or {}).items()):
         for _f in _bs.fouten(_t):
             errors.append(f"tables {_s}: {_f} (pipeline/berekende_stand.py)")
+    # uitslag na een toegewezen protest, alleen weergave (matches[].na_protest, 1-1-2027)
+    for _m in data.get("matches", []):
+        for _f in _bs.na_protest_fouten(_m):
+            errors.append(f"{_m.get('d')} {_m.get('o')}: {_f} (pipeline/berekende_stand.py)")
 # samengevoegde personen: oud ID door niemand gebruikt, nieuw ID bestaat (build_data.py stopt al; dit vangt een handmatige data.json)
 if data:
     _pids = {p.get("id") for p in data.get("players", []) + data.get("staff", [])}
