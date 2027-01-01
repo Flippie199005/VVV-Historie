@@ -22,8 +22,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Sterfdatum ontbreekt (geldt als overleden) | 13 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 69 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 94 |
+| Scoreverloop onvolledig of tegenstrijdig | 68 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 95 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 491 |
@@ -84,7 +84,7 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (69)
+## Scoreverloop onvolledig of tegenstrijdig (68)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
@@ -117,7 +117,6 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1942-12-13 VVV - SV Blerick 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
 - 1943-01-24 VVV - Helmondia 4-1: 1 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-01-31 Brabantia - VVV 0-6: 2 doelpunten in het scoreverloop, uitslag telt 6
-- 1943-02-14 VVV - Tivoli 6-0: 2 doelpunten in het scoreverloop, uitslag telt 6
 - 1943-02-21 VIOST - VVV 0-5: 2 doelpunten in het scoreverloop, uitslag telt 5
 - 1943-03-07 RFC Roermond - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1943-05-16 VVV - Sevenum 5-0: 2 doelpunten in het scoreverloop, uitslag telt 5
@@ -158,7 +157,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 - 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
 - 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (94)
+## Doelpunten in de opstelling kloppen niet met de uitslag (95)
 
 Officiële duels met compleet scoreverloop.
 
@@ -217,6 +216,7 @@ Officiële duels met compleet scoreverloop.
 - 1938-11-13 VVV - Helmondia 2-1: spelers samen 1 doelpunten, VVV scoorde 2
 - 1938-11-27 ESV - VVV 0-4: spelers samen 3 doelpunten, VVV scoorde 4
 - 1938-12-11 VVV - Tegelen 5-0: spelers samen 4 doelpunten, VVV scoorde 5
+- 1943-02-14 VVV - Tivoli 5-0: spelers samen 4 doelpunten, VVV scoorde 5
 - 1945-11-11 Bleijerheide - VVV 6-4: spelers samen 1 doelpunten, VVV scoorde 4 (waarvan 1 eigen doelpunt tegenstander)
 - 1945-12-02 De Spechten - VVV 0-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1946-02-10 PSV - VVV 2-4: spelers samen 3 doelpunten, VVV scoorde 4

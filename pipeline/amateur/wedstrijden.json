@@ -43311,7 +43311,7 @@
    "h": 1,
    "o": "Tivoli",
    "d": "1943-02-14",
-   "gf": 6,
+   "gf": 5,
    "ga": 0,
    "plaats": "Venlo",
    "bronnen": [
@@ -43330,25 +43330,48 @@
      "delpher": "ddd:010308791:mpeg21:a0043",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010308791:mpeg21:a0043",
      "velden": [
-      "opstelling",
-      "doelpunten"
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-02-22",
+     "rubriek": "stand 2e klasse C: V.V.V. 18 11 3 4 50-15",
+     "delpher": "MMRHCE01:000047681:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000047681:mpeg21:a0018",
+     "velden": [
+      "uitslag"
      ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
+   "status": "bevestigd",
    "spelers": [
+    "Joosten",
     "Gijs Nass"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass speelt midvoor en maakt na rust de 2-0 en de 3-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Onvolledig: alleen de doelpuntenmakers die het verslag noemt (Nass speelde midvoor).",
    "ev": [
+    {
+     "m": "30",
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Joosten",
+     "notitie": "na ongeveer een half uur"
+    },
     {
      "v": 1,
      "s": [
       2,
       0
      ],
-     "p": "Gijs Nass"
+     "p": "Gijs Nass",
+     "notitie": "na rust"
     },
     {
      "v": 1,
@@ -43357,8 +43380,28 @@
       0
      ],
      "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Gijs Nass",
+     "notitie": "vijf minuten na de 3-0"
+    },
+    {
+     "m": "85",
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "notitie": "ongeveer vijf minuten voor het einde; maker niet genoemd"
     }
-   ]
+   ],
+   "ht": "1-0",
+   "note": "Uitslag 5-0: het verslag en de uitslagenlijst in de Nieuwe Venlosche Courant (15-2-1943) en de stand in De Zuid-Willemsvaart (22-2-1943, VVV 18 duels 50-15) geven 5-0; het Algemeen Handelsblad (15-2-1943) geeft 6-0."
   },
   {
    "seizoen": "1942-1943",
