@@ -1370,6 +1370,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Wilhelmina – VVV 13-12-1936 officieel 2-2 (1-1-2027, opdracht coördinator):** op het veld 2-3; Wilhelmina protesteerde tegen de
+  derde VVV-goal (Pannemans, vermeend buitenspel; NVC 14-12-1936) en het protest werd toegewezen: "De uitslag … wordt daardoor 2—2,
+  inplaats van 2—3" (NVC 25-1-1937). Zoals bij Helmond – VVV 10-10-1937 en RFC 3-6-1923 volgt het scoreverloop de officiële uitslag:
+  de afgekeurde 2-3 staat niet meer in het verloop (Pannemans heeft één doelpunt minder, blijft in de opstelling); de veldstand en
+  het protest staan in de notitie. Seizoen klopt nu met de kranten: na 14 duels 5-2-7, 30-31 (Limburger Koerier 8-2-1937) en
+  eindstand 18, 5-4-9, 36-41 (Limburger Koerier 26-4-1937). De notitie bij VVV – ESV 7-2-1937 noemt nu deze oorzaak. Geen andere
+  tekst (weetjes, records, standnotitie, tijdlijn) noemt de zege; `stats.json` is opnieuw gebouwd.
+- **VVV – Tivoli 14-2-1943 is 5-0 (1-1-2027):** de krantenstanden van 1942-43 kloppen met onze optelling tot en met 1-2-1943 (16
+  duels, 40-15; ook 14-9, 21-9, 12-10, 27-10, 23-11, 14-12 en 25-1). Het verschil zat in 14-2: het verslag in de NVC van 15-2-1943
+  geeft het hele verloop tot 5-0 (Joosten, drie keer Nass, 5-0 zonder maker), de uitslagenlijst in dezelfde krant 5-0, en De
+  Zuid-Willemsvaart van 22-2-1943 geeft VVV na 18 duels 11-3-4, 50-15. Alleen het Algemeen Handelsblad geeft 6-0 (in de notitie).
+  Aangepast naar 5-0, met ruststand 1-0 en het verloop; seizoen nu 18, 11-3-4, 50-15. Tivoli – VVV 25-10-1942 (3-6) klopt met de
+  stand van 27-10 (8 duels, 20-9) en is niet gewijzigd.
 - **Seizoen 1925-26 (1-1-2027, opdracht coördinator, onderzoek Dave):** zeven competitieduels erbij (20-9 TSV – VVV 1-2, 25-10 VVV – VOS
   5-2, 1-11 Boxtel – VVV 0-2, 13-12 VVV – Longa 6-0, 10-1 VVV – Boxtel 2-0, 14-2 VVV – TSV 2-0, 21-3 Zaltbommel – VVV 1-3), de elf
   bestaande aangevuld met ruststand, scheidsrechter, verloop en spelers. Controle: 18 duels, 12-2-4, 41-21, 26 punten; gelijk aan de
@@ -3095,8 +3108,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     "Venlosche Courant" opgenomen (exacte krantennaam en pagina bevestigen).
 
 - Blok 1938-1944 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
-  - **1942-43: doelpuntensom 51-15, eindstand zegt 50-15.** Een uitslag in de tweede seizoenshelft
-    (of Tivoli–VVV 25-10-1942, 3-6) is waarschijnlijk één doelpunt te hoog gelezen door OCR.
+  - ~~**1942-43: doelpuntensom 51-15, eindstand zegt 50-15.**~~ Opgelost 1-1-2027: VVV – Tivoli 14-2-1943 is 5-0, niet 6-0 (zie Af).
   - **1943-44: VVV–Kolping SDW (thuis) ontbreekt.** Uit de eindstand (14-4-0, 73-20) volgt een
     thuisoverwinning van 11-0, maar de datum en uitslag zijn niet in een krant teruggevonden; niet
     ingevoerd.
