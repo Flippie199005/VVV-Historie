@@ -20,6 +20,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Football League; buitenlandse topdivisies), met het Wikipedia-artikel van de club als bron. Die artikelen zijn niet elk afzonderlijk
     opgehaald: Wikipedia liet door de limiet op verzoeken maar een tiental pagina's toe. Dorps- en regionale clubs en vooroorlogse Duitse
     clubs zonder latere profclub zijn onbekend gebleven.
+  - **Correctie (2-1-2027):** bij de clubs waarvan het artikel niet is gelezen staat nu als bron "algemeen bekend als profclub; nog niet
+    nagekeken" (103 buitenlandse profclubs en ADO); Jong Genk en RSCA Futures: "beloftenelftal van de profclub; nog niet nagekeken". De soort
+    blijft staan. Alleen de Nederlandse lijst en de zeven gelezen artikelen (HVV Helmond, VV Baronie, SV DOSKO, RKSV Sittardia, Roda Sport,
+    Rapid JC, SC Helmondia) staan als bron.
 - **1960-61, besluit Dave 1-1-2027 ("je mag de krant volgen dat is bron die we hebben").** `match_fix.json`, `wedstrijd_bronnen.json`,
   `stadions.json`:
   - Feyenoord – VVV 8-1-1961 (3-3): verloop volgens de kranten, 0-1 Teeuwen, 1-1 Schouten (8), 2-1 Van der Gijp (24), rust, 2-2 Frans de
@@ -1196,6 +1200,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Soort club: 106 bronnen nog niet nagekeken (2-1-2027).** 103 buitenlandse profclubs, ADO (= ADO Den Haag) en de beloftenelftallen
+    Jong Genk en RSCA Futures hebben de bron "… nog niet nagekeken". De coördinator haalt de Wikipedia-artikelen in rustig tempo op;
+    daarna per club de bron invullen of de soort herzien.
   - **Wacht op Dave: soort club (2-1-2027).**
     - Helmondia (33 duels, 1909-1954) en Kolping SDW: gingen in 1955 op in Helmondia '55, dat betaald voetbal speelde (1955-1967) en de
       oprichtingsdatum van Helmondia aanhield. Advies: prof (zelfde club onder nieuwe naam), maar de duels van 1909-1915 liggen vóór de
