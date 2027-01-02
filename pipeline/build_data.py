@@ -2083,6 +2083,25 @@ for _o, _x in _sv.items():
     assert _n in _sv_ids, f'personen_samengevoegd.json {_o}: nieuw ID {_n} bestaat niet'
     _d.setdefault('id_samengevoegd', {})[_o] = {k: v for k, v in (('id', _n), ('reden', _x['reden']), ('datum', _x.get('datum'))) if v}
 print('samengevoegde personen (id_samengevoegd):', len(_sv))
+# ---------- oprichters als persoon (chat C, wens Dave 2-1-2027): oprichting.json oprichters[].persoon → opr op speler en clubmens ----------
+# persoon_grond is intern en gaat nooit mee; persoon alleen bij persoon_koppeling zeker of waarschijnlijk; twijfel niet publiceren.
+# opr: 1 = oprichter (zeker), 2 = waarschijnlijk dezelfde persoon. Een oud ID volgt personen_samengevoegd.json.
+_opr_n = collections.Counter()
+_opr_per = {}
+for _x in (_d.get('oprichting') or {}).get('oprichters', []):
+    _x.pop('persoon_grond', None)
+    _kp, _pid = _x.get('persoon_koppeling'), _x.get('persoon')
+    assert _kp in (None, 'zeker', 'waarschijnlijk', 'twijfel'), f"oprichting.json {_x.get('naam')}: persoon_koppeling {_kp!r} onbekend"
+    if _pid and not _kp: raise SystemExit(f"oprichting.json {_x.get('naam')}: persoon zonder persoon_koppeling")
+    if _kp not in ('zeker', 'waarschijnlijk') or not _pid:
+        _x.pop('persoon', None); _x.pop('persoon_koppeling', None); _opr_n['niet gekoppeld'] += 1; continue
+    _pid = (_d.get('id_samengevoegd') or {}).get(_pid, {}).get('id', _pid); _x['persoon'] = _pid
+    assert _pid in _sv_ids, f"oprichting.json {_x.get('naam')}: persoon {_pid} bestaat niet"
+    _opr_per[_pid] = min(_opr_per.get(_pid, 9), 1 if _kp == 'zeker' else 2)
+    _opr_n[_kp] += 1
+for _p in list(_d['players']) + list(_d.get('staff', [])):
+    if _p['id'] in _opr_per: _p['opr'] = _opr_per[_p['id']]
+print('oprichters gekoppeld (opr):', dict(_opr_n))
 # ---------- naam van toen bij samengevoegde clubs (besluit Dave 30-12-2026): `ot` + `n` met de oude naam; `o` = de clubpagina ----------
 _K = ['VVV-Venlo', 'VVV', 'FC VVV']   # zelfde volgorde als K in site/assets/logic.js (unpack)
 for _m in _d['matches']:

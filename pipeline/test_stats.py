@@ -182,6 +182,20 @@ eis('periode amateurtijd: geen seizoen van het betaald voetbal', all(all(s_ < '1
 eis('periode amateurtijd: ook spelers met alleen oefenduels uit de amateurtijd krijgen een periode',
     all(st['spelers'][p_].get('seizoenen_amateur') for p_ in _oefA if p_ in st['spelers']))
 
+# oprichters als persoon (oprichting.json oprichters[].persoon → opr, wens Dave 2-1-2027)
+_obron = json.load(open(os.path.join(HERE, 'oprichting.json'), encoding='utf-8'))['oprichters']
+_odata = dd['oprichting']['oprichters']
+_sam = {k: v['id'] for k, v in (dd.get('id_samengevoegd') or {}).items()}
+_ids = {p_['id'] for p_ in dd['players'] + dd.get('staff', [])}
+eis('oprichters: zelfde lijst, geen persoon_grond in data.json', len(_obron) == len(_odata) and not any('persoon_grond' in x for x in _odata))
+eis('oprichters: twijfel of zonder koppeling nooit met persoon gepubliceerd; zeker/waarschijnlijk wel (via samengevoegd)',
+    all(((y.get('persoon') == _sam.get(x['persoon'], x['persoon'])) if x.get('persoon') and x.get('persoon_koppeling') in ('zeker', 'waarschijnlijk')
+         else not y.get('persoon') and not y.get('persoon_koppeling')) for x, y in zip(_obron, _odata)))
+eis('oprichters: elk gepubliceerd persoon-ID bestaat en draagt opr (1 zeker, 2 waarschijnlijk); niemand anders heeft opr',
+    all(y['persoon'] in _ids for y in _odata if y.get('persoon'))
+    and {p_['id']: p_['opr'] for p_ in dd['players'] + dd.get('staff', []) if p_.get('opr')}
+        == {y['persoon']: min(1 if z['persoon_koppeling'] == 'zeker' else 2 for z in _odata if z.get('persoon') == y['persoon']) for y in _odata if y.get('persoon')})
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

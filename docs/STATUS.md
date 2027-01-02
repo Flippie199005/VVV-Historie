@@ -3371,12 +3371,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **C – oprichters gekoppeld aan personen (2-1-2027, wens Dave "melding of symbool bij oprichters"):** nieuwe velden per oprichter in
-  `oprichting.json` → `data.json` `oprichting.oprichters[]`: `persoon` (vast persoons-ID, alleen bij een koppeling), `persoon_koppeling`
-  (`zeker` | `waarschijnlijk` | `twijfel`; ontbreekt = geen kandidaat in de data) en `persoon_grond` (interne grond, helemaal `[[intern: …]]`).
-  Graag in DATAMODEL; het label "Oprichter 1903" alleen bij `zeker`/`waarschijnlijk`. Let op: `publicatie.py` maakt van de interne grond
-  "Uitgezocht door de redactie."; die tekst hoort niet op de site, dus graag `persoon_grond` niet meenemen in `data.json`. Nu gekoppeld:
-  `th-breuers` (Theij Breuers) en `lebesque` (Louis Lebesque), beide waarschijnlijk.
+- ~~**C – oprichters gekoppeld aan personen (2-1-2027, wens Dave "melding of symbool bij oprichters"):** velden `persoon`, `persoon_koppeling`, `persoon_grond`.~~ (gedaan door C, 2-1-2027: `opr` op de persoon, `persoon_grond` niet in data.json; zie C *Af*)
 - ~~**D – standnotitie 1906-07 (1-1-2027):** Het Sportblad 14-3-1907 (p. 16) geeft de stand van afdeling 2C: VVV 4 2-2-0 17-8 6,
   Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Op dezelfde bladzijde verklaart de bond Helmond 2 – Sparta (5-2, 3-3-1907) ongeldig; het
   duel zou op 24-3-1907 op het terrein van Sparta opnieuw gespeeld worden. Onze stand telt die 5-2 nog mee en is dus niet goed. B zet de
@@ -3577,6 +3572,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 2-1-2027 (oprichters herkenbaar, wens Dave 2-1-2027, punt van B):** nieuw veld `opr` op speler en clubmens (DATAMODEL):
+`1` = oprichter (zeker), `2` = waarschijnlijk dezelfde persoon. Het wordt in `build_data.py` afgeleid uit `oprichting.json` →
+`oprichters[].persoon` met `persoon_koppeling`.
+- `persoon_grond` gaat nooit mee naar data.json.
+- `persoon` en `persoon_koppeling` komen alleen mee bij zeker of waarschijnlijk; bij twijfel of zonder koppeling vallen beide weg.
+- Een oud ID wordt via `personen_samengevoegd.json` het nieuwe ID. Een onbekend ID of een `persoon` zonder koppeling stopt de bouw.
+- `check.py` (FOUT) en `test_stats.py` (zonder vaste namen) controleren hetzelfde en ook dat `opr` precies past.
+- Nu: `th-breuers` en `lebesque`, beide `opr: 2`.
+- Een latere koppeling (M. Toebosch, Goudt enz.) vraagt alleen een wijziging in `oprichting.json`.
+- Tellingen zijn niet veranderd; stats.json en week.json zijn gelijk.
 
 **Af 2-1-2027 (periode in de amateurtijd met oefenduels, besluit Dave 2-1-2027):** nieuw veld `stats.json` → `spelers[id].seizoenen_amateur`:
 de officiële amateurseizoenen plus de seizoenen van de amateurtijd waarin de speler alleen in de opstelling (`lu`) van een oefenduel stond
@@ -4170,6 +4176,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – oprichters (2-1-2027, wens Dave):** personen met `opr` (in `players` en `staff`) krijgen een label of symbool "Oprichter van VVV
+  (1903)" (DE "Gründer des VVV (1903)", EN "VVV founder (1903)"): op de persoonspagina bij de naam en, als het past, in lijsten. Bij `opr: 2`
+  komt "waarschijnlijk" erbij (DE "wahrscheinlich", EN "probably"), met een uitleg bij het aanwijzen ("koppeling met de oprichter
+  waarschijnlijk, niet bewezen"). Op de oprichtingspagina kan bij `oprichting.oprichters[].persoon` een link naar de persoon komen. Nu
+  `th-breuers` en `lebesque` (beide 2).
 - ~~**D – periode in de amateurtijd (2-1-2027, besluit Dave):**~~ (gedaan door D, 2-1-2027: zie D *Af*) gebruik voor de periode van een speler in de amateurtijd
   `spelers[id].seizoenen_amateur` in plaats van `amateur.seizoenen`: het seizoensbereik (kpi "seizoenen" op de spelerpagina), de loopbaan
   ("Speler"), het filter "Actief in" in de spelerslijst (ook voor spelers met `alleen_niet_officieel`) en de periode in de lijst. Voor het

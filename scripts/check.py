@@ -242,6 +242,20 @@ if data:
     for _m in data.get("matches", []):
         for _f in _bs.na_protest_fouten(_m):
             errors.append(f"{_m.get('d')} {_m.get('o')}: {_f} (pipeline/berekende_stand.py)")
+# oprichters als persoon (2-1-2027): geen interne grond, persoon alleen zeker/waarschijnlijk en bestaand, opr klopt met oprichting
+if data:
+    _pers = {p.get("id"): p for p in data.get("players", []) + data.get("staff", [])}
+    _verw = {}
+    for _x in (data.get("oprichting") or {}).get("oprichters", []):
+        if "persoon_grond" in _x: errors.append(f"oprichter {_x.get('naam')}: persoon_grond (intern) staat in data.json")
+        if _x.get("persoon"):
+            if _x.get("persoon_koppeling") not in ("zeker", "waarschijnlijk"):
+                errors.append(f"oprichter {_x.get('naam')}: persoon {_x['persoon']} gepubliceerd met koppeling {_x.get('persoon_koppeling')!r}")
+            elif _x["persoon"] not in _pers: errors.append(f"oprichter {_x.get('naam')}: persoon {_x['persoon']} bestaat niet")
+            else: _verw[_x["persoon"]] = min(_verw.get(_x["persoon"], 9), 1 if _x["persoon_koppeling"] == "zeker" else 2)
+        elif _x.get("persoon_koppeling"): errors.append(f"oprichter {_x.get('naam')}: persoon_koppeling zonder persoon")
+    for _p in data.get("players", []) + data.get("staff", []):
+        if _p.get("opr") != _verw.get(_p.get("id")): errors.append(f"{_p.get('id')}: opr {_p.get('opr')!r}, verwacht {_verw.get(_p.get('id'))!r} (oprichting.oprichters)")
 # samengevoegde personen: oud ID door niemand gebruikt, nieuw ID bestaat (build_data.py stopt al; dit vangt een handmatige data.json)
 if data:
     _pids = {p.get("id") for p in data.get("players", []) + data.get("staff", [])}
