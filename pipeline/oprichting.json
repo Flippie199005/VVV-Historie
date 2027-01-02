@@ -61,8 +61,9 @@
    "woonplaats_1953": "Amsterdam",
    "in_leven_1953": true,
    "notitie": "op de beugelbaan van café Goud(t) werd de club opgericht",
-   "persoon_koppeling": "twijfel",
-   "persoon_grond": "[[intern: speler \"Goudt\" (22-4-1906) zonder voorletter; geen Goudt in de ledenopgaven 1907 en 1909, geen andere Goudt bekend. Advies: waarschijnlijk (enige Goudt), maar de regel vraagt een voorletter.]]"
+   "persoon_koppeling": "waarschijnlijk",
+   "persoon_grond": "[[intern: besluit Dave 2-1-2027 (\"ja koppel goudt maar\"). Enige Goudt in de data: speler \"Goudt\" (22-4-1906, Limburger Koerier 25-4-1906, geen voorletter); oprichter \"Joechem Goud\" (Dagblad voor Noord-Limburg 20-4-1953) en \"J. Goudt\" (Dagblad voor Noord-Limburg 27-4-1953). Niet te verwarren met de vermelding van café Joechem Goud als oprichtingsplek.]]",
+   "persoon": "goudt"
   },
   {
    "naam": "Sjaak Truyen",

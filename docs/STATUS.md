@@ -1406,6 +1406,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Joechem Goud gekoppeld aan speler `goudt` (2-1-2027, besluit Dave "ja koppel goudt maar"):** `persoon_koppeling: waarschijnlijk` in `oprichting.json`; weergavenaam Joechem Goudt (spelling van de krant van 1906 en de lijst van 27-4-1953), schrijfwijze "J. Goudt". Geen levensdata. Let op: `oprichting.json` noemt ook "café Joechem Goud" als oprichtingsplek; die vermelding is niet gekoppeld.
 - **Oprichters gekoppeld (2-1-2027, opdracht coördinator):** in `oprichting.json` per oprichter `persoon`, `persoon_koppeling` en
   `persoon_grond` (intern). Waarschijnlijk: Theij Breuers → `th-breuers`, Louis Lebesque → `lebesque`; twijfel (niet gekoppeld): Harrij Drost,
   Joechem Goud, Sjaak en Sjang Truyen, Toën Haanen, M. Toebosch; geen kandidaat: de andere tien. De publieke notitie bij Louis Lebesque is
@@ -2840,7 +2841,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **Oprichters, twijfelgevallen voor Dave (2-1-2027):** niet gekoppeld, met advies:
-  - Joechem Goud – speler Goudt (22-4-1906): enige Goudt, maar geen voorletter bij de speler. Advies: waarschijnlijk koppelen.
+  - ~~Joechem Goud – speler Goudt (22-4-1906): enige Goudt, maar geen voorletter bij de speler. Advies: waarschijnlijk koppelen.~~ Besluit Dave 2-1-2027 "ja koppel goudt maar": gekoppeld (waarschijnlijk), speler heet nu Joechem Goudt.
   - Harrij Drost – speler Drost (6-1-1907): in januari 1907 waren er J. en H. Drost. Advies: niet koppelen.
   - Sjaak en Sjang Truyen – speler Truijen (1910-11): twee kandidaten. Advies: niet koppelen.
   - Toën Haanen – speler Haanen (1917-18): A. Haanen is lid in 1907 en 1909, de speler tien jaar later zonder voorletter. Advies: niet

@@ -3517,6 +3517,30 @@
    ],
    "een_bron": true,
    "notitie": "[[intern: Het wedstrijdbericht van 6-1-1907 noemt alleen \"Lebesque\"; de ledenopgave van januari 1907 kent één Lebesque, L.; daarom waarschijnlijk oprichter Louis Lebesque (persoon in oprichting.json). Levensdata uit Genealogie Online via onderzoek van de beheerder (2-1-2027), niet zelf nagelezen; ook een profiel bij zijn 70e verjaardag (1960) en overlijdensberichten (1961, o.a. Drukkersweekblad 30-6-1961) volgens dat onderzoek, niet zelf gelezen: Delpher-zoeken is vanuit de pipeline niet bereikbaar.]]"
+  },
+  "goudt": {
+   "naam": "Joechem Goudt",
+   "schrijfwijzen": [
+    "J. Goudt"
+   ],
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg 20-4-1953",
+     "datum": "1953-04-20",
+     "delpher": "MMCC02:211162016:mpeg21:a00072",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162016:mpeg21:a00072",
+     "notitie": "gescande tekst (OCR) gelezen; oprichters van VVV: \"Joechem Goud, Amsterdam\""
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 27-4-1953",
+     "datum": "1953-04-27",
+     "delpher": "MMCC02:211162022:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162022:mpeg21:a00047",
+     "notitie": "gescande tekst (OCR) gelezen; gehuldigde oprichters: \"J. Goudt\""
+    }
+   ],
+   "een_bron": true,
+   "notitie": "[[intern: Voornaam van oprichter Joechem Goud (1953); de speler van 22-4-1906 heet in de krant Goudt, zonder voorletter. Speler en oprichter zijn waarschijnlijk dezelfde persoon: enige Goudt in de data (besluit Dave 2-1-2027). Spelling Goudt zoals de krant van 1906 en de lijst van 27-4-1953.]]"
   }
  }
 }
