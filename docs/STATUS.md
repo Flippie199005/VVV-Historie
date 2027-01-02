@@ -3574,6 +3574,18 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 2-1-2027 (soort club en oefenduels per tegenstander, wens en besluit Dave 2-1-2027):** nieuw veld `data.json` →
+`clubsoort[club] = {s, bron?, moeder?}` met `s` prof/amateur/overig (DATAMODEL, AFSPRAKEN *Telregels*). Prof = heeft ooit betaald
+voetbal gespeeld. De bouw zet prof automatisch bij 88 clubs met een competitie- of nacompetitieduel in de proftijd, ook in de NBVB.
+Jeugd-, jong-, U23-, tweede en reserve-elftallen krijgen de soort van hun moederclub (`pipeline/clubsoort.py`). Nu 12 elftallen, onder
+meer Jong PSV, Jong Feyenoord, PSV 2, MVV 2 en Willem II 2. Totaal 95 prof; 560 tegenstanders hebben nog geen soort. Amateur en overig
+komen met bron uit het nieuwe `pipeline/clubsoort.json` (nog leeg). Een amateur die de bouw als prof ziet, stopt de bouw. Nieuw in
+`stats.json`: `oefen_tegenstanders[club]`, met per tijdperk `betaald`/`amateur` de velden {wedstrijden, W, G, V, voor, tegen,
+eerste, laatste, zonder_uitslag?}, plus `land` en `alleen_oefen`. Het gaat om 536 clubs en 1.364 oefenduels; 433 clubs hebben alleen
+oefenduels. `tegenstanders`, `dekking` en alle andere sleutels in `stats.json` en `data.json` zijn vóór en na gelijk: 221
+tegenstanders, nog steeds officieel. Nieuwe sectie in CONTROLE: *Tegenstanders zonder soort club*, meeste duels eerst, met land. Bij een
+jeugd- of tweede elftal staat de club waar de soort moet komen; bij een mogelijk gecombineerd elftal staat "voorleggen".
+
 **Af 2-1-2027 (oprichters herkenbaar, wens Dave 2-1-2027, punt van B):** nieuw veld `opr` op speler en clubmens (DATAMODEL):
 `1` = oprichter (zeker), `2` = waarschijnlijk dezelfde persoon. Het wordt in `build_data.py` afgeleid uit `oprichting.json` →
 `oprichters[].persoon` met `persoon_koppeling`.
@@ -4177,6 +4189,26 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **A – soort club (2-1-2027, besluit Dave):** vul `pipeline/clubsoort.json` aan met `{soort: prof|amateur|overig, bron}` voor de
+  560 clubs zonder soort. De lijst staat in `docs/CONTROLE.md` (*Tegenstanders zonder soort club*), meeste duels eerst. Bovenaan staan
+  Helmond (66), De Valk (45), VOS (43), Tegelen (36), SV Blerick (34), Helmondia (33), RFC Roermond (29) en SV Roggel (26).
+  - Prof betekent "heeft ooit betaald voetbal gespeeld", ook als dat niet tegen VVV was (bijv. RFC Roermond?, buitenlandse
+    profclubs). Die moeten er met bron bij.
+  - Bij jeugd- of tweede elftallen vul je de moederclub in. Voorbeelden: Schalke 04 U23, VfL Bochum U23, VfB Stuttgart II en
+    Borussia Mönchengladbach U23 volgen vanzelf. Voor Jong Genk en Helmond 2 (HVV Helmond) gebruik je `{moeder, bron}`.
+  - Controleer de automatisch gevonden moederclubs van Eindhoven 2 (FC Eindhoven) en Wilhelmina 2 (Wilhelmina).
+  - `overig` is alleen voor elftallen die geen club zijn. Combinaties van alleen profclubs, zoals "PSV (comb.)", "Roda JC (comb.)"
+    en "RKC Waalwijk (comb.)", eerst aan Dave voorleggen.
+- **D – tegenstanders: prof/amateur en oefenduels (2-1-2027, wens Dave):** maak op de tegenstanderspagina onderscheid tussen
+  profclubs en amateurclubs op basis van `data.json` `clubsoort[club].s`: prof, amateur, overig, of onbekend als de club ontbreekt.
+  - Voorstel: een facet of tabje "Soort club" met de keuzes Profclubs, Amateurclubs, Overige elftallen en Onbekend
+    (DE Profiklubs / Amateurklubs / Andere Auswahlmannschaften / Unbekannt; EN Professional clubs / Amateur clubs / Other teams /
+    Unknown).
+  - Toon ook de oefenduels uit `stats.json` `oefen_tegenstanders`, per tijdperk `betaald`/`amateur`, bijvoorbeeld als soort duel
+    "Oefenduels" naast de officiële cijfers. `alleen_oefen: true` betekent dat de club niet in `tegenstanders` staat.
+  - Let op: `TEG(n)` en `clink` kijken alleen naar `tegenstanders`. Moeten clubs met alleen oefenduels een clubpagina of link
+    krijgen, dan moet ook `oefen_tegenstanders` meetellen. Houd daarbij de kale-naam-test (TSV) in `test_claude.js` in het oog.
+  - De officiële tellingen ("aantal tegenstanders", `tegenstanders`) blijven ongewijzigd.
 - ~~**D – oprichters (2-1-2027, wens Dave):**~~ (gedaan door D, 2-1-2027: zie D *Af*) personen met `opr` (in `players` en `staff`) krijgen een label of symbool "Oprichter van VVV
   (1903)" (DE "Gründer des VVV (1903)", EN "VVV founder (1903)"): op de persoonspagina bij de naam en, als het past, in lijsten. Bij `opr: 2`
   komt "waarschijnlijk" erbij (DE "wahrscheinlich", EN "probably"), met een uitleg bij het aanwijzen ("koppeling met de oprichter

@@ -2102,6 +2102,34 @@ for _x in (_d.get('oprichting') or {}).get('oprichters', []):
 for _p in list(_d['players']) + list(_d.get('staff', [])):
     if _p['id'] in _opr_per: _p['opr'] = _opr_per[_p['id']]
 print('oprichters gekoppeld (opr):', dict(_opr_n))
+# ---------- soort club per tegenstander (besluit Dave 2-1-2027): prof automatisch, de rest uit clubsoort.json ----------
+# prof = heeft ooit betaald voetbal gespeeld; automatisch voor wie in de proftijd een competitie- of nacompetitieduel (c C/P, niet tp A)
+# tegen VVV speelde (ook NBVB, Sportclub Venlo '54). clubsoort.json: {soort: prof|amateur|overig, bron} of {moeder, bron}; amateur tegen
+# automatisch prof stopt de bouw. Jeugd-, jong-, U23-, tweede en reserve-elftallen krijgen de soort van hun moederclub (Jong PSV = prof,
+# het tweede van een amateurclub = amateur); overig alleen voor elftallen die geen club zijn (militair, nationaal, bonds-, gelegenheids-
+# en gecombineerd elftal).
+_tegen = {m['o'] for m in _d['matches']}
+_cs = {m['o']: {'s': 'prof'} for m in _d['matches'] if m.get('tp') != 'A' and m.get('c') in ('C', 'P')}
+_csj = json.load(open('clubsoort.json', encoding='utf-8')).get('clubs', {})
+_moeder, _csj_bron = {}, {}
+for _k, _v in _csj.items():
+    _n = clubnaam(_k)
+    assert _n in _tegen, f'clubsoort.json: {_k} is geen tegenstander'
+    assert (_v.get('bron') or '').strip(), f'clubsoort.json {_k}: bron verplicht'
+    if _v.get('moeder'):
+        assert 'soort' not in _v and clubnaam(_v['moeder']) in _tegen, f'clubsoort.json {_k}: moeder moet een tegenstander zijn (en geen soort erbij)'
+        _moeder[_n] = clubnaam(_v['moeder']); _csj_bron[_n] = _v['bron'].strip(); continue
+    assert _v.get('soort') in ('prof', 'amateur', 'overig'), f'clubsoort.json {_k}: soort prof/amateur/overig (of moeder)'
+    assert not (_v['soort'] == 'amateur' and _cs.get(_n, {}).get('s') == 'prof'), f'clubsoort.json {_k}: amateur, maar speelde in de proftijd een profcompetitie tegen VVV'
+    _cs[_n] = {'s': _v['soort'], 'bron': _v['bron'].strip()}
+from clubsoort import moeder_van as _mv   # chat C
+for _n in sorted(_tegen):
+    _x = _moeder.get(_n) or _mv(_n, _tegen, clubnaam)
+    if not _x or _x not in _cs: continue
+    if _n in _cs: _cs[_n]['moeder'] = _x                      # soort al bekend (automatisch prof of eigen regel): alleen de moederclub erbij
+    else: _cs[_n] = {'s': _cs[_x]['s'], 'moeder': _x, **({'bron': _csj_bron[_n]} if _n in _csj_bron else {})}
+_d['clubsoort'] = dict(sorted(_cs.items()))
+print('soort club:', dict(collections.Counter(v['s'] for v in _cs.values())), 'via moederclub:', sum(1 for v in _cs.values() if v.get('moeder')), 'zonder soort:', len(_tegen - set(_cs)))
 # ---------- naam van toen bij samengevoegde clubs (besluit Dave 30-12-2026): `ot` + `n` met de oude naam; `o` = de clubpagina ----------
 _K = ['VVV-Venlo', 'VVV', 'FC VVV']   # zelfde volgorde als K in site/assets/logic.js (unpack)
 for _m in _d['matches']:

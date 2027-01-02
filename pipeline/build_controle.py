@@ -157,6 +157,19 @@ r2 = [f'- {k}: {v} duels' for k, v in sorted(_ca.items())]
 secties.append(('Uitslag alleen uit het clubarchief', 'Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.', r2))
 secties.append(('Bronnen die afwijken van de site', 'Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.', r))
 
+# soort club onbekend (wens Dave 2-1-2027; chat C): tegenstanders zonder soort, meeste duels eerst; aanvullen in pipeline/clubsoort.json
+_cs = d.get('clubsoort') or {}
+_nd = collections.Counter(m['o'] for m in M)
+_land = lambda c: (d.get('clubs', {}).get(c) or ['?'])[0]
+from clubsoort import moeder_van as _mv, GECOMBINEERD as _GC
+def _hint(c):
+    x = _mv(c, set(_nd))
+    if x: return f' – jeugd- of tweede elftal: soort bij {x} invullen, dan volgt dit elftal'
+    if _GC.search(c): return ' – geen club? overig (bij een combinatie van alleen profclubs: voorleggen aan Dave)'
+    return ''
+r = [f"- {c} ({_land(c)}): {n} duels{_hint(c)}" for c, n in sorted(_nd.items(), key=lambda x: (-x[1], x[0])) if c not in _cs]
+secties.append(('Tegenstanders zonder soort club', 'Besluit Dave 2-1-2027. Prof (heeft ooit betaald voetbal gespeeld), amateur, of overig (alleen elftallen die geen club zijn: militair, nationaal, bonds-, gelegenheids- en gecombineerd elftal), met bron, in pipeline/clubsoort.json. Prof vult de bouw zelf in voor clubs die in de proftijd een profcompetitie of nacompetitie tegen VVV speelden; jeugd-, jong-, U23-, tweede en reserve-elftallen krijgen vanzelf de soort van hun moederclub (of geef `moeder` op).', r))
+
 tellers = {
     'officiële duels (betaald voetbal)': len(offB),
     'zonder toeschouwers': len(zonder(lambda m: m.get('a') or m.get('zonder_publiek'))),   # zonder publiek (corona) is niet onbekend

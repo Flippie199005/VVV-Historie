@@ -196,6 +196,26 @@ eis('oprichters: elk gepubliceerd persoon-ID bestaat en draagt opr (1 zeker, 2 w
     and {p_['id']: p_['opr'] for p_ in dd['players'] + dd.get('staff', []) if p_.get('opr')}
         == {y['persoon']: min(1 if z['persoon_koppeling'] == 'zeker' else 2 for z in _odata if z.get('persoon') == y['persoon']) for y in _odata if y.get('persoon')})
 
+# soort club (data.json clubsoort) en oefenduels per tegenstander (stats.json oefen_tegenstanders), wens Dave 2-1-2027
+_csd = dd.get('clubsoort') or {}
+_prof_auto = {m['o'] for m in dd['matches'] if m.get('tp') != 'A' and m.get('c') in ('C', 'P')}
+eis('clubsoort: elke club die in de proftijd een profcompetitie tegen VVV speelde is prof (tenzij overig met bron)',
+    all(_csd.get(c_, {}).get('s') == 'prof' or (_csd.get(c_, {}).get('s') == 'overig' and _csd[c_].get('bron')) for c_ in _prof_auto))
+eis('clubsoort: alleen prof/amateur/overig, amateur en overig altijd met bron of moederclub, alleen tegenstanders',
+    all(v_['s'] in ('prof', 'amateur', 'overig') and (v_['s'] == 'prof' or v_.get('bron') or v_.get('moeder')) for v_ in _csd.values())
+    and set(_csd) <= {m['o'] for m in dd['matches']})
+eis('clubsoort: jeugd- en tweede elftallen hebben de soort van hun moederclub (Jong PSV = prof, besluit Dave 2-1-2027)',
+    _csd.get('Jong PSV', {}).get('moeder') == 'PSV' and all(v_['s'] == _csd[v_['moeder']]['s'] for v_ in _csd.values() if v_.get('moeder') and not v_.get('bron') and v_['moeder'] in _csd))
+_ot = st['oefen_tegenstanders']
+_vc = collections.Counter((m['o'], m.get('tp') or ('A' if m['d'] < '1954-08-01' else 'B')) for m in dd['matches'] if m['c'] == 'V')
+eis('oefen_tegenstanders: per club en tijdperk alle oefenduels (met of zonder uitslag), W+G+V sluit',
+    all((_ot.get(c_, {}).get({'A': 'amateur', 'B': 'betaald'}[t_]) or {}).get('wedstrijden', -1) + (_ot[c_][{'A': 'amateur', 'B': 'betaald'}[t_]].get('zonder_uitslag') or 0) == n_
+        for (c_, t_), n_ in _vc.items())
+    and all(b_['W'] + b_['G'] + b_['V'] == b_['wedstrijden'] for r_ in _ot.values() for k_, b_ in r_.items() if k_ in ('betaald', 'amateur')))
+eis('oefen_tegenstanders: alleen_oefen precies bij clubs zonder officieel duel; tegenstanders houdt alleen officiële clubs',
+    all(bool(r_.get('alleen_oefen')) == (c_ not in st['tegenstanders']) for c_, r_ in _ot.items())
+    and set(st['tegenstanders']) == {m['o'] for m in dd['matches'] if m['c'] in b.OFFICIEEL})
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

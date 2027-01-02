@@ -698,6 +698,29 @@ def main():
         if land: rec['land'] = land[0]
         tegenstanders[club] = rec
 
+    # oefenduels per tegenstander (wens Dave 2-1-2027): apart van `tegenstanders` (dat blijft officieel), per tijdperk; ook clubs met
+    # alleen oefenduels. Alleen c V (gestaakte duels zijn X en tellen niet); een duel zonder uitslag telt in `zonder_uitslag`.
+    def oefen_blok(lijst):
+        r = leeg_resultaat(); zu = 0
+        met = [(i, m) for i, m in lijst if m.get('gf') is not None and m.get('ga') is not None]
+        for _, m in met: tel(r, m)
+        b = {k: r[k] for k in ('wedstrijden', 'W', 'G', 'V', 'voor', 'tegen')}
+        b['eerste'] = ref(M[lijst[0][0]], wids[lijst[0][0]]); b['laatste'] = ref(M[lijst[-1][0]], wids[lijst[-1][0]])
+        if len(met) < len(lijst): b['zonder_uitslag'] = len(lijst) - len(met)
+        return b
+    per_oefen = collections.defaultdict(lambda: {'B': [], 'A': []})
+    for i, m in enumerate(M):
+        if m['c'] == 'V': per_oefen[m['o']][tijdperk(m)].append((i, m))
+    oefen_tegenstanders = {}
+    for club, tp in sorted(per_oefen.items()):
+        rec = {}
+        if tp['B']: rec['betaald'] = oefen_blok(tp['B'])
+        if tp['A']: rec['amateur'] = oefen_blok(tp['A'])
+        land = d.get('clubs', {}).get(club)
+        if land: rec['land'] = land[0]
+        if club not in tegenstanders: rec['alleen_oefen'] = True
+        oefen_tegenstanders[club] = rec
+
     # ---------- stadions: stadion per wedstrijd en stadiongeschiedenis (bron pipeline/stadions.json) ----------
     ST = Stadions()
     if ST.fouten: raise SystemExit('stadions.json: ' + '; '.join(ST.fouten))
@@ -1183,7 +1206,7 @@ def main():
            'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,
-           'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst, 'voorzitters': voorzitters}
+           'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'oefen_tegenstanders': oefen_tegenstanders, 'erelijst': erelijst, 'voorzitters': voorzitters}
     met_doelsaldo(out)   # wens Dave 21-12-2026: overal sorteren, ook op doelsaldo (de site rekent het niet zelf uit)
     import publicatie; out = publicatie.publiceer(out, 'stats.json')   # interne opmerkingen eruit (besluit Dave 29-12-2026)
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

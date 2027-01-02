@@ -106,6 +106,7 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   omdat sommige seizoenen geen competitie hadden"): seizoenen waarin hij alleen in de opstelling van een oefenduel stond, horen bij zijn
   periode (`stats.json` → `spelers[id].seizoenen_amateur`). Officiële duels, doelpunten, aantallen seizoenen in ranglijsten, records,
   debuut en laatste officiële duel tellen alleen officiële duels. In het betaald voetbal niet (proefspelers in oefenduels).
+- Soort club per tegenstander (besluit Dave 2-1-2027): een profclub is een club die ooit betaald voetbal speelde ("je aanname van profclubs is voor mij correct"); de bouw leidt dat af uit de duels in een profcompetitie of nacompetitie in de proftijd, de rest (amateur, of prof met bron) staat in `pipeline/clubsoort.json`. Jeugd-, jong-, U23-, tweede en reserve-elftallen krijgen de soort van hun club ("jeugd mag prof blijven als profclub is": Jong PSV is prof, het tweede van een amateurclub amateur). `overig` alleen voor elftallen die geen club zijn: militair, nationaal, bonds-, gelegenheids- en gecombineerd elftal; een combinatie van alleen profclubs wordt aan Dave voorgelegd. Oefenduels per tegenstander staan apart (`oefen_tegenstanders`); de officiële tellingen per tegenstander blijven ongewijzigd.
 - Jubilea, mijlpalen, records, trainers en scheidsrechters tellen alleen het profvoetbal.
 - Toernooien uit de amateurtijd (LVB-wisselschild, Venlo-beker, Zilveren Bal 1954) zijn geen
   officiële duels (type `V`, `soort: "toernooi"`). Gewonnen toernooien en de kampioenschappen uit
