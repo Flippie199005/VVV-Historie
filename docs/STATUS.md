@@ -1406,6 +1406,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Lebesque gekoppeld aan oprichter Louis Lebesque (2-1-2027, onderzoek van Dave):** `lebesque` heet nu Louis Lebesque (Louis
+  Corneille Hubert, geboren Venlo 15-9-1890, overleden Venlo 22-6-1961), `koppeling: waarschijnlijk`, schrijfwijze "L. Lebesque". Grond:
+  de ledenopgave van VVV in Het Sportblad 31-1-1907 (nagelezen) kent één Lebesque, L.; oprichter Louis Lebesque in het Dagblad voor
+  Noord-Limburg 20-4-1953 (nagelezen). De levensdata komen van Genealogie Online: **niet door ons nagelezen** (site geblokkeerd); het
+  profiel van 1960 en de berichten van 1961 ook niet (geen vindplaats). Oprichter Louis Lebesque kreeg een notitie over de koppeling.
 - **Faassen samengevoegd met H. Faessen (1-1-2027, besluit Dave: "als jij genoeg sterkte punten hebt om samen te voegen, dan mag je het samenvoegen"):** blijvend ID `faessen` (H. Faessen, schrijfwijze "Faassen"), `faassen` in `personen_samengevoegd.json`. Basis: Het Sportblad 19-5-1910 "Achter: F. v. Oppen en H. Faessen" en Nieuwe Venlosche Courant 21-5-1910 "De V. V. V. spelers Faassen en Buskes spelen in het Limb. Elftal" (beide nagelezen: dezelfde speler in hetzelfde Limburgsch elftal); huldiging bij 10 jaar VVV (1913) van Faessen als oudste speler die alle jaren voor VVV speelde; ledenopgaven H. Faassen (1907) en H. Faessen (1909); beide achterin. Drie duels erbij: 22-4-1906, 6-1-1907 (officieel) en 17-1-1909. J. Faessen (ledenlijst 1909), Karel Faasen en Pierre Faessen blijven apart; "Faassen" komt na 1909 nergens in de data voor.
 - **Stand 1906-07 omgezet (1-1-2027, opdracht coördinator):** rijen, bron en notitie volgens Het Sportblad 14-3-1907 (p. 16): VVV 4 2-2-0 17-8 6, Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Helmond 2 – Sparta 5-2 (ongeldig verklaard) telt niet meer mee. Notitie gelijk aan de vertaalde tekst van D.
 - **VVV 1903 – juli 1910, krantenonderzoek van Dave (1-1-2027, opdracht coördinator):** alle Delpher-citaten uit het onderzoek
@@ -2829,6 +2834,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **Lebesque en de eerste voorzitter, voor Dave (2-1-2027):**
+  - Tiesum Lebesque: de lijst van gehuldigde oprichters (Dagblad voor Noord-Limburg 27-4-1953, nagelezen) heeft "Al. Lebesque" en daarnaast
+    "L. Lebesque"; de "M." uit De Sportkroniek 27-4-1953 kon ik niet nalezen (Delpher-zoeken via SRU en delpher.nl is vanuit de pipeline
+    geblokkeerd, zonder vindplaats kan ik het artikel niet ophalen). `naam_1953` en `koppeling_onzeker` daarom ongewijzigd. Geboorte en
+    overlijden kent het oprichtersmodel niet; niets ingevuld. Met de Delpher-identifier van De Sportkroniek zet ik "M. Lebesque" om.
+  - eerste voorzitter: de kranten van 1938 en april 1963 die Tiesum Lebesque de eerste voorzitter noemen, kon ik niet vinden (geen
+    vindplaats, zoeken geblokkeerd). Onze twee artikelen van 1938 (Limburger Koerier 25-1-1938, Nieuwe Venlosche Courant 31-1-1938)
+    noemen geen eerste voorzitter. Wat we wel hebben: Nieuwe Venlosche Courant 26-1-1928 (25 jaar na 1903, het dichtst bij de
+    oprichting): eerste bestuur M. van Gasselt (voorzitter), Jac. Winters, H. Drost. Advies: M. van Gasselt laten staan; de
+    bronnen van 1938 en 1963 (35 en 60 jaar na 1903) met vindplaats aanleveren, dan noteer ik neutraal dat de bronnen verschillen. Zou
+    Tiesum de eerste voorzitter zijn, dan verklaart dat de open vraag waarom voorzitter M. van Gasselt niet bij de oprichters staat
+    (de 1928-lijst kan een latere voorzitter noemen), maar dat is nu niet bewezen; de open vraag blijft.
 - **1903 – juli 1910, voor Dave (1-1-2027):**
   - ~~Faassen (1906-1909, `faassen`) en Faessen (H. Faessen, 1910-1915, `faessen`): de ledenopgaven geven H. Faassen (1907) en
     H. Faessen (1909). Advies: samenvoegen tot één persoon. Nu apart gelaten.~~ Besluit Dave 1-1-2027: samengevoegd (zie Af).
@@ -3340,6 +3357,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
+- **D – persoonsnotitie Louis Lebesque (2-1-2027):** nieuwe publieke notitie bij `lebesque` (`personen_extra.json`), nu alleen NL:
+  "Het wedstrijdbericht van 6-1-1907 noemt alleen \"Lebesque\"; de ledenopgave van VVV van januari 1907 kent één Lebesque, L. Daarom
+  waarschijnlijk oprichter Louis Lebesque; geen bron noemt hem met voorletter als speler." Graag DE/EN als persoonsnotities vertaald worden.
+  De oprichter-notitie bij Louis Lebesque in `oprichting.json` is ook nieuw (die worden niet vertaald).
 - ~~**D – standnotitie 1906-07 (1-1-2027):** Het Sportblad 14-3-1907 (p. 16) geeft de stand van afdeling 2C: VVV 4 2-2-0 17-8 6,
   Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Op dezelfde bladzijde verklaart de bond Helmond 2 – Sparta (5-2, 3-3-1907) ongeldig; het
   duel zou op 24-3-1907 op het terrein van Sparta opnieuw gespeeld worden. Onze stand telt die 5-2 nog mee en is dus niet goed. B zet de

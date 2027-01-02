@@ -3475,6 +3475,48 @@
     }
    ],
    "notitie": "Bijnaam Jeu: over VVV–MVV van 14-10-1917 schrijft de Nieuwe Venlosche Courant dat \"Jeu van Gasselt\" ontbrak en De Courant dat \"M. van Gasselt\" ontbrak. Voornaam en doopnamen niet bekend."
+  },
+  "lebesque": {
+   "koppeling": "waarschijnlijk",
+   "schrijfwijzen": [
+    "L. Lebesque"
+   ],
+   "naam": "Louis Lebesque",
+   "fn": "Louis Corneille Hubert Lebesque",
+   "b": "1890-09-15",
+   "gp": "Venlo",
+   "dd": "1961-06-22",
+   "dp": "Venlo",
+   "ds": "Genealogie Online (stamboom Lebesque)",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad 31-1-1907",
+     "datum": "1907-01-31",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2319005:mpeg21",
+     "notitie": "gescande tekst (OCR) gelezen, p. 20; leden van VVV voorgedragen bij de Brabantsche Voetbalbond: één Lebesque, \"L. Lebesque\""
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 20-4-1953",
+     "datum": "1953-04-20",
+     "delpher": "MMCC02:211162016:mpeg21:a00072",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162016:mpeg21:a00072",
+     "notitie": "gescande tekst (OCR) gelezen; oprichters van VVV: \"Louis Lebesque\""
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg 27-4-1953",
+     "datum": "1953-04-27",
+     "delpher": "MMCC02:211162022:mpeg21:a00047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC02:211162022:mpeg21:a00047",
+     "notitie": "gescande tekst (OCR) gelezen; gehuldigde oprichters: \"L. Lebesque\""
+    },
+    {
+     "naam": "Genealogie Online, stamboom Lebesque",
+     "url": "https://www.genealogieonline.nl/stamboom-lebesque/I1079470991.php",
+     "notitie": "volledige naam, geboorte en overlijden; via onderzoek van de beheerder, door ons niet zelf gelezen (de site is vanuit de pipeline niet bereikbaar)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Het wedstrijdbericht van 6-1-1907 noemt alleen \"Lebesque\"; de ledenopgave van VVV van januari 1907 kent één Lebesque, L. Daarom waarschijnlijk oprichter Louis Lebesque; geen bron noemt hem met voorletter als speler. [[intern: Levensdata uit Genealogie Online via onderzoek van de beheerder (2-1-2027), niet zelf nagelezen; ook een profiel bij zijn 70e verjaardag (1960) en overlijdensberichten (1961, o.a. Drukkersweekblad 30-6-1961) volgens dat onderzoek, niet zelf gelezen: Delpher-zoeken is vanuit de pipeline niet bereikbaar.]]"
   }
  }
 }
