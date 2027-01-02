@@ -96,7 +96,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(nw.rng(['1942-1943','1943-1944','1946-1947'])==='1942–1944, 1946–1947'&&nw.rng(['1943-1944','1944-1945','1946-1947'])==='1943–1945, 1946–1947'&&nw.rng(['1942-1943','1944-1945'])==='1942–1943, 1944–1945'&&nw.rng(['1952-1953','1954-1955'])==='1952–1953, 1954–1955','rng: elk ander gat blijft een gat');
    {const sa=n.sluitAan;ok(sa(1944,1945)&&sa(1950,1950)&&!sa(1943,1945)&&!sa(1944,1946)&&!sa(1950,1951),'sluitAan: alleen 1944-1945 overbrugt')};
    // echte data, onafhankelijk van begin- en eindjaar: de seizoenen van Kliphuis lopen aaneen op 1944-1945 na, dus de pagina toont één periode
-   const ks=((ST.spelers.kliphuis||{}).amateur||{}).seizoenen||[];const ky=[...new Set(ks.map(x=>+x.slice(0,4)))].sort((a,b)=>a-b);
+   const ks=(ST.spelers.kliphuis||{}).seizoenen_amateur||((ST.spelers.kliphuis||{}).amateur||{}).seizoenen||[];const ky=[...new Set(ks.map(x=>+x.slice(0,4)))].sort((a,b)=>a-b);
    const gaten=ky.slice(1).flatMap((y,k)=>Array.from({length:y-ky[k]-1},(_,q)=>ky[k]+1+q));
    ok(ky.includes(1943)&&ky.includes(1945)&&gaten.length===1&&gaten[0]===1944,'Kliphuis: data met alleen 1944-1945 als gat (voorwaarde voor de volgende controle): gaten '+JSON.stringify(gaten));
    await go(nw,'#/speler/kliphuis');const kt=txt(nw,'#main .kpis');const per=kt.match(/\d{4}–\d{4}/g)||[];
@@ -130,6 +130,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
    if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
     ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
+  // periode amateurtijd uit spelers[id].seizoenen_amateur (met oefenduels); alleen-oefenspelers herkenbaar met 0 officiële duels
+  {const SP=ST.spelers||{};const rngT=ss=>{const w=nw.rng(ss);return w};
+   const mix=Object.keys(SP).find(k=>SP[k].amateur&&!SP[k].betaald&&(SP[k].seizoenen_amateur||[]).length>(SP[k].amateur.seizoenen||[]).length);ok(!!mix,'stats heeft een speler met extra oefenseizoenen');
+   if(mix){await go(nw,'#/speler/'+mix);ok(txt(nw,'.hero .kpis').includes(rngT(SP[mix].seizoenen_amateur)),'speler '+mix+': seizoensbereik uit seizoenen_amateur')}
+   const oe=Object.keys(SP).find(k=>SP[k].alleen_niet_officieel&&!SP[k].amateur&&!SP[k].betaald&&(SP[k].seizoenen_amateur||[]).length);ok(!!oe,'stats heeft een alleen-oefenspeler met periode');
+   if(oe){await go(nw,'#/speler/'+oe);const k=txt(nw,'.hero .kpis');ok(k.includes(rngT(SP[oe].seizoenen_amateur))&&k.includes('alleen oefenduels')&&/(^|\D)0(\D|$)/.test(k),'speler '+oe+': periode met alleen oefenduels en 0 officiële duels');
+     await go(nw,'#/personen');const r=[...nw.document.querySelectorAll('#main tr[data-href="#/speler/'+oe+'"]')];
+     if(r.length)ok(r[0].textContent.includes('alleen oefenduels')&&!r[0].textContent.includes('nog geen duel'),'lijst: alleen-oefenspeler met periode en markering')}}
   // seizoen: oefenspelers (selectie[].alleen_oefen) apart met "alleen oefenduels (n)", niet in de tabel met officiële duels; seizoensnotitie in de gekozen taal met bron
   {const SZ=ST.seizoenen||{};const sOe=Object.keys(SZ).find(s=>(SZ[s].selectie||[]).some(r=>r.alleen_oefen));ok(!!sOe,'stats heeft oefenspelers in een selectie');
    if(sOe){const oe=SZ[sOe].selectie.filter(r=>r.alleen_oefen);await go(nw,'#/seizoen/'+sOe);const blok=nw.document.querySelector('#main .oefenspelers');

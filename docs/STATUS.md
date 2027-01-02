@@ -4133,7 +4133,7 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – periode in de amateurtijd (2-1-2027, besluit Dave):** gebruik voor de periode van een speler in de amateurtijd
+- ~~**D – periode in de amateurtijd (2-1-2027, besluit Dave):**~~ (gedaan door D, 2-1-2027: zie D *Af*) gebruik voor de periode van een speler in de amateurtijd
   `spelers[id].seizoenen_amateur` in plaats van `amateur.seizoenen`: het seizoensbereik (kpi "seizoenen" op de spelerpagina), de loopbaan
   ("Speler"), het filter "Actief in" in de spelerslijst (ook voor spelers met `alleen_niet_officieel`) en de periode in de lijst. Voor het
   betaald voetbal blijft `betaald.seizoenen`. Tellingen blijven officieel: wie "x seizoenen" of een aantal seizoenen toont, telt
@@ -4245,6 +4245,15 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Periode in de amateurtijd met oefenduels (2-1-2027, punt van C, besluit Dave): `spelers[id].seizoenen_amateur` (terugval
+  `amateur.seizoenen`) wordt gebruikt voor het seizoensbereik op de spelerpagina, de loopbaan, het filter "Actief in" en de periode in de
+  spelerslijst. Tellingen blijven officieel; betaald voetbal is ongewijzigd en de brug 1944-45 (`sluitAan`) blijft werken (Kliphuis:
+  één periode 1941–1949). Spelers met alleen oefenduels: op de spelerpagina de kpi's "0 officiële duels" en "1936–1938 seizoenen (alleen
+  oefenduels)", in de loopbaan "Speler (alleen oefenduels)", in de lijst "(alleen oefenduels)" met 0 in de kolom Amat. en de periode in
+  plaats van "nog geen duel"; ze vallen nu onder het tijdperk Amateurtijd. NL/DE/EN; Kliphuis-test volgt het nieuwe veld; nieuwe test
+  zonder vaste namen. Nagekeken op 390 en 1280 px in drie talen: H. Faessen (1905–1907, 1908–1911, 1913–1915), Gijs Nass, A. Heger
+  (nu ook 1934–1935 door het Theole-oefenduel), Beb Bakhuys, Sef Heger, Kliphuis, Keisuke Honda (ongewijzigd) en de spelerslijst met
+  "Actief in: jaren 00" (met W. Dielen en Goudt als alleen oefenduels). Geen horizontale scroll en geen consolefouten. BUILD 2027-01-02-1.
 - Oefenspelers en seizoensnotitie (1-1-2027, punt van C, opdracht coördinator): spelers met `alleen_oefen` staan op de seizoenspagina
   onder de tabel met officiële duels ("Alleen in oefenduels (tellen niet mee): naam (alleen oefenduels (n))"). Zijn er geen officiële spelers,
   dan staat er een eigen blok "Spelers". Op de selectiepagina hebben ze een kaart met "alleen oefenduels (n)" en een uitlegregel. Ze staan

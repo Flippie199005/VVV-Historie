@@ -1212,4 +1212,7 @@ window.I18N=window.I18N||{};window.I18N.de={"overleden":"verstorben",
 "alleen oefenduels ({0})":"nur Freundschaftsspiele ({0})",
 "Alleen in oefenduels (tellen niet mee):":"Nur in Freundschaftsspielen (zählen nicht):",
 "Van dit seizoen zijn geen spelers in officiële duels bekend.":"Aus dieser Saison sind keine Spieler in offiziellen Spielen bekannt.",
-"Spelers met ‘alleen oefenduels’ speelden dit seizoen geen officieel duel; ze tellen nergens mee.":"Spieler mit „nur Freundschaftsspiele“ bestritten in dieser Saison kein offizielles Spiel; sie zählen nirgends mit."};
+"Spelers met ‘alleen oefenduels’ speelden dit seizoen geen officieel duel; ze tellen nergens mee.":"Spieler mit „nur Freundschaftsspiele“ bestritten in dieser Saison kein offizielles Spiel; sie zählen nirgends mit.",
+"alleen oefenduels":"nur Freundschaftsspiele",
+"Speler (alleen oefenduels)":"Spieler (nur Freundschaftsspiele)",
+"seizoenen (alleen oefenduels)":"Saisons (nur Freundschaftsspiele)"};
