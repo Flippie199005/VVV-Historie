@@ -130,6 +130,18 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
    if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
     ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
+  // oprichters (players/staff .opr): label op de persoonspagina met link naar de oprichters, ster met uitleg in lijsten, legenda alleen bij een ster
+  {const OP=[...(DD.players||[]),...(DD.staff||[])].filter(x=>x.opr);ok(OP.length>0,'data heeft een oprichter met opr');
+   if(OP.length){const x=OP[0];await go(nw,'#/speler/'+x.id);const lab=nw.document.querySelector('.hero .oprlab a');
+     ok(lab&&lab.getAttribute('href')==='#/vvv/oprichting/oprichters'&&lab.textContent.includes('Oprichter 1903'),'persoon '+x.id+': label oprichter met link');
+     ok(x.opr!==2||/waarschijnlijk dezelfde persoon/.test(txt(nw,'.hero .oprlab')),'persoon '+x.id+': opr 2 met zichtbare uitleg');
+     await go(nw,'#/vvv/oprichting/oprichters');const sec=nw.document.getElementById('sec-oprichters');
+     const mp=((DD.oprichting||{}).oprichters||[]).filter(o=>o.persoon);ok(!!sec&&mp.every(o=>sec.querySelector('a[href="#/speler/'+o.persoon+'"]')),'oprichtingspagina: naam linkt naar de persoon');
+     const sz=Object.keys(ST.seizoenen||{}).find(s=>(ST.seizoenen[s].selectie||[]).some(r=>OP.some(q=>q.id===r.id)));
+     if(sz){await go(nw,'#/seizoen/'+sz+'/selectie');const st=nw.document.querySelector('#main a.sq .oprster');ok(st&&/Oprichter van VVV/.test(st.getAttribute('aria-label')||'')&&!!nw.document.querySelector('#main .oprleg'),'selectie '+sz+': ster met uitleg en legenda')}
+     const zonder=Object.keys(ST.seizoenen||{}).find(s=>(ST.seizoenen[s].selectie||[]).length&&!(ST.seizoenen[s].selectie||[]).some(r=>OP.some(q=>q.id===r.id)));
+     if(zonder){await go(nw,'#/seizoen/'+zonder+'/selectie');ok(!nw.document.querySelector('#main .oprleg')&&!nw.document.querySelector('#main .oprster'),'selectie zonder oprichter: geen ster en geen legenda')}
+     for(const l of ['de','en']){const L=loadNew('#/speler/'+x.id,l);await sleep(1500);const a=L.w.document.querySelector('.hero .oprlab');ok(a&&!/Oprichter|waarschijnlijk/.test(a.textContent),l+': label oprichter vertaald')}}}
   // periode amateurtijd uit spelers[id].seizoenen_amateur (met oefenduels); alleen-oefenspelers herkenbaar met 0 officiële duels
   {const SP=ST.spelers||{};const rngT=ss=>{const w=nw.rng(ss);return w};
    const mix=Object.keys(SP).find(k=>SP[k].amateur&&!SP[k].betaald&&(SP[k].seizoenen_amateur||[]).length>(SP[k].amateur.seizoenen||[]).length);ok(!!mix,'stats heeft een speler met extra oefenseizoenen');

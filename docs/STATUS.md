@@ -4176,7 +4176,7 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – oprichters (2-1-2027, wens Dave):** personen met `opr` (in `players` en `staff`) krijgen een label of symbool "Oprichter van VVV
+- ~~**D – oprichters (2-1-2027, wens Dave):**~~ (gedaan door D, 2-1-2027: zie D *Af*) personen met `opr` (in `players` en `staff`) krijgen een label of symbool "Oprichter van VVV
   (1903)" (DE "Gründer des VVV (1903)", EN "VVV founder (1903)"): op de persoonspagina bij de naam en, als het past, in lijsten. Bij `opr: 2`
   komt "waarschijnlijk" erbij (DE "wahrscheinlich", EN "probably"), met een uitleg bij het aanwijzen ("koppeling met de oprichter
   waarschijnlijk, niet bewezen"). Op de oprichtingspagina kan bij `oprichting.oprichters[].persoon` een link naar de persoon komen. Nu
@@ -4293,6 +4293,15 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Oprichters herkenbaar (2-1-2027, punt van C, wens Dave): op de persoonspagina staat onder de naam het label "★ Oprichter 1903"
+  (DE "Gründer 1903", EN "Founder 1903"). Het linkt naar `#/vvv/oprichting/oprichters`: de router springt naar het deel "De oprichters"
+  en zet de focus daar. Bij `opr: 2` staat er zichtbaar "(waarschijnlijk dezelfde persoon)" naast. In de spelerslijst, de spelerstabel en
+  oefenspelers van een seizoen, de selectiekaarten en de lijsten bestuur/staf staat een ster achter de naam, met title en aria-label
+  ("Oprichter van VVV (1903)", bij 2 met "waarschijnlijk dezelfde persoon"). Alleen als er een ster in de zichtbare lijst staat, komt er
+  een legenda "★ = oprichter van VVV (1903)" onder. Zoeken en sorteren werken op de naam, dus de ster stoort niet. Op de oprichtingspagina
+  linkt de naam via `oprichters[].persoon`. NL/DE/EN; test zonder vaste namen. Nagekeken op 390 en 1280 px in drie talen: Louis Lebesque,
+  Th. Breuers, selectie en seizoen 1906-07, spelerslijst (met en zonder ster: zoeken op Lebesque en op Honda), bestuur, 1990-91 en de
+  oprichtingspagina. Geen horizontale scroll en geen consolefouten. BUILD 2027-01-02-2.
 - Periode in de amateurtijd met oefenduels (2-1-2027, punt van C, besluit Dave): `spelers[id].seizoenen_amateur` (terugval
   `amateur.seizoenen`) wordt gebruikt voor het seizoensbereik op de spelerpagina, de loopbaan, het filter "Actief in" en de periode in de
   spelerslijst. Tellingen blijven officieel; betaald voetbal is ongewijzigd en de brug 1944-45 (`sluitAan`) blijft werken (Kliphuis:

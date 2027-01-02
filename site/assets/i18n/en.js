@@ -1215,4 +1215,9 @@ window.I18N=window.I18N||{};window.I18N.en={"overleden":"deceased",
 "Spelers met ‘alleen oefenduels’ speelden dit seizoen geen officieel duel; ze tellen nergens mee.":"Players marked ‘friendlies only’ played no official match this season; they are not counted anywhere.",
 "alleen oefenduels":"friendlies only",
 "Speler (alleen oefenduels)":"Player (friendlies only)",
-"seizoenen (alleen oefenduels)":"seasons (friendlies only)"};
+"seizoenen (alleen oefenduels)":"seasons (friendlies only)",
+"Oprichter van VVV (1903), waarschijnlijk dezelfde persoon":"VVV founder (1903), probably the same person",
+"Oprichter van VVV (1903)":"VVV founder (1903)",
+"= oprichter van VVV (1903)":"= VVV founder (1903)",
+"Oprichter 1903":"Founder 1903",
+"(waarschijnlijk dezelfde persoon)":"(probably the same person)"};

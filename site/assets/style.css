@@ -686,3 +686,9 @@ th abbr[title]{text-decoration:none;cursor:help}
 .sznnoot{max-width:46em;margin:.4rem 0 .6rem;font-weight:600}
 .sznnoot .small{font-weight:400}
 .oefenspelers{margin-top:.6rem}
+/* oprichters van VVV: label op de persoonspagina, ster in lijsten */
+.oprlab{margin:.3rem 0 .5rem;font-weight:700}
+.oprlab a{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--chip);color:var(--chipfg);text-decoration:none}
+.oprlab a:hover,.oprlab a:focus-visible{text-decoration:underline}
+.oprlab .small{font-weight:400;display:inline-block}
+.oprster{font-size:.9em;margin-left:2px;cursor:help}
