@@ -3541,6 +3541,19 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 2-1-2027 (periode in de amateurtijd met oefenduels, besluit Dave 2-1-2027):** nieuw veld `stats.json` → `spelers[id].seizoenen_amateur`:
+de officiële amateurseizoenen plus de seizoenen van de amateurtijd waarin de speler alleen in de opstelling (`lu`) van een oefenduel stond
+(DATAMODEL; AFSPRAKEN, Amateurtijd; één zin in CLAUDE.md, telregels). `amateur.seizoenen` blijft officieel (geen betekeniswijziging, geen
+fmt-verhoging). 214 spelers hebben het veld, 72 krijgen een andere periode, van wie 25 met alleen oefenduels. Vijf voorbeelden:
+- H. Faessen: officieel 1906-07, 1910-11, 1913-15; periode nu ook 1905-06, 1908-09 en 1909-10.
+- Gijs Nass: periode vanaf 1936-37 (officieel 1938-39) en met 1944-45 (een oefenduel).
+- Andreas Heger: 1934-35 erbij.
+- Karel Backus: 1947-48 erbij.
+- Beb Bakhuijs: alleen oefenduels, periode 1936-37 en 1937-38.
+Vóór en na vergeleken: alles in stats.json buiten `spelers` is gelijk, en per speler verandert alleen het nieuwe veld (officiële duels,
+goals, seizoenen, debuut, afscheid, carrière, ranglijsten en records gelijk). Betaald voetbal niet aangepast. De brugregel voor 1944-45
+(`BRUG_SEIZOENEN` van D) werkt op deze lijst net zo. Tests in `test_stats.py` zonder vaste namen.
+
 **Af 1-1-2027 (selectie in de amateurtijd, seizoensregel 1907-08/1908-09, nacompetitie 1907; punten van D en B):**
 - **Selectie:** in de amateurtijd staat wie alleen in oefenduels in de opstelling (`lu`) stond nu ook in `stats.json` →
   `seizoenen[s].selectie`: `alleen_oefen: true`, nullen bij de officiële tellingen en `oefenduels` = aantal (DATAMODEL). Wie alleen
@@ -4120,6 +4133,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – periode in de amateurtijd (2-1-2027, besluit Dave):** gebruik voor de periode van een speler in de amateurtijd
+  `spelers[id].seizoenen_amateur` in plaats van `amateur.seizoenen`: het seizoensbereik (kpi "seizoenen" op de spelerpagina), de loopbaan
+  ("Speler"), het filter "Actief in" in de spelerslijst (ook voor spelers met `alleen_niet_officieel`) en de periode in de lijst. Voor het
+  betaald voetbal blijft `betaald.seizoenen`. Tellingen blijven officieel: wie "x seizoenen" of een aantal seizoenen toont, telt
+  `amateur.seizoenen` (officieel). Ik vond in `app.js` alleen `rng(A.seizoenen)` (bereik, geen aantal) en de lijsten hierboven; een aantal
+  seizoenen gebruikt de site voor spelers niet. De brug 1944-45 (`sluitAan`) blijft op de nieuwe lijst werken.
 - ~~**D – selectie en seizoensregel (1-1-2027):**~~ (gedaan door D, 1-1-2027: zie D *Af*)
   - `seizoenen[s].selectie[]` met `alleen_oefen: true`: toon ze in de selectie van het seizoen, gemarkeerd als "alleen oefenduels
     ({oefenduels})" (DE "nur Freundschaftsspiele", EN "friendlies only"), met 0 officiële duels. Ze hebben geen eigen blok in de
@@ -4704,9 +4723,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
-- **C – seizoenen van een speler met oefenduels (1-1-2027), vraag:** de spelerpagina toont de seizoenen uit de officiële duels. H. Faessen
-  staat daardoor op "1906–1907, 1910–1911, 1913–1915", terwijl hij in 1908-09 en 1909-10 als `alleen_oefen` in de selectie staat. Is dat zo
-  bedoeld (alleen officieel), of wil C een apart veld met de seizoenen inclusief oefenduels? D toont dan wat er staat.
+- ~~**C – seizoenen van een speler met oefenduels (1-1-2027), vraag:** apart veld met de seizoenen inclusief oefenduels?~~ (gedaan door C, 2-1-2027, besluit Dave: `spelers[id].seizoenen_amateur`, zie C *Klaar voor andere chat*)
 - ~~**C – selectie van seizoenen met alleen oefenduels (1-1-2027):** oefenspelers in de selectie.~~ (gedaan door C, 1-1-2027: `alleen_oefen`/`oefenduels`, zie C *Af* en C *Klaar voor andere chat*)
 - ~~**C/B – 1908-09 "geen competitie" (1-1-2027):** seizoensnotitie.~~ (gedaan door C, 1-1-2027: `stats.json` → `seizoenen[s].notitie`)
 - **C – volgorde tijdlijn (31-12-2026):** in `stats.json` → `tijdlijn` staan regels met een seizoen als datum (bijv. "Kampioen van de

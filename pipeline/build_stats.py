@@ -430,6 +430,18 @@ def main():
             r['overig'] = {'wedstrijden': x['wedstrijden'], 'goals': x['goals'], 'soort': sorted(x['soorten'])}
         rec['carriere'] = [rijen[k] for k in sorted(rijen, key=lambda k: (k[0], k[1]))]
 
+    # ---------- periode in de amateurtijd met oefenduels (besluit Dave 2-1-2027) ----------
+    # seizoenen_amateur = de officiële amateurseizoenen (amateur.seizoenen) plus de seizoenen van de amateurtijd waarin de speler alleen
+    # in de opstelling (`lu`) van een oefenduel (c V) stond. Alleen voor de periode op de site; tellingen, ranglijsten, debuut en
+    # afscheid blijven officieel. Betaald voetbal niet (proefspelers).
+    oefen_A = collections.defaultdict(set)
+    for m in M:
+        if m['c'] == 'V' and tijdperk(m) == 'A':
+            for l in m.get('lu') or []: oefen_A[P[l[0]]['id']].add(seizoen_van(m))
+    for pid, rec in spelers.items():
+        sa = set((rec.get('amateur') or {}).get('seizoenen', [])) | oefen_A.get(pid, set())
+        if sa: rec['seizoenen_amateur'] = sorted(sa)
+
     # ---------- records rond leeftijd (alleen betaald voetbal) ----------
     def lf_key(x): return (x['leeftijd']['jaren'], x['leeftijd']['dagen'])
     deb, doel, oud = [], [], []

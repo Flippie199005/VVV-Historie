@@ -42,6 +42,7 @@ beschreven en wachten alleen nog op toestemming voor publicatie; die komen niet 
   - persoonlijke jubilea en mijlpalen alleen voor mensen die nu bij de club zijn (huidige selectie en staf); verjaardagen voor iedereen;
   - amateurtijd (vóór 1954, veld `tp: "A"`) telt apart: bij spelers een eigen blok plus een
     gecombineerd totaal; jubilea, mijlpalen, records, trainers en scheidsrechters alleen betaald voetbal.
+  - in de amateurtijd horen seizoenen met alleen oefenduels wel bij de periode van een speler, niet bij zijn tellingen (besluit Dave 2-1-2027);
 - Verandert `data.json`? Werk altijd eerst `docs/DATAMODEL.md` bij. Een nieuw veld erbij is
   toegestaan zonder meer; verdwijnt of verandert de betekenis van een veld, verhoog dan `fmt`
   en meld het in de commit.

@@ -170,6 +170,18 @@ _sn = json.load(open(os.path.join(HERE, 'seizoen_notities.json'), encoding='utf-
 eis('seizoensnotitie: elk seizoen uit seizoen_notities.json heeft nl, de, en en bronnen in stats.json',
     all(all((st['seizoenen'][s_].get('notitie') or {}).get(t) for t in ('nl', 'de', 'en', 'bronnen')) for s_ in _sn), sorted(_sn))
 
+# periode amateurtijd met oefenduels (spelers[id].seizoenen_amateur, besluit Dave 2-1-2027)
+_oefA = collections.defaultdict(set)
+for m in dd['matches']:
+    if m['c'] == 'V' and m.get('tp') == 'A':
+        for l in m.get('lu') or []: _oefA[dd['players'][l[0]]['id']].add(b.seizoen_van(m))
+_pf = [p_ for p_, r_ in st['spelers'].items() if (r_.get('seizoenen_amateur') or []) != sorted(set((r_.get('amateur') or {}).get('seizoenen', [])) | _oefA.get(p_, set()))
+       and (r_.get('seizoenen_amateur') or (r_.get('amateur') or {}).get('seizoenen') or _oefA.get(p_))]
+eis('periode amateurtijd: officiële amateurseizoenen plus seizoenen met alleen oefenduels, niets anders', not _pf, _pf[:5])
+eis('periode amateurtijd: geen seizoen van het betaald voetbal', all(all(s_ < '1955-1956' for s_ in r_.get('seizoenen_amateur', [])) for r_ in st['spelers'].values()))
+eis('periode amateurtijd: ook spelers met alleen oefenduels uit de amateurtijd krijgen een periode',
+    all(st['spelers'][p_].get('seizoenen_amateur') for p_ in _oefA if p_ in st['spelers']))
+
 # gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
 import gestaakt as gst, tempfile
 _g = [m for m in dd['matches'] if m.get('gestaakt')]

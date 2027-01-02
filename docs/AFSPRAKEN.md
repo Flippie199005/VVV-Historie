@@ -102,6 +102,10 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   toont de site één periode (Harry Kliphuis: 1942–1947, niet 1942–1944, 1945–1947). Elk ander gat blijft een gat. Alleen de weergave:
   1944-1945 komt niet in de lijst per seizoen, telt niet mee bij aantallen seizoenen en hoort niet bij de selectie van 1944-45
   (`BRUG_SEIZOENEN` in `site/assets/logic.js`).
+- Periode van een speler in de amateurtijd (besluit Dave 2-1-2027: "in de amateur tijd mag je oefenduels meenemen in de periode, zeker
+  omdat sommige seizoenen geen competitie hadden"): seizoenen waarin hij alleen in de opstelling van een oefenduel stond, horen bij zijn
+  periode (`stats.json` → `spelers[id].seizoenen_amateur`). Officiële duels, doelpunten, aantallen seizoenen in ranglijsten, records,
+  debuut en laatste officiële duel tellen alleen officiële duels. In het betaald voetbal niet (proefspelers in oefenduels).
 - Jubilea, mijlpalen, records, trainers en scheidsrechters tellen alleen het profvoetbal.
 - Toernooien uit de amateurtijd (LVB-wisselschild, Venlo-beker, Zilveren Bal 1954) zijn geen
   officiële duels (type `V`, `soort: "toernooi"`). Gewonnen toernooien en de kampioenschappen uit

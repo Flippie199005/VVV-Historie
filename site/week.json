@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2027-01-01",
- "gebouwd_met": "2027-01-01",
+ "peildatum": "2027-01-02",
+ "gebouwd_met": "2027-01-02",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -111,31 +111,13 @@
  ],
  "jarigen_nu": [
   {
-   "id": "harrie-schreurs",
-   "naam": "Harrie Schreurs",
-   "d": "2026-12-31",
-   "jaren": 72,
-   "rol": "speler",
-   "wedstrijden": 94,
-   "dag": "gisteren"
-  },
-  {
-   "id": "danny-holla",
-   "naam": "Danny Holla",
-   "d": "2026-12-31",
-   "jaren": 39,
-   "rol": "speler",
-   "wedstrijden": 20,
-   "dag": "gisteren"
-  },
-  {
    "id": "rene-eijer",
    "naam": "René Eijer",
    "d": "2027-01-01",
    "jaren": 64,
    "rol": "speler",
    "wedstrijden": 74,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "ennio-van-der-gouw",
@@ -144,7 +126,7 @@
    "jaren": 26,
    "rol": "speler",
    "wedstrijden": 37,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "lasse-wehmeyer",
@@ -153,6 +135,24 @@
    "jaren": 25,
    "rol": "speler",
    "wedstrijden": 62,
+   "dag": "vandaag"
+  },
+  {
+   "id": "mendel-witzenhausen",
+   "naam": "Mendel Witzenhausen",
+   "d": "2027-01-03",
+   "jaren": 51,
+   "rol": "speler",
+   "wedstrijden": 67,
+   "dag": "morgen"
+  },
+  {
+   "id": "remco-torken",
+   "naam": "Remco Torken",
+   "d": "2027-01-03",
+   "jaren": 55,
+   "rol": "speler",
+   "wedstrijden": 16,
    "dag": "morgen"
   }
  ],
@@ -186,7 +186,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 7,
+  "dagen": 6,
   "feiten": [
    {
     "kop": "Stand",
