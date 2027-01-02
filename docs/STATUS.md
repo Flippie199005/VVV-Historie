@@ -1406,6 +1406,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- **Oprichters gekoppeld (2-1-2027, opdracht coördinator):** in `oprichting.json` per oprichter `persoon`, `persoon_koppeling` en
+  `persoon_grond` (intern). Waarschijnlijk: Theij Breuers → `th-breuers`, Louis Lebesque → `lebesque`; twijfel (niet gekoppeld): Harrij Drost,
+  Joechem Goud, Sjaak en Sjang Truyen, Toën Haanen, M. Toebosch; geen kandidaat: de andere tien. De publieke notitie bij Louis Lebesque is
+  intern gemaakt (het label zegt hetzelfde); het vertaalpunt voor D is vervallen. Correctie: "W. Dielen" (17-1-1909) stond op het ID van
+  bestuurder W. Dielen (`w-dielen`) en staat nu op Wilhelm Dielen (`dielen`), zoals in de latere opstellingen.
 - **Lebesque gekoppeld aan oprichter Louis Lebesque (2-1-2027, onderzoek van Dave):** `lebesque` heet nu Louis Lebesque (Louis
   Corneille Hubert, geboren Venlo 15-9-1890, overleden Venlo 22-6-1961), `koppeling: waarschijnlijk`, schrijfwijze "L. Lebesque". Grond:
   de ledenopgave van VVV in Het Sportblad 31-1-1907 (nagelezen) kent één Lebesque, L.; oprichter Louis Lebesque in het Dagblad voor
@@ -2834,6 +2839,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **Oprichters, twijfelgevallen voor Dave (2-1-2027):** niet gekoppeld, met advies:
+  - Joechem Goud – speler Goudt (22-4-1906): enige Goudt, maar geen voorletter bij de speler. Advies: waarschijnlijk koppelen.
+  - Harrij Drost – speler Drost (6-1-1907): in januari 1907 waren er J. en H. Drost. Advies: niet koppelen.
+  - Sjaak en Sjang Truyen – speler Truijen (1910-11): twee kandidaten. Advies: niet koppelen.
+  - Toën Haanen – speler Haanen (1917-18): A. Haanen is lid in 1907 en 1909, de speler tien jaar later zonder voorletter. Advies: niet
+    koppelen tot een opstelling de voorletter geeft.
+  - M. Toebosch – speler Toebosch (1910-11): de ledenopgave van 1909 heeft "H. Coebosch" (vermoedelijk H. Toebosch). Advies: niet koppelen.
+  - zonder kandidaat in de data: Louis Dielen (speler Dielen is Wilhelm), Sjarel Hendrickx, Bér Janssen (speler Jansen 1907 is H.), Sef
+    Laemers, Tiesum Lebesque, Handrie en Sjaak Winters, Louis Engels, Jeu en Jep Geominy.
 - **Lebesque en de eerste voorzitter, voor Dave (2-1-2027):**
   - Tiesum Lebesque: de lijst van gehuldigde oprichters (Dagblad voor Noord-Limburg 27-4-1953, nagelezen) heeft "Al. Lebesque" en daarnaast
     "L. Lebesque"; de "M." uit De Sportkroniek 27-4-1953 kon ik niet nalezen (Delpher-zoeken via SRU en delpher.nl is vanuit de pipeline
@@ -3357,10 +3371,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1953-54: Brinkman (Hay of Sjraar), Heger en Gubbels zonder voornaam staan in `genoemd`.
 
 **Klaar voor andere chat**
-- **D – persoonsnotitie Louis Lebesque (2-1-2027):** nieuwe publieke notitie bij `lebesque` (`personen_extra.json`), nu alleen NL:
-  "Het wedstrijdbericht van 6-1-1907 noemt alleen \"Lebesque\"; de ledenopgave van VVV van januari 1907 kent één Lebesque, L. Daarom
-  waarschijnlijk oprichter Louis Lebesque; geen bron noemt hem met voorletter als speler." Graag DE/EN als persoonsnotities vertaald worden.
-  De oprichter-notitie bij Louis Lebesque in `oprichting.json` is ook nieuw (die worden niet vertaald).
+- **C – oprichters gekoppeld aan personen (2-1-2027, wens Dave "melding of symbool bij oprichters"):** nieuwe velden per oprichter in
+  `oprichting.json` → `data.json` `oprichting.oprichters[]`: `persoon` (vast persoons-ID, alleen bij een koppeling), `persoon_koppeling`
+  (`zeker` | `waarschijnlijk` | `twijfel`; ontbreekt = geen kandidaat in de data) en `persoon_grond` (interne grond, helemaal `[[intern: …]]`).
+  Graag in DATAMODEL; het label "Oprichter 1903" alleen bij `zeker`/`waarschijnlijk`. Let op: `publicatie.py` maakt van de interne grond
+  "Uitgezocht door de redactie."; die tekst hoort niet op de site, dus graag `persoon_grond` niet meenemen in `data.json`. Nu gekoppeld:
+  `th-breuers` (Theij Breuers) en `lebesque` (Louis Lebesque), beide waarschijnlijk.
 - ~~**D – standnotitie 1906-07 (1-1-2027):** Het Sportblad 14-3-1907 (p. 16) geeft de stand van afdeling 2C: VVV 4 2-2-0 17-8 6,
   Sparta 2 0-1-1 6-11 1, Helmond 2 2 0-1-1 2-6 1. Op dezelfde bladzijde verklaart de bond Helmond 2 – Sparta (5-2, 3-3-1907) ongeldig; het
   duel zou op 24-3-1907 op het terrein van Sparta opnieuw gespeeld worden. Onze stand telt die 5-2 nog mee en is dus niet goed. B zet de

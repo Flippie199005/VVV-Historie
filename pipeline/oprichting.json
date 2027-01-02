@@ -33,114 +33,141 @@
    "naam": "Theij Breuers",
    "naam_1953": "Th. Breuers",
    "woonplaats_1953": "Venlo",
-   "in_leven_1953": true
+   "in_leven_1953": true,
+   "persoon": "th-breuers",
+   "persoon_koppeling": "waarschijnlijk",
+   "persoon_grond": "[[intern: speler \"Breuers\" van 6-1-1907 (bondsbericht, geen voorletter); de ledenopgave januari 1907 (Het Sportblad 31-1-1907) kent één Breuers, Th.; in 1909 staat er een Ch. Breuers, maar het duel is van januari 1907. Gerard Breuers (geboren 1896) is een andere persoon.]]"
   },
   {
    "naam": "Louis Dielen",
    "naam_1953": "L. Dielen",
    "woonplaats_1953": "Heerlen",
    "in_leven_1953": true,
-   "notitie": "in 1910 2e commissaris van de Limburgsche Voetbalbond (LVB), woonplaats Venlo (Voetbal-jaarboekje 1910-1911)"
+   "notitie": "in 1910 2e commissaris van de Limburgsche Voetbalbond (LVB), woonplaats Venlo (Voetbal-jaarboekje 1910-1911)",
+   "persoon_grond": "[[intern: geen persoon met voorletter L. Dielen in de data. Speler Dielen is Wilhelm Dielen (W.); de bestuurder W. Dielen (1914) en keeper Dielen (3-4-1910, zonder voorletter) zijn niet L. In de ledenopgave januari 1907 (Het Sportblad 31-1-1907) en ledenopgave oktober 1909 (Het Sportblad 28-10-1909) staat L. Dielen, in 1909 ook W. en H. Dielen.]]"
   },
   {
    "naam": "Harrij Drost",
    "naam_1953": "H. Drost",
    "woonplaats_1953": "Venlo",
    "in_leven_1953": true,
-   "notitie": "eerste penningmeester (als H. Drost)"
+   "notitie": "eerste penningmeester (als H. Drost)",
+   "persoon_koppeling": "twijfel",
+   "persoon_grond": "[[intern: speler \"Drost\" (6-1-1907) zonder voorletter; de ledenopgave januari 1907 (Het Sportblad 31-1-1907) heeft J. en H. Drost. Jac. Drost (J.) is een andere persoon. Advies: niet koppelen.]]"
   },
   {
    "naam": "Joechem Goud",
    "naam_1953": "J. Goudt",
    "woonplaats_1953": "Amsterdam",
    "in_leven_1953": true,
-   "notitie": "op de beugelbaan van café Goud(t) werd de club opgericht"
+   "notitie": "op de beugelbaan van café Goud(t) werd de club opgericht",
+   "persoon_koppeling": "twijfel",
+   "persoon_grond": "[[intern: speler \"Goudt\" (22-4-1906) zonder voorletter; geen Goudt in de ledenopgaven 1907 en 1909, geen andere Goudt bekend. Advies: waarschijnlijk (enige Goudt), maar de regel vraagt een voorletter.]]"
   },
   {
    "naam": "Sjaak Truyen",
    "naam_1953": "J. Truijen of Jc. Truijen",
    "woonplaats_1953": "Parijs",
    "in_leven_1953": true,
-   "koppeling_onzeker": true
+   "koppeling_onzeker": true,
+   "persoon_koppeling": "twijfel",
+   "persoon_grond": "[[intern: speler \"Truijen\" (1910-11) zonder voorletter; twee oprichters Truyen (J. en Jc.), in de ledenopgave januari 1907 (Het Sportblad 31-1-1907) J. Truiens. Advies: niet koppelen.]]"
   },
   {
    "naam": "Toën Haanen",
    "naam_1953": "A. Haanen",
    "woonplaats_1953": "Venlo",
-   "in_leven_1953": true
+   "in_leven_1953": true,
+   "persoon_koppeling": "twijfel",
+   "persoon_grond": "[[intern: speler \"Haanen\" (1917-18) zonder voorletter; A. Haanen staat in de ledenopgave januari 1907 (Het Sportblad 31-1-1907) en ledenopgave oktober 1909 (Het Sportblad 28-10-1909), maar de speler is tien jaar later. Advies: niet koppelen tot een opstelling de voorletter geeft.]]"
   },
   {
    "naam": "Sjarel Hendrickx",
    "naam_1953": "Ch. Hendrix",
    "woonplaats_1953": "Venlo",
-   "in_leven_1953": true
+   "in_leven_1953": true,
+   "persoon_grond": "[[intern: geen passende persoon: speler A. Hendrikx (1920-21) heeft een andere voorletter; clubmensen Hendrix zijn van na 1960.]]"
   },
   {
    "naam": "Bér Janssen",
    "naam_1953": "L. Janssen",
    "woonplaats_1953": "Venlo",
    "in_leven_1953": true,
-   "koppeling_onzeker": true
+   "koppeling_onzeker": true,
+   "persoon_grond": "[[intern: geen L. Janssen in de data. Speler \"Jansen\" (6-1-1907) is volgens de ledenopgave januari 1907 (Het Sportblad 31-1-1907) H. Janssen; de latere Janssens hebben andere voorletters of geen. In de ledenopgave oktober 1909 (Het Sportblad 28-10-1909) staan L. en W. Janssen.]]"
   },
   {
    "naam": "Sef Laemers",
    "naam_1953": "Jos. Lamers",
    "woonplaats_1953": "Venlo",
-   "in_leven_1953": true
+   "in_leven_1953": true,
+   "persoon_grond": "[[intern: geen Lamers/Laemers in de data.]]"
   },
   {
    "naam": "Louis Lebesque",
    "naam_1953": "L. Lebesque",
    "woonplaats_1953": "Venlo",
    "in_leven_1953": true,
-   "notitie": "waarschijnlijk de speler Lebesque van VVV – Sparta (6-1-1907): de ledenopgave van januari 1907 (Het Sportblad 31-1-1907) kent één Lebesque, L."
+   "persoon": "lebesque",
+   "persoon_koppeling": "waarschijnlijk",
+   "persoon_grond": "[[intern: speler \"Lebesque\" van 6-1-1907 (bondsbericht, geen voorletter); de ledenopgave januari 1907 (Het Sportblad 31-1-1907) kent één Lebesque, L.; levensdata uit Genealogie Online via onderzoek van de beheerder (niet zelf nagelezen).]]"
   },
   {
    "naam": "Tiesum Lebesque",
    "naam_1953": "Al. Lebesque",
    "woonplaats_1953": "Venlo",
    "in_leven_1953": true,
-   "koppeling_onzeker": true
+   "koppeling_onzeker": true,
+   "persoon_grond": "[[intern: geen speler of clubmens; niet in de ledenopgave van januari 1907.]]"
   },
   {
    "naam": "Sjang Truyen",
    "naam_1953": "J. Truijen of Jc. Truijen",
    "woonplaats_1953": "Venlo",
    "in_leven_1953": true,
-   "koppeling_onzeker": true
+   "koppeling_onzeker": true,
+   "persoon_koppeling": "twijfel",
+   "persoon_grond": "[[intern: zie Sjaak Truyen: twee kandidaten voor de speler Truijen (1910-11). Advies: niet koppelen.]]"
   },
   {
    "naam": "Handrie Winters",
    "naam_1953": "H. Winters",
    "woonplaats_1953": "Venlo",
-   "in_leven_1953": true
+   "in_leven_1953": true,
+   "persoon_grond": "[[intern: geen Winters in de data.]]"
   },
   {
    "naam": "Sjaak Winters",
    "naam_1953": "J. Winters",
    "woonplaats_1953": "Venlo",
    "in_leven_1953": true,
-   "notitie": "vermoedelijk Jac. Winters, de eerste secretaris; in 1928 25 jaar onafgebroken lid en vicevoorzitter"
+   "notitie": "vermoedelijk Jac. Winters, de eerste secretaris; in 1928 25 jaar onafgebroken lid en vicevoorzitter",
+   "persoon_grond": "[[intern: geen persoon in de data (de eerste secretaris Jac. Winters staat alleen in eerste_bestuur en personen van oprichting.json, niet in club.txt).]]"
   },
   {
    "naam": "Louis Engels",
    "naam_1953": "Mevr. Engels (postuum)",
-   "in_leven_1953": false
+   "in_leven_1953": false,
+   "persoon_grond": "[[intern: geen persoon in de data (L. Engels staat in de ledenopgave oktober 1909 (Het Sportblad 28-10-1909)).]]"
   },
   {
    "naam": "Jeu Geominy",
    "naam_1953": "Mevr. Geominy (postuum)",
-   "in_leven_1953": false
+   "in_leven_1953": false,
+   "persoon_grond": "[[intern: geen persoon in de data (M. en J. Geominy in de ledenopgave januari 1907 (Het Sportblad 31-1-1907)).]]"
   },
   {
    "naam": "Jep Geominy",
-   "in_leven_1953": false
+   "in_leven_1953": false,
+   "persoon_grond": "[[intern: geen persoon in de data.]]"
   },
   {
    "naam": "M. Toebosch",
    "naam_1953": "M. Toebosch",
    "in_leven_1953": true,
-   "notitie": "alleen in de lijst van gehuldigde oprichters (Dagblad voor Noord-Limburg 27-04-1953), niet in de lijst van 20-04-1953"
+   "notitie": "alleen in de lijst van gehuldigde oprichters (Dagblad voor Noord-Limburg 27-04-1953), niet in de lijst van 20-04-1953",
+   "persoon_koppeling": "twijfel",
+   "persoon_grond": "[[intern: speler \"Toebosch\" (1910-11, ook 22-5-1910) zonder voorletter; de ledenopgave oktober 1909 (Het Sportblad 28-10-1909) heeft \"H. Coebosch\", vermoedelijk H. Toebosch: een tweede kandidaat. Advies: niet koppelen.]]"
   }
  ],
  "oprichters_notitie": "De roepnamen en woonplaatsen komen uit het Dagblad voor Noord-Limburg van 20-04-1953 (17 namen). Op 25 april 1953 werden de oprichters gehuldigd; die lijst (Dagblad voor Noord-Limburg 27-04-1953) noemt de officiële voorletters en heeft één extra naam: M. Toebosch. Bij de overleden oprichters namen de weduwen de onderscheiding in ontvangst. Waar de koppeling tussen roepnaam en voorletters niet zeker is, staat koppeling_onzeker. Opvallend: de eerste voorzitter M. van Gasselt staat in geen van beide lijsten; in 1953 kreeg een M. van Gasselt wel een onderscheiding als oud-lid.",
