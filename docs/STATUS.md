@@ -8,6 +8,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Soort club voor de tegenstanders (2-1-2027, besluit Dave).** `pipeline/clubsoort.json`: 405 van de 560 tegenstanders zonder soort
+  ingevuld (prof 123 plus 6 via `moeder`, amateur 230, overig 52); nog 149 zonder soort (CONTROLE.md). `stats.json` ongewijzigd.
+  - Nederland: bron is de Wikipedia-lijst van betaaldvoetbalclubs in Nederland; een Nederlandse club die er niet op staat is amateur.
+    Per geval nagelezen: HVV Helmond (= Helmond, prof), VV Baronie (Baronie-DNL, prof), SV DOSKO (prof), RKSV Sittardia, Roda Sport,
+    Rapid JC (Sittard, Sittardsche Boys, Kerkrade, Bleijerheide en Juliana gingen in een fusie op: amateur), SC Helmondia. Naamgenoten
+    (Velocitas uit Breda, Wilhelmina uit Roermond en Maastricht, Emma uit Treebeek) zijn amateur. De lijn staat in AFSPRAKEN (*Telregels*).
+  - Combinaties van profclubs (PSV, Roda JC, RKC Waalwijk, 1. FC Köln) via `moeder`, besluit Dave 2-1-2027; combinaties met amateurs,
+    gelegenheids-, militaire, bonds- en nationale elftallen `overig`. FC VVV (B) en (C) prof (eigen elftallen van VVV).
+  - Buitenland: prof voor clubs die in een profdivisie speelden (Bundesliga, 2. Bundesliga, 3. Liga, Oberliga West; Belgische eerste klasse;
+    Football League; buitenlandse topdivisies), met het Wikipedia-artikel van de club als bron. Die artikelen zijn niet elk afzonderlijk
+    opgehaald: Wikipedia liet door de limiet op verzoeken maar een tiental pagina's toe. Dorps- en regionale clubs en vooroorlogse Duitse
+    clubs zonder latere profclub zijn onbekend gebleven.
 - **1960-61, besluit Dave 1-1-2027 ("je mag de krant volgen dat is bron die we hebben").** `match_fix.json`, `wedstrijd_bronnen.json`,
   `stadions.json`:
   - Feyenoord – VVV 8-1-1961 (3-3): verloop volgens de kranten, 0-1 Teeuwen, 1-1 Schouten (8), 2-1 Van der Gijp (24), rust, 2-2 Frans de
@@ -1184,6 +1196,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Wacht op Dave: soort club (2-1-2027).**
+    - Helmondia (33 duels, 1909-1954) en Kolping SDW: gingen in 1955 op in Helmondia '55, dat betaald voetbal speelde (1955-1967) en de
+      oprichtingsdatum van Helmondia aanhield. Advies: prof (zelfde club onder nieuwe naam), maar de duels van 1909-1915 liggen vóór de
+      oprichting van SC Helmondia (1916); eerst nagaan welke Helmondia dat was.
+    - TOP (1939-40) en SV TOP (beker 2000-01): TOP Oss staat op de lijst; Wikipedia-artikel niet op te halen (limiet). Advies: TOP prof
+      als het TOP uit Oss is; SV TOP nakijken (amateurtak?).
+    - Stormvogels (Zilveren Bal 1953 in Rotterdam, oefenduel 1982): IJmuiden (prof 1954-1963) of een naamgenoot; niet vast te stellen.
+    - Heerlen Sport en Heerlen Sport (oud): niet op de lijst; nagaan of een van beide een voorloper van een profclub is.
+    - VVV-Venlo (uitshirt) (intern duel 2024) en Friesland (VDZ-toernooi 1949, club of selectie?): nog leeg.
+    - 't Zesde en Wilhelmina (Maastricht) waren militaire verenigingen in de bondscompetitie; als club ingevuld (amateur).
+    - Schrijfvarianten (niet samengevoegd): Tongeren en SK Tongeren; Borussia (Mönchengladbach) en Borussia Mönchengladbach; Meidericher SpV
+      en MSV Duisburg, FC Bayer 05 Uerdingen en KFC Uerdingen 05 (oude namen); Swift en Swift '36; SV Herkenbosch en SV Herkenbosch '39;
+      Dongen en VV Dongen; Veritas en VV Veritas; HVV en HVV (Den Haag); Maurits en Staatsmijn Maurits; Quick (Sittard) en Sittard.
+    - Nog 149 zonder soort, vooral clubs zonder land ("?", 65), kleine Duitse (56) en Belgische clubs (15).
   - **Krantenonderzoek 1960-61, lijst a-e: afgehandeld (besluit Dave 1-1-2027, "je mag de krant volgen dat is bron die we hebben"),
     zie *Af*.** Nog open: 75 kleine minuutverschillen (1-3 minuten) met TM in CONTROLE.md, op besluit niet nu.
   - **Uitzetten: `docs/prompts/laatste_doelpunten.md` (26-12-2026).** 80 duels in 2 rondes; het antwoord voert rol A in.

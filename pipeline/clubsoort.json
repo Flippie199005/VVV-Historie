@@ -1,4 +1,1625 @@
 {
  "_uitleg": "Soort club per tegenstander (besluit Dave 2-1-2027), voor wat de bouw niet zelf afleidt. Automatisch prof: elke club die in de proftijd in een profcompetitie of nacompetitie (c C of P, niet tp A) tegen VVV speelde, ook in de NBVB tegen Sportclub Venlo '54; die hoeven hier niet. Jeugd-, jong-, U23-, tweede en reserve-elftallen (Jong X, X U23, X II, X 2) krijgen vanzelf de soort van hun moederclub; lukt dat niet uit de naam, geef dan {moeder, bron}. Verder: clubnaam zoals in de wedstrijden (of een oude naam uit club_aliassen.json) → {soort, bron}. soort: prof (heeft ooit betaald voetbal gespeeld), amateur, of overig (alleen elftallen die geen club zijn: militair, nationaal, bonds-, gelegenheids- en gecombineerd elftal; een combinatie van alleen profclubs eerst aan Dave voorleggen). bron is verplicht: naamsvermelding, bijv. 'Wikipedia: <artikel>'. Een amateur die de bouw als prof ziet, stopt de bouw. Chat A vult aan; lijst zonder soort in docs/CONTROLE.md. Chat C, 2-1-2027.",
- "clubs": {}
+ "clubs": {
+  "'t Gooi": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "'t Tweede": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "'t Zesde": {
+   "soort": "amateur",
+   "bron": "Wikipedia: VV Baronie (ging in 1929 op in de fusieclub Baronie)"
+  },
+  "(selectie) Walsberg": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "1. FC Köln": {
+   "soort": "prof",
+   "bron": "Wikipedia: 1. FC Köln"
+  },
+  "1. FC Köln (comb.)": {
+   "moeder": "1. FC Köln",
+   "bron": "besluit Dave 2-1-2027: combinatie van alleen profclubs geldt als profclub"
+  },
+  "ADO": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (ADO Den Haag)"
+  },
+  "AFC (Amsterdam)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Achilles 1894": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Al Jazira": {
+   "soort": "prof",
+   "bron": "Wikipedia: Al Jazira Club"
+  },
+  "Al Rayyan": {
+   "soort": "prof",
+   "bron": "Wikipedia: Al-Rayyan SC"
+  },
+  "Al Shabab (SAU)": {
+   "soort": "prof",
+   "bron": "Wikipedia: Al-Shabab (Riyad)"
+  },
+  "Alemannia Aachen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Alemannia Aachen"
+  },
+  "Alexandria (Apeldoorn)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Alliance": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Almania": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Amsterdamsch elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Anderlecht": {
+   "soort": "prof",
+   "bron": "Wikipedia: RSC Anderlecht"
+  },
+  "Arminia Bielefeld": {
+   "soort": "prof",
+   "bron": "Wikipedia: Arminia Bielefeld"
+  },
+  "Arnhemse Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Athletic de Bilbao": {
+   "soort": "prof",
+   "bron": "Wikipedia: Athletic Club"
+  },
+  "Atromitos": {
+   "soort": "prof",
+   "bron": "Wikipedia: Atromitos FC"
+  },
+  "BVV": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Baarlo": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Baexem": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Bahia": {
+   "soort": "prof",
+   "bron": "Wikipedia: EC Bahia"
+  },
+  "Baronie-DNL": {
+   "soort": "prof",
+   "bron": "Wikipedia: VV Baronie"
+  },
+  "Bayer Leverkusen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Bayer 04 Leverkusen"
+  },
+  "Be Quick (Zutphen)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Beerschot": {
+   "soort": "prof",
+   "bron": "Wikipedia: Beerschot VAC"
+  },
+  "Belfeldia": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Bennekom": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Besiktas": {
+   "soort": "prof",
+   "bron": "Wikipedia: Beşiktaş JK"
+  },
+  "Blackburn Rovers": {
+   "soort": "prof",
+   "bron": "Wikipedia: Blackburn Rovers FC"
+  },
+  "Blackpool": {
+   "soort": "prof",
+   "bron": "Wikipedia: Blackpool FC"
+  },
+  "Blauw Geel '38": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Blauw Geel (2e kl. am.)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt een amateurklasse"
+  },
+  "Bleijerheide": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Roda Sport (ging in 1954 op in de fusieclub Roda Sport)"
+  },
+  "Born": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Borussia (Mönchengladbach)": {
+   "soort": "prof",
+   "bron": "Wikipedia: Borussia Mönchengladbach"
+  },
+  "Borussia Dortmund": {
+   "soort": "prof",
+   "bron": "Wikipedia: Borussia Dortmund"
+  },
+  "Borussia Mönchengladbach": {
+   "soort": "prof",
+   "bron": "Wikipedia: Borussia Mönchengladbach"
+  },
+  "Borussia Neunkirchen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Borussia Neunkirchen"
+  },
+  "Botev Plodviv": {
+   "soort": "prof",
+   "bron": "Wikipedia: Botev Plovdiv"
+  },
+  "Boxtel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Brabantia": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Breda": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Bredania": {
+   "soort": "amateur",
+   "bron": "Wikipedia: VV Baronie (ging in 1929 op in de fusieclub Baronie)"
+  },
+  "Bristol Rovers": {
+   "soort": "prof",
+   "bron": "Wikipedia: Bristol Rovers FC"
+  },
+  "Cadetten (garnizoen Venlo)": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Caesar": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Cercle Brugge": {
+   "soort": "prof",
+   "bron": "Wikipedia: Cercle Brugge"
+  },
+  "Charleroi": {
+   "soort": "prof",
+   "bron": "Wikipedia: Sporting Charleroi"
+  },
+  "Chicago Sting": {
+   "soort": "prof",
+   "bron": "Wikipedia: Chicago Sting"
+  },
+  "Comb. Arnhem": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Comb. Venray - Wittenhorst": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Combinatie Irene/Blerick": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Concordia (Maastricht)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Cruzeiro": {
+   "soort": "prof",
+   "bron": "Wikipedia: Cruzeiro EC"
+  },
+  "DESM Weert": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "DEVO": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "DJCK Leuth": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "DOSKO": {
+   "soort": "prof",
+   "bron": "Wikipedia: SV DOSKO"
+  },
+  "DOVO": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "De Spechten": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "De Ster": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "De Treffers": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "De Valk": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Derby County": {
+   "soort": "prof",
+   "bron": "Wikipedia: Derby County FC"
+  },
+  "Deurne": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Dongen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Duits Militair Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Dynamo Dresden": {
+   "soort": "prof",
+   "bron": "Wikipedia: Dynamo Dresden"
+  },
+  "EHC": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "EMM (oud)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "ESV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "EVV (Echt)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Egchel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Eindse Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Emma (Dordrecht)": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Emma (Treebeek)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Enter": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Essen (3e kl. am.)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt een amateurklasse"
+  },
+  "Excelsior '18 (Broekhuizenvorst)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Excelsior (3e kl. am.)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt een amateurklasse"
+  },
+  "Excelsior (4e kl. am.)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt een amateurklasse"
+  },
+  "Excelsior Maassluis": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "FC Barcelona": {
+   "soort": "prof",
+   "bron": "Wikipedia: FC Barcelona"
+  },
+  "FC Bayer 05 Uerdingen": {
+   "soort": "prof",
+   "bron": "Wikipedia: KFC Uerdingen 05"
+  },
+  "FC Grenchen": {
+   "soort": "prof",
+   "bron": "Wikipedia: FC Grenchen"
+  },
+  "FC Porto": {
+   "soort": "prof",
+   "bron": "Wikipedia: FC Porto"
+  },
+  "FC Steyl": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "FC VVV (B)": {
+   "soort": "prof",
+   "bron": "tweede elftal van VVV (intern duel)"
+  },
+  "FC VVV (C)": {
+   "soort": "prof",
+   "bron": "elftal van VVV (intern duel)"
+  },
+  "FC Vaslui": {
+   "soort": "prof",
+   "bron": "Wikipedia: FC Vaslui"
+  },
+  "FK. Slavia Sofia": {
+   "soort": "prof",
+   "bron": "Wikipedia: Slavia Sofia"
+  },
+  "Ferencváros": {
+   "soort": "prof",
+   "bron": "Wikipedia: Ferencvárosi TC"
+  },
+  "Foggia": {
+   "soort": "prof",
+   "bron": "Wikipedia: Calcio Foggia 1920"
+  },
+  "Fortuna (Vlaardingen)": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Fortuna Düsseldorf": {
+   "soort": "prof",
+   "bron": "Wikipedia: Fortuna Düsseldorf"
+  },
+  "GFC '33": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "GFC Goor": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "GRVC Rolduc": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "GSC (Roermond)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Garnizoen Venlo": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Geldrop": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Gemert": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Germanicus (Roermond)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Getafe": {
+   "soort": "prof",
+   "bron": "Wikipedia: Getafe CF"
+  },
+  "Goes": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Grashoek": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Grathem": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Grenzland-Auswahl": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Groesbeekse Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Groot Helden": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Gudok": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "HBS": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "HBS (Maastricht)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "HEC": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "HRC '27": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "HVV (Den Haag)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "HVV Te Werve": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Halmstads BK": {
+   "soort": "prof",
+   "bron": "Wikipedia: Halmstads BK"
+  },
+  "Hapert": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Hapoel Haifa": {
+   "soort": "prof",
+   "bron": "Wikipedia: Hapoel Haifa"
+  },
+  "Hapoel Kfar Saba": {
+   "soort": "prof",
+   "bron": "Wikipedia: Hapoel Kfar Saba"
+  },
+  "Heel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Heer": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Helden": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Helden Combinatie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Helders Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Helderse Amateur Selectie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Helmond": {
+   "soort": "prof",
+   "bron": "Wikipedia: HVV Helmond"
+  },
+  "Hercules (Utrecht)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Hereford United": {
+   "soort": "prof",
+   "bron": "Wikipedia: Hereford United FC"
+  },
+  "Hero": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Hoensbroek": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "IJsselmeervogels": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "IVO": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Inter Bratislava": {
+   "soort": "prof",
+   "bron": "Wikipedia: Inter Bratislava"
+  },
+  "JVC Cuijk": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Jong Genk": {
+   "moeder": "RC Genk",
+   "bron": "Wikipedia: KRC Genk (beloftenelftal)"
+  },
+  "Juliana": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Rapid JC (het eerste elftal ging in 1954 op in de fusieclub Rapid JC; Juliana speelde daarna als amateurclub verder)"
+  },
+  "KACM (Marrakech)": {
+   "soort": "prof",
+   "bron": "Wikipedia: Kawkab Marrakech"
+  },
+  "KAS Eupen": {
+   "soort": "prof",
+   "bron": "Wikipedia: KAS Eupen"
+  },
+  "KFC Uerdingen 05": {
+   "soort": "prof",
+   "bron": "Wikipedia: KFC Uerdingen 05"
+  },
+  "KV Kortrijk": {
+   "soort": "prof",
+   "bron": "Wikipedia: KV Kortrijk"
+  },
+  "KV Mechelen": {
+   "soort": "prof",
+   "bron": "Wikipedia: KV Mechelen"
+  },
+  "KVC Westerlo": {
+   "soort": "prof",
+   "bron": "Wikipedia: KVC Westerlo"
+  },
+  "Kempense Combinatie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Kerkrade": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Roda Sport (ging in 1954 op in de fusieclub Roda Sport)"
+  },
+  "Kimbria": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Kinheim (oud)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Kozakken Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Kreis Elftal Moers": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Kreis Koblenz": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Kring Horst": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Leeuwarden": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Leicester City": {
+   "soort": "prof",
+   "bron": "Wikipedia: Leicester City FC"
+  },
+  "Lierse SK": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lierse SK"
+  },
+  "Limburgs (Olympisch) Amateur Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Limburgs Amateur Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Limburgsch bondselftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Limburgsch elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Limburgse Jagers": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Limburgse amateurs": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Linne": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Loenermark": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Lokomotiv Plovdiv": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lokomotiv Plovdiv"
+  },
+  "Lommel SK": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lommel SK"
+  },
+  "Longa": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "MGS": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "MSV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "MSV Duisburg": {
+   "soort": "prof",
+   "bron": "Wikipedia: MSV Duisburg"
+  },
+  "MVC '19": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "MZM": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Maasbracht": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Maccabi Petah Tikva": {
+   "soort": "prof",
+   "bron": "Wikipedia: Maccabi Petach Tikwa"
+  },
+  "Maccabi Tel Aviv": {
+   "soort": "prof",
+   "bron": "Wikipedia: Maccabi Tel Aviv"
+  },
+  "Maurits": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Meidericher SpV": {
+   "soort": "prof",
+   "bron": "Wikipedia: MSV Duisburg"
+  },
+  "Merefeldia": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Merselo": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Merthyr Tydfil": {
+   "soort": "prof",
+   "bron": "Wikipedia: Merthyr Tydfil FC"
+  },
+  "Middelburg": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Militair elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Militairen": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "NES (Nijmegen)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "NVB (Hattem)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Nederlands Amateur Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Nederlands Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Nederlands militair elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Neptunus": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Nevelo": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Nieuw Weerdinge": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Nieuwenhoorn": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Nijmeegs elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Nijmeegse combinatie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Noord-Limburgs Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Noord-Limburgse Selectie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Norwich City": {
+   "soort": "prof",
+   "bron": "Wikipedia: Norwich City FC"
+  },
+  "OFI Kreta": {
+   "soort": "prof",
+   "bron": "Wikipedia: OFI Kreta"
+  },
+  "OH Leuven U23": {
+   "soort": "prof",
+   "bron": "Wikipedia: Oud-Heverlee Leuven"
+  },
+  "OJC Rosmalen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "ONS": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "OSS '20": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "OSV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "OVC '85": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Odra Opole": {
+   "soort": "prof",
+   "bron": "Wikipedia: Odra Opole"
+  },
+  "Officieren (Venlo)": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Oldenzaal": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Olympia (Boxmeer)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Olympique Lyon": {
+   "soort": "prof",
+   "bron": "Wikipedia: Olympique Lyonnais"
+  },
+  "Oranje Nassau": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Osasuna": {
+   "soort": "prof",
+   "bron": "Wikipedia: CA Osasuna"
+  },
+  "PAOK Saloniki": {
+   "soort": "prof",
+   "bron": "Wikipedia: PAOK Saloniki"
+  },
+  "PSV '35": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "PSV (comb.)": {
+   "moeder": "PSV",
+   "bron": "besluit Dave 2-1-2027: combinatie van alleen profclubs geldt als profclub"
+  },
+  "Palemig": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Panathinaikos": {
+   "soort": "prof",
+   "bron": "Wikipedia: Panathinaikos FC"
+  },
+  "Panningen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Paris Saint-Germain": {
+   "soort": "prof",
+   "bron": "Wikipedia: Paris Saint-Germain"
+  },
+  "Patronaat (Maastricht)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Picus": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Pope": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Purmersteijn": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Qatar": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Quick '20": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Quick (Amersfoort)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Quick (Nijmegen)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Quick (Sittard)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: RKSV Sittardia (vv Sittard speelde tot 1916 als Quick; fuseerde in 1950)"
+  },
+  "Quick Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Quick Boys (Katwijk)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RC Genk": {
+   "soort": "prof",
+   "bron": "Wikipedia: KRC Genk"
+  },
+  "RFC Roermond": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RK DEV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RK SVO": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RK Urmondia": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKC Waalwijk (comb.)": {
+   "moeder": "RKC Waalwijk",
+   "bron": "besluit Dave 2-1-2027: combinatie van alleen profclubs geldt als profclub"
+  },
+  "RKDSO": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKMSV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKMV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKSV Groene Ster": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKSV Nuenen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKSV Wittenhorst": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKTVV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKVB": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKVV Haelen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RKVV Sint Joost": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RSCA Futures": {
+   "moeder": "Anderlecht",
+   "bron": "Wikipedia: RSC Anderlecht (beloftenelftal)"
+  },
+  "RVV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "RWD Molenbeek": {
+   "soort": "prof",
+   "bron": "Wikipedia: RWD Molenbeek"
+  },
+  "Racing Gent (3e nat. klasse)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt de 3e nationale klasse"
+  },
+  "Raja Casablanca": {
+   "soort": "prof",
+   "bron": "Wikipedia: Raja Casablanca"
+  },
+  "Real Madrid": {
+   "soort": "prof",
+   "bron": "Wikipedia: Real Madrid"
+  },
+  "Real Sociedad": {
+   "soort": "prof",
+   "bron": "Wikipedia: Real Sociedad"
+  },
+  "Regioteam Garderen": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Rheden": {
+   "soort": "prof",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland"
+  },
+  "Rijnsburgse Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Robur et Velocitas": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Roda JC (comb.)": {
+   "moeder": "Roda JC Kerkrade",
+   "bron": "besluit Dave 2-1-2027: combinatie van alleen profclubs geldt als profclub"
+  },
+  "Roermond": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Roermond (Germanicus-combinatie)": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Roermondia": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Rohda Raalte": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Rood Wit (St. Willebrord)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Roodborstjes": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Roode Kruis-elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Rot-Weiss Essen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Rot-Weiss Essen"
+  },
+  "SC Fortuna Köln": {
+   "soort": "prof",
+   "bron": "Wikipedia: SC Fortuna Köln"
+  },
+  "SC Genemuiden": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SC Irene": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SC Lokeren": {
+   "soort": "prof",
+   "bron": "Wikipedia: KSC Lokeren"
+  },
+  "SC Verl": {
+   "soort": "prof",
+   "bron": "Wikipedia: SC Verl"
+  },
+  "SCH": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SHH Herten": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SK Beveren": {
+   "soort": "prof",
+   "bron": "Wikipedia: KSK Beveren"
+  },
+  "SK Lommel": {
+   "soort": "prof",
+   "bron": "Wikipedia: KFC Lommel SK"
+  },
+  "SK Tongeren": {
+   "soort": "prof",
+   "bron": "Wikipedia: KSK Tongeren"
+  },
+  "SSS '18": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Blerick": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Herkenbosch": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Herkenbosch '39": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Heythuysen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Lottum": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Meerssen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Roggel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV VELO": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SV Venray": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "SVH '39": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Schalke 04": {
+   "soort": "prof",
+   "bron": "Wikipedia: FC Schalke 04"
+  },
+  "Schijndel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Schwarz-Weiss Essen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Schwarz-Weiß Essen"
+  },
+  "Sevenum": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Sint-Truiden": {
+   "soort": "prof",
+   "bron": "Wikipedia: Sint-Truidense VV"
+  },
+  "Sittard": {
+   "soort": "amateur",
+   "bron": "Wikipedia: RKSV Sittardia (ging in 1950 op in de fusieclub Sittardia)"
+  },
+  "Sittardsche Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: RKSV Sittardia (ging in 1950 op in de fusieclub Sittardia)"
+  },
+  "Sparta '18": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Sparta (4e kl. am.)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt een amateurklasse"
+  },
+  "Sparta (Eindhoven)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Sparta (Sevenum)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Spijkenisse": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Sportclub Doesburg '65": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Sportclub Emma": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Sportfreunde Siegen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Sportfreunde Siegen"
+  },
+  "Sporting Lissabon": {
+   "soort": "prof",
+   "bron": "Wikipedia: Sporting Lissabon"
+  },
+  "Staatsmijn Emma": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Staatsmijn Maurits": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Standaard": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Stein": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Steun-elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Stork (Boxmeer)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Streekelftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Streekelftal Breyell": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Streekelftal Horst / Venray": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Streekelftal Meerlo": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Suriname": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Susteren": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Swalmen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Swift": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Swift '36": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "TAC": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "TAC (Tegelen)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "THOR 2 (Venlo)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "THOR Waterschei": {
+   "soort": "prof",
+   "bron": "Wikipedia: THOR Waterschei"
+  },
+  "TOP '27": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "TROS Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "TSC": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "TSV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "TSV (Tegelen)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Team VVCS": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Tegelen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Tegels Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Theole": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Tiglieja": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Tivoli": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Tongeren": {
+   "soort": "prof",
+   "bron": "Wikipedia: KSK Tongeren"
+  },
+  "Tottenham Hotspur": {
+   "soort": "prof",
+   "bron": "Wikipedia: Tottenham Hotspur FC"
+  },
+  "UDI '19": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "UEFA Jeugd (16-18 jaar)": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "UVV": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Urk": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VIOST": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VOS": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VSC (Tilburg)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV Boekel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV Chevremont": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV Dongen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV Heerlen '16": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV Reuver": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV UNA": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VV Veritas": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VVA (Amsterdam)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VVV '03": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "VVV Oude Glorie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Valkenburg": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Valkenswaard": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Velocitas": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Venloosch elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Venlosche Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Venlosche Selectie": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Venlosche militairen": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "VfB Stuttgart II": {
+   "soort": "prof",
+   "bron": "Wikipedia: VfB Stuttgart"
+  },
+  "VfL Bochum U23": {
+   "soort": "prof",
+   "bron": "Wikipedia: VfL Bochum"
+  },
+  "VfL Wolfsburg": {
+   "soort": "prof",
+   "bron": "Wikipedia: VfL Wolfsburg"
+  },
+  "Vianen Vooruit": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Viktoria Köln": {
+   "soort": "prof",
+   "bron": "Wikipedia: FC Viktoria Köln"
+  },
+  "Vitesse '08": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Vitesse (3e kl. am.)": {
+   "soort": "amateur",
+   "bron": "de wedstrijdbron noemt een amateurklasse"
+  },
+  "Vitesse (Maastricht)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Vlissingen": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Volt's Sportvereniging": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Vriendenschaar (Tiel)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Vroomshoopse Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "WSC": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Waalwijk": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Wacker Wien": {
+   "soort": "prof",
+   "bron": "Wikipedia: SC Wacker Wien"
+  },
+  "Wanssum": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Waregem": {
+   "soort": "prof",
+   "bron": "Wikipedia: KSV Waregem"
+  },
+  "Waubachse Boys": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Weert'08": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Werder Bremen": {
+   "soort": "prof",
+   "bron": "Wikipedia: Werder Bremen"
+  },
+  "West Bromwich Albion": {
+   "soort": "prof",
+   "bron": "Wikipedia: West Bromwich Albion FC"
+  },
+  "West Ham United Development Squad": {
+   "soort": "prof",
+   "bron": "Wikipedia: West Ham United FC"
+  },
+  "Westfalia Herne": {
+   "soort": "prof",
+   "bron": "Wikipedia: SC Westfalia Herne"
+  },
+  "Westlandia": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Westlands Elftal": {
+   "soort": "overig",
+   "bron": "gelegenheids-, bonds-, militair of nationaal elftal (naam in de wedstrijdgegevens)"
+  },
+  "Wiener Sportklub": {
+   "soort": "prof",
+   "bron": "Wikipedia: Wiener Sport-Club"
+  },
+  "Wilhelmina '08": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Wilhelmina (Maastricht)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Wilhelmina (Roermond)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Willem I": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Winterslag": {
+   "soort": "prof",
+   "bron": "Wikipedia: KFC Winterslag"
+  },
+  "Winterswijk": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Wit Groen (Vaals)": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Wit-Zwart": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Wormatia Worms": {
+   "soort": "prof",
+   "bron": "Wikipedia: Wormatia Worms"
+  },
+  "Wuppertaler SV": {
+   "soort": "prof",
+   "bron": "Wikipedia: Wuppertaler SV"
+  },
+  "Wylre": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "ZFC Zeilberg": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Zagreb": {
+   "soort": "prof",
+   "bron": "Wikipedia: NK Zagreb"
+  },
+  "Zaltbommel": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Zamalek": {
+   "soort": "prof",
+   "bron": "Wikipedia: Zamalek SC"
+  },
+  "Zeelandia": {
+   "soort": "amateur",
+   "bron": "Wikipedia: Lijst van betaaldvoetbalclubs in Nederland (staat er niet op)"
+  },
+  "Örgryte IS": {
+   "soort": "prof",
+   "bron": "Wikipedia: Örgryte IS"
+  }
+ }
 }
