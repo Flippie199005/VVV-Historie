@@ -4225,7 +4225,7 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   - Controleer de automatisch gevonden moederclubs van Eindhoven 2 (FC Eindhoven) en Wilhelmina 2 (Wilhelmina).
   - `overig` is alleen voor elftallen die geen club zijn. Combinaties van alleen profclubs, zoals "PSV (comb.)", "Roda JC (comb.)"
     en "RKC Waalwijk (comb.)", eerst aan Dave voorleggen.
-- **D – tegenstanders: prof/amateur en oefenduels (2-1-2027, wens Dave):** maak op de tegenstanderspagina onderscheid tussen
+- ~~**D – tegenstanders: prof/amateur en oefenduels (2-1-2027, wens Dave):**~~ (gedaan door D, 2-1-2027: zie D *Af*) maak op de tegenstanderspagina onderscheid tussen
   profclubs en amateurclubs op basis van `data.json` `clubsoort[club].s`: prof, amateur, overig, of onbekend als de club ontbreekt.
   - Voorstel: een facet of tabje "Soort club" met de keuzes Profclubs, Amateurclubs, Overige elftallen en Onbekend
     (DE Profiklubs / Amateurklubs / Andere Auswahlmannschaften / Unbekannt; EN Professional clubs / Amateur clubs / Other teams /
@@ -4352,6 +4352,17 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Tegenstanders: soort club en oefenduels (2-1-2027, punt van C, wens Dave): nieuw filter "Duels" (Officieel, standaard, of Oefenduels).
+  De cijfers in de tabel komen dan uit `tegenstanders` of uit `oefen_tegenstanders` en worden nooit opgeteld. Verder een filter
+  "Soort club" (Alle clubs, Profclubs, Amateurclubs, Overige elftallen, Onbekend; met aantallen) en een kolom "Soort club" (niet op
+  telefoon). Alles combineert met Tijdperk, Land, Bestaat nog en zoeken. Levert een zoekopdracht onder Officieel niets op, dan volgt eerst
+  de bestaande verwijzing naar de amateurtijd en daarna die naar de oefenduels (`#of-oefalt`), met de cijfers van de oefenduels. Kop
+  aangepast (profclub = heeft ooit betaald voetbal gespeeld). Clubs met alleen oefenduels krijgen links (`clink` kijkt ook naar
+  `oefen_tegenstanders`). Elke clubpagina heeft het label van de soort club (bij een elftal van een moederclub: "elftal van PSV" met
+  link) en een blok "Oefenduels (tellen niet mee)" per tijdperk. NL/DE/EN; test zonder vaste namen (de TSV-test blijft groen). Nagekeken
+  op 390 en 1280 px in drie talen: de tegenstanderspagina (ca. 540 clubs, opbouw binnen ca. 0,2 s), zoeken op Roggel, Gemert, Kozakken
+  Boys, SV Roggel, SV Blerick, Jong PSV, PSV (comb.), Militair elftal, MVV Maastricht en Heerlen (onbekend). Geen horizontale scroll en
+  geen consolefouten. Punt voor A onder Klaar voor andere chat. BUILD 2027-01-02-3.
 - Oprichters herkenbaar (2-1-2027, punt van C, wens Dave): op de persoonspagina staat onder de naam het label "★ Oprichter 1903"
   (DE "Gründer 1903", EN "Founder 1903"). Het linkt naar `#/vvv/oprichting/oprichters`: de router springt naar het deel "De oprichters"
   en zet de focus daar. Bij `opr: 2` staat er zichtbaar "(waarschijnlijk dezelfde persoon)" naast. In de spelerslijst, de spelerstabel en
@@ -4848,6 +4859,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **A – soort club onbekend (2-1-2027):** op de tegenstanderspagina staan nog 149 clubs zonder `clubsoort`: 7 met officiële duels
+  (in het betaald voetbal alleen SV TOP; verder onder meer Heerlen in de amateurtijd) en 142 met alleen oefenduels. De site toont ze
+  als "Soort onbekend"; aanvullen in `pipeline/clubsoort.json` als er een bron is.
 - ~~**C – seizoenen van een speler met oefenduels (1-1-2027), vraag:** apart veld met de seizoenen inclusief oefenduels?~~ (gedaan door C, 2-1-2027, besluit Dave: `spelers[id].seizoenen_amateur`, zie C *Klaar voor andere chat*)
 - ~~**C – selectie van seizoenen met alleen oefenduels (1-1-2027):** oefenspelers in de selectie.~~ (gedaan door C, 1-1-2027: `alleen_oefen`/`oefenduels`, zie C *Af* en C *Klaar voor andere chat*)
 - ~~**C/B – 1908-09 "geen competitie" (1-1-2027):** seizoensnotitie.~~ (gedaan door C, 1-1-2027: `stats.json` → `seizoenen[s].notitie`)

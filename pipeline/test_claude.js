@@ -130,6 +130,21 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const x=(DD.staff||[]).find(p=>p.id&&p.f!=='T'&&(p.src||[]).some(b=>b[0]&&b[0]!=='beheer'&&/^https?:/.test(b[1]||''))&&!(p.rollen||[]).length);ok(!!x,'data heeft een clubmens met een eigen bron');
    if(x){await go(nw,'#/speler/'+x.id);const t=txt(nw,'#main');const b=x.src.find(b=>b[0]&&b[0]!=='beheer');ok(t.includes(b[0])&&!t.includes('Bron: VVV-Venlo clubarchief'),x.id+': eigen bron getoond, niet het clubarchief');
     ok(!/undefined|null|NaN/.test(t),x.id+': geen undefined op de pagina')}}
+  // tegenstanders: soort club (clubsoort) en oefenduels (oefen_tegenstanders) apart van officieel; clubs met alleen oefenduels hebben een pagina en link
+  {const O=ST.oefen_tegenstanders||{},CS=DD.clubsoort||{};const oo=Object.keys(O).find(c=>O[c].alleen_oefen&&O[c].betaald&&!c.includes('/')&&DD.matches.some(m=>m.o===c));ok(!!oo,'stats heeft een club met alleen oefenduels');
+   const sel=async(k,v)=>{const e=nw.document.getElementById('of-'+k);e.value=v;e.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(15)};
+   await go(nw,'#/tegenstanders');ok(nw.document.getElementById('of-d').value==='o'&&nw.document.getElementById('of-tp').value==='b','tegenstanders: standaard officieel, betaald voetbal');
+   const rijN=c=>{const a=nw.document.querySelector('#main a[href="#/club/'+encodeURIComponent(c)+'"]');const tr=a&&a.closest('tr');return tr?tr.querySelectorAll('td.n')[0].textContent.trim():null};
+   await sel('d','v');const ov=Object.keys(O).filter(c=>O[c].betaald).sort((a,b)=>O[b].betaald.wedstrijden-O[a].betaald.wedstrijden)[0];
+   ok(rijN(ov)===String(O[ov].betaald.wedstrijden),'tegenstanders oefenduels: '+ov+' met het aantal oefenduels uit stats.json');
+   await sel('cs','prof');const rs=[...nw.document.querySelectorAll('#main tbody tr[data-href^="#/club/"]')].map(r=>decodeURIComponent(r.dataset.href.slice(7)));ok(rs.length>0&&rs.every(c=>(CS[c]||{}).s==='prof'),'tegenstanders: filter profclubs');
+   await sel('cs','');await sel('d','o');
+   if(oo){const q=nw.document.querySelector('#main form.filters input[type=search]');q.value=oo;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(15);
+     ok(!!nw.document.getElementById('of-oefalt')&&rijN(oo)===String(O[oo].betaald.wedstrijden),'tegenstanders: '+oo+' (alleen oefenduels) onder officieel geeft de verwijzing naar de oefenduels');
+     q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5);
+     const m=DD.matches.find(m=>m.o===oo);await go(nw,'#/wedstrijd/'+(m.wid||m.d));ok(!!nw.document.querySelector('#main .mh a[href="#/club/'+encodeURIComponent(oo)+'"]'),'wedstrijd: link naar club met alleen oefenduels');
+     await go(nw,'#/club/'+encodeURIComponent(oo));ok(/Oefenduels \(tellen niet mee\)/.test(txt(nw,'#main'))&&!!nw.document.querySelector('.hero .cslab'),'clubpagina '+oo+': blok oefenduels en soort club')}
+   const pc=Object.keys(ST.tegenstanders).find(c=>(CS[c]||{}).s==='prof');if(pc){await go(nw,'#/club/'+encodeURIComponent(pc));ok(txt(nw,'.hero .cslab')==='Profclub','clubpagina '+pc+': label profclub')}}
   // oprichters (players/staff .opr): label op de persoonspagina met link naar de oprichters, ster met uitleg in lijsten, legenda alleen bij een ster
   {const OP=[...(DD.players||[]),...(DD.staff||[])].filter(x=>x.opr);ok(OP.length>0,'data heeft een oprichter met opr');
    if(OP.length){const x=OP[0];await go(nw,'#/speler/'+x.id);const lab=nw.document.querySelector('.hero .oprlab a');
